@@ -1,6 +1,6 @@
 # Learning Path · versão 1.5.1
 
-Esta versão importa do Markdown o currículo exato de Matemática do ENEM: uma matéria com 25 módulos e 199 aulas. Cada módulo mantém seu nível curricular (Básico, Intermediário ou Avançado) como metadado para orientar a sequência recomendada.
+Esta versão importa do Markdown o currículo de Matemática (originalmente o mapa de Matemática do ENEM): uma matéria com 25 módulos e 199 aulas. Cada módulo mantém seu nível curricular (Básico, Intermediário ou Avançado) como metadado para orientar a sequência recomendada.
 
 ## Conteúdo e fluxo
 
@@ -39,3 +39,8 @@ As sugestões de vídeo são contextuais à questão autoral e ao ENEM. O servi�
 ## Validação final
 
 Após os últimos ajustes de associação temática, os 14 arquivos de testes Node passaram. A questão ENEM 2019/160 passou a exigir Estatística, e a questão integrada de tangente de 2025 não entra mais nas aulas/prova de Razões e proporções. Questões ENEM nos exercícios de aula e provas de módulo exigem associação exclusiva àquele módulo; questões com vários módulos continuam na prática geral, condicionadas à conclusão de todos os módulos requeridos. A associação segue automática, sujeita a revisão pedagógica.
+
+
+## Outras matérias
+
+A partir da versão 1.6.0, cada matéria registrada em `content/subjects/index.mjs` vira uma etapa (`stage.<id>`) deste caminho, com IDs `<id>.mNN.tNN`. Veja [docs/adding-a-subject.md](docs/adding-a-subject.md).

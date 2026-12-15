@@ -1,6 +1,6 @@
 # MathApp — Equação
 
-Aplicativo Android e versão web instalável (PWA), em português, para praticar matemática com questões reais do ENEM. O mapa de aprendizagem é a página inicial. Layout responsivo inspirado no Material Design, com navegação inferior no celular, temas claro/escuro, prática por matéria, sorteio dentro do conteúdo e histórico de cards.
+Aplicativo Android e versão web instalável (PWA), em português, para **aprender no seu ritmo**: aulas organizadas por matéria, videoaulas escolhidas para cada aula, exercícios e cards de revisão. Hoje a matéria publicada é a Matemática, com 25 módulos e 199 aulas, e o app já está preparado para receber outras ([como adicionar uma matéria](docs/adding-a-subject.md)). Questões reais do ENEM (enem.dev e EnemHub) são uma das fontes de prática, não o foco do app. O mapa de aprendizagem é a página inicial. Layout responsivo inspirado no Material Design, com navegação inferior no celular, temas claro/escuro, prática por matéria, sorteio dentro do conteúdo e histórico de cards.
 
 ## Fontes
 
@@ -71,6 +71,9 @@ Os testes verificam IDs, filtros, exclusões, alternativas e gabaritos, dificuld
 Os dados do enem.dev provêm de https://github.com/yunger7/enem-api, sob GPL-2.0; uma cópia está em ENEM-API-LICENSE. Os enunciados originais são do ENEM/INEP. A EnemHub fornece seu acervo segundo os termos do serviço. Marked e DOMPurify mantêm seus avisos de licença nos arquivos distribuídos. Este repositório não contém chaves de acesso.
 
 ## Videoaulas e sugestões
+
+**Curadoria por aula (1.6.0).** Cada aula mostra uma seleção curta, em ordem: **Comece por este** (1 vídeo principal), até 3 **complementares** e até 2 de **aprofundamento** (provas militares, olimpíadas, desafios). Shorts saem da lista. Os vídeos que tratam de outra aula do mesmo módulo passam para ela: por exemplo, "fatores primos" deixa de aparecer em *Sistema decimal* e vai para *Números primos e fatoração*. A seleção é feita offline, pelo título, em `content/video-curation.mjs`; o relatório revisável fica em [docs/video-curation-report.md](docs/video-curation-report.md). Detalhes em [docs/video-curation.md](docs/video-curation.md). Uma aula curada só faz busca ao vivo no YouTube quando nenhum dos vídeos escolhidos está disponível.
+
 
 A aba Videoaulas permite filtrar 14 temas de matemática e os sete canais autorizados pelo usuário: Pedro Assaad, Universo Narrado, Método Questiona, Paulo Jubilut, Dicasdemat Sandro Curió, Gis com Giz e Universo Narrado Militares.
 
@@ -154,6 +157,13 @@ As provas autorais não repetem questões usadas anteriormente enquanto houver q
 As videoaulas usam o contexto da questão autoral e do ENEM. Canal e oEmbed oficial do YouTube são validados; a heurística pode errar e, sem confirmação, o resultado fica vazio.
 
 Para esta entrega, os 15 arquivos de testes Node passaram. `assembleRelease`, testes unitários Android, lint e `android:release-files` concluíram com a assinatura e o `versionCode 8` verificados. A validação no navegador confirmou o ciclo diagnóstico → aulas → avaliação final, a comparação após recarregar, as três rails em suas próprias etapas e ausência de overflow. Não havia aparelho ou emulador disponível, e o backup real não foi testado por escolha do usuário. O APK usa `versionCode 8` e `versionName 1.5.0`.
+
+## Versão 1.6.0 · para além do ENEM
+
+- **Vídeos mais certos para cada aula:** curadoria com papéis, descrita em *Videoaulas e sugestões*.
+- **App geral:** títulos, manifesto, tela Sobre e textos deixaram de apresentar o app como "de ENEM". As questões do ENEM continuam como fonte de prática, com a origem na etiqueta de cada questão.
+- **Pronto para outras matérias:** registro em `content/subjects/index.mjs`, construtor genérico a partir de Markdown (`content/subject-path.mjs`), IDs `<matéria>.mNN.tNN` aceitos no progresso, nos backups e nas provas, canais de vídeo por matéria e grupo próprio na biblioteca de vídeos. Passo a passo em [docs/adding-a-subject.md](docs/adding-a-subject.md). Nenhuma matéria nova foi publicada ainda.
+- **Android:** `versionCode 19` / `1.6.0`. Com a tela de borda a borda, a área do teclado agora é reservada, e o teclado deixa de cobrir campos de busca e de resposta. O cache offline da PWA foi renovado (`equacao-subjects1`), para que quem já instalou receba os arquivos novos.
 
 ## Atualização 1.5.1
 

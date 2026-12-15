@@ -10,7 +10,7 @@ Aplicativo Android instalável (`br.com.equacao.app`, versão 1.5.2, `versionCod
 - Histórico, estudo e preferências persistidos no armazenamento privado da WebView, separados do navegador.
 - Fontes e arquivos da interface locais. O app abre e permite praticar sem internet desde a primeira instalação; imagens ainda não carregadas e videoaulas precisam de conexão.
 - Atualização individual de questões do enem.dev quando online. O acervo EnemHub desta versão é a cópia importada: o APK não contém a chave e não faz consultas autenticadas à EnemHub.
-- Busca e confirmação de videoaulas por contexto de questão autoral e ENEM nos canais autorizados, reutilizando o serviço JavaScript existente através de um transporte HTTPS nativo. Canal e oEmbed oficial são verificados; somente resultados confirmados são sugeridos.
+- Videoaulas curadas por aula (principal, complementares e aprofundamento, a mesma seleção do site) e busca/confirmação por contexto de questão nos canais autorizados, reutilizando o serviço JavaScript existente através de um transporte HTTPS nativo. Canal e oEmbed oficial são verificados; somente resultados confirmados são sugeridos.
 - Exportação de resultados pelo seletor de arquivos Android, sem solicitar acesso amplo ao armazenamento.
 - Links externos abrem no app correspondente. Player de aula integrado com alternativa Abrir no YouTube quando a incorporação estiver restrita.
 - Back/gesto de voltar fecha primeiro o painel, volta ao mapa e então encerra a tela. AndroidX Activity faz a compatibilidade com o gesto de voltar dos Androids recentes.
