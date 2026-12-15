@@ -128,7 +128,7 @@ export function createLearningPath(curriculum, legacyRoadmap, legacyIndex, {theo
   // learner-facing path is a single subject, so modules are never split into
   // separate stages by level.
   const stages = [{
-    id:'stage.math', title:'Matemática',
+    id:'stage.math', subjectId:'math', title:'Matemática',
     description:'Estude os 25 módulos no seu ritmo, com recomendações de base entre os assuntos.',
     order:1, moduleIds:modules.map(module=>module.id),
   }];

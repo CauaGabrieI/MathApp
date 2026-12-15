@@ -1,14 +1,18 @@
 export function orderedLessons(module){return [...module.lessons].sort((a,b)=>(a.displayOrder??a.order)-(b.displayOrder??b.order));}
 export function orderedModules(roadmap){return [...roadmap.modules].sort((a,b)=>(a.displayOrder??a.order)-(b.displayOrder??b.order));}
+// Canonical IDs: `<subject>.mNN` and `<subject>.mNN.tNN` (math, or any registered subject).
+export const SUBJECT_MODULE_ID=/^(?!roadmap\.)[a-z][a-z0-9]{1,15}\.m\d{2}$/;
+export const SUBJECT_LESSON_ID=/^(?!roadmap\.)[a-z][a-z0-9]{1,15}\.m\d{2}\.t\d{2}$/;
+export const subjectOf=id=>typeof id==='string'?id.split('.')[0]:'';
 export function validateRoadmap(roadmap) {
   if (![1,2].includes(roadmap?.schemaVersion)||!Array.isArray(roadmap.modules)||!roadmap.modules.length) throw new Error('Roadmap inválido');
   const canonical=roadmap.schemaVersion===2,ids=new Set(),moduleIds=new Set(roadmap.modules.map(m=>m.id));
   for(const m of roadmap.modules){
-    if(!(canonical?/^math\.m\d{2}$/:/^roadmap\.m\d{2}$/).test(m.id)||ids.has(m.id)||!m.lessons?.length||!m.description)throw new Error('Módulo inválido');
+    if(!(canonical?SUBJECT_MODULE_ID:/^roadmap\.m\d{2}$/).test(m.id)||ids.has(m.id)||!m.lessons?.length||!m.description)throw new Error('Módulo inválido');
     ids.add(m.id);
     if(canonical&&(!Array.isArray(m.prerequisiteIds)||m.prerequisiteIds.some(id=>!moduleIds.has(id))))throw new Error('Pré-requisito inválido');
     for(const l of m.lessons){
-      if(!(canonical?/^math\.m\d{2}\.t\d{2}$/:/^roadmap\.m\d{2}\.l\d{2}$/).test(l.id)||!l.id.startsWith(m.id+'.')||ids.has(l.id)||!l.title||!Array.isArray(l.questionIds))throw new Error('Aula inválida');
+      if(!(canonical?SUBJECT_LESSON_ID:/^roadmap\.m\d{2}\.l\d{2}$/).test(l.id)||!l.id.startsWith(m.id+'.')||ids.has(l.id)||!l.title||!Array.isArray(l.questionIds))throw new Error('Aula inválida');
       if(canonical){if(!Array.isArray(l.resources)||!Array.isArray(l.legacyIds)||l.resources.some(r=>!r.id||!r.explanation||!r.rule||!Array.isArray(r.questionIds)))throw new Error('Recurso inválido');}
       else if(!l.explanation||!l.rule||!l.card?.question||!l.card?.answer||l.questionIds.length<2)throw new Error('Aula inválida');
       ids.add(l.id);
@@ -116,4 +120,4 @@ export function examComparison(moduleId,exams,bank){
     percentDelta,deltaPoints:percentDelta,sharedQuestionCount,differentQuestionCount,differentCount:differentQuestionCount,
     baselinePercent:baselineResult?.percent??null,finalPercent:finalResult?.percent??null};
 }
-export function roadmapIndex(roadmap,legacyIndex){const map={1:1,2:1,3:1,4:1,5:1,6:1,7:1,8:3,9:3,10:3,11:3,12:7,13:4,14:4,15:5,16:6,17:10,18:9,19:8,20:8,21:1,22:3,23:9,25:11};const requiredModules={};for(const [id,tags]of Object.entries(legacyIndex.questionTags)){const required=[...new Set(tags.moduleIds.map(x=>map[Number(x.split('m').pop())]).filter(Boolean))].map(n=>'roadmap.m'+String(n).padStart(2,'0'));if(required.length)requiredModules[id]=required;}return{schemaVersion:1,method:'conservative_legacy_module_mapping',requiredModules,description:'Questões ENEM entram apenas quando todos os módulos associados foram concluídos. A associação temática é automática e pode exigir revisão pedagógica.'};}
+export function roadmapIndex(roadmap,legacyIndex){const map={1:1,2:1,3:1,4:1,5:1,6:1,7:1,8:3,9:3,10:3,11:3,12:7,13:4,14:4,15:5,16:6,17:10,18:9,19:8,20:8,21:1,22:3,23:9,25:11};const requiredModules={};for(const [id,tags]of Object.entries(legacyIndex.questionTags)){const required=[...new Set(tags.moduleIds.map(x=>map[Number(x.split('m').pop())]).filter(Boolean))].map(n=>'roadmap.m'+String(n).padStart(2,'0'));if(required.length)requiredModules[id]=required;}return{schemaVersion:1,method:'conservative_legacy_module_mapping',requiredModules,description:'Questões de provas (como o ENEM) entram apenas quando todos os módulos associados foram concluídos. A associação temática é automática e pode exigir revisão pedagógica.'};}

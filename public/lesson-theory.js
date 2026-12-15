@@ -113,7 +113,7 @@ export function renderLessonTheory(lesson, {lessonById} = {}) {
     summaryHTML,
     renderChecks(lesson.checks),
     renderConnections(lesson.connections, lessonById),
-    asArray(lesson.enemAlignment).length ? `<section aria-label="Relação editorial com o ENEM"><h3>Relação com o ENEM</h3><p>Correspondência pedagógica proposta pelo app; não é uma classificação oficial do Inep.</p><ul>${lesson.enemAlignment.map(a=>`<li><strong>${escapeHTML(a.skill)}:</strong> ${escapeHTML(a.reason)}</li>`).join('')}</ul></section>` : '',
+    asArray(lesson.enemAlignment).length ? `<section aria-label="Onde este conteúdo aparece em provas"><h3>Onde aparece em provas (ENEM)</h3><p>Correspondência pedagógica proposta pelo app; não é uma classificação oficial do Inep.</p><ul>${lesson.enemAlignment.map(a=>`<li><strong>${escapeHTML(a.skill)}:</strong> ${escapeHTML(a.reason)}</li>`).join('')}</ul></section>` : '',
     renderReferences(lesson.references),
   ];
   const content = sections.filter(Boolean).join('');

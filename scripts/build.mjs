@@ -1,6 +1,8 @@
 import {approvedExercises} from '../content/pedagogy-exercises.mjs';
 import {MODULE01_LESSONS} from '../content/review/module01.mjs';
 import {createLearningPath} from '../content/learning-path.mjs';
+import {SUBJECTS,validateSubjects} from '../content/subjects/index.mjs';
+import {createSubjectPath,mergeSubjectPaths} from '../content/subject-path.mjs';
 import {parseMathMarkdown,buildCurriculum} from './import-curriculum.mjs';
 import {curatedPathVideoSeeds} from '../content/path-video-seeds.mjs';
 import {createRoadmap} from '../content/roadmap.mjs';
@@ -24,7 +26,11 @@ await fs.writeFile('public/roadmap.json',JSON.stringify(roadmap));
 studyBank.push(...approvedExercises(MODULE01_LESSONS,curriculum));
 await fs.writeFile('public/study-bank.json',JSON.stringify(studyBank));
 await fs.writeFile('public/roadmap-index.json',JSON.stringify(roadmapIndex(roadmap,legacyIndex)));
-const {path:learningPath,index:learningPathIndex}=createLearningPath(curriculum,roadmap,legacyIndex,{theoryCandidates:MODULE01_LESSONS,preview:process.env.PEDAGOGY_PREVIEW==='1'});validateRoadmap(learningPath);
+const {path:mathPath,index:learningPathIndex}=createLearningPath(curriculum,roadmap,legacyIndex,{theoryCandidates:MODULE01_LESSONS,preview:process.env.PEDAGOGY_PREVIEW==='1'});
+// Other subjects (content/subjects/index.mjs) join Mathematics as extra stages.
+let previousPath=null;try{previousPath=JSON.parse(await fs.readFile('public/learning-path.json','utf8'));}catch{}
+const extraSubjects=[];for(const subject of validateSubjects(SUBJECTS).filter(s=>s.builder==='markdown'))extraSubjects.push(createSubjectPath(subject,await fs.readFile(subject.curriculumFile,'utf8'),{order:0,previous:previousPath}));
+const learningPath=mergeSubjectPaths(mathPath,extraSubjects);validateRoadmap(learningPath);
 await fs.writeFile('public/learning-path.json',JSON.stringify(learningPath));
 await fs.writeFile('public/learning-path-index.json',JSON.stringify(learningPathIndex));
 
@@ -41,7 +47,7 @@ const githubService=(await fs.readFile('github-service.js','utf8')).replace(/exp
 const githubClientId=JSON.parse(await fs.readFile('public/github-config.json','utf8')).clientId;
 const worker=await fs.readFile('worker.js','utf8');
 await fs.mkdir('dist/server',{recursive:true});await fs.mkdir('dist/.openai',{recursive:true});
-await fs.writeFile('dist/server/index.js',`const ASSETS=${JSON.stringify(assets)};\nconst BANK=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ASSETS['/bank.json'].body),c=>c.charCodeAt(0))));\n${core}\n${videoTopics}\n${lessonTopics}\nconst ROADMAP=${JSON.stringify(roadmap)};\nconst CURRICULUM=${JSON.stringify(curriculum)};\nconst VIDEO_SEEDS=${JSON.stringify(videoSeeds)};\n${videoService}\nconst GITHUB_CLIENT_ID=${JSON.stringify(githubClientId)};\n${githubService}\n${worker}`);
+await fs.writeFile('dist/server/index.js',`const ASSETS=${JSON.stringify(assets)};\nconst BANK=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ASSETS['/bank.json'].body),c=>c.charCodeAt(0))));\n${core}\n${videoTopics}\n${lessonTopics}\nconst ROADMAP=${JSON.stringify(roadmap)};\nconst CURRICULUM=${JSON.stringify(curriculum)};\nlet learningPathCache=null;const learningPathAsset=()=>learningPathCache??=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ASSETS['/learning-path.json'].body),c=>c.charCodeAt(0))));\nconst VIDEO_SEEDS=${JSON.stringify(videoSeeds)};\n${videoService}\nconst GITHUB_CLIENT_ID=${JSON.stringify(githubClientId)};\n${githubService}\n${worker}`);
 // Hosting identity is local deployment configuration, not public application source.
 try{await fs.copyFile('.openai/hosting.json','dist/.openai/hosting.json');}catch(error){if(error.code!=='ENOENT')throw error;}
 console.log(`Built worker with ${files.length} assets, ${bank.filter(q=>q.source==='enemdev').length} enem.dev + ${bank.filter(q=>q.source==='enemhub').length} EnemHub questions.`);

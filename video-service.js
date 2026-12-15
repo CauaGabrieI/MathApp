@@ -1,5 +1,5 @@
 import {matchesLessonVideo,scoreLessonVideo,lessonVideoQueries} from './public/lesson-topics.js';
-import {VIDEO_CHANNELS,VIDEO_TOPICS,matchesVideoTopic,normalizeVideoTitle,isVideoLesson} from './public/video-topics.js';
+import {VIDEO_CHANNELS,VIDEO_TOPICS,matchesVideoTopic,normalizeVideoTitle,isVideoLesson,channelsForSubject} from './public/video-topics.js';
 const videoResults=new Map(),videoChecks=new Map();
 const YT_HEADERS={'User-Agent':'Mozilla/5.0 (compatible; Equacao/1.0)','Accept-Language':'pt-BR,pt;q=0.9'};
 export function extractChannelVideos(html,channel,topic,lesson=null){const match=String(html).match(/(?:var\s+)?ytInitialData\s*=\s*(\{[\s\S]*?\});/);if(!match)return [];let data;try{data=JSON.parse(match[1]);}catch{return [];}const queue=[data],result=[],ids=new Set();let steps=0;while(queue.length&&steps++<50000){const value=queue.pop();if(!value||typeof value!=='object')continue;const renderer=value.videoRenderer;if(renderer&&!renderer.upcomingEventData){const id=renderer.videoId;const title=renderer.title?.runs?.map(r=>r.text).join('')??renderer.title?.simpleText??'';const owners=renderer.ownerText?.runs??renderer.longBylineText?.runs??[];const correctOwner=owners.some(run=>run.navigationEndpoint?.browseEndpoint?.browseId===channel.id);if(/^[\w-]{11}$/.test(id)&&correctOwner&&(lesson?matchesLessonVideo(title,lesson):matchesVideoTopic(title,topic))&&isVideoLesson(title)&&!ids.has(id)){ids.add(id);result.push({id,title,channelHandle:channel.handle,topic});}}for(const child of Object.values(value).reverse())if(child&&typeof child==='object')queue.push(...(Array.isArray(child)?[...child].reverse():[child]));}return result;}
@@ -13,7 +13,9 @@ export async function recommendVideos(topic,channelFilter='all',{fetchImpl=fetch
  if(cached&&cached.expires>now)return cached.videos;
  const deadline=Date.now()+18000, verified=new Map(), attempted=new Set();
  const isModule=lesson?.isModule===true&&Array.isArray(lesson.lessonContexts),lessons=isModule?lesson.lessonContexts:[lesson];
- const channels=VIDEO_CHANNELS.filter(c=>channelFilter==='all'||c.handle===channelFilter);
+ // Each subject searches only its own channels (math.m01.t01 → math).
+ const subjectId=String(lessons.find(Boolean)?.id??'math').split('.')[0];
+ const channels=channelsForSubject(subjectId==='roadmap'?'math':subjectId).filter(c=>channelFilter==='all'||c.handle===channelFilter);
  // All child lessons share the same request budget; never fan out a full
  // recommender (and its own budget) for every lesson in a module.
  const moduleJobs=[];

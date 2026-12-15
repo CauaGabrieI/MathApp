@@ -1,6 +1,6 @@
-# Currículo de Matemática do ENEM
+# Currículo de Matemática
 
-Recorte integral da seção de Matemática do arquivo ENEM_mapa_mental_completo.md enviado pelo usuário.
+Currículo geral de Matemática, do básico ao avançado, para estudar no seu ritmo. A primeira versão veio da seção de Matemática do arquivo ENEM_mapa_mental_completo.md, enviado pelo usuário. Os IDs dos módulos e aulas seguem essa origem.
 
 ## 📐 Matemática — Matemática
 **Pré-requisitos:** Leitura e estudo

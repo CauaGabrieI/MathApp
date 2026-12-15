@@ -68,7 +68,7 @@ export function parseMathMarkdown(markdown) {
   return modules;
 }
 
-function preserveTopicIds(sourceTopics, previousTopics, id) {
+export function preserveTopicIds(sourceTopics, previousTopics, id) {
   const used = new Set();
   const allOldIds = new Set(previousTopics.map(topic => topic.id));
   // Match existing titles only to preserve identity on a harmless source reordering.

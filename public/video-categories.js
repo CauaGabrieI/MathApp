@@ -13,7 +13,15 @@ export function videoCategories(curriculum){
  const groups=VIDEO_MODULE_GROUPS.map(group=>({...group,modules:group.moduleIds.map(id=>byId.get(id)).filter(Boolean)})).filter(group=>group.modules.length);
  const grouped=new Set(groups.flatMap(group=>group.modules.map(module=>module.id)));
  const remaining=modulesOf(curriculum).filter(module=>!grouped.has(module.id));
- return remaining.length?[...groups,{id:'other-subjects',label:'Outros assuntos',moduleIds:remaining.map(module=>module.id),modules:remaining}]:groups;
+ if(!remaining.length)return groups;
+ // Modules of other subjects are grouped under their subject (stage) title;
+ // anything left keeps the generic group.
+ const stages=Array.isArray(curriculum?.stages)?[...curriculum.stages].sort((a,b)=>a.order-b.order):[];
+ const extra=[];
+ for(const stage of stages){const modules=remaining.filter(module=>stage.moduleIds?.includes(module.id)&&!String(module.id).startsWith('math.'));if(modules.length)extra.push({id:'subject-'+(stage.subjectId??stage.id),label:stage.title,moduleIds:modules.map(module=>module.id),modules});}
+ const placed=new Set(extra.flatMap(group=>group.moduleIds));
+ const rest=remaining.filter(module=>!placed.has(module.id));
+ return [...groups,...(rest.length?[{id:'other-subjects',label:'Outros assuntos',moduleIds:rest.map(module=>module.id),modules:rest}]:[]),...extra];
 }
 export function videoModules(curriculum){return videoCategories(curriculum).flatMap(group=>group.modules);}
 export function videoLessons(curriculum,moduleId){return [...(videoModules(curriculum).find(module=>module.id===moduleId)?.lessons??[])].sort((a,b)=>(a.displayOrder??a.order)-(b.displayOrder??b.order));}

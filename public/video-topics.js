@@ -1,13 +1,13 @@
 export const VIDEO_CHANNELS=[
- {handle:'umbertomann',id:'UC3KTSc6Ihj3vKI6aaYYpN_A',name:'Umberto Mannarino'},
- {handle:'PedroAssaad',id:'UC6vF2MME3Xc3FV-a_33DKsQ',name:'Pedro Assaad'},
- {handle:'UniversoNarrado',id:'UCcdK7fNDtCuiERTzTZdWY7w',name:'Universo Narrado'},
- {handle:'MétodoQuestiona',id:'UCpRZYty4rAOjX3PN_N5NyUg',name:'Método Questiona'},
- {handle:'paulojubilut',id:'UCG-eghyORxNrzSG8FkAWKyw',name:'Paulo Jubilut'},
- {handle:'sandrocuriodicasdemat',id:'UCXBJ_Ef8qfYrwN5cY8W7ziA',name:'Dicasdemat Sandro Curió'},
- {handle:'Giscomgiz',id:'UCCTHtVMXy9gQA8X_HOEJA2A',name:'Gis com Giz'},
- {handle:'UniversoMilitares',id:'UCX6DjOoxXoB2pE4dCmdbd4A',name:'Universo Narrado Militares'},
- {handle:'professorferretto',id:'UCW9_n8p_Byz-4k8wV1tnUBg',name:'Professor Ferretto | ENEM e Vestibulares'}
+ {handle:'umbertomann',id:'UC3KTSc6Ihj3vKI6aaYYpN_A',name:'Umberto Mannarino',subjects:['math']},
+ {handle:'PedroAssaad',id:'UC6vF2MME3Xc3FV-a_33DKsQ',name:'Pedro Assaad',subjects:['math']},
+ {handle:'UniversoNarrado',id:'UCcdK7fNDtCuiERTzTZdWY7w',name:'Universo Narrado',subjects:['math']},
+ {handle:'MétodoQuestiona',id:'UCpRZYty4rAOjX3PN_N5NyUg',name:'Método Questiona',subjects:['math']},
+ {handle:'paulojubilut',id:'UCG-eghyORxNrzSG8FkAWKyw',name:'Paulo Jubilut',subjects:['math']},
+ {handle:'sandrocuriodicasdemat',id:'UCXBJ_Ef8qfYrwN5cY8W7ziA',name:'Dicasdemat Sandro Curió',subjects:['math']},
+ {handle:'Giscomgiz',id:'UCCTHtVMXy9gQA8X_HOEJA2A',name:'Gis com Giz',subjects:['math']},
+ {handle:'UniversoMilitares',id:'UCX6DjOoxXoB2pE4dCmdbd4A',name:'Universo Narrado Militares',subjects:['math']},
+ {handle:'professorferretto',id:'UCW9_n8p_Byz-4k8wV1tnUBg',name:'Professor Ferretto | ENEM e Vestibulares',subjects:['math']}
 ];
 export const VIDEO_TOPICS={
  basics:{label:'Matemática básica',query:'matemática básica aula 1 introdução do zero',pattern:'matematica basica|matematica do zero|operacoes basicas|operacoes fundamentais|introducao a matematica|fundamentos da matematica'},
@@ -23,8 +23,13 @@ export const VIDEO_TOPICS={
  trigonometry:{label:'Trigonometria',query:'trigonometria seno cosseno tangente introdução aula',pattern:'trigonometria|seno|cosseno|tangente'},
  fractions:{label:'Frações',query:'frações matemática básica aula',pattern:'fracao|fracoes'},
  progressions:{label:'Progressões',query:'progressão aritmética geométrica PA PG aula',pattern:'progressao|progressoes|\\bpa e pg\\b'},
+ // Neutral topic for subjects without topic presets: the lesson title drives the search.
+ general:{label:'Aula',query:'aula',pattern:'.'},
  units:{label:'Unidades e medidas',query:'conversão de unidades medidas matemática aula',pattern:'unidades|medidas|conversao'}
 };
+// Channels allowed for a subject (by ID prefix: math.m01.t01 → math). A channel
+// without `subjects` is treated as a Mathematics channel.
+export function channelsForSubject(subjectId='math'){return VIDEO_CHANNELS.filter(channel=>(channel.subjects??['math']).includes(subjectId||'math'));}
 export function normalizeVideoTitle(s){return String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
 export function isVideoLesson(title){
  const text=normalizeVideoTitle(title);

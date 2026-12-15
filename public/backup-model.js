@@ -2,12 +2,13 @@ import {CARD_RATINGS,CARD_SCHEMA_VERSION,normalizeCard} from './flashcard-model.
 // Backups contain IDs, attempts and study state. Question content comes from the app bank.
 export const BACKUP_APP='br.com.equacao.app';
 export const BACKUP_LIMIT=8*1024*1024;
-const topic=id=>typeof id==='string'&&/^(math\.m\d{2}\.t\d{2}|roadmap\.m\d{2}\.l\d{2})$/.test(id);
-const moduleId=id=>typeof id==='string'&&/^(math|roadmap)\.m\d{2}$/.test(id);
+// Lesson/module IDs of any registered subject (`math.m01.t01`, `fis.m02.t03`…) and the archived roadmap.
+const topic=id=>typeof id==='string'&&/^([a-z][a-z0-9]{1,15}\.m\d{2}\.t\d{2}|roadmap\.m\d{2}\.l\d{2})$/.test(id)&&!/^roadmap\.m\d{2}\.t/.test(id);
+const moduleId=id=>typeof id==='string'&&/^[a-z][a-z0-9]{1,15}\.m\d{2}$/.test(id);
 const stamp=n=>Number.isSafeInteger(n)&&n>0&&n<=Date.now()+86400000;
 const normalizeExamKind=kind=>kind===undefined?'legacy':kind;
 function invalid(){throw new Error('Backup inválido ou incompatível. Nenhum dado local foi alterado.');}
-function questionId(id){return typeof id==='string'&&(/^(enemdev:\d{4}:\d{1,3}|enemhub:[a-zA-Z0-9-]{1,100}|equacao:(?:roadmap|math)\.m\d{2}\.(?:l|t)\d{2}:[1-4]|equacao:math\.m\d{2}\.t\d{2}:v\d{1,3}:\d{2})$/.test(id));}
+function questionId(id){return typeof id==='string'&&(/^(enemdev:\d{4}:\d{1,3}|enemhub:[a-zA-Z0-9-]{1,100}|equacao:[a-z][a-z0-9]{1,15}\.m\d{2}\.(?:l|t)\d{2}:[1-4]|equacao:[a-z][a-z0-9]{1,15}\.m\d{2}\.t\d{2}:v\d{1,3}:\d{2})$/.test(id));}
 const snapshotInputKeys=new Set(['id','source','level','levelOrigin','year','index','title','topic','statement','format','introduction','files','alternatives','answer','question','dedupeKey','explanation','learning','nativeId','contentSource']);
 const snapshotOutputKeys=new Set(['id','nativeId','source','level','levelOrigin','year','title','topic','statement','format','introduction','files','alternatives','answer','question','dedupeKey','explanation','learning']);
 const validLevels=new Set(['EASY','MEDIUM','HARD']),validSources=new Set(['equacao','enemhub','enemdev']);
@@ -51,7 +52,7 @@ export function validateBackup(value,ownerId){
  if(!Array.isArray(exams)||exams.length>2000||!Array.isArray(cards)||cards.length>1000)invalid();
  const examIds=new Set(),cardIds=new Set();
  const cleanExams=exams.map(e=>{
-  if(!e||!/^exam:[a-zA-Z0-9-]{10,80}$/.test(e.id)||examIds.has(e.id)||!moduleId(e.moduleId)||e.kind!==undefined&&!['diagnostic','final','legacy'].includes(e.kind)||!stamp(e.startedAt)||!stamp(e.updatedAt)||e.updatedAt<e.startedAt||e.completedAt!==null&&(!stamp(e.completedAt)||e.completedAt<e.startedAt)||!Array.isArray(e.questionIds)||e.questionIds.length<1||e.questionIds.length>30||new Set(e.questionIds).size!==e.questionIds.length||!e.questionIds.every(id=>questionId(id)&&(e.moduleId.startsWith('math.')||id.startsWith('equacao:'+e.moduleId+'.l')))||!e.answers||typeof e.answers!=='object'||Array.isArray(e.answers)||!Object.entries(e.answers).every(([id,a])=>e.questionIds.includes(id)&&/^[A-E]$/.test(a))||e.completedAt&&e.questionIds.some(id=>!e.answers[id]))invalid();
+  if(!e||!/^exam:[a-zA-Z0-9-]{10,80}$/.test(e.id)||examIds.has(e.id)||!moduleId(e.moduleId)||e.kind!==undefined&&!['diagnostic','final','legacy'].includes(e.kind)||!stamp(e.startedAt)||!stamp(e.updatedAt)||e.updatedAt<e.startedAt||e.completedAt!==null&&(!stamp(e.completedAt)||e.completedAt<e.startedAt)||!Array.isArray(e.questionIds)||e.questionIds.length<1||e.questionIds.length>30||new Set(e.questionIds).size!==e.questionIds.length||!e.questionIds.every(id=>questionId(id)&&(!e.moduleId.startsWith('roadmap.')||id.startsWith('equacao:'+e.moduleId+'.l')))||!e.answers||typeof e.answers!=='object'||Array.isArray(e.answers)||!Object.entries(e.answers).every(([id,a])=>e.questionIds.includes(id)&&/^[A-E]$/.test(a))||e.completedAt&&e.questionIds.some(id=>!e.answers[id]))invalid();
   let questionSnapshots;
   if(e.questionSnapshots!==undefined){
    if(!Array.isArray(e.questionSnapshots)||e.questionSnapshots.length!==e.questionIds.length)invalid();
