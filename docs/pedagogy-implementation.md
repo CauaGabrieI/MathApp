@@ -1,6 +1,18 @@
-# Evolução pedagógica — lote inicial e limites
+# Evolução pedagógica
 
-## Entrega real
+## Caminho v3 — sequência revisada e publicação direta
+
+O caminho de Matemática foi revisado para que cada módulo e cada aula usem apenas o que veio antes:
+
+- **Ordem dos módulos** (`MODULE_SEQUENCE` em `content/pedagogy-policy.mjs`): 01 Números → 04 Potências → 02 Razões → 03 Porcentagem → 05 Medidas → 06 Álgebra → 08 Funções → 09 Afim → 07 Equações de 2º grau → 10 Quadrática → 12 Progressões → 11 Exponencial e logaritmos → 13 a 16 Geometria e trigonometria → 18 Estatística → 19 Combinatória → 20 Probabilidade → 17 Geometria analítica → 21 Financeira → 22 Modelagem → 23 Inferência → 25 Complementares → 24 Problemas integrados. Os IDs (`math.mNN`) não mudam; só `displayOrder` e a ordem de `stage.moduleIds`.
+- **Ordem das aulas** (`LESSON_SEQUENCE`) e **pré-requisitos por aula** (`LESSON_BASES`) cobrem todos os módulos. Continuam sendo recomendações, sem bloqueio. `tests/learning-sequence.test.mjs` garante que nenhuma aula recomende algo que só aparece depois.
+- **Aulas novas**, com IDs novos no fim de cada módulo: m01.t11 Regra de sinais, m01.t12 Operações com frações, m01.t13 Operações com decimais, m01.t14 Conjuntos numéricos, m01.t15 Noções de conjuntos, m14.t09 Simetria e transformações, m16.t09 Vistas ortogonais e m19.t09 Fatorial. m25.t07 passou a tratar de lógica (proposições e conectivos). Total: 207 aulas.
+- **Publicação direta**: não há mais trava de aprovação humana. `isPublished` aceita `reviewStatus: 'published'` (e o antigo `approved` com revisor e data). A integridade é obrigatória em todo build: `validateLessonCandidate` recusa aula incompleta, alternativas repetidas ou numericamente equivalentes e distratores sem explicação; os testes conferem banco, gabaritos e sequência.
+- **Conteúdo autoral**: `content/lessons/index.mjs` reúne todas as aulas publicadas. As novas usam o formato compacto de `content/lessons/authoring.mjs`, em que as respostas numéricas são calculadas pelo próprio código e a letra do gabarito varia de forma determinística. Cada aula publicada tem objetivo, diagnóstico, intuição, conceitos, passos com o porquê, dois exemplos, erros comuns, resumo, checagens, conexões e pelo menos seis exercícios (fácil, médio e difícil) com resolução e explicação de cada alternativa errada.
+
+O texto abaixo registra o lote inicial (v2) e fica como histórico.
+
+## Entrega real (lote inicial)
 
 Os 25 módulos e as 199 aulas foram inventariados antes das alterações. O baseline imutável está em `content-audit-baseline.json` e `.md`; o estado posterior por ID está em `content-audit-current.json` e `.md`. Nenhum ID de módulo, aula, questão existente ou equivalência de migração foi removido.
 

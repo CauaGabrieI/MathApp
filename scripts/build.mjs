@@ -1,5 +1,5 @@
 import {approvedExercises} from '../content/pedagogy-exercises.mjs';
-import {MODULE01_LESSONS} from '../content/review/module01.mjs';
+import {LESSON_CONTENT} from '../content/lessons/index.mjs';
 import {createLearningPath} from '../content/learning-path.mjs';
 import {SUBJECTS,validateSubjects} from '../content/subjects/index.mjs';
 import {createSubjectPath,mergeSubjectPaths} from '../content/subject-path.mjs';
@@ -23,10 +23,10 @@ const legacyIndex=makeCurriculumIndex(bank,curriculum);
 await fs.writeFile('public/curriculum-index.json',JSON.stringify(legacyIndex));
 const {roadmap,questions:studyBank}=createRoadmap();validateRoadmap(roadmap);
 await fs.writeFile('public/roadmap.json',JSON.stringify(roadmap));
-studyBank.push(...approvedExercises(MODULE01_LESSONS,curriculum));
+studyBank.push(...approvedExercises(LESSON_CONTENT,curriculum));
 await fs.writeFile('public/study-bank.json',JSON.stringify(studyBank));
 await fs.writeFile('public/roadmap-index.json',JSON.stringify(roadmapIndex(roadmap,legacyIndex)));
-const {path:mathPath,index:learningPathIndex}=createLearningPath(curriculum,roadmap,legacyIndex,{theoryCandidates:MODULE01_LESSONS,preview:process.env.PEDAGOGY_PREVIEW==='1'});
+const {path:mathPath,index:learningPathIndex}=createLearningPath(curriculum,roadmap,legacyIndex,{theoryCandidates:LESSON_CONTENT,preview:process.env.PEDAGOGY_PREVIEW==='1'});
 // Other subjects (content/subjects/index.mjs) join Mathematics as extra stages.
 let previousPath=null;try{previousPath=JSON.parse(await fs.readFile('public/learning-path.json','utf8'));}catch{}
 const extraSubjects=[];for(const subject of validateSubjects(SUBJECTS).filter(s=>s.builder==='markdown'))extraSubjects.push(createSubjectPath(subject,await fs.readFile(subject.curriculumFile,'utf8'),{order:0,previous:previousPath}));

@@ -1570,5 +1570,93 @@ export const FOUNDATION_GUIDES = {
       ],
       "answer": "R$350"
     }
+  },
+  "math.m01.t11": {
+    "summary": "Com inteiros, somar é andar na reta numérica e multiplicar segue a regra de sinais: sinais iguais dão resultado positivo e sinais diferentes dão resultado negativo.",
+    "steps": [
+      "Na soma, sinais iguais: some as distâncias e mantenha o sinal; sinais diferentes: subtraia e use o sinal do maior módulo.",
+      "Subtrair um número é somar o seu oposto: a − (−b) = a + b.",
+      "Na multiplicação e na divisão, conte os sinais negativos: quantidade par dá positivo, ímpar dá negativo."
+    ],
+    "pitfall": "(−3)·(−4) é +12, mas −3 − 4 é −7: a regra de sinais vale para produto e divisão, não para soma.",
+    "example": {
+      "question": "Calcule (−6)·(+3) − (−5).",
+      "steps": [
+        "(−6)·(+3) = −18, pois os sinais são diferentes.",
+        "−18 − (−5) = −18 + 5 = −13."
+      ],
+      "answer": "−13"
+    }
+  },
+  "math.m01.t12": {
+    "summary": "Para somar ou subtrair frações, deixe-as com o mesmo denominador; para multiplicar, multiplique numeradores e denominadores; para dividir, multiplique pelo inverso da segunda.",
+    "steps": [
+      "Soma e subtração: encontre o MMC dos denominadores e reescreva as frações equivalentes.",
+      "Multiplicação: numerador vezes numerador e denominador vezes denominador, simplificando antes se puder.",
+      "Divisão: mantenha a primeira fração e multiplique pelo inverso da segunda."
+    ],
+    "pitfall": "1/2 + 1/3 não é 2/5: só se somam numeradores quando os denominadores já são iguais (3/6 + 2/6 = 5/6).",
+    "example": {
+      "question": "Calcule 2/3 + 1/4.",
+      "steps": [
+        "MMC(3, 4) = 12.",
+        "2/3 = 8/12 e 1/4 = 3/12.",
+        "8/12 + 3/12 = 11/12."
+      ],
+      "answer": "11/12"
+    }
+  },
+  "math.m01.t13": {
+    "summary": "Nas operações com decimais, a vírgula indica a posição das casas: alinhe as vírgulas para somar e subtrair, e conte as casas decimais para multiplicar.",
+    "steps": [
+      "Adição e subtração: coloque vírgula embaixo de vírgula e complete com zeros.",
+      "Multiplicação: multiplique como inteiros e dê ao resultado a soma das casas decimais dos fatores.",
+      "Divisão: multiplique dividendo e divisor pela mesma potência de 10 até o divisor ficar inteiro."
+    ],
+    "pitfall": "0,2 × 0,3 é 0,06, e não 0,6: são duas casas decimais no total.",
+    "example": {
+      "question": "Calcule 3,5 × 1,2.",
+      "steps": [
+        "35 × 12 = 420.",
+        "Os fatores têm 1 + 1 = 2 casas decimais.",
+        "Resultado: 4,20 = 4,2."
+      ],
+      "answer": "4,2"
+    }
+  },
+  "math.m01.t14": {
+    "summary": "Os números se organizam em conjuntos encaixados: naturais (ℕ) dentro dos inteiros (ℤ), que estão dentro dos racionais (ℚ), e racionais e irracionais formam os reais (ℝ), todos representados na reta numérica.",
+    "steps": [
+      "Pergunte se o número pode ser escrito como fração de inteiros: se pode, é racional.",
+      "Decimais infinitos sem período, como √2 e π, são irracionais.",
+      "Para comparar, posicione os números na reta: quem está mais à direita é maior."
+    ],
+    "pitfall": "0,333... é racional (é 1/3): o que torna um número irracional é ser infinito e não periódico.",
+    "example": {
+      "question": "Classifique −4, 2/5 e √3.",
+      "steps": [
+        "−4 é inteiro (logo também racional e real).",
+        "2/5 é racional, pois é fração de inteiros.",
+        "√3 tem decimal infinito não periódico: irracional."
+      ],
+      "answer": "−4 ∈ ℤ, 2/5 ∈ ℚ, √3 é irracional"
+    }
+  },
+  "math.m01.t15": {
+    "summary": "Um conjunto é uma coleção de elementos; a união (A ∪ B) reúne tudo o que está em A ou em B, a interseção (A ∩ B) guarda só o que está nos dois, e o diagrama de Venn ajuda a contar sem repetir.",
+    "steps": [
+      "Liste os elementos de cada conjunto ou desenhe os círculos do diagrama de Venn.",
+      "Comece preenchendo a interseção e só depois as partes exclusivas.",
+      "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B) para não contar duas vezes."
+    ],
+    "pitfall": "Somar n(A) + n(B) conta duas vezes quem está nos dois conjuntos: é preciso subtrair a interseção.",
+    "example": {
+      "question": "Numa turma, 18 gostam de futebol, 12 de vôlei e 5 dos dois. Quantos gostam de pelo menos um?",
+      "steps": [
+        "n(F ∪ V) = 18 + 12 − 5.",
+        "= 25."
+      ],
+      "answer": "25 alunos"
+    }
   }
 };

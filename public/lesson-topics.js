@@ -21,7 +21,12 @@ expressoes numericas parenteses~ordem das operacoes;expressoes? numericas?|ordem
 multiplos divisores;multiplos?|divisores?;divisor comum|multiplo comum
 criterios de divisibilidade;divisibilidade|divisivel
 numeros primos fatoracao~decomposicao fatores primos;primos?|fatores? primos|fatoracao (?:numerica|de numeros)
-mmc mdc~minimo multiplo comum maximo divisor comum;\bmmc\b|\bmdc\b|multiplo comum|divisor comum`,
+mmc mdc~minimo multiplo comum maximo divisor comum;\bmmc\b|\bmdc\b|multiplo comum|divisor comum
+regra de sinais inteiros~operacoes com numeros inteiros;regra (?:de|dos) sinais|jogo de sinais|(?:operac|soma|adicao|subtrac|multiplic|divis)[a-z]*.*(?:inteiros|negativos)|(?:inteiros|negativos).*(?:operac|soma|adicao|subtrac|multiplic|divis)
+operacoes com fracoes~soma multiplicacao divisao de fracoes;(?:operac|soma|adicao|subtrac|multiplic|divis)[a-z]*.*frac|frac[a-z]*.*(?:operac|soma|adicao|subtrac|multiplic|divis);algebric
+operacoes com decimais~multiplicacao divisao numeros decimais;(?:operac|soma|adicao|subtrac|multiplic|divis)[a-z]*.*decima|decima[a-z]*.*(?:operac|soma|adicao|subtrac|multiplic|divis)
+conjuntos numericos reta numerica~numeros reais racionais irracionais;conjuntos? numericos?|reta numerica|numeros? (?:reais|racionais|irracionais)
+nocoes de conjuntos uniao intersecao~diagrama de venn;diagrama de venn|(?:uniao|intersecao).*conjuntos|conjuntos.*(?:uniao|intersecao)|teoria dos conjuntos;conjuntos? numericos?`,
 2:String.raw`
 razao taxa matematica~razao proporcao;razao|razoes|taxa unitaria;juros|exponencial
 proporcionalidade direta inversa~grandezas diretamente inversamente proporcionais;proporcional|proporcionais
@@ -139,7 +144,8 @@ formula heron;heron|herao
 circunferencia circulo;circunferencia|circulo;analitica|equacao
 arcos setores coroas~setor coroa circular;setor circular|setores circulares|coroa circular|arcos?.*circunferencia
 angulo inscrito central;angulos?.*(?:inscrit|central)|(?:inscrit|central).*angulos?
-tangencia circunferencia~relacoes metricas circunferencia;tangencia|tangentes?.*circunferencia|circunferencia.*tangentes?|relacoes metricas.*circunferencia`,
+tangencia circunferencia~relacoes metricas circunferencia;tangencia|tangentes?.*circunferencia|circunferencia.*tangentes?|relacoes metricas.*circunferencia
+simetria rotacao translacao~transformacoes geometricas;simetria|rotac[a-z]* .*(?:figura|geometri|plano)|translac[a-z]*|transformac[a-z]* geometric|reflexao;simetria molecular|translacao da terra|rotacao da terra`,
 15:String.raw`
 trigonometria triangulo retangulo~razoes trigonometricas;trigonometria.*triangulo retangulo|razoes trigonometricas|(?:seno|cosseno|tangente).*triangulo retangulo
 angulos notaveis trigonometria;angulos? notaveis?|tabela trigonometrica
@@ -157,7 +163,8 @@ planificacao solidos;planificac
 area lateral total geometria espacial;area.*(?:lateral|total)|(?:lateral|total).*area
 volume solidos geometria espacial;volumes?.*(?:solido|prisma|piramide|cubo|paralelepipedo|cilindro|cone|esfera)|(?:solido|prisma|piramide|cubo|paralelepipedo|cilindro|cone|esfera).*volumes?
 secoes solidos semelhanca escala~seccao transversal solidos;secc?(?:ao|oes).*(?:solido|prisma|cilindro|cone|piramide|esfera)|(?:solido|prisma|cilindro|cone|piramide|esfera).*(?:secc?ao|escala|semelhanca)
-tronco cone piramide;troncos?.*(?:cone|piramide)`,
+tronco cone piramide;troncos?.*(?:cone|piramide)
+vistas projecoes ortogonais~vistas frontal superior lateral solidos;vistas? (?:ortogona|frontal|superior|lateral)|projec[a-z]* ortogona|vistas.*(?:solido|geometria|objeto)`,
 17:String.raw`
 distancia entre pontos;distancia.*pontos
 ponto medio;point medio|ponto medio
@@ -184,7 +191,8 @@ permutacao repeticao;permutacao.*repeticao
 arranjo combinatoria;\barranjo\b|\barranjos\b
 combinacao combinatoria;combinac(?:ao|oes)
 contagem restricoes combinatoria;(?:contagem|combinatoria|permutacao).*(?:restric|juntos|separados)|restric.*(?:contagem|combinatoria)|permutacao circular
-principio aditivo multiplicativo;principio aditivo|principio multiplicativo|principio fundamental.*contagem`,
+principio aditivo multiplicativo;principio aditivo|principio multiplicativo|principio fundamental.*contagem
+fatorial~fatorial analise combinatoria;fatorial`,
 20:String.raw`
 espaco amostral eventos;espaco amostral|eventos.*probabilidade|probabilidade.*eventos
 eventos equiprovaveis probabilidade;equiprovaveis|equiprovavel|probabilidade.*(?:moeda|dado)|(?:moeda|dado).*probabilidade
@@ -234,7 +242,7 @@ numeros complexos;numeros? complexos?|unidade imaginaria
 identidades trigonometricas~relacao fundamental trigonometria;identidades? trigonometricas?|relacao fundamental.*trigonometria|trigonometria.*relacao fundamental
 equacoes modulares;\bequac(?:ao|oes) modulares?|\bequacao modular
 conicas elipse hiperbole parabola;conicas?|elipse|hiperbole
-raciocinio logico conjuntos;raciocinio logico|logica.*(?:matematica|proposic)|conjuntos|diagrama de venn`
+raciocinio logico proposicoes conectivos~tabela verdade logica;raciocinio logico|logica.*(?:matematica|proposic)|proposic[a-z]*|conectivos?|tabela.?verdade`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');

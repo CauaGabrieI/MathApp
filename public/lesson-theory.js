@@ -89,8 +89,9 @@ function renderReferences(references) {
 }
 
 function reviewNotice(status) {
-  if (status === 'approved') return '';
-  return `<aside class="lesson-rule lesson-review-status" role="note"><span>REVISÃO EDITORIAL PENDENTE</span><p>Este conteúdo ainda aguarda revisão humana antes de ser considerado pronto para produção.</p></aside>`;
+  // Only unpublished drafts (editorial preview) carry a notice.
+  if (status === 'approved' || status === 'published') return '';
+  return `<aside class="lesson-rule lesson-review-status" role="note"><span>RASCUNHO</span><p>Este conteúdo ainda é um rascunho e não aparece para os estudantes.</p></aside>`;
 }
 
 export function renderLessonTheory(lesson, {lessonById} = {}) {

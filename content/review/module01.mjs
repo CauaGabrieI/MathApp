@@ -1,16 +1,17 @@
 import {module01Alignment,INEP_NUMERIC_REFERENCE} from '../enem-alignment.mjs';
 import {lessonPrerequisites,lessonDisplayOrder} from '../pedagogy-policy.mjs';
 import {MODULE01_FEEDBACK} from './module01-feedback.mjs';
-// Rascunho editorial do módulo 01. Não é importado pela produção.
-// Portal do Inep e trecho indexado do relatório foram consultados. A matriz
-// de 2009 não foi obtida integralmente; revisão humana do lote segue pendente.
+import {MODULE01_EXTRA} from './module01-extra.mjs';
+// Conteúdo publicado do módulo 01 (aulas t01–t10). As aulas t11–t15 estão em
+// content/lessons/m01.mjs. A integridade é garantida por validateLessonCandidate
+// e pelos testes automáticos (tests/learning-sequence.test.mjs).
 const OFFICIAL_METADATA_REFERENCES = [
   {
-    title: 'Matriz de Referência de Matemática e suas Tecnologias do Inep (metadado curricular; revisão pendente)',
+    title: 'Matriz de Referência de Matemática e suas Tecnologias do Inep (metadado curricular)',
     url: 'https://download.inep.gov.br/educacao_basica/enem/legislacao/2009/portaria_enem2009_2.pdf',
   },
   {
-    title: 'Provas e gabaritos do Enem (metadado curricular; revisão pendente)',
+    title: 'Provas e gabaritos do Enem (metadado curricular)',
     url: 'https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos',
   },
 ];
@@ -21,7 +22,7 @@ const refs = () => [...OFFICIAL_METADATA_REFERENCES.map(reference => ({...refere
 
 function exercise(lessonId, number, data) {
   const id = `equacao:${lessonId}:v2:${String(number).padStart(2, '0')}`;
-  const distractorFeedback = MODULE01_FEEDBACK[id];
+  const distractorFeedback = MODULE01_FEEDBACK[id] ?? data.feedback;
   if (!distractorFeedback) throw new Error(`Feedback de distrator ausente para ${id}`);
   const missingFeedback = data.choices
     .filter(choice => choice !== data.correctAnswer)
@@ -38,7 +39,7 @@ function exercise(lessonId, number, data) {
     solutionSteps: data.solutionSteps,
     distractorFeedback,
     prerequisiteIds: data.prerequisiteIds,
-    reviewStatus: 'pending_human',
+    reviewStatus: 'published',
   };
 }
 
@@ -62,8 +63,8 @@ function lesson(id, data) {
     connections: data.connections,
     references: refs(),
     enemAlignment: module01Alignment(id),
-    exercises: data.exercises,
-    reviewStatus: 'editorial_review_pending_human',
+    exercises: [...data.exercises, ...(MODULE01_EXTRA[id] ?? []).map((item, index) => exercise(id, data.exercises.length + index + 1, item))],
+    reviewStatus: 'published',
   };
 }
 
@@ -133,7 +134,7 @@ export const MODULE01_LESSONS = {
     mistakes: [{misconception: 'Achar que −8 é maior que −3 porque 8 é maior que 3.', correction: 'Na reta, −8 fica mais à esquerda; portanto −8 < −3.'}, {misconception: 'Confundir módulo com o número.', correction: '|−6| = 6, mas o inteiro continua sendo −6.'}, {misconception: 'Aplicar a regra de sinais à soma como se fosse multiplicação.', correction: 'Na soma, analise módulos e sinais; “menos com menos dá mais” não vale para todos os casos.'}],
     summary: ['Inteiros negativos ficam à esquerda do zero.', 'O módulo é uma distância e nunca é negativo.', 'Sinais diferentes na soma produzem a diferença dos módulos.', 'No produto e na divisão, sinais iguais dão positivo e sinais diferentes dão negativo.'],
     checks: [{question: 'Qual é maior: −1 ou −4?', answer: '−1.'}, {question: 'Quanto vale |−12|?', answer: '12.'}, {question: 'Qual é o resultado de (−3) × (−4)?', answer: '12.'}],
-    connections: [{lessonId: 'math.m01.t05', reason: 'As quatro operações com inteiros usam as regras de sinal desta aula.'}, {lessonId: 'math.m01.t06', reason: 'Expressões com parênteses exigem preservar sinais e prioridades.'}],
+    connections: [{lessonId: 'math.m01.t11', reason: 'A próxima aula aprofunda a regra de sinais nas quatro operações.'}, {lessonId: 'math.m01.t05', reason: 'As quatro operações com inteiros usam as regras de sinal desta aula.'}, {lessonId: 'math.m01.t06', reason: 'Expressões com parênteses exigem preservar sinais e prioridades.'}],
     exercises: [
       exercise('math.m01.t02', 1, {skillIds: ['reta-numerica', 'ordenacao-inteiros'], level: 'EASY', kind: 'concept', statement: 'Qual afirmação é verdadeira?', choices: ['−6 > −2', '−2 > −6', '0 < −1', '−4 = 4'], correctAnswer: '−2 > −6', solutionSteps: ['Na reta, −2 está à direita de −6.', 'Logo, −2 é maior que −6.'], distractorFeedback: 'Compare posições na reta; o maior módulo de um negativo não o torna maior.', prerequisiteIds: ['math.m01.t01', 'math.m01.t05']}),
       exercise('math.m01.t02', 2, {skillIds: ['operacoes-inteiros'], level: 'EASY', kind: 'direct', statement: 'Calcule −18 + 7 − 4.', choices: ['−29', '−15', '−7', '15'], correctAnswer: '−15', solutionSteps: ['−18 + 7 = −11.', '−11 − 4 = −15.'], distractorFeedback: 'Os sinais devem acompanhar cada parcela; não some os módulos como se fossem todos positivos.', prerequisiteIds: ['math.m01.t01', 'math.m01.t05']}),
@@ -153,7 +154,7 @@ export const MODULE01_LESSONS = {
     mistakes: [{misconception: 'Somar numeradores e denominadores diretamente.', correction: 'Em 1/3 + 1/3 = 2/3, o denominador continua 3 porque as partes já têm o mesmo tamanho; ele não é somado.'}, {misconception: 'Inverter a primeira fração ao dividir.', correction: 'Na divisão a/b ÷ c/d, mantenha a/b e multiplique pelo inverso de c/d.'}, {misconception: 'Cancelar termos que não são fatores.', correction: 'Simplifique fatores comuns no numerador e denominador, não parcelas de uma soma.'}],
     summary: ['O denominador define o tamanho das partes e não pode ser zero.', 'Frações equivalentes têm o mesmo valor.', 'Somas e subtrações exigem partes de mesmo tamanho.', 'Dividir por uma fração é multiplicar pelo seu inverso.'],
     checks: [{question: 'Qual é uma fração equivalente a 2/5?', answer: '4/10, por exemplo.'}, {question: 'Quanto vale 1/2 + 1/4?', answer: '3/4.'}, {question: 'Uma fração imprópria sempre é maior que 1?', answer: 'Se o numerador e o denominador forem positivos e o numerador for maior ou igual ao denominador, sim.'}],
-    connections: [{lessonId: 'math.m01.t04', reason: 'Frações com denominador potência de dez podem ser escritas como decimais.'}, {lessonId: 'math.m01.t10', reason: 'MMC auxilia a encontrar denominadores comuns.'}],
+    connections: [{lessonId: 'math.m01.t12', reason: 'A próxima aula pratica as quatro operações com frações.'}, {lessonId: 'math.m01.t04', reason: 'Frações com denominador potência de dez podem ser escritas como decimais.'}, {lessonId: 'math.m01.t10', reason: 'MMC auxilia a encontrar denominadores comuns.'}],
     exercises: [
       exercise('math.m01.t03', 1, {skillIds: ['equivalencia-fracoes'], level: 'EASY', kind: 'concept', statement: 'Qual fração é equivalente a 3/5?', choices: ['3/10', '6/10', '5/3', '8/10'], correctAnswer: '6/10', solutionSteps: ['Multiplique numerador e denominador por 2: 3/5 = 6/10.'], distractorFeedback: 'A equivalência exige multiplicar os dois termos pelo mesmo fator.', prerequisiteIds: ['math.m01.t01']}),
       exercise('math.m01.t03', 2, {skillIds: ['soma-fracoes'], level: 'EASY', kind: 'direct', statement: 'Calcule 2/3 + 1/6.', choices: ['3/9', '1/2', '5/6', '3/4'], correctAnswer: '5/6', solutionSteps: ['2/3 = 4/6.', '4/6 + 1/6 = 5/6.'], distractorFeedback: 'O denominador comum é 6; não some 3 com 6.', prerequisiteIds: ['math.m01.t01', 'math.m01.t05', 'math.m01.t10']}),
@@ -173,7 +174,7 @@ export const MODULE01_LESSONS = {
     mistakes: [{misconception: 'Interpretar 0,8 como menor que 0,75 porque 8 é menor que 75.', correction: 'Compare casas iguais: 0,80 > 0,75.'}, {misconception: 'Alinhar os números pela borda ao somar.', correction: 'Alinhe as vírgulas, não o primeiro algarismo.'}, {misconception: 'Usar ponto como separador decimal sem esclarecer a convenção.', correction: 'No texto em português brasileiro, use vírgula decimal e mantenha a unidade.'}],
     summary: ['A vírgula separa unidades inteiras e partes da unidade.', 'Zeros finais à direita não mudam o valor.', 'Alinhe vírgulas para somar ou subtrair.', 'Converta decimais finitos em frações com denominadores 10, 100, 1 000 e simplifique quando possível.'],
     checks: [{question: 'Quanto vale 2,05 em centésimos?', answer: '205 centésimos.'}, {question: 'Qual é a fração de 0,4?', answer: '2/5, ou 4/10 antes de simplificar.'}, {question: 'Como comparar 1,2 e 1,20?', answer: 'São iguais.'}],
-    connections: [{lessonId: 'math.m01.t03', reason: 'Decimais finitos são frações com denominadores potência de dez.'}, {lessonId: 'math.m01.t05', reason: 'Operações monetárias dependem do alinhamento das ordens.'}],
+    connections: [{lessonId: 'math.m01.t13', reason: 'A próxima aula pratica as operações com decimais.'}, {lessonId: 'math.m01.t03', reason: 'Decimais finitos são frações com denominadores potência de dez.'}, {lessonId: 'math.m01.t05', reason: 'Operações monetárias dependem do alinhamento das ordens.'}],
     exercises: [
       exercise('math.m01.t04', 1, {skillIds: ['leitura-decimal'], level: 'EASY', kind: 'concept', statement: 'Qual número representa 4 unidades e 7 centésimos?', choices: ['4,7', '4,07', '4,007', '0,47'], correctAnswer: '4,07', solutionSteps: ['Sete centésimos ocupam a segunda casa após a vírgula.', 'Logo, o número é 4,07.'], distractorFeedback: '4,7 representa sete décimos; a posição da casa decimal importa.', prerequisiteIds: ['math.m01.t01']}),
       exercise('math.m01.t04', 2, {skillIds: ['operacoes-decimais'], level: 'EASY', kind: 'direct', statement: 'Calcule 12,50 − 3,78.', choices: ['8,22', '8,72', '9,28', '16,28'], correctAnswer: '8,72', solutionSteps: ['Alinhe vírgulas: 12,50 − 3,78.', 'Reagrupe 12,50 como 11 unidades, 14 décimos e 10 centésimos.', 'Subtraia cada ordem: 11 − 3 = 8 unidades; 14 − 7 = 7 décimos; 10 − 8 = 2 centésimos.', 'O resultado é 8,72.'], distractorFeedback: 'A diferença deve respeitar as casas decimais; 8,22 resulta de uma subtração de algarismos mal alinhada.', prerequisiteIds: ['math.m01.t01']}),

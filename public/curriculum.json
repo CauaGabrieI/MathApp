@@ -109,7 +109,7 @@
       "sourceNumber": 1,
       "branchId": "numbers",
       "prerequisiteIds": [],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Leitura e estudo",
       "topics": [
         {
@@ -161,6 +161,31 @@
           "id": "math.m01.t10",
           "title": "MMC e MDC",
           "order": 10
+        },
+        {
+          "id": "math.m01.t11",
+          "title": "Regra de sinais e operações com inteiros",
+          "order": 11
+        },
+        {
+          "id": "math.m01.t12",
+          "title": "Operações com frações",
+          "order": 12
+        },
+        {
+          "id": "math.m01.t13",
+          "title": "Operações com decimais",
+          "order": 13
+        },
+        {
+          "id": "math.m01.t14",
+          "title": "Conjuntos numéricos e reta numérica",
+          "order": 14
+        },
+        {
+          "id": "math.m01.t15",
+          "title": "Noções de conjuntos (união, interseção, Venn)",
+          "order": 15
         }
       ]
     },
@@ -174,8 +199,8 @@
       "prerequisiteIds": [
         "math.m01"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Números e operações",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Potências e radicais",
       "topics": [
         {
           "id": "math.m02.t01",
@@ -227,9 +252,10 @@
       "sourceNumber": 3,
       "branchId": "ratios",
       "prerequisiteIds": [
-        "math.m02"
+        "math.m02",
+        "math.m04"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Razões e proporções",
       "topics": [
         {
@@ -289,8 +315,8 @@
       "prerequisiteIds": [
         "math.m01"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Porcentagem e finanças básicas",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Números e operações",
       "topics": [
         {
           "id": "math.m04.t01",
@@ -345,8 +371,8 @@
         "math.m01",
         "math.m04"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Potências e radicais",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Porcentagem e finanças básicas",
       "topics": [
         {
           "id": "math.m05.t01",
@@ -396,7 +422,7 @@
         "math.m01",
         "math.m04"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Medidas e estimativas",
       "topics": [
         {
@@ -456,8 +482,8 @@
       "prerequisiteIds": [
         "math.m06"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Álgebra fundamental",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Função afim",
       "topics": [
         {
           "id": "math.m07.t01",
@@ -512,8 +538,8 @@
         "math.m06",
         "math.m02"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Equações e polinômios",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Álgebra fundamental",
       "topics": [
         {
           "id": "math.m08.t01",
@@ -572,7 +598,7 @@
       "prerequisiteIds": [
         "math.m08"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Introdução às funções",
       "topics": [
         {
@@ -628,8 +654,8 @@
         "math.m08",
         "math.m07"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Função afim",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Equações e polinômios",
       "topics": [
         {
           "id": "math.m10.t01",
@@ -677,10 +703,11 @@
       "branchId": "functions",
       "prerequisiteIds": [
         "math.m08",
-        "math.m04"
+        "math.m04",
+        "math.m12"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Função quadrática",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Sequências e progressões",
       "topics": [
         {
           "id": "math.m11.t01",
@@ -735,8 +762,8 @@
         "math.m06",
         "math.m04"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Exponencial e logaritmos",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Função quadrática",
       "topics": [
         {
           "id": "math.m12.t01",
@@ -792,8 +819,8 @@
         "math.m04",
         "math.m05"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Sequências e progressões",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Exponencial e logaritmos",
       "topics": [
         {
           "id": "math.m13.t01",
@@ -847,7 +874,7 @@
       "prerequisiteIds": [
         "math.m13"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Geometria plana I",
       "topics": [
         {
@@ -889,6 +916,11 @@
           "id": "math.m14.t08",
           "title": "Tangência e relações geométricas",
           "order": 8
+        },
+        {
+          "id": "math.m14.t09",
+          "title": "Simetria, rotação e translação",
+          "order": 9
         }
       ]
     },
@@ -903,7 +935,7 @@
         "math.m14",
         "math.m08"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Geometria plana II",
       "topics": [
         {
@@ -959,7 +991,7 @@
         "math.m05",
         "math.m14"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Trigonometria",
       "topics": [
         {
@@ -1001,6 +1033,11 @@
           "id": "math.m16.t08",
           "title": "Troncos de cone e pirâmide",
           "order": 8
+        },
+        {
+          "id": "math.m16.t09",
+          "title": "Vistas e projeções ortogonais",
+          "order": 9
         }
       ]
     },
@@ -1016,8 +1053,8 @@
         "math.m09",
         "math.m14"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Geometria espacial",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Probabilidade",
       "topics": [
         {
           "id": "math.m17.t01",
@@ -1072,8 +1109,8 @@
         "math.m01",
         "math.m02"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Geometria analítica",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Geometria espacial",
       "topics": [
         {
           "id": "math.m18.t01",
@@ -1127,7 +1164,7 @@
       "prerequisiteIds": [
         "math.m01"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Estatística descritiva",
       "topics": [
         {
@@ -1169,6 +1206,11 @@
           "id": "math.m19.t08",
           "title": "Princípio aditivo e multiplicativo",
           "order": 8
+        },
+        {
+          "id": "math.m19.t09",
+          "title": "Fatorial",
+          "order": 9
         }
       ]
     },
@@ -1183,7 +1225,7 @@
         "math.m19",
         "math.m02"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Análise combinatória",
       "topics": [
         {
@@ -1241,8 +1283,8 @@
         "math.m11",
         "math.m12"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Probabilidade",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Geometria analítica",
       "topics": [
         {
           "id": "math.m21.t01",
@@ -1293,7 +1335,7 @@
         "math.m10",
         "math.m11"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Matemática financeira avançada",
       "topics": [
         {
@@ -1344,7 +1386,7 @@
         "math.m02",
         "math.m18"
       ],
-      "prerequisiteRevision": 2,
+      "prerequisiteRevision": 3,
       "sourceStudyAfter": "Funções e modelagem integrada",
       "topics": [
         {
@@ -1404,8 +1446,8 @@
         "math.m22",
         "math.m23"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Estatística e inferência",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Tópicos complementares",
       "topics": [
         {
           "id": "math.m24.t01",
@@ -1458,8 +1500,8 @@
         "math.m17",
         "math.m22"
       ],
-      "prerequisiteRevision": 2,
-      "sourceStudyAfter": "Problemas integrados",
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Estatística e inferência",
       "topics": [
         {
           "id": "math.m25.t01",
@@ -1493,7 +1535,7 @@
         },
         {
           "id": "math.m25.t07",
-          "title": "Raciocínio lógico e conjuntos",
+          "title": "Raciocínio lógico (proposições e conectivos)",
           "order": 7
         }
       ]

@@ -5,6 +5,7 @@ import { IDBFactory } from 'fake-indexeddb';
 import { parseMathMarkdown } from '../scripts/import-curriculum.mjs';
 import { createRoadmap } from '../content/roadmap.mjs';
 import { createLearningPath } from '../content/learning-path.mjs';
+import { LESSON_CONTENT } from '../content/lessons/index.mjs';
 import { validateRoadmap, lessonState, journeyProgress, nextLesson, learnedQuestions, learnedCards, examSelection } from '../public/journey-model.js';
 import { makeBackup, validateBackup, mergeBackups, hydrateRecords } from '../public/backup-model.js';
 import { openDB, closeDB, snapshot, saveLearningTopic, migrateRoadmap, saveCardReview, beginModuleExam, saveExamAnswer, restoreBackup } from '../public/db.js';
@@ -14,8 +15,8 @@ const curriculum = readJSON('public/curriculum.json');
 const source = parseMathMarkdown(fs.readFileSync('content/math-curriculum.md', 'utf8'));
 const legacyIndex = readJSON('public/curriculum-index.json');
 const { roadmap: legacyRoadmap, questions: legacyQuestions } = createRoadmap();
-const { path, index } = createLearningPath(curriculum, legacyRoadmap, legacyIndex);
-const bank = [...new Map([...readJSON('public/bank.json'), ...legacyQuestions].map(question => [question.id, question])).values()];
+const { path, index } = createLearningPath(curriculum, legacyRoadmap, legacyIndex, { theoryCandidates: LESSON_CONTENT });
+const bank = [...new Map([...readJSON('public/bank.json'), ...readJSON('public/study-bank.json'), ...legacyQuestions].map(question => [question.id, question])).values()];
 const oldLessons = new Map(legacyRoadmap.modules.flatMap(module => module.lessons.map(lesson => [lesson.id, lesson])));
 const now = Date.now();
 const mark = (id, studied = true) => ({ id, studied, startedAt: now - 2000, studiedAt: studied ? now - 1000 : null, updatedAt: now - 1000 });
@@ -30,12 +31,12 @@ async function withDB(action) {
   try { await action(); } finally { closeDB(); }
 }
 
-test('a trilha publica exatamente os 25 módulos e 199 subtópicos do Markdown como aulas estáveis', () => {
+test('a trilha publica exatamente os 25 módulos e 207 subtópicos do Markdown como aulas estáveis', () => {
   assert.equal(path.schemaVersion, 2);
   assert.equal(validateRoadmap(path), true);
   assert.equal(validateRoadmap(legacyRoadmap), true, 'O acervo schema 1 continua válido');
   assert.equal(path.modules.length, 25);
-  assert.equal(path.modules.flatMap(module => module.lessons).length, 199);
+  assert.equal(path.modules.flatMap(module => module.lessons).length, 207);
   path.modules.forEach((module, moduleIndex) => {
     const sourceModule = source[moduleIndex];
     assert.equal(module.id, `math.m${String(moduleIndex + 1).padStart(2, '0')}`);
@@ -56,7 +57,10 @@ test('a matéria única cobre cada módulo uma vez na ordem, com níveis preserv
   assert.deepEqual(path.stages.map(stage => stage.order), [1]);
   const covered = path.stages.flatMap(stage => stage.moduleIds);
   assert.equal(new Set(covered).size, 25);
-  assert.deepEqual(covered, path.modules.map(module => module.id));
+  // Study order: each module comes after the modules it depends on.
+  assert.deepEqual(covered, ['01','04','02','03','05','06','08','09','07','10','12','11','13','14','15','16','18','19','20','17','21','22','23','25','24'].map(n => `math.m${n}`));
+  assert.deepEqual(path.modules.map(module => module.displayOrder), path.modules.map(module => covered.indexOf(module.id) + 1));
+  for (const module of path.modules) for (const required of module.prerequisiteIds) assert.ok(covered.indexOf(required) < covered.indexOf(module.id), `${required} antes de ${module.id}`);
   assert.deepEqual(path.modules.map(module => module.level), source.map(module => module.level));
   const byId = new Map(path.modules.map(module => [module.id, module]));
   const done = new Set(), active = new Set();
@@ -85,7 +89,7 @@ test('apoios e exercícios mantêm suas identidades e associações; tópicos se
   assert.equal(path.archiveModules.length, 11);
   assert.equal(path.archiveModules.flatMap(module => module.lessons).length, 98);
   assert.deepEqual(path.archiveModules.map(({ archived, ...module }) => module), legacyRoadmap.modules);
-  const questionIds = new Set(bank.map(question => question.id));
+  const questionIds = new Set([...bank, ...readJSON('public/study-bank.json')].map(question => question.id));
   for (const module of path.modules) {
     for (const lesson of module.lessons) {
       for (const resource of lesson.resources) assert.deepEqual(resource, oldLessons.get(resource.id), `Material alterado ou inventado: ${resource.id}`);
@@ -97,6 +101,7 @@ test('apoios e exercícios mantêm suas identidades e associações; tópicos se
           const tags = legacyIndex.questionTags[id];
           return tags?.moduleIds?.length === 1 && tags.moduleIds[0] === module.id;
         }),
+        ...(LESSON_CONTENT[lesson.id]?.exercises ?? []).map(exercise => exercise.id),
       ]);
       assert.deepEqual(lesson.questionIds, expected, `Exercícios indevidos na aula ${lesson.id}`);
       assert.deepEqual(index.lessonQuestions[lesson.id], expected);
@@ -107,8 +112,8 @@ test('apoios e exercícios mantêm suas identidades e associações; tópicos se
     assert.deepEqual(index.moduleQuestions[module.id], unique(module.lessons.flatMap(lesson => lesson.questionIds)));
   }
   const lessons=path.modules.flatMap(module=>module.lessons);
-  assert.equal(lessons.length,199);
-  assert.equal(lessons.filter(lesson=>lesson.card).length,199);
+  assert.equal(lessons.length,207);
+  assert.equal(lessons.filter(lesson=>lesson.card).length,207);
   for (const [id, tags] of Object.entries(legacyIndex.questionTags)) if (tags.moduleIds.length) assert.deepEqual(index.requiredModules[id], tags.moduleIds, `Associação temática alterada: ${id}`);
   assert.ok(path.modules.flatMap(module => module.lessons).some(lesson => !lesson.resources.length));
   assert.ok(path.modules.flatMap(module => module.lessons).some(lesson => !lesson.questionIds.length));
@@ -144,13 +149,13 @@ test('progresso de etapa e total usa quantidade real de aulas, ignorando marcado
   const entries = [...entriesFor(first), mark(second.lessons[0].id), mark(advanced.lessons[0].id, false), ...entriesFor(...legacyRoadmap.modules)];
   const p = journeyProgress(path, entries);
   const subject = p.stages.find(stage => stage.id === 'stage.math');
-  assert.equal(p.completed, 11);
-  assert.equal(p.started, 12);
-  assert.equal(p.total, 199);
-  assert.equal(p.percent, 11 / 199 * 100);
-  assert.equal(subject.completed, 11);
-  assert.equal(subject.total, 199);
-  assert.equal(subject.percent, 11 / 199 * 100);
+  assert.equal(p.completed, 16);
+  assert.equal(p.started, 17);
+  assert.equal(p.total, 207);
+  assert.equal(p.percent, 16 / 207 * 100);
+  assert.equal(subject.completed, 16);
+  assert.equal(subject.total, 207);
+  assert.equal(subject.percent, 16 / 207 * 100);
   assert.equal(subject.completedModules, 1);
   assert.equal(subject.totalModules, 25);
   assert.deepEqual(p.learnedIds, [first.id]);

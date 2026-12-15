@@ -34,7 +34,7 @@ test('renderiza o schema estruturado com HTML semântico e resposta recolhida', 
   assert.match(html, /<details class="lesson-example">/);
   assert.match(html, /<details class="lesson-example lesson-check">/);
   assert.match(html, /Resposta:<\/strong> 6 000/);
-  assert.match(html, /REVISÃO EDITORIAL PENDENTE/);
+  assert.match(html, /RASCUNHO/);
   assert.doesNotMatch(html, /data-lesson-answer|data-lesson-submit|<input|<form/);
 });
 
@@ -58,5 +58,5 @@ test('aceita mapa, função e lista para resolver títulos de links internos', (
 test('degrada de forma segura quando a aula é nula ou não tem teoria', () => {
   assert.match(renderLessonTheory(null), /Teoria indisponível/);
   assert.match(renderLessonTheory({id: 'math.m01.t99', reviewStatus: 'draft'}), /Conteúdo de teoria ainda não cadastrado/);
-  assert.match(renderLessonTheory({id: 'math.m01.t99', reviewStatus: 'draft'}), /REVISÃO EDITORIAL PENDENTE/);
+  assert.match(renderLessonTheory({id: 'math.m01.t99', reviewStatus: 'draft'}), /RASCUNHO/);
 });

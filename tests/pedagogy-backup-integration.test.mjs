@@ -9,8 +9,8 @@ const officialBank = read('public/bank.json');
 const now = Date.now();
 const baseState = { records: [], learningEntries: [], learningLastTopicId: null, cards: [] };
 
-test('snapshots são idempotentes para os 392 itens autorais publicados', () => {
-  assert.equal(studyBank.length, 392);
+test('snapshots são idempotentes para os 482 itens autorais publicados', () => {
+  assert.equal(studyBank.length, 482);
   for (const question of studyBank) {
     const once = normalizeQuestionSnapshot(question, question.id);
     assert.deepEqual(normalizeQuestionSnapshot(once, question.id), once, question.id);

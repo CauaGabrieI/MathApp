@@ -1,6 +1,6 @@
 # MathApp — Equação
 
-Aplicativo Android e versão web instalável (PWA), em português, para **aprender no seu ritmo**: aulas organizadas por matéria, videoaulas escolhidas para cada aula, exercícios e cards de revisão. Hoje a matéria publicada é a Matemática, com 25 módulos e 199 aulas, e o app já está preparado para receber outras ([como adicionar uma matéria](docs/adding-a-subject.md)). Questões reais do ENEM (enem.dev e EnemHub) são uma das fontes de prática, não o foco do app. O mapa de aprendizagem é a página inicial. Layout responsivo inspirado no Material Design, com navegação inferior no celular, temas claro/escuro, prática por matéria, sorteio dentro do conteúdo e histórico de cards.
+Aplicativo Android e versão web instalável (PWA), em português, para **aprender no seu ritmo**: aulas organizadas por matéria, videoaulas escolhidas para cada aula, exercícios e cards de revisão. Hoje a matéria publicada é a Matemática, com 25 módulos e 207 aulas, e o app já está preparado para receber outras ([como adicionar uma matéria](docs/adding-a-subject.md)). Questões reais do ENEM (enem.dev e EnemHub) são uma das fontes de prática, não o foco do app. O mapa de aprendizagem é a página inicial. Layout responsivo inspirado no Material Design, com navegação inferior no celular, temas claro/escuro, prática por matéria, sorteio dentro do conteúdo e histórico de cards.
 
 ## Fontes
 
@@ -86,7 +86,7 @@ A busca pública do YouTube não é um contrato estável e pode ser bloqueada ou
 
 ## Mapa de aprendizagem
 
-A rota inicial `#mapa` integra o currículo de Matemática ao mesmo aplicativo JavaScript nativo, sem framework novo, iframe ou biblioteca de grafos. São 25 módulos e 199 subtópicos, preservados do Markdown fornecido. Os oito ramos usam HTML/CSS e conexões SVG decorativas em uma seção expansível; a versão mobile reorganiza os nós em cards legíveis. O visual compartilha as cores, fontes e superfícies do aplicativo nos temas claro e escuro. O progresso e a continuidade aparecem antes da lista de matérias. Há pesquisa sem acentos e por palavras, filtros combinados, acordeões, detalhes, conhecimentos recomendados, relações entre módulos, continuidade e prática por conteúdo.
+A rota inicial `#mapa` integra o currículo de Matemática ao mesmo aplicativo JavaScript nativo, sem framework novo, iframe ou biblioteca de grafos. São 25 módulos e 207 subtópicos, preservados do Markdown fornecido. Os oito ramos usam HTML/CSS e conexões SVG decorativas em uma seção expansível; a versão mobile reorganiza os nós em cards legíveis. O visual compartilha as cores, fontes e superfícies do aplicativo nos temas claro e escuro. O progresso e a continuidade aparecem antes da lista de matérias. Há pesquisa sem acentos e por palavras, filtros combinados, acordeões, detalhes, conhecimentos recomendados, relações entre módulos, continuidade e prática por conteúdo.
 
 ### Dados e manutenção
 
@@ -142,7 +142,7 @@ O novo fluxo segue o roadmap do usuário, com 11 módulos, 98 aulas e 392 exerc�
 
 ## Learning Path · 1.5.1
 
-A versão atual importa do Markdown 25 módulos e 199 aulas em uma única matéria chamada Matemática. Os níveis Básico, Intermediário e Avançado permanecem como metadados dos módulos. Módulos expandem de forma independente; cada aula persiste os estados não iniciada, em andamento e concluída. Exercícios inline reutilizam renderização, correção e IndexedDB, com IDs únicos. Prática global e cards só são liberados quando todas as aulas do módulo terminam; a prova é opcional.
+A versão atual importa do Markdown 25 módulos e 207 aulas em uma única matéria chamada Matemática. Os níveis Básico, Intermediário e Avançado permanecem como metadados dos módulos. Módulos expandem de forma independente; cada aula persiste os estados não iniciada, em andamento e concluída. Exercícios inline reutilizam renderização, correção e IndexedDB, com IDs únicos. Prática global e cards só são liberados quando todas as aulas do módulo terminam; a prova é opcional.
 
 O caminho reaproveita recursos relacionados em 154 aulas e informa honestamente as 45 sem teoria cadastrada. O roadmap legado de 98 aulas e 392 exercícios continua preservado em arquivo, histórico e backups. O schema 2 já existia na versão 1.3 e agora inclui os novos IDs `math.*`. O usuário preferiu testar o GitHub real no celular; o aparelho físico e o upload real entre dispositivos ainda não foram testados. Consulte [LEARNING-PATH.md](LEARNING-PATH.md) para migração, limitações e checklist de release.
 
@@ -167,6 +167,6 @@ Para esta entrega, os 15 arquivos de testes Node passaram. `assembleRelease`, te
 
 ## Atualização 1.5.1
 
-Aprender reúne os 25 módulos e as 199 aulas na matéria **Matemática**, preservando a sequência, as dificuldades e o progresso. Provas, exercícios de aula e prática usam Fisher–Yates para embaralhar as alternativas. As letras visuais seguem A–E; a identidade original é mantida para corrigir e salvar a resposta. A ordem é estável durante cada tentativa e após reabrir o app.
+Aprender reúne os 25 módulos e as 207 aulas na matéria **Matemática**, preservando a sequência, as dificuldades e o progresso. Provas, exercícios de aula e prática usam Fisher–Yates para embaralhar as alternativas. As letras visuais seguem A–E; a identidade original é mantida para corrigir e salvar a resposta. A ordem é estável durante cada tentativa e após reabrir o app.
 
 Consulte [SECURITY.md](SECURITY.md) e execute `npm run privacy:check` antes de enviar mudanças. Credenciais, assinaturas privadas, exportações, pacotes e estado local de hospedagem não pertencem ao repositório público.

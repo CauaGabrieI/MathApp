@@ -1,6 +1,6 @@
 # Learning Path · versão 1.5.1
 
-Esta versão importa do Markdown o currículo de Matemática (originalmente o mapa de Matemática do ENEM): uma matéria com 25 módulos e 199 aulas. Cada módulo mantém seu nível curricular (Básico, Intermediário ou Avançado) como metadado para orientar a sequência recomendada.
+Esta versão importa do Markdown o currículo de Matemática (originalmente o mapa de Matemática do ENEM): uma matéria com 25 módulos e 207 aulas. Cada módulo mantém seu nível curricular (Básico, Intermediário ou Avançado) como metadado para orientar a sequência recomendada.
 
 ## Conteúdo e fluxo
 

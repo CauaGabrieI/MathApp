@@ -13,9 +13,14 @@
 - [ ] Critérios de divisibilidade
 - [ ] Números primos e fatoração
 - [ ] MMC e MDC
+- [ ] Regra de sinais e operações com inteiros
+- [ ] Operações com frações
+- [ ] Operações com decimais
+- [ ] Conjuntos numéricos e reta numérica
+- [ ] Noções de conjuntos (união, interseção, Venn)
 
 ### [Básico] 02. Razões e proporções
-**Estudar depois de:** Números e operações
+**Estudar depois de:** Potências e radicais
 - [ ] Razão e taxa
 - [ ] Proporcionalidade direta e inversa
 - [ ] Regra de três simples
@@ -38,7 +43,7 @@
 - [ ] Taxa de juros e inflação
 
 ### [Básico] 04. Potências e radicais
-**Estudar depois de:** Porcentagem e finanças básicas
+**Estudar depois de:** Números e operações
 - [ ] Potenciação e propriedades
 - [ ] Potências de dez
 - [ ] Notação científica
@@ -49,7 +54,7 @@
 - [ ] Expoentes fracionários
 
 ### [Básico] 05. Medidas e estimativas
-**Estudar depois de:** Potências e radicais
+**Estudar depois de:** Porcentagem e finanças básicas
 - [ ] SI e prefixos
 - [ ] Conversões de comprimento, massa, volume, área e tempo
 - [ ] Relação litro e metro cúbico
@@ -71,7 +76,7 @@
 - [ ] Problemas com incógnitas
 
 ### [Intermediário] 07. Equações e polinômios
-**Estudar depois de:** Álgebra fundamental
+**Estudar depois de:** Função afim
 - [ ] Equação de segundo grau
 - [ ] Fórmula de Bhaskara
 - [ ] Soma e produto das raízes
@@ -82,7 +87,7 @@
 - [ ] Inequações quadráticas
 
 ### [Intermediário] 08. Introdução às funções
-**Estudar depois de:** Equações e polinômios
+**Estudar depois de:** Álgebra fundamental
 - [ ] Conceito de função
 - [ ] Domínio, contradomínio e imagem
 - [ ] Pares ordenados
@@ -105,7 +110,7 @@
 - [ ] Modelagem de tarifas e consumos
 
 ### [Intermediário] 10. Função quadrática
-**Estudar depois de:** Função afim
+**Estudar depois de:** Equações e polinômios
 - [ ] Parábola e concavidade
 - [ ] Zeros e vértice
 - [ ] Máximos e mínimos
@@ -115,7 +120,7 @@
 - [ ] Modelagem de trajetórias
 
 ### [Intermediário] 11. Exponencial e logaritmos
-**Estudar depois de:** Função quadrática
+**Estudar depois de:** Sequências e progressões
 - [ ] Crescimento e decaimento exponencial
 - [ ] Função exponencial
 - [ ] Equações exponenciais
@@ -126,7 +131,7 @@
 - [ ] Aplicações a juros e populações
 
 ### [Intermediário] 12. Sequências e progressões
-**Estudar depois de:** Exponencial e logaritmos
+**Estudar depois de:** Função quadrática
 - [ ] Padrões e sequências
 - [ ] PA e termo geral
 - [ ] Soma da PA
@@ -137,7 +142,7 @@
 - [ ] Modelos financeiros
 
 ### [Intermediário] 13. Geometria plana I
-**Estudar depois de:** Sequências e progressões
+**Estudar depois de:** Exponencial e logaritmos
 - [ ] Ponto, reta, segmento e ângulo
 - [ ] Retas paralelas e transversais
 - [ ] Triângulos e classificação
@@ -157,6 +162,7 @@
 - [ ] Arcos, setores e coroas
 - [ ] Ângulo inscrito e central
 - [ ] Tangência e relações geométricas
+- [ ] Simetria, rotação e translação
 
 ### [Intermediário] 15. Trigonometria
 **Estudar depois de:** Geometria plana II
@@ -179,9 +185,10 @@
 - [ ] Volume
 - [ ] Seções e relações de escala
 - [ ] Troncos de cone e pirâmide
+- [ ] Vistas e projeções ortogonais
 
 ### [Intermediário] 17. Geometria analítica
-**Estudar depois de:** Geometria espacial
+**Estudar depois de:** Probabilidade
 - [ ] Distância entre pontos
 - [ ] Ponto médio
 - [ ] Coeficiente angular
@@ -192,7 +199,7 @@
 - [ ] Área por coordenadas
 
 ### [Intermediário] 18. Estatística descritiva
-**Estudar depois de:** Geometria analítica
+**Estudar depois de:** Geometria espacial
 - [ ] Leitura de distribuição de frequência
 - [ ] Tabelas e gráficos
 - [ ] Média simples e ponderada
@@ -212,6 +219,7 @@
 - [ ] Combinação
 - [ ] Contagem com restrições
 - [ ] Princípio aditivo e multiplicativo
+- [ ] Fatorial
 
 ### [Intermediário] 20. Probabilidade
 **Estudar depois de:** Análise combinatória
@@ -225,7 +233,7 @@
 - [ ] Probabilidade de múltiplas etapas
 
 ### [Avançado] 21. Matemática financeira avançada
-**Estudar depois de:** Probabilidade
+**Estudar depois de:** Geometria analítica
 - [ ] Capitalização composta
 - [ ] Taxas equivalentes
 - [ ] Valor presente e futuro
@@ -256,7 +264,7 @@
 - [ ] Variabilidade e tomada de decisões
 
 ### [Avançado] 24. Problemas integrados
-**Estudar depois de:** Estatística e inferência
+**Estudar depois de:** Tópicos complementares
 - [ ] Proporção + geometria
 - [ ] Probabilidade + combinatória
 - [ ] Função + finanças
@@ -266,11 +274,12 @@
 - [ ] Estimativa e análise dimensional
 
 ### [Avançado] 25. Tópicos complementares
-**Estudar depois de:** Problemas integrados
+**Estudar depois de:** Estatística e inferência
 - [ ] Matrizes e determinantes básicos
 - [ ] Sistemas lineares por matrizes
 - [ ] Números complexos noções
 - [ ] Identidades trigonométricas básicas
 - [ ] Equações modulares
 - [ ] Cônicas em nível interpretativo
-- [ ] Raciocínio lógico e conjuntos
+- [ ] Raciocínio lógico (proposições e conectivos)
+

@@ -72,6 +72,7 @@ function arithmetic(expression) {
 }
 
 const operation = expected => choice => arithmetic(choice) === expected;
+const literal = expected => choice => choice === expected;
 const relation = expected => choice => {
   const match = /^\s*(-?\d+)\s*([<>]=?|=)\s*(-?\d+)\s*$/.exec(String(choice).replace(/−/g, '-'));
   if (!match) return false;
@@ -148,16 +149,37 @@ const specs = {
  'math.m01.t10:2': exactly(rational(gcd(28n,42n))),
  'math.m01.t10:3': numericInteger(lcm(8,12)),
  'math.m01.t10:4': time(8*60+lcm(15,20)),
+ // Exercícios 05–06 acrescentados no caminho v3.
+ 'math.m01.t01:5': numericInteger(3*10000+5*100+9),
+ 'math.m01.t01:6': numericInteger(Math.max(...[4,0,7,2].flatMap(a=>[4,0,7,2].flatMap(b=>[4,0,7,2].flatMap(c=>[4,0,7,2].map(d=>[a,b,c,d])))).filter(x=>new Set(x).size===4&&x[0]!==0).map(([a,b,c,d])=>a*1000+b*100+c*10+d).filter(n=>n<5000))),
+ 'math.m01.t02:5': literal([3,-7,0,-2,5].sort((a,b)=>a-b).map(n=>String(n).replace('-','−')).join(', ')),
+ 'math.m01.t02:6': literal(`${9-(-6)} °C`),
+ 'math.m01.t03:5': literal(`${Math.floor(17/5)} ${17%5}/5`),
+ 'math.m01.t03:6': exactly([[3n,4n],[5n,8n],[2n,3n],[7n,12n]].map(([a,b])=>rational(a,b)).sort((x,y)=>Number(y.numerator*x.denominator-x.numerator*y.denominator))[0]),
+ 'math.m01.t04:5': literal(['0,5','0,45','0,405','0,54'].sort((a,b)=>Number(a.replace(',','.'))-Number(b.replace(',','.'))).join('; ')),
+ 'math.m01.t04:6': literal(`Bia, por ${String(Math.round((0.4-3/8)*1000)/1000).replace('.',',')}`),
+ 'math.m01.t05:5': numericInteger(236*14),
+ 'math.m01.t05:6': numericInteger(Math.ceil(350/42)),
+ 'math.m01.t06:5': numericInteger(40-3*(2+4)**2),
+ 'math.m01.t06:6': numericInteger((20-(3*(8-5)+4))/7),
+ 'math.m01.t07:5': numericInteger(divisorsOf(36).length),
+ 'math.m01.t07:6': numericInteger(Array.from({length:100},(_,i)=>51+i).filter(n=>n<150&&n%7===0).length),
+ 'math.m01.t08:5': numericInteger([0,1,2,3,4,5,6,7,8,9].filter(d=>(4+d+7+1)%9===0)[0]),
+ 'math.m01.t08:6': divisibleBy(12),
+ 'math.m01.t09:5': primeFactorization(factorMap(180)),
+ 'math.m01.t09:6': numericInteger(Array.from({length:19},(_,i)=>21+i).filter(n=>prime(String(n))).length),
+ 'math.m01.t10:5': numericInteger(Number(gcd(48n,72n))),
+ 'math.m01.t10:6': numericInteger(lcm(lcm(4,6),10)),
 };
 
-test('os 40 exercícios do módulo 01 têm exatamente um gabarito matemático recomputado', () => {
+test('os 60 exercícios das aulas t01–t10 têm exatamente um gabarito matemático recomputado', () => {
   const exercises = Object.values(MODULE01_LESSONS).flatMap(lesson => lesson.exercises.map((exercise, index) => ({ exercise, key: `${lesson.id}:${index + 1}` })));
-  assert.equal(exercises.length, 40);
-  assert.equal(Object.keys(specs).length, 40);
+  assert.equal(exercises.length, 60);
+  assert.equal(Object.keys(specs).length, 60);
   for (const { exercise, key } of exercises) {
     const spec = specs[key];
     assert.ok(spec, `falta recomputação independente para ${key}`);
-    const matches = exercise.choices.filter(spec);
+    const matches = exercise.choices.filter(choice => { try { return spec(choice); } catch { return false; } });
     assert.equal(matches.length, 1, `${key} tem ${matches.length} alternativa(s) matematicamente equivalente(s): ${matches.join(' | ')}`);
     assert.equal(spec(exercise.correctAnswer), true, `${key} correctAnswer não resolve o contexto`);
   }

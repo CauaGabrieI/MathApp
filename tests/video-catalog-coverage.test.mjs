@@ -17,13 +17,13 @@ function check(row,data){assert.equal(data.contentId,row.id);assert.equal(data.v
  for(const v of data.videos){assert.ok(row.videoIds.includes(v.id),row.id+' fora da curadoria: '+v.title);assert.equal(v.role,row.roles[v.id],row.id+' '+v.id);assert.ok(matchesLessonVideo(v.title,learningLesson(canonical,row.id)),row.id+' '+v.title);assert.ok(VIDEO_CHANNELS.some(c=>c.handle===v.channelHandle));}}
 
 test('o relatório cobre cada aula atual e todas as associações apontam para vídeos auditados',()=>{
- const lessons=path.modules.flatMap(m=>m.lessons);assert.equal(path.modules.length,25);assert.equal(lessons.length,199);
+ const lessons=path.modules.flatMap(m=>m.lessons);assert.equal(path.modules.length,25);assert.equal(lessons.length,207);
  assert.deepEqual(report.lessons.map(l=>l.id),lessons.map(l=>l.id));
  assert.equal(report.covered,report.lessons.filter(l=>l.videoIds.length).length);
  for(const l of report.lessons)for(const id of l.videoIds){const v=metadata.get(id);assert.ok(v&&curated.some(row=>row.id===id&&row.lessonIds?.includes(l.id)&&row.lessonRoles?.[l.id]),l.id+' '+id);assert.ok(matchesLessonVideo(v.title,learningLesson(canonical,l.id)));}
 });
 
-test('API do site consegue entregar o catálogo auditado para todas as 199 aulas',async()=>{
+test('API do site consegue entregar o catálogo auditado para todas as 207 aulas',async()=>{
  const original=globalThis.fetch;let calls=0;globalThis.fetch=async url=>{calls++;return youtube(String(url));};
  try{for(const row of report.lessons){const before=calls;const response=await worker.fetch(new Request('https://test.local/api/videos?content='+row.id+'&channel=all'),{},{});assert.equal(response.status,200);check(row,await response.json());assert.ok(calls-before<=48,row.id);}}finally{globalThis.fetch=original;}
 });

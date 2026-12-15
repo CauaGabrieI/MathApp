@@ -6,9 +6,9 @@ import {verifyYouTubeVideo,recommendVideos} from '../video-service.js';
 const curriculum=JSON.parse(fs.readFileSync(new URL('../public/learning-path.json',import.meta.url)));
 const context=id=>learningLesson(curriculum,id);
 
-test('os 25 módulos e 199 aulas têm conceitos específicos e consultas utilizáveis',()=>{
+test('os 25 módulos e 207 aulas têm conceitos específicos e consultas utilizáveis',()=>{
  const ids=curriculum.modules.flatMap(m=>m.lessons.map(l=>l.id));
- assert.equal(curriculum.modules.length,25);assert.equal(ids.length,199);
+ assert.equal(curriculum.modules.length,25);assert.equal(ids.length,207);
  assert.deepEqual(Object.keys(VIDEO_LESSON_PROFILES).sort(),[...ids].sort());
  for(const id of ids){const lesson=context(id),queries=lessonVideoQueries(lesson);assert.ok(queries.length>0&&queries.length<=2,id);assert.ok(queries.some(q=>matchesLessonVideo(q,lesson)),id);}
 });

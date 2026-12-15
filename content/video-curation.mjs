@@ -119,13 +119,26 @@ export function curateLessonVideos(path,seeds){
  const contexts=lessonContexts(path);
  const candidates=new Map(); // lessonId -> Map(videoId -> seed)
  for(const seed of seeds){
-  if(!seed.lessonIds||!seed.title)continue;
+  // Only audited catalog entries (title verified with oEmbed) can be curated.
+  if(!seed.lessonIds||!seed.title||!seed.verifiedAt)continue;
   for(const lessonId of seed.lessonIds){
    if(!contexts.has(lessonId))continue;
    const bucket=candidates.get(lessonId)??new Map();
    if(!bucket.has(seed.id))bucket.set(seed.id,seed);
    candidates.set(lessonId,bucket);
   }
+ }
+ // Lessons with no linked candidate (for example, lessons added to the path
+ // later) search the whole catalog by title, with the same scoring.
+ for(const [lessonId,context] of contexts){
+  const linked=candidates.get(lessonId);
+  if(linked&&[...linked.values()].some(seed=>curationScore(seed.title,context,seed.channelHandle)>0))continue;
+  const bucket=linked??new Map();
+  for(const seed of seeds){
+   if(!seed.title||!seed.verifiedAt||bucket.has(seed.id))continue;
+   if(curationScore(seed.title,context,seed.channelHandle)>0)bucket.set(seed.id,seed);
+  }
+  if(bucket.size)candidates.set(lessonId,bucket);
  }
  const lessons={},report=[];
  // Pre-pass: when a sibling lesson fits a video strictly better, the sibling
@@ -177,11 +190,11 @@ export function curateLessonVideos(path,seeds){
  const curatedBy=new Map();
  for(const [lessonId,list] of Object.entries(lessons))list.forEach((item,rank)=>{const entry=curatedBy.get(item.id)??{};entry[lessonId]={role:item.role,rank};curatedBy.set(item.id,entry);});
  const outSeeds=seeds.map(seed=>{
-  if(!seed.lessonIds)return seed;
   const curated=curatedBy.get(seed.id)??{};
+  if(!seed.lessonIds&&!Object.keys(curated).length)return seed;
   // Archived roadmap IDs stay; curriculum IDs become exactly the curated lessons
   // (a video shared with a sibling lesson is linked to it here).
-  const lessonIds=[...new Set([...seed.lessonIds.filter(id=>!contexts.has(id)),...Object.keys(curated)])];
+  const lessonIds=[...new Set([...(seed.lessonIds??[]).filter(id=>!contexts.has(id)),...Object.keys(curated)])];
   return {...seed,lessonIds,lessonRoles:curated};
  });
  return {seeds:outSeeds,lessons,report};

@@ -10,8 +10,8 @@
     "aprofundamento": 2
   },
   "modules": 25,
-  "total": 199,
-  "covered": 171,
+  "total": 207,
+  "covered": 174,
   "lessons": [
     {
       "id": "math.m01.t01",
@@ -51,13 +51,13 @@
         "BWFnqKYxgMo",
         "PV7ghabdSlg",
         "hyCBlWFfQso",
-        "esFA9XaM08g"
+        "6z1p6MybQMQ"
       ],
       "roles": {
         "BWFnqKYxgMo": "principal",
         "PV7ghabdSlg": "complementar",
         "hyCBlWFfQso": "complementar",
-        "esFA9XaM08g": "complementar"
+        "6z1p6MybQMQ": "complementar"
       }
     },
     {
@@ -179,6 +179,72 @@
         "ve4mzqNJark": "complementar",
         "pCw8KYfypzo": "complementar",
         "_hG29vH0IN4": "aprofundamento"
+      }
+    },
+    {
+      "id": "math.m01.t11",
+      "title": "Regra de sinais e operações com inteiros",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m01.t12",
+      "title": "Operações com frações",
+      "status": "verified",
+      "videoIds": [
+        "esFA9XaM08g",
+        "30WizpTJjKc"
+      ],
+      "roles": {
+        "esFA9XaM08g": "principal",
+        "30WizpTJjKc": "complementar"
+      }
+    },
+    {
+      "id": "math.m01.t13",
+      "title": "Operações com decimais",
+      "status": "verified",
+      "videoIds": [
+        "Ij8Wa5WbhG4",
+        "19ksgzttJ_4",
+        "_IYxfahKDZE",
+        "gQz4gxQAZ9M"
+      ],
+      "roles": {
+        "Ij8Wa5WbhG4": "principal",
+        "19ksgzttJ_4": "complementar",
+        "_IYxfahKDZE": "complementar",
+        "gQz4gxQAZ9M": "complementar"
+      }
+    },
+    {
+      "id": "math.m01.t14",
+      "title": "Conjuntos numéricos e reta numérica",
+      "status": "verified",
+      "videoIds": [
+        "Y_mYgLkuEl4",
+        "zpaDtpNmqVk",
+        "s5Xv1SIQnQE",
+        "rDEJDS5zJ3U",
+        "YQLuG1EkjLw"
+      ],
+      "roles": {
+        "Y_mYgLkuEl4": "principal",
+        "zpaDtpNmqVk": "complementar",
+        "s5Xv1SIQnQE": "complementar",
+        "rDEJDS5zJ3U": "complementar",
+        "YQLuG1EkjLw": "aprofundamento"
+      }
+    },
+    {
+      "id": "math.m01.t15",
+      "title": "Noções de conjuntos (união, interseção, Venn)",
+      "status": "verified",
+      "videoIds": [
+        "qEDnZzzks7Q"
+      ],
+      "roles": {
+        "qEDnZzzks7Q": "principal"
       }
     },
     {
@@ -1748,6 +1814,12 @@
       }
     },
     {
+      "id": "math.m14.t09",
+      "title": "Simetria, rotação e translação",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
       "id": "math.m15.t01",
       "title": "Seno, cosseno e tangente no triângulo retângulo",
       "status": "verified",
@@ -1984,6 +2056,12 @@
     {
       "id": "math.m16.t08",
       "title": "Troncos de cone e pirâmide",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m16.t09",
+      "title": "Vistas e projeções ortogonais",
       "status": "no_match_confirmed",
       "videoIds": []
     },
@@ -2314,6 +2392,12 @@
         "6QsrR9QFLro": "complementar",
         "6pquf3Bl5q8": "complementar"
       }
+    },
+    {
+      "id": "math.m19.t09",
+      "title": "Fatorial",
+      "status": "curated_out",
+      "videoIds": []
     },
     {
       "id": "math.m20.t01",
@@ -2789,18 +2873,9 @@
     },
     {
       "id": "math.m25.t07",
-      "title": "Raciocínio lógico e conjuntos",
-      "status": "verified",
-      "videoIds": [
-        "qEDnZzzks7Q",
-        "h9lCtsIYB-8",
-        "UEzGhV5PTI8"
-      ],
-      "roles": {
-        "qEDnZzzks7Q": "principal",
-        "h9lCtsIYB-8": "complementar",
-        "UEzGhV5PTI8": "aprofundamento"
-      }
+      "title": "Raciocínio lógico (proposições e conectivos)",
+      "status": "curated_out",
+      "videoIds": []
     }
   ]
 }
