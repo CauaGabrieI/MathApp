@@ -485,6 +485,8 @@ dialog{max-height:90dvh;overflow-y:auto}
 .video-play svg{width:43px;height:43px;border-radius:12px;padding:8px;background:var(--eq-color-media);color:var(--eq-color-on-media)}
 .video-information{display:flex;flex-direction:column;gap:8px;padding:18px}
 .video-channel{font-size:var(--eq-font-size-caption);color:var(--eq-color-text-secondary)}
+.video-role{font-weight:600;color:var(--eq-color-primary)}
+.video-role-aprofundamento{color:var(--eq-color-warning)}
 .video-information strong{font:650 var(--eq-font-size-label)/1.7 var(--heading);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .video-watch{font-size:var(--eq-font-size-caption);color:var(--eq-color-text-secondary);display:flex;align-items:center;gap:8px;margin-top:6px}
 .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}

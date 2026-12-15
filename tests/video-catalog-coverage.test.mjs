@@ -4,22 +4,23 @@ import fs from 'node:fs';
 import worker from '../dist/server/index.js';
 import {VIDEO_CHANNELS} from '../public/video-topics.js';
 import {learningLesson,matchesLessonVideo} from '../public/lesson-topics.js';
+import {curatedPathVideoSeeds} from '../content/path-video-seeds.mjs';
 const read=file=>JSON.parse(fs.readFileSync(new URL('../'+file,import.meta.url)));
 const report=read('content/lesson-video-coverage.json'),path=read('public/learning-path.json'),canonical=read('public/curriculum.json');
-const catalog=read('video-catalog-roadmap.json'),metadata=new Map(catalog.filter(v=>v.verifiedAt).map(v=>[v.id,v]));
+const catalog=read('video-catalog-roadmap.json'),curated=curatedPathVideoSeeds(read('public/learning-path.json'),[...read('video-catalog.json'),...catalog]),metadata=new Map(catalog.filter(v=>v.verifiedAt).map(v=>[v.id,v]));
 const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json'}});
 function youtube(url){const u=new URL(url);if(u.pathname==='/oembed'){
  const id=new URL(u.searchParams.get('url')).searchParams.get('v'),v=metadata.get(id),channel=v&&VIDEO_CHANNELS.find(c=>c.handle===v.channelHandle);
  return channel?json({title:v.title,author_url:'https://www.youtube.com/channel/'+channel.id}):json({},404);
  }return new Response('var ytInitialData = {};');}
 function check(row,data){assert.equal(data.contentId,row.id);assert.equal(data.videos.length>0,row.videoIds.length>0,row.id);
- for(const v of data.videos){assert.ok(matchesLessonVideo(v.title,learningLesson(canonical,row.id)),row.id+' '+v.title);assert.ok(VIDEO_CHANNELS.some(c=>c.handle===v.channelHandle));}}
+ for(const v of data.videos){assert.ok(row.videoIds.includes(v.id),row.id+' fora da curadoria: '+v.title);assert.equal(v.role,row.roles[v.id],row.id+' '+v.id);assert.ok(matchesLessonVideo(v.title,learningLesson(canonical,row.id)),row.id+' '+v.title);assert.ok(VIDEO_CHANNELS.some(c=>c.handle===v.channelHandle));}}
 
 test('o relatório cobre cada aula atual e todas as associações apontam para vídeos auditados',()=>{
  const lessons=path.modules.flatMap(m=>m.lessons);assert.equal(path.modules.length,25);assert.equal(lessons.length,199);
  assert.deepEqual(report.lessons.map(l=>l.id),lessons.map(l=>l.id));
  assert.equal(report.covered,report.lessons.filter(l=>l.videoIds.length).length);
- for(const l of report.lessons)for(const id of l.videoIds){const v=metadata.get(id);assert.ok(v&&catalog.some(row=>row.id===id&&row.lessonIds?.includes(l.id)),l.id+' '+id);assert.ok(matchesLessonVideo(v.title,learningLesson(canonical,l.id)));}
+ for(const l of report.lessons)for(const id of l.videoIds){const v=metadata.get(id);assert.ok(v&&curated.some(row=>row.id===id&&row.lessonIds?.includes(l.id)&&row.lessonRoles?.[l.id]),l.id+' '+id);assert.ok(matchesLessonVideo(v.title,learningLesson(canonical,l.id)));}
 });
 
 test('API do site consegue entregar o catálogo auditado para todas as 199 aulas',async()=>{

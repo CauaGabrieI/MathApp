@@ -2,7 +2,7 @@ import {approvedExercises} from '../content/pedagogy-exercises.mjs';
 import {MODULE01_LESSONS} from '../content/review/module01.mjs';
 import {createLearningPath} from '../content/learning-path.mjs';
 import {parseMathMarkdown,buildCurriculum} from './import-curriculum.mjs';
-import {pathVideoSeeds} from '../content/path-video-seeds.mjs';
+import {curatedPathVideoSeeds} from '../content/path-video-seeds.mjs';
 import {createRoadmap} from '../content/roadmap.mjs';
 import {validateRoadmap,roadmapIndex} from '../public/journey-model.js';
 import {generateDesignSystem} from './design-system.mjs';
@@ -36,7 +36,7 @@ const videoTopics=(await fs.readFile('public/video-topics.js','utf8')).replace(/
 const lessonTopics=(await fs.readFile('public/lesson-topics.js','utf8')).replace(/^import[^;]+;\s*/gm,'').replace(/export /g,'');
 const videoService=(await fs.readFile('video-service.js','utf8')).replace(/^import[^;]+;\s*/gm,'').replace(/export /g,'');
 let roadmapVideos=[];try{roadmapVideos=JSON.parse(await fs.readFile('video-catalog-roadmap.json','utf8'));}catch{}
-const videoSeeds=pathVideoSeeds(learningPath,[...JSON.parse(await fs.readFile('video-catalog.json','utf8')),...roadmapVideos]);
+const videoSeeds=curatedPathVideoSeeds(learningPath,[...JSON.parse(await fs.readFile('video-catalog.json','utf8')),...roadmapVideos]);
 const githubService=(await fs.readFile('github-service.js','utf8')).replace(/export /g,'');
 const githubClientId=JSON.parse(await fs.readFile('public/github-config.json','utf8')).clientId;
 const worker=await fs.readFile('worker.js','utf8');
