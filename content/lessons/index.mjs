@@ -5,6 +5,13 @@ import {M02_LESSONS} from './m02.mjs';
 import {M03_LESSONS} from './m03.mjs';
 import {M04_LESSONS} from './m04.mjs';
 import {M05_LESSONS} from './m05.mjs';
+import {M06_LESSONS} from './m06.mjs';
+import {M08_LESSONS} from './m08.mjs';
+import {M09_LESSONS} from './m09.mjs';
+import {M07_LESSONS} from './m07.mjs';
+import {M10_LESSONS} from './m10.mjs';
+import {M12_LESSONS} from './m12.mjs';
+import {M11_LESSONS} from './m11.mjs';
 
 export const LESSON_CONTENT = {
   ...MODULE01_LESSONS,
@@ -13,4 +20,11 @@ export const LESSON_CONTENT = {
   ...M02_LESSONS,
   ...M03_LESSONS,
   ...M05_LESSONS,
+  ...M06_LESSONS,
+  ...M08_LESSONS,
+  ...M09_LESSONS,
+  ...M07_LESSONS,
+  ...M10_LESSONS,
+  ...M12_LESSONS,
+  ...M11_LESSONS,
 };
