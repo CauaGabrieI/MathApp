@@ -1,8 +1,16 @@
 // All published lesson content, keyed by lesson ID. New modules are added here.
 import {MODULE01_LESSONS} from '../review/module01.mjs';
 import {M01_NEW_LESSONS} from './m01.mjs';
+import {M02_LESSONS} from './m02.mjs';
+import {M03_LESSONS} from './m03.mjs';
+import {M04_LESSONS} from './m04.mjs';
+import {M05_LESSONS} from './m05.mjs';
 
 export const LESSON_CONTENT = {
   ...MODULE01_LESSONS,
   ...M01_NEW_LESSONS,
+  ...M04_LESSONS,
+  ...M02_LESSONS,
+  ...M03_LESSONS,
+  ...M05_LESSONS,
 };

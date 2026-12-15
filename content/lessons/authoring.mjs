@@ -19,7 +19,7 @@ export function num(value, decimals) {
   const negative = fixed.startsWith('-');
   if (negative) fixed = fixed.slice(1);
   let [whole, fraction] = fixed.split('.');
-  if (whole.length > 4) whole = whole.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  if (whole.length > 3) whole = whole.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   return `${negative ? '−' : ''}${whole}${fraction ? ',' + fraction : ''}`;
 }
 export const money = (value, decimals = 2) => `R$ ${num(value, decimals)}`;

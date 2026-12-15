@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { makeBackup, hydrateRecords, normalizeQuestionSnapshot } from '../public/backup-model.js';
+import { STUDY_BANK_SIZE } from './study-bank-size.mjs';
 
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const studyBank = read('public/study-bank.json');
@@ -9,8 +10,8 @@ const officialBank = read('public/bank.json');
 const now = Date.now();
 const baseState = { records: [], learningEntries: [], learningLastTopicId: null, cards: [] };
 
-test('snapshots são idempotentes para os 482 itens autorais publicados', () => {
-  assert.equal(studyBank.length, 482);
+test('snapshots são idempotentes para todos os itens autorais publicados', () => {
+  assert.equal(studyBank.length, STUDY_BANK_SIZE);
   for (const question of studyBank) {
     const once = normalizeQuestionSnapshot(question, question.id);
     assert.deepEqual(normalizeQuestionSnapshot(once, question.id), once, question.id);

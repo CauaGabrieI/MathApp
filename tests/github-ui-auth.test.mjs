@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {IDBFactory} from 'fake-indexeddb';
-import {openDB,closeDB} from '../public/db.js?v=math27';
+import {openDB,closeDB} from '../public/db.js?v=math31';
 
 class Events {
  constructor(){this.listeners=new Map();}

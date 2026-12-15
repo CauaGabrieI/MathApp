@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import worker from '../dist/server/index.js';
+import { STUDY_BANK_SIZE } from './study-bank-size.mjs';
 
 test('instalação serve a trilha completa, os índices e o acervo anterior com a rede desligada', async () => {
   const listeners = {}, storage = new Map();
@@ -46,5 +47,5 @@ test('instalação serve a trilha completa, os índices e o acervo anterior com 
   let helper;listeners.fetch({request:new Request('https://app.test'+helperPath),respondWith:value=>helper=value});
   const helperResponse=await helper;assert.equal(helperResponse.status,200);assert.ok((await helperResponse.text()).includes('function fisherYates'));
   assert.equal(assets['/roadmap.json'].modules.flatMap(module => module.lessons).length, 98);
-  assert.equal(assets['/study-bank.json'].length, 482);
+  assert.equal(assets['/study-bank.json'].length, STUDY_BANK_SIZE);
 });

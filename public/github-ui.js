@@ -1,4 +1,4 @@
-import {snapshot,backupSettings,restoreBackup} from './db.js?v=math27';
+import {snapshot,backupSettings,restoreBackup} from './db.js?v=math31';
 import {makeBackup,validateBackup,mergeBackups,hydrateRecords} from './backup-model.js?v=math27';
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let user=null,configured=false,settings={},flow=null,pollTimer,saveTimer,busy=false,queue=Promise.resolve(),epoch=0,notice='',options,bankPromise,backupGeneration=0,pollInFlight=false,resumeInFlight=false;
