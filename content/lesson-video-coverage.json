@@ -11,7 +11,7 @@
   },
   "modules": 25,
   "total": 207,
-  "covered": 174,
+  "covered": 176,
   "lessons": [
     {
       "id": "math.m01.t01",
@@ -82,16 +82,16 @@
       "title": "Adição, subtração, multiplicação e divisão",
       "status": "verified",
       "videoIds": [
+        "0UGJRHq2PS4",
+        "8NcJEIsc8sQ",
         "AfeaRSZ8Ks8",
-        "GIKC5breQKo",
-        "Bei45OrIDns",
-        "gQz4gxQAZ9M"
+        "GIKC5breQKo"
       ],
       "roles": {
-        "AfeaRSZ8Ks8": "principal",
-        "GIKC5breQKo": "complementar",
-        "Bei45OrIDns": "complementar",
-        "gQz4gxQAZ9M": "complementar"
+        "0UGJRHq2PS4": "principal",
+        "8NcJEIsc8sQ": "complementar",
+        "AfeaRSZ8Ks8": "complementar",
+        "GIKC5breQKo": "complementar"
       }
     },
     {
@@ -117,11 +117,13 @@
       "status": "verified",
       "videoIds": [
         "0QZVJFOE4cE",
+        "kjg8a41wwjQ",
         "OSAxbWy94Fs",
         "_hG29vH0IN4"
       ],
       "roles": {
         "0QZVJFOE4cE": "principal",
+        "kjg8a41wwjQ": "complementar",
         "OSAxbWy94Fs": "complementar",
         "_hG29vH0IN4": "aprofundamento"
       }
@@ -133,12 +135,14 @@
       "videoIds": [
         "QPhp7NDwzNs",
         "RAXp2qjhA1M",
+        "6YnChMLDcos",
         "g-2p87-lVtk",
         "SmjkZeLo0UQ"
       ],
       "roles": {
         "QPhp7NDwzNs": "principal",
         "RAXp2qjhA1M": "complementar",
+        "6YnChMLDcos": "complementar",
         "g-2p87-lVtk": "complementar",
         "SmjkZeLo0UQ": "aprofundamento"
       }
@@ -184,8 +188,19 @@
     {
       "id": "math.m01.t11",
       "title": "Regra de sinais e operações com inteiros",
-      "status": "no_match_confirmed",
-      "videoIds": []
+      "status": "verified",
+      "videoIds": [
+        "RrjtgevcYjw",
+        "FeEE5sJaUdM",
+        "0UGJRHq2PS4",
+        "IOyR59NRb7M"
+      ],
+      "roles": {
+        "RrjtgevcYjw": "principal",
+        "FeEE5sJaUdM": "complementar",
+        "0UGJRHq2PS4": "complementar",
+        "IOyR59NRb7M": "complementar"
+      }
     },
     {
       "id": "math.m01.t12",
@@ -205,16 +220,16 @@
       "title": "Operações com decimais",
       "status": "verified",
       "videoIds": [
+        "0UGJRHq2PS4",
         "Ij8Wa5WbhG4",
         "19ksgzttJ_4",
-        "_IYxfahKDZE",
-        "gQz4gxQAZ9M"
+        "_IYxfahKDZE"
       ],
       "roles": {
-        "Ij8Wa5WbhG4": "principal",
+        "0UGJRHq2PS4": "principal",
+        "Ij8Wa5WbhG4": "complementar",
         "19ksgzttJ_4": "complementar",
-        "_IYxfahKDZE": "complementar",
-        "gQz4gxQAZ9M": "complementar"
+        "_IYxfahKDZE": "complementar"
       }
     },
     {
@@ -2396,8 +2411,19 @@
     {
       "id": "math.m19.t09",
       "title": "Fatorial",
-      "status": "curated_out",
-      "videoIds": []
+      "status": "verified",
+      "videoIds": [
+        "oa03xtQsgU4",
+        "NZT-EXV21OI",
+        "lXc6hH-9Hjw",
+        "yqAyt1pxDQc"
+      ],
+      "roles": {
+        "oa03xtQsgU4": "principal",
+        "NZT-EXV21OI": "complementar",
+        "lXc6hH-9Hjw": "complementar",
+        "yqAyt1pxDQc": "aprofundamento"
+      }
     },
     {
       "id": "math.m20.t01",

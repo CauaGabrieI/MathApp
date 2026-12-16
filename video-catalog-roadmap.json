@@ -2835,10 +2835,12 @@
     "channelHandle": "UniversoNarrado",
     "topic": "combinatorics",
     "lessonIds": [
-      "roadmap.m08.l02"
+      "roadmap.m08.l02",
+      "math.m19.t09"
     ],
     "curated": true,
-    "sourceUrl": "https://www.youtube.com/watch?v=lXc6hH-9Hjw"
+    "sourceUrl": "https://www.youtube.com/watch?v=lXc6hH-9Hjw",
+    "verifiedAt": "2026-12-16T17:31:24.357Z"
   },
   {
     "id": "oa03xtQsgU4",
@@ -2846,10 +2848,12 @@
     "channelHandle": "Giscomgiz",
     "topic": "combinatorics",
     "lessonIds": [
-      "roadmap.m08.l02"
+      "roadmap.m08.l02",
+      "math.m19.t09"
     ],
     "curated": true,
-    "sourceUrl": "https://www.youtube.com/watch?v=oa03xtQsgU4"
+    "sourceUrl": "https://www.youtube.com/watch?v=oa03xtQsgU4",
+    "verifiedAt": "2026-12-16T17:31:25.444Z"
   },
   {
     "id": "yqAyt1pxDQc",
@@ -2857,10 +2861,12 @@
     "channelHandle": "UniversoMilitares",
     "topic": "combinatorics",
     "lessonIds": [
-      "roadmap.m08.l02"
+      "roadmap.m08.l02",
+      "math.m19.t09"
     ],
     "curated": true,
-    "sourceUrl": "https://www.youtube.com/watch?v=yqAyt1pxDQc"
+    "sourceUrl": "https://www.youtube.com/watch?v=yqAyt1pxDQc",
+    "verifiedAt": "2026-12-16T17:31:26.529Z"
   },
   {
     "id": "NZT-EXV21OI",
@@ -2868,10 +2874,12 @@
     "channelHandle": "sandrocuriodicasdemat",
     "topic": "combinatorics",
     "lessonIds": [
-      "roadmap.m08.l02"
+      "roadmap.m08.l02",
+      "math.m19.t09"
     ],
     "curated": true,
-    "sourceUrl": "https://www.youtube.com/watch?v=NZT-EXV21OI"
+    "sourceUrl": "https://www.youtube.com/watch?v=NZT-EXV21OI",
+    "verifiedAt": "2026-12-16T17:31:27.639Z"
   },
   {
     "id": "PRQpUleWr-4",
@@ -10861,5 +10869,161 @@
       "math.m23.t04"
     ],
     "curated": true
+  },
+  {
+    "id": "ccAycbO4yMQ",
+    "title": "NÚMEROS NEGATIVOS | ADIÇÃO, SUBTRAÇÃO, MULTIPLICAÇÃO e DIVISÃO.",
+    "channelHandle": "sandrocuriodicasdemat",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=ccAycbO4yMQ",
+    "verifiedAt": "2026-12-16T17:24:38.984Z"
+  },
+  {
+    "id": "IOyR59NRb7M",
+    "title": "OPERAÇÕES COM NÚMEROS INTEIROS | RÁPIDO E FÁCIL",
+    "channelHandle": "sandrocuriodicasdemat",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=IOyR59NRb7M",
+    "verifiedAt": "2026-12-16T17:24:39.353Z"
+  },
+  {
+    "id": "RrjtgevcYjw",
+    "title": "Fácil e Rápido | REGRA DOS SINAIS em 4 minutos",
+    "channelHandle": "sandrocuriodicasdemat",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=RrjtgevcYjw",
+    "verifiedAt": "2026-12-16T17:24:39.424Z"
+  },
+  {
+    "id": "rdisvw9Utnc",
+    "title": "MULTIPLICAÇÃO  E DIVISÃO COM NÚMEROS POSITIVOS E NEGATIVOS \\Prof. Gis/",
+    "channelHandle": "Giscomgiz",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=rdisvw9Utnc",
+    "verifiedAt": "2026-12-16T17:24:40.319Z"
+  },
+  {
+    "id": "PrqhukDl76o",
+    "title": "QUANDO UTILIZAR A REGRA DE SINAIS? NUNCA MAIS ERRE ❌",
+    "channelHandle": "Giscomgiz",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=PrqhukDl76o",
+    "verifiedAt": "2026-12-16T17:24:40.372Z"
+  },
+  {
+    "id": "0UGJRHq2PS4",
+    "title": "MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  | Matemática Básica - Aula 2",
+    "channelHandle": "professorferretto",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=0UGJRHq2PS4",
+    "verifiedAt": "2026-12-16T17:24:40.382Z"
+  },
+  {
+    "id": "FeEE5sJaUdM",
+    "title": "OPERAÇÕES COM NÚMEROS INTEIROS | NÚMEROS NEGATIVOS |",
+    "channelHandle": "Giscomgiz",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=FeEE5sJaUdM",
+    "verifiedAt": "2026-12-16T17:24:40.451Z"
+  },
+  {
+    "id": "68CP_MPzXqo",
+    "title": "ADIÇÃO E SUBTRAÇÃO COM NÚMEROS POSITIVOS E NEGATIVOS  7º e 8º ANOS \\Prof. Gis/",
+    "channelHandle": "Giscomgiz",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=68CP_MPzXqo",
+    "verifiedAt": "2026-12-16T17:24:40.563Z"
+  },
+  {
+    "id": "lDynq8TLBZo",
+    "title": "REGRA DE SINAIS - SUPER DICA \\Prof. Gis/",
+    "channelHandle": "Giscomgiz",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=lDynq8TLBZo",
+    "verifiedAt": "2026-12-16T17:24:40.643Z"
+  },
+  {
+    "id": "kjg8a41wwjQ",
+    "title": "FATORAÇÃO E DIVISORES DE UM NÚMERO: Números Inteiros | Matemática Básica - Aula 21",
+    "channelHandle": "professorferretto",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=kjg8a41wwjQ",
+    "verifiedAt": "2026-12-16T17:24:41.167Z"
+  },
+  {
+    "id": "6YnChMLDcos",
+    "title": "CRITÉRIOS DE DIVISIBILIDADE: Números Inteiros | Matemática Básica - Aula 19",
+    "channelHandle": "professorferretto",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=6YnChMLDcos",
+    "verifiedAt": "2026-12-16T17:24:41.244Z"
+  },
+  {
+    "id": "R0XJbG3vFCM",
+    "title": "PROPRIEDADES DA ADIÇÃO NÚMEROS INTEIROS",
+    "channelHandle": "Giscomgiz",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=R0XJbG3vFCM",
+    "verifiedAt": "2026-12-16T17:24:41.354Z"
+  },
+  {
+    "id": "8NcJEIsc8sQ",
+    "title": "NÚMEROS POSITIVOS E NEGATIVOS | OPERAÇÕES COM NÚMEROS INTEIROS 7º ANO | MULTIPLICAÇÃO, ADIÇÃO",
+    "channelHandle": "Giscomgiz",
+    "topic": "basics",
+    "lessonIds": [
+      "math.m01.t11"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=8NcJEIsc8sQ",
+    "verifiedAt": "2026-12-16T17:24:41.411Z"
   }
 ]

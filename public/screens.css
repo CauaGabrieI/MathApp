@@ -374,3 +374,20 @@ footer{gap:var(--eq-space-2);margin-top:var(--eq-space-6);padding:var(--eq-space
 .bottom-nav button{padding-inline:0}
 /* Revisão — rodada 3 */
 .progress-track,.learning-track{background:var(--eq-color-border)}
+.lesson-empty-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--eq-space-2) var(--eq-space-4);margin-top:var(--eq-space-2)}
+.lesson-empty-actions .button{min-height:var(--eq-size-touch)}
+/* Abrir módulo: o conteúdo desdobra de cima para baixo e a seta gira */
+@keyframes eq-unfold{from{opacity:0;transform:translateY(calc(var(--eq-space-2) * -1));clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@media (prefers-reduced-motion:no-preference){
+ .journey-chevron{transition:transform var(--eq-duration-slow) ease-out}
+ /* Abre e fecha animando a altura (Chromium 131+); WebViews antigos usam o desdobrar abaixo. */
+ @supports (interpolate-size:allow-keywords) and selector(::details-content){
+  .journey-path-module{interpolate-size:allow-keywords}
+  .journey-path-module::details-content{block-size:0;overflow:clip;transition:block-size var(--eq-duration-slow) ease-out,content-visibility var(--eq-duration-slow) allow-discrete}
+  .journey-path-module[open]::details-content{block-size:auto}
+  .journey-path-module[open]>.journey-path-module-body{animation:eq-fade var(--eq-duration-slow) ease-out both}
+ }
+ @supports not ((interpolate-size:allow-keywords) and selector(::details-content)){
+  .journey-path-module[open]>.journey-path-module-body{animation:eq-unfold var(--eq-duration-slow) ease-out both}
+ }
+}
