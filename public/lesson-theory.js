@@ -25,7 +25,7 @@ export function renderLessonTheory(lesson, {video = ''} = {}) {
   if (!lesson || typeof lesson !== 'object') return '<div class="lesson-empty"><strong>Teoria indisponível.</strong></div>';
   const explanation = text(lesson.introduction).trim();
   const body = explanation
-    ? `<p class="lesson-lead">${escapeHTML(explanation)}</p>${video}<button type="button" class="button primary lesson-go-exercises" data-go-exercises>Ir para os exercícios da aula →</button>`
+    ? `<p class="lesson-lead">${escapeHTML(explanation)}</p>${video}<button type="button" class="button primary lesson-go-exercises" data-go-exercises>Ir para os exercícios da aula <span class="i i-arrow-right" aria-hidden="true"></span></button>`
     : `<p class="lesson-note">Conteúdo de teoria ainda não cadastrado para esta aula.</p>${video}`;
   return `<section class="lesson-guide lesson-explicacao" aria-labelledby="lesson-theory-title"><h3 id="lesson-theory-title" class="sr-only">Explicação</h3>${body}${reviewNotice(lesson.reviewStatus)}</section>`;
 }

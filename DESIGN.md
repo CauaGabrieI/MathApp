@@ -64,7 +64,9 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 ## Interação e estados
 
 - Área de toque mínima **44×44px** (`--eq-size-touch`); controles principais 48px (`--eq-size-control`).
-- Todo componente interativo define: padrão, *hover* (só com mouse), foco visível (anel de 2px em `primary`), pressionado, desabilitado (opacidade e cursor) e carregando quando houver espera.
+- Todo componente interativo define: padrão, *hover* (só com mouse), foco visível (anel de 2px em `primary`), pressionado, desabilitado (fundo `surface-subtle`, texto `text-tertiary`, cursor bloqueado) e carregando quando houver espera.
+- Botão secundário é contorno (`border-strong`, texto `primary`), nunca preenchido: só a ação principal tem fundo de cor.
+- Informação que não se clica (datas, contagens, selos) é texto, sem borda nem fundo de pílula.
 - Telas com dados definem: vazio (o que fazer a seguir, alinhado à esquerda), carregando e erro com ação de tentar de novo.
 
 ## Movimento
@@ -77,7 +79,26 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 
 - Celular primeiro. Pontos de quebra: 760px (tablet) e 1190px (desktop com barra lateral).
 - Conteúdo de leitura limitado a `--eq-size-measure`; listas e painéis limitados a `--eq-size-content`.
+- Aprender: título → painel "Próximo estudo" (progresso + ação principal) → Módulos. A partir de 1200px o painel vira coluna lateral fixa de 320px; a partir de 600px mostra a ilustração de capa.
+- Número de módulo é um bloco (`radius-sm`); número de aula é um círculo.
 - Alinhamento à esquerda por padrão. Centralizar só elementos curtos e isolados (ex.: número grande de um indicador).
+
+## Ícones
+
+- Uma única família: **Phosphor Icons**, peso *regular*. O preenchido (*fill*) só marca o item ativo da navegação.
+- Tamanhos: `--eq-size-icon-sm` 16px junto a texto, `--eq-size-icon` 24px em botões e menus, `--eq-size-icon-lg` 32px em destaques.
+- Cor herdada do texto (`currentColor`); nada de cor própria no ícone.
+- Botão só com ícone sempre tem `aria-label`. Ícone decorativo ao lado de texto leva `aria-hidden="true"`.
+- Setas, check, fechar e lupa também são ícones Phosphor, nunca caracteres de texto ou emoji.
+- Os SVGs ficam em `public/icons.js`, copiados de `@phosphor-icons/core` (licença MIT).
+
+## Ilustrações e ícone do app
+
+- SVG, formas simples, só com cores dos tokens. Estilo "caderno": contorno de tinta de 2px (`text`) e até duas manchas chapadas claras (`primary-container`, `accent-container`).
+- Sem texto dentro das imagens, sem gradiente, sem sombra.
+- Capa: mesa com livro, caderno e luminária. Telas vazias: ilustração pequena (até 120px de altura), à esquerda do texto ou acima dele, sempre com `alt=""`/`aria-hidden` quando decorativa.
+- Ícone do app: caderno com lápis, sem texto, legível em 48px. Fundo `primary` (#2F5D62), desenho em `surface` (#FFFDF8) e lápis em `accent` escuro (#E6A35C). Fonte única: `public/icon.svg`; dele saem `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` (desenho a 80%, fundo sem cantos) e o ícone adaptativo do Android (`android/app/src/main/res/drawable/ic_foreground.xml`, `ic_background.xml`, `ic_monochrome.xml`). O logo do app usa o mesmo `icon.svg`.
+- As ilustrações ficam em `public/illustrations.js` (`illustration('desk')`, `illustration('empty')`) e ganham cor pela classe `.eq-illustration`, então mudam com o tema.
 
 ## Onde o CSS vive
 
