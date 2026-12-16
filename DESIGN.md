@@ -79,6 +79,11 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 - Conteúdo de leitura limitado a `--eq-size-measure`; listas e painéis limitados a `--eq-size-content`.
 - Alinhamento à esquerda por padrão. Centralizar só elementos curtos e isolados (ex.: número grande de um indicador).
 
+## Onde o CSS vive
+
+Ordem de carga em `public/index.html`: `design-tokens.css` (gerado de `design/tokens.json`) → `style.css` (base antiga, em redução) → `components.css` → `screens.css`.
+Mudanças de interface entram em `screens.css`, um bloco por tela, usando só variáveis `--eq-*`. Ao mudar um CSS, suba a versão `?v=` no `index.html` e no `sw.js` e o `CACHE` do service worker.
+
 ## Evite
 
 Gradiente roxo (ou qualquer gradiente decorativo), cartão dentro de cartão, emoji como ícone, tudo centralizado, mais de uma ação em destaque por tela, valores fora dos tokens, texto abaixo de 12px.
