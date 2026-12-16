@@ -100,9 +100,9 @@ main#main{padding:var(--eq-space-6) var(--eq-space-4) var(--eq-space-24)}
 .lesson-state-completed .lesson-status-dot{background:var(--eq-color-success)}
 .lesson-state-completed .journey-lesson-number{background:var(--eq-color-primary-container);border-color:transparent;color:var(--eq-color-primary)}
 /* Próxima tarefa = única ação em destaque: a primeira aula não concluída do módulo atual */
-.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)){background:var(--eq-color-accent-container);box-shadow:inset 3px 0 0 var(--eq-color-accent)}
-.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)) .journey-lesson-number{background:var(--eq-color-accent);border-color:var(--eq-color-accent);color:var(--eq-color-on-accent)}
-.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)) .journey-lesson-arrow{color:var(--eq-color-accent)}
+.journey-lesson.is-resume{background:var(--eq-color-accent-container);box-shadow:inset 3px 0 0 var(--eq-color-accent)}
+.journey-lesson.is-resume .journey-lesson-number{background:var(--eq-color-accent);border-color:var(--eq-color-accent);color:var(--eq-color-on-accent)}
+.journey-lesson.is-resume .journey-lesson-arrow{color:var(--eq-color-accent)}
 .journey-module-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 var(--eq-space-4);font-size:var(--eq-font-size-caption);color:var(--eq-color-text-secondary)}
 .journey-note{margin:var(--eq-space-8) 0 0;max-width:var(--eq-size-measure);font-size:var(--eq-font-size-label);color:var(--eq-color-text-secondary)}
 .journey-active-status.lesson-state-in_progress,.journey-active-status.lesson-state-completed{background:var(--eq-color-primary-container);border-color:transparent;color:var(--primary)}
@@ -475,9 +475,9 @@ html[data-theme="dark"] .journey-continue{box-shadow:none}
 /* Fase 5 · rodada 1 */
 @media(min-width:760px){.stats-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:1200px){.journey-layout{grid-template-columns:minmax(0,1fr) 320px}}
-.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)){background:transparent;box-shadow:inset 3px 0 0 var(--eq-color-primary)}
-.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)) .journey-lesson-number{background:transparent;border-color:var(--eq-color-primary);color:var(--eq-color-primary)}
-.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)) .journey-lesson-arrow{color:var(--eq-color-primary)}
+.journey-lesson.is-resume{background:var(--eq-color-primary-container);box-shadow:inset 3px 0 0 var(--eq-color-primary)}
+.journey-lesson.is-resume .journey-lesson-number{background:transparent;border-color:var(--eq-color-primary);color:var(--eq-color-primary)}
+.journey-lesson.is-resume .journey-lesson-arrow{color:var(--eq-color-primary)}
 @media(min-width:760px){.page-heading>.date-chip{align-self:flex-end}}
 
 /* Fase 5 · rodada 2 */

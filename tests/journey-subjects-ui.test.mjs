@@ -37,3 +37,22 @@ test('home e tela de matéria renderizam separadamente e salvam busca por matér
   assert.equal(root.heading.focused,true);
  }finally{globalThis.document=previousDocument;globalThis.window=previousWindow;}
 });
+
+test('a aula onde o estudante parou é a destacada na lista e no botão de continuar',async()=>{
+ const previousDocument=globalThis.document,previousWindow=globalThis.window;
+ const root=new FakeElement('learning-root'),dialog=new FakeElement('learning-dialog'),content=new FakeElement('learning-dialog-content');
+ const elements={'learning-root':root,'learning-dialog':dialog,'learning-dialog-content':content};
+ globalThis.document={activeElement:null,querySelector(selector){return elements[selector.slice(1)]??root.querySelector(selector);},getElementById(){return null;}};
+ globalThis.window={scrollY:0,scrollTo(){}};
+ try{
+  const roadmap=JSON.parse(fs.readFileSync('public/learning-path.json','utf8'));
+  const first=roadmap.modules.find(m=>m.id==='math.m01'),stopped=first.lessons.find(l=>(l.displayOrder??l.order)===5);
+  const {initJourney,loadJourney}=await import('../public/journey-ui.js?resume-ui-test');
+  initJourney({loadRoadmap:async()=>roadmap,state:()=>({learningEntries:[{id:stopped.id,studied:false,startedAt:1,updatedAt:1}],learningLastTopicId:stopped.id,exams:[],learningFilters:{},bank:[]}),saveView:async()=>{},navigate(){},toast(){}});
+  await loadJourney(roadmap.stages[0].id);
+  assert.match(root.innerHTML,new RegExp(`class="journey-continue-action" data-journey-lesson="${stopped.id.replace(/\./g,'\\.')}"`));
+  const path=root.querySelector('#journey-path').innerHTML,resumed=[...path.matchAll(/class="journey-lesson [^"]*is-resume"[^>]*data-journey-lesson="([^"]+)"/g)].map(m=>m[1]);
+  assert.deepEqual(resumed,[stopped.id]);
+  assert.match(path,new RegExp(`journey-lesson lesson-state-in_progress is-resume" data-journey-lesson="${stopped.id.replace(/\./g,'\\.')}"`));
+ }finally{globalThis.document=previousDocument;globalThis.window=previousWindow;}
+});
