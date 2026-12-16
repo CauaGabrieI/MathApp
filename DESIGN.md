@@ -64,7 +64,9 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 ## Interação e estados
 
 - Área de toque mínima **44×44px** (`--eq-size-touch`); controles principais 48px (`--eq-size-control`).
-- Todo componente interativo define: padrão, *hover* (só com mouse), foco visível (anel de 2px em `primary`), pressionado, desabilitado (opacidade e cursor) e carregando quando houver espera.
+- Todo componente interativo define: padrão, *hover* (só com mouse), foco visível (anel de 2px em `primary`), pressionado, desabilitado (fundo `surface-subtle`, texto `text-tertiary`, cursor bloqueado) e carregando quando houver espera.
+- Botão secundário é contorno (`border-strong`, texto `primary`), nunca preenchido: só a ação principal tem fundo de cor.
+- Informação que não se clica (datas, contagens, selos) é texto, sem borda nem fundo de pílula.
 - Telas com dados definem: vazio (o que fazer a seguir, alinhado à esquerda), carregando e erro com ação de tentar de novo.
 
 ## Movimento
@@ -77,6 +79,8 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 
 - Celular primeiro. Pontos de quebra: 760px (tablet) e 1190px (desktop com barra lateral).
 - Conteúdo de leitura limitado a `--eq-size-measure`; listas e painéis limitados a `--eq-size-content`.
+- Aprender: título → painel "Próximo estudo" (progresso + ação principal) → Módulos. A partir de 1200px o painel vira coluna lateral fixa de 320px; a partir de 600px mostra a ilustração de capa.
+- Número de módulo é um bloco (`radius-sm`); número de aula é um círculo.
 - Alinhamento à esquerda por padrão. Centralizar só elementos curtos e isolados (ex.: número grande de um indicador).
 
 ## Ícones

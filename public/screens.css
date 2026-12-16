@@ -471,3 +471,16 @@ html[data-theme="dark"] .journey-continue{box-shadow:none}
 .journey-path-module-title .journey-level{padding:0;background:none;border:0;border-radius:0;color:inherit}
 @media(prefers-reduced-motion:reduce){:is(.button,.eq-button,.learning-button){transition:none}}
 .journey-path-module-title>span>span:not(.journey-next-label)+span:not(.journey-next-label)::before{content:"·";margin-right:var(--eq-space-2);color:var(--eq-color-text-tertiary)}
+
+/* Fase 5 · rodada 1 */
+@media(min-width:760px){.stats-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1200px){.journey-layout{grid-template-columns:minmax(0,1fr) 320px}}
+.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)){background:transparent;box-shadow:inset 3px 0 0 var(--eq-color-primary)}
+.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)) .journey-lesson-number{background:transparent;border-color:var(--eq-color-primary);color:var(--eq-color-primary)}
+.journey-path-module.is-next .journey-lesson:nth-child(1 of .journey-lesson:not(.lesson-state-completed)) .journey-lesson-arrow{color:var(--eq-color-primary)}
+@media(min-width:760px){.page-heading>.date-chip{align-self:flex-end}}
+
+/* Fase 5 · rodada 2 */
+:is(.button,.eq-button,.learning-button):disabled,.button.primary:disabled{opacity:1;background:var(--eq-color-surface-subtle);border-color:var(--eq-color-border);color:var(--eq-color-text-tertiary);box-shadow:none}
+[tabindex="-1"]:focus:not(:focus-visible){outline:none}
+.breadcrumb{font-size:var(--eq-font-size-label)}
