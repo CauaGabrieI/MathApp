@@ -374,3 +374,5 @@ footer{gap:var(--eq-space-2);margin-top:var(--eq-space-6);padding:var(--eq-space
 .bottom-nav button{padding-inline:0}
 /* Revisão — rodada 3 */
 .progress-track,.learning-track{background:var(--eq-color-border)}
+.lesson-empty-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--eq-space-2) var(--eq-space-4);margin-top:var(--eq-space-2)}
+.lesson-empty-actions .button{min-height:var(--eq-size-touch)}
