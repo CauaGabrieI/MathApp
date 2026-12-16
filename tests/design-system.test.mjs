@@ -21,3 +21,10 @@ test('tokens web e Android continuam derivados da mesma fonte',async()=>{
   const css=await fs.readFile('public/design-tokens.css','utf8');
   assert.equal(await fs.readFile('android/app/src/main/assets/design-tokens.css','utf8'),css);
 });
+test('fontes locais carregadas sem resíduos do Google Fonts no CSS',async()=>{
+  for(const file of ['public/style.css','public/design-system.css']){
+    const css=await fs.readFile(file,'utf8');
+    assert.doesNotMatch(css,/googleapis|display=swap/,file);
+    assert.match(css,/^@font-face\{font-family:'Literata'[^\n]*\n@font-face\{font-family:'Inter'[^\n]*\n\s*(\*|\.ds-body)/,file);
+  }
+});
