@@ -6,12 +6,7 @@ const t02 = lesson(18, 2, {
   objective: 'Ler e construir tabelas e gráficos de barras, linhas, setores e pictogramas, escolhendo o tipo certo para cada dado.',
   diagnostic: ['Para mostrar a temperatura ao longo de uma semana, que gráfico é melhor: barras, linhas ou setores?', 'Linhas', 'Linhas mostram variação ao longo do tempo.'],
   intro: 'Tabelas organizam números; gráficos mostram padrões de relance. Saber ler um gráfico é olhar título, eixos, unidades e legenda antes de tirar conclusões.',
-  concepts: [
-    ['Tabela', 'Linhas e colunas com título, cabeçalhos e fonte.'],
-    ['Barras', 'Comparam categorias (vendas por loja).'],
-    ['Linhas', 'Mostram evolução no tempo (temperatura por dia).'],
-    ['Setores (pizza)', 'Mostram partes de um todo; ângulo = porcentagem × 360°.'],
-  ],
+  concepts: [['Tabela', 'Organiza os dados em linhas e colunas. Uma boa tabela tem título, nome em cada coluna e a fonte dos dados.'], ['Gráfico de barras', 'Serve para comparar categorias (vendas de cada loja, votos de cada candidato).'], ['Gráfico de linhas', 'Mostra como algo muda ao longo do tempo (temperatura de cada dia, preço de cada mês).'], ['Gráfico de setores (pizza)', 'Mostra as partes de um todo. O ângulo de cada fatia é a porcentagem × 360°: 25% vira uma fatia de 90°.']],
   steps: [
     ['Leia título, eixos, unidades e legenda.', 'Sem isso, os números perdem sentido.'],
     ['Identifique o que cada barra, ponto ou fatia representa.', 'Evita trocar categorias.'],
@@ -44,12 +39,7 @@ const t01 = lesson(18, 1, {
   objective: 'Organizar dados em tabelas de frequência absoluta, relativa e acumulada e interpretá-las.',
   diagnostic: ['Nas notas 7, 8, 7, 9, 7, quantas vezes aparece o 7?', '3', 'Essa é a frequência absoluta do 7.'],
   intro: 'Quando há muitos dados, contamos quantas vezes cada valor (ou faixa de valores) aparece. Essa contagem é a distribuição de frequência, base de quase toda a estatística.',
-  concepts: [
-    ['Frequência absoluta (fᵢ)', 'Quantas vezes o valor aparece.'],
-    ['Frequência relativa (frᵢ)', 'fᵢ/n, geralmente em porcentagem; a soma é 100%.'],
-    ['Frequência acumulada (Fᵢ)', 'Soma das frequências até aquela linha.'],
-    ['Classes', 'Para dados contínuos, agrupamos em faixas, como 150 ⊢ 160 cm.'],
-  ],
+  concepts: [['Frequência absoluta', 'Quantas vezes cada valor aparece. Ex.: 8 alunos tiraram nota 7.'], ['Frequência relativa', 'É a frequência absoluta dividida pelo total, em geral em porcentagem. 8 de 40 alunos = 20%. Somando todas, dá 100%.'], ['Frequência acumulada', 'É a soma das frequências até aquela linha da tabela. Responde perguntas como “quantos tiraram até 7?”.'], ['Classes', 'Quando os dados são medidas (altura, peso), juntamos em faixas, como 150 ⊢ 160 cm (de 150 até antes de 160).']],
   steps: [
     ['Conte cada valor ou faixa.', 'Gera fᵢ.'],
     ['Divida pelo total n.', 'Gera a frequência relativa.'],
@@ -82,11 +72,7 @@ const t03 = lesson(18, 3, {
   objective: 'Calcular e interpretar a média aritmética simples e a ponderada.',
   diagnostic: ['Média de 4, 6 e 8?', '6', '(4 + 6 + 8)/3 = 6.'],
   intro: 'A média resume um conjunto num único valor: é o que cada um teria se tudo fosse dividido igualmente. Quando os valores têm importâncias diferentes, usamos pesos.',
-  concepts: [
-    ['Média simples', 'Soma dos valores ÷ quantidade.'],
-    ['Média ponderada', 'Σ(valor × peso) ÷ Σ pesos.'],
-    ['Sensibilidade', 'A média é puxada por valores extremos.'],
-  ],
+  concepts: [['Média simples', 'Some todos os valores e divida pela quantidade. Notas 6, 7 e 8: (6 + 7 + 8) ÷ 3 = 7.'], ['Média ponderada', 'Quando alguns valores “valem mais” (têm peso maior): multiplique cada valor pelo seu peso, some tudo e divida pela soma dos pesos.'], ['Cuidado com extremos', 'Um valor muito alto ou muito baixo puxa a média. Um único salário enorme aumenta muito a média de uma empresa.']],
   steps: [
     ['Some os valores (multiplicados pelos pesos, se houver).', 'Numerador.'],
     ['Divida pela quantidade (ou pela soma dos pesos).', 'Denominador.'],
@@ -119,11 +105,7 @@ const t04 = lesson(18, 4, {
   objective: 'Encontrar mediana e moda e decidir qual medida de centro representa melhor os dados.',
   diagnostic: ['Mediana de 3, 9, 5?', '5', 'Ordenando: 3, 5, 9; o do meio é 5.'],
   intro: 'A mediana é o valor do meio dos dados ordenados; a moda é o mais frequente. Ao contrário da média, a mediana não é puxada por valores extremos.',
-  concepts: [
-    ['Mediana', 'Ordene. n ímpar: o termo central. n par: média dos dois centrais.'],
-    ['Moda', 'Valor mais frequente; pode haver mais de uma ou nenhuma.'],
-    ['Escolha', 'Dados com extremos: mediana. Dados qualitativos (cores, marcas): moda.'],
-  ],
+  concepts: [['Mediana', 'Coloque os valores em ordem. Com quantidade ímpar, a mediana é o do meio. Com quantidade par, é a média dos dois do meio.'], ['Moda', 'É o valor que mais aparece. Pode haver mais de uma moda, ou nenhuma.'], ['Qual usar', 'Com valores extremos (como salários), a mediana representa melhor o “típico”. Para dados que não são números (cores, marcas), use a moda.']],
   steps: [
     ['Ordene os dados.', 'Sem ordenar, a mediana sai errada.'],
     ['Ache a posição central: (n + 1)/2.', 'Funciona para n ímpar; para n par, pegue os dois do meio.'],
@@ -156,11 +138,7 @@ const t05 = lesson(18, 5, {
   objective: 'Calcular a amplitude e entender por que medir a dispersão complementa a média.',
   diagnostic: ['Maior valor 30, menor 12. Qual a diferença?', '18', 'Essa é a amplitude.'],
   intro: 'Duas turmas podem ter a mesma média e comportamentos bem diferentes: numa, todos tiram perto de 7; na outra, há notas 2 e 10. Medidas de dispersão mostram o quanto os dados se espalham. A mais simples é a amplitude.',
-  concepts: [
-    ['Amplitude', 'A = maior valor − menor valor.'],
-    ['Vantagem', 'Fácil e rápida.'],
-    ['Limitação', 'Usa só dois valores e é muito sensível a extremos.'],
-  ],
+  concepts: [['O que é', 'Amplitude = maior valor − menor valor. Mostra o tamanho da “faixa” onde os dados estão.'], ['Vantagem', 'É fácil e rápida de calcular.'], ['Limitação', 'Usa só dois valores. Um único valor muito diferente já muda tudo.']],
   steps: [
     ['Ache o maior e o menor valor.', 'Não precisa ordenar tudo.'],
     ['Subtraia.', 'A = máx − mín.'],
@@ -193,12 +171,7 @@ const t06 = lesson(18, 6, {
   objective: 'Encontrar os quartis, calcular a amplitude interquartil e interpretar o que eles dizem sobre os dados.',
   diagnostic: ['A mediana divide os dados ordenados em quantas partes?', '2', 'Metade abaixo, metade acima.'],
   intro: 'Os quartis cortam os dados ordenados em quatro partes iguais. Q1 deixa 25% abaixo, Q2 é a mediana, Q3 deixa 75% abaixo. A distância Q3 − Q1 mostra o espalhamento da metade central.',
-  concepts: [
-    ['Q2', 'É a mediana.'],
-    ['Q1 e Q3', 'Medianas da metade inferior e da metade superior (sem incluir a mediana quando n é ímpar).'],
-    ['Amplitude interquartil', 'AIQ = Q3 − Q1; não é afetada por extremos.'],
-    ['Valores atípicos', 'Pela regra usual, valores abaixo de Q1 − 1,5·AIQ ou acima de Q3 + 1,5·AIQ.'],
-  ],
+  concepts: [['Quartis', 'São três valores que dividem os dados, em ordem, em quatro partes com a mesma quantidade. O do meio, Q2, é a mediana.'], ['Q1 e Q3', 'Q1 é a mediana da metade de baixo; Q3 é a mediana da metade de cima. (Com quantidade ímpar, a mediana não entra em nenhuma das metades.)'], ['Amplitude interquartil', 'AIQ = Q3 − Q1: o tamanho da faixa onde ficam os 50% do meio. Valores extremos não a afetam.'], ['Valores fora da curva', 'Pela regra usual, são atípicos os valores abaixo de Q1 − 1,5 · AIQ ou acima de Q3 + 1,5 · AIQ.']],
   steps: [
     ['Ordene e ache a mediana (Q2).', 'Divide em metades.'],
     ['Ache a mediana de cada metade: Q1 e Q3.', 'Cada uma divide a metade em duas.'],
@@ -231,12 +204,7 @@ const t07 = lesson(18, 7, {
   objective: 'Calcular variância e desvio padrão de pequenos conjuntos e interpretá-los como medida de dispersão em torno da média.',
   diagnostic: ['A média de 2, 4 e 6 é 4. Qual a distância do 2 até a média?', '2', '|2 − 4| = 2.'],
   intro: 'O desvio padrão mede, em média, o quanto os dados se afastam da média. Pequeno: dados concentrados. Grande: dados espalhados. Ele usa todos os valores, ao contrário da amplitude.',
-  concepts: [
-    ['Desvio', 'xᵢ − média; a soma dos desvios é sempre zero.'],
-    ['Variância', 'Média dos quadrados dos desvios: σ² = Σ(xᵢ − x̄)²/n.'],
-    ['Desvio padrão', 'σ = √σ², na mesma unidade dos dados.'],
-    ['Amostra', 'Para amostras, costuma-se dividir por n − 1 em vez de n.'],
-  ],
+  concepts: [['Desvio', 'É a distância de cada valor até a média (valor − média). Somando todos os desvios, sempre dá zero.'], ['Variância', 'Eleve cada desvio ao quadrado (para sumir o sinal) e tire a média desses quadrados.'], ['Desvio padrão', 'É a raiz quadrada da variância. Fica na mesma unidade dos dados e diz quanto, em geral, os valores se afastam da média. Pequeno: dados parecidos. Grande: dados espalhados.'], ['Em amostras', 'Quando os dados são uma amostra (e não a população inteira), costuma-se dividir por n − 1 em vez de n.']],
   steps: [
     ['Calcule a média.', 'Referência para os desvios.'],
     ['Calcule cada desvio e eleve ao quadrado.', 'O quadrado elimina sinais.'],
@@ -269,12 +237,7 @@ const t08 = lesson(18, 8, {
   objective: 'Reconhecer gráficos que distorcem a informação e ler os dados corretamente.',
   diagnostic: ['Um gráfico de barras começa o eixo em 90 em vez de 0. As diferenças parecem maiores ou menores?', 'Maiores', 'Cortar o eixo exagera diferenças.'],
   intro: 'Gráficos podem enganar sem mentir nos números: eixo cortado, escalas diferentes, figuras 3D ou áreas desproporcionais. Ler com atenção protege contra conclusões erradas.',
-  concepts: [
-    ['Eixo truncado', 'Eixo que não começa em zero aumenta visualmente as diferenças entre barras.'],
-    ['Figuras proporcionais', 'Dobrar altura e largura de uma figura quadruplica a área: parece 4×, não 2×.'],
-    ['Escala irregular', 'Intervalos desiguais no eixo distorcem tendências.'],
-    ['Recorte seletivo', 'Mostrar só um período escolhido pode esconder a tendência real.'],
-  ],
+  concepts: [['Eixo que não começa no zero', 'Se o eixo começa em 90, uma diferença pequena entre 95 e 98 parece enorme.'], ['Figuras que crescem nos dois sentidos', 'Dobrar a altura e a largura de um desenho deixa a área 4 vezes maior. O valor dobrou, mas parece ter quadruplicado.'], ['Escala irregular', 'Espaços iguais no eixo representando intervalos diferentes distorcem a tendência.'], ['Recorte escolhido a dedo', 'Mostrar só um período conveniente pode esconder o que realmente está acontecendo.']],
   steps: [
     ['Olhe onde o eixo começa e se a escala é regular.', 'Origem e intervalos.'],
     ['Compare os números, não só o tamanho visual.', 'Calcule a razão real.'],

@@ -6,11 +6,7 @@ const t01 = lesson(21, 1, {
   objective: 'Calcular montantes com juros compostos, M = C·(1 + i)ⁿ, e compará-los com juros simples.',
   diagnostic: ['R$ 100 rendem 10% num mês. Quanto rendem no mês seguinte, se o dinheiro continuar aplicado?', 'R$ 11', '10% de R$ 110.'],
   intro: 'Nos juros compostos, os juros de cada período entram no saldo e passam a render também: são "juros sobre juros". É assim que funcionam poupança, investimentos e dívidas de cartão.',
-  concepts: [
-    ['Fórmula', 'M = C·(1 + i)ⁿ, com i na forma decimal e n na mesma unidade de tempo da taxa.'],
-    ['Juros', 'J = M − C.'],
-    ['Comparação', 'Juros simples crescem em linha reta; compostos crescem como exponencial.'],
-  ],
+  concepts: [['Fórmula', 'Montante = capital × (1 + taxa)ⁿ, com a taxa em decimal e n contado na mesma unidade da taxa (meses com taxa mensal).'], ['Juros', 'Juros = montante − capital.'], ['Comparação', 'Nos juros simples o dinheiro cresce em linha reta (soma o mesmo valor a cada período). Nos compostos, cresce cada vez mais rápido, porque os juros também rendem juros.']],
   steps: [
     ['Confira se taxa e tempo estão na mesma unidade.', 'Taxa mensal com tempo em meses.'],
     ['Calcule o fator (1 + i)ⁿ.', 'É o quanto o capital é multiplicado.'],
@@ -43,11 +39,7 @@ const t02 = lesson(21, 2, {
   objective: 'Converter taxas de juros compostos entre períodos: (1 + i_maior) = (1 + i_menor)ᵏ.',
   diagnostic: ['10% ao mês por 2 meses dá 20% ou mais que 20%?', 'Mais: 21%', '1,1² = 1,21.'],
   intro: 'Taxas equivalentes levam ao mesmo montante no mesmo tempo, em períodos diferentes. Em juros compostos, 1% ao mês não é 12% ao ano: é mais, porque os juros acumulam.',
-  concepts: [
-    ['Período menor → maior', '(1 + i_a) = (1 + i_m)¹² para mês → ano.'],
-    ['Período maior → menor', '(1 + i_m) = (1 + i_a)^(1/12).'],
-    ['Erro comum', 'Dividir ou multiplicar a taxa pelo número de períodos só vale em juros simples.'],
-  ],
+  concepts: [['O que são', 'Taxas de períodos diferentes que levam ao mesmo resultado. Ex.: 1% ao mês é equivalente a cerca de 12,68% ao ano (e não 12%).'], ['De mês para ano', 'Multiplique o fator 12 vezes: (1 + taxa anual) = (1 + taxa mensal)¹².'], ['De ano para mês', 'Tire a raiz 12 do fator: (1 + taxa mensal) = (1 + taxa anual)^(1/12).'], ['Erro comum', 'Dividir ou multiplicar a taxa pelo número de períodos só funciona em juros simples.']],
   steps: [
     ['Escreva o fator: 1 + taxa.', 'Ex.: 2% → 1,02.'],
     ['Eleve à quantidade de períodos (ou à raiz, para diminuir).', 'Compõe ou decompõe.'],
@@ -80,11 +72,7 @@ const t03 = lesson(21, 3, {
   objective: 'Levar valores para o futuro (VF = VP·(1 + i)ⁿ) e trazê-los para hoje (VP = VF/(1 + i)ⁿ) para comparar quantias em datas diferentes.',
   diagnostic: ['Prefere R$ 100 hoje ou R$ 100 daqui a um ano?', 'Hoje', 'Hoje dá para aplicar e ter mais no futuro.'],
   intro: 'Dinheiro em datas diferentes não pode ser comparado diretamente: R$ 100 hoje valem mais que R$ 100 no futuro, porque podem render. Para comparar, levamos todos os valores para a mesma data.',
-  concepts: [
-    ['Valor futuro', 'VF = VP·(1 + i)ⁿ.'],
-    ['Valor presente', 'VP = VF/(1 + i)ⁿ ("descontar" o valor).'],
-    ['Comparação', 'Só compare valores na mesma data.'],
-  ],
+  concepts: [['Valor futuro', 'Quanto um dinheiro de hoje vai valer daqui a n períodos: VF = VP × (1 + i)ⁿ.'], ['Valor presente', 'Quanto vale hoje um dinheiro que só será recebido no futuro: VP = VF ÷ (1 + i)ⁿ. É “trazer o valor para hoje”.'], ['Comparar na mesma data', 'R$ 1 000 hoje e R$ 1 000 daqui a um ano não valem o mesmo. Para comparar, leve os dois para a mesma data.']],
   steps: [
     ['Escolha uma data de referência (geralmente hoje).', 'Base comum.'],
     ['Leve cada valor a essa data com a taxa dada.', 'Multiplique ou divida por (1 + i)ⁿ.'],
@@ -117,11 +105,7 @@ const t04 = lesson(21, 4, {
   objective: 'Calcular prestações fixas (tabela Price) e identificar juros embutidos em compras parceladas.',
   diagnostic: ['R$ 1 200 em 4 parcelas sem juros: quanto é cada parcela?', 'R$ 300', '1 200/4.'],
   intro: 'No parcelamento com juros, cada parcela paga juros e uma parte da dívida. A fórmula da prestação fixa (Price) vem de igualar o valor à vista à soma dos valores presentes das parcelas.',
-  concepts: [
-    ['Prestação fixa', 'PMT = PV·i/(1 − (1 + i)⁻ⁿ), com a 1ª parcela um período após a compra.'],
-    ['Equivalência', 'Valor à vista = soma dos VPs das parcelas.'],
-    ['Juros embutidos', 'Se há desconto à vista, o "parcelado sem juros" tem juros.'],
-  ],
+  concepts: [['Prestação fixa', 'Num financiamento com parcelas iguais (a primeira um período depois da compra): parcela = valor financiado × i ÷ [1 − (1 + i)⁻ⁿ].'], ['Equivalência', 'O valor à vista é igual à soma de todas as parcelas trazidas para hoje (valor presente de cada uma).'], ['“Sem juros” com juros', 'Se a loja dá desconto para pagar à vista, o parcelado “sem juros” na verdade tem juros escondidos.']],
   steps: [
     ['Identifique o valor financiado (à vista menos entrada).', 'É o PV.'],
     ['Aplique a fórmula da prestação ou compare VPs.', 'Encontra a parcela ou a taxa.'],
@@ -154,11 +138,7 @@ const t06 = lesson(21, 6, {
   objective: 'Calcular a inflação acumulada de vários períodos e seu efeito no poder de compra.',
   diagnostic: ['Um preço sobe 10% e depois mais 10%. Subiu 20% no total?', 'Não, 21%', '1,1·1,1 = 1,21.'],
   intro: 'Inflação é o aumento geral de preços. Como cada aumento incide sobre o preço já aumentado, as taxas de vários períodos se acumulam multiplicando fatores, como nos juros compostos.',
-  concepts: [
-    ['Acumulada', '1 + I = (1 + i₁)(1 + i₂)…(1 + iₙ).'],
-    ['Poder de compra', 'Com renda fixa, o poder de compra é multiplicado por 1/(1 + I).'],
-    ['Deflação', 'Taxa negativa: preços caem.'],
-  ],
+  concepts: [['Acumular', 'Multiplique os fatores de cada período, não some as taxas: (1 + acumulada) = (1 + i₁) × (1 + i₂) × … Ex.: 10% e 10% acumulam 21%.'], ['Poder de compra', 'Se o salário não muda e a inflação acumulada é I, o salário passa a comprar o que antes custava salário ÷ (1 + I).'], ['Deflação', 'É quando a taxa é negativa: os preços caem.']],
   steps: [
     ['Transforme cada taxa em fator.', '5% → 1,05; −1% → 0,99.'],
     ['Multiplique os fatores.', 'Acumulado.'],
@@ -191,11 +171,7 @@ const t07 = lesson(21, 7, {
   objective: 'Distinguir taxa nominal, efetiva e real e calcular o ganho real descontando a inflação: (1 + n) = (1 + r)(1 + inf).',
   diagnostic: ['Um investimento rendeu 10% e a inflação foi 10%. Você ficou mais rico?', 'Não', 'O ganho foi engolido pela inflação.'],
   intro: 'Uma aplicação que rende 10% parece boa, mas se os preços subirem 10%, você compra o mesmo de antes. A taxa real mede o ganho de poder de compra. Além disso, taxas anunciadas "ao ano com capitalização mensal" escondem a taxa efetiva.',
-  concepts: [
-    ['Fisher', '(1 + nominal) = (1 + real)·(1 + inflação).'],
-    ['Taxa real', 'r = (1 + n)/(1 + inf) − 1.'],
-    ['Nominal × efetiva', '12% ao ano capitalizados mensalmente = 1% ao mês = 12,68% ao ano efetivos.'],
-  ],
+  concepts: [['Nominal e real', 'Nominal é a taxa anunciada. Real é o ganho de verdade, descontando a inflação.'], ['Relação de Fisher', '(1 + nominal) = (1 + real) × (1 + inflação). Por isso a real é: (1 + nominal) ÷ (1 + inflação) − 1.'], ['Nominal × efetiva', '“12% ao ano com capitalização mensal” quer dizer 1% ao mês, o que dá, de fato, 12,68% ao ano. A efetiva é a que realmente acontece.']],
   steps: [
     ['Transforme as taxas em fatores.', '12% → 1,12.'],
     ['Divida o fator nominal pelo fator da inflação.', 'Fator real.'],
@@ -228,11 +204,7 @@ const t05 = lesson(21, 5, {
   objective: 'Comparar investimentos colocando as taxas no mesmo período e considerando impostos e taxas.',
   diagnostic: ['O que rende mais: 1% ao mês ou 12% ao ano (compostos)?', '1% ao mês', '1,01¹² ≈ 12,68%.'],
   intro: 'Para escolher entre investimentos, compare taxas no mesmo período, descontando impostos e taxas de administração, e considere prazo, risco e liquidez.',
-  concepts: [
-    ['Mesma base', 'Converta todas as taxas para o mesmo período.'],
-    ['Rendimento líquido', 'Desconte imposto de renda e taxas.'],
-    ['Simples × compostos', 'Para prazos curtos, simples podem render mais; para longos, compostos vencem.'],
-  ],
+  concepts: [['Mesma base', 'Antes de comparar, coloque todas as taxas no mesmo período (tudo ao mês ou tudo ao ano).'], ['Rendimento líquido', 'Desconte imposto de renda e taxas: o que importa é o que sobra no seu bolso.'], ['Simples × compostos', 'Por menos de um período, os simples podem render mais; a partir daí, os compostos sempre vencem, e a vantagem cresce com o tempo.']],
   steps: [
     ['Converta as taxas para a mesma unidade.', 'Comparação justa.'],
     ['Calcule o rendimento líquido de cada opção.', 'O que realmente fica.'],

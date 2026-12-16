@@ -6,13 +6,7 @@ const t02 = lesson(22, 2, {
   objective: 'Entender o módulo como distância até zero e resolver equações e inequações modulares simples.',
   diagnostic: ['Qual a distância de −5 até 0 na reta?', '5', '|−5| = 5.'],
   intro: 'O módulo |x| é a distância de x até zero: nunca é negativo. |x − a| é a distância entre x e a. Essa ideia resolve equações e inequações modulares e aparece em erros, tolerâncias e distâncias.',
-  concepts: [
-    ['Definição', '|x| = x se x ≥ 0; |x| = −x se x < 0.'],
-    ['Distância', '|x − a| é a distância entre x e a na reta.'],
-    ['Equação', '|x| = k (k > 0) ⇔ x = k ou x = −k.'],
-    ['Inequação', '|x| < k ⇔ −k < x < k; |x| > k ⇔ x < −k ou x > k.'],
-    ['Gráfico', 'y = |x| tem forma de V com vértice na origem.'],
-  ],
+  concepts: [['O que é', 'O módulo |x| é o número sem o sinal: |5| = 5 e |−5| = 5. Em termos formais: se x é positivo ou zero, |x| = x; se é negativo, |x| = −x (que dá positivo).'], ['Distância', '|x − a| é a distância entre x e a na reta. |x − 3| = 2 quer dizer “x está a 2 casas do 3”: x = 1 ou x = 5.'], ['Equação', '|x| = k (com k positivo) tem duas respostas: x = k ou x = −k.'], ['Inequação', '|x| < k: x está perto do zero, entre −k e k. |x| > k: x está longe, menor que −k ou maior que k.'], ['Gráfico', 'y = |x| tem forma de V, com a ponta na origem.']],
   steps: [
     ['Isole o módulo.', 'Ex.: |x − 3| = 5.'],
     ['Abra em dois casos: positivo e negativo.', 'x − 3 = 5 ou x − 3 = −5.'],
@@ -45,11 +39,7 @@ const t01 = lesson(22, 1, {
   objective: 'Ler, calcular e montar funções com regras diferentes em intervalos diferentes, como tarifas e impostos por faixa.',
   diagnostic: ['Um estacionamento cobra R$ 10 pela 1ª hora e R$ 4 por hora adicional. Quanto custa ficar 3 horas?', 'R$ 18', '10 + 2·4.'],
   intro: 'Muitas regras do dia a dia mudam conforme a faixa: tarifa de água, frete, imposto de renda, estacionamento. Funções definidas por partes usam uma fórmula para cada intervalo do domínio.',
-  concepts: [
-    ['Definição', 'f(x) = regra 1 se x está no intervalo 1; regra 2 se está no intervalo 2…'],
-    ['Cálculo', 'Primeiro descubra em qual intervalo x está; depois use a regra daquele intervalo.'],
-    ['Gráfico', 'Pedaços de gráficos; pode haver "saltos" nas mudanças de faixa.'],
-  ],
+  concepts: [['O que é', 'É uma função com regras diferentes para faixas diferentes de x. Ex.: conta de luz que cobra um preço até 100 kWh e outro preço acima disso.'], ['Como calcular', 'Primeiro veja em qual faixa o x está. Depois use só a regra daquela faixa.'], ['Gráfico', 'É feito de pedaços de gráficos. Na troca de faixa pode haver um “degrau” (salto).']],
   steps: [
     ['Identifique os intervalos e suas regras.', 'Leia as condições.'],
     ['Localize o x pedido.', 'Atenção aos sinais ≤ e <.'],
@@ -82,12 +72,7 @@ const t03 = lesson(22, 3, {
   objective: 'Reconhecer o tipo de função pelo gráfico e prever o efeito de mudanças na fórmula (deslocamentos, reflexões e esticamentos).',
   diagnostic: ['O gráfico de y = x² + 3 fica acima ou abaixo de y = x²?', 'Acima', 'Soma 3 a todos os valores.'],
   intro: 'Saber ler um gráfico e ligar à fórmula é essencial para modelar. Pequenas mudanças na fórmula movem o gráfico de formas previsíveis.',
-  concepts: [
-    ['Formas', 'Reta: afim. Parábola: quadrática. Curva que cresce cada vez mais rápido: exponencial. V: módulo.'],
-    ['Vertical', 'f(x) + k sobe k; f(x) − k desce k.'],
-    ['Horizontal', 'f(x − h) vai h para a direita; f(x + h), para a esquerda.'],
-    ['Reflexão e escala', '−f(x) espelha no eixo x; a·f(x) estica (a > 1) ou achata (0 < a < 1).'],
-  ],
+  concepts: [['Reconhecer a forma', 'Reta: função afim. Parábola: quadrática. Curva que sobe cada vez mais rápido: exponencial. Formato de V: módulo.'], ['Subir e descer', 'Somar k na saída, f(x) + k, sobe o gráfico k casas; subtrair desce.'], ['Ir para os lados', 'Trocar x por (x − h) empurra o gráfico h casas para a direita; (x + h), para a esquerda.'], ['Espelhar e esticar', '−f(x) vira o gráfico de cabeça para baixo (espelha no eixo x). a · f(x) estica o gráfico na vertical se a > 1 e achata se a estiver entre 0 e 1.']],
   steps: [
     ['Identifique a forma básica.', 'Que família de função é.'],
     ['Veja os deslocamentos pelo vértice ou por pontos marcantes.', 'Revela h e k.'],
@@ -120,11 +105,7 @@ const t07 = lesson(22, 7, {
   objective: 'Distinguir crescimento linear (soma constante) de exponencial (multiplicação constante) e prever qual supera o outro.',
   diagnostic: ['Ganhar R$ 100 por dia ou começar com R$ 1 e dobrar todo dia: qual é maior no 20º dia?', 'Dobrar', '2¹⁹ passa de 500 mil.'],
   intro: 'No crescimento linear, soma-se sempre a mesma quantidade; no exponencial, multiplica-se pelo mesmo fator. No começo o linear pode ganhar, mas o exponencial sempre acaba ultrapassando.',
-  concepts: [
-    ['Linear', 'f(n) = a + b·n: diferenças constantes.'],
-    ['Exponencial', 'f(n) = a·qⁿ: razões constantes.'],
-    ['Teste da tabela', 'Diferenças iguais → linear; razões iguais → exponencial.'],
-  ],
+  concepts: [['Linear', 'Soma sempre o mesmo valor a cada passo: f(n) = a + b · n. As diferenças entre termos seguidos são iguais.'], ['Exponencial', 'Multiplica sempre pelo mesmo fator a cada passo: f(n) = a · qⁿ. As divisões entre termos seguidos são iguais.'], ['Teste na tabela', 'Diferenças iguais → linear. Divisões (razões) iguais → exponencial. No longo prazo, a exponencial (com q > 1) sempre passa a linear.']],
   steps: [
     ['Calcule diferenças e razões entre termos seguidos.', 'Identifica o tipo.'],
     ['Escreva a fórmula.', 'Linear ou exponencial.'],
@@ -157,12 +138,7 @@ const t06 = lesson(22, 6, {
   objective: 'Escolher e usar modelos quadráticos, exponenciais, de proporção inversa e de raiz para descrever situações reais.',
   diagnostic: ['Dobrando a velocidade, o tempo de uma viagem fica como?', 'Pela metade', 'Tempo e velocidade são inversamente proporcionais.'],
   intro: 'Nem tudo cresce em linha reta. Área cresce com o quadrado do lado; populações crescem exponencialmente; tempo de viagem cai com a velocidade. Escolher o modelo certo é o coração da modelagem.',
-  concepts: [
-    ['Quadrático', 'y = ax² + bx + c: áreas, trajetórias, lucro com máximo.'],
-    ['Exponencial', 'y = a·qˣ: juros, populações, decaimento.'],
-    ['Proporção inversa', 'y = k/x: o produto x·y é constante.'],
-    ['Raiz', 'y = a√x: cresce cada vez mais devagar.'],
-  ],
+  concepts: [['Quadrático', 'y = ax² + bx + c. Aparece em áreas, trajetórias e lucros que têm um valor máximo.'], ['Exponencial', 'y = a · qˣ. Aparece em juros, populações e decaimento.'], ['Inversamente proporcional', 'y = k ÷ x: a multiplicação x · y é sempre a mesma. Ex.: velocidade e tempo de uma viagem.'], ['Raiz', 'y = a√x: cresce, mas cada vez mais devagar.']],
   steps: [
     ['Observe o padrão dos dados ou a natureza do fenômeno.', 'Sugere o modelo.'],
     ['Teste: diferenças segundas constantes (quadrático), razões constantes (exponencial), produto constante (inverso).', 'Confirma o modelo.'],
@@ -195,11 +171,7 @@ const t05 = lesson(22, 5, {
   objective: 'Encadear modelos com composição de funções, f(g(x)), e interpretar a função composta.',
   diagnostic: ['Uma fábrica produz 10 peças por hora e cada peça dá R$ 3 de lucro. Quanto lucra em 2 horas?', 'R$ 60', '20 peças·3.'],
   intro: 'Muitas situações têm etapas: o tempo define a produção, e a produção define o custo. Compor funções liga essas etapas numa só fórmula: a saída de uma vira a entrada da outra.',
-  concepts: [
-    ['Composição', '(f ∘ g)(x) = f(g(x)): primeiro g, depois f.'],
-    ['Ordem', 'f(g(x)) em geral é diferente de g(f(x)).'],
-    ['Unidades', 'A saída de g deve ser do tipo que f recebe.'],
-  ],
+  concepts: [['Uma depois da outra', 'f(g(x)) quer dizer: aplique g primeiro e, no resultado, aplique f. Ex.: g converte horas em km rodados e f converte km em litros de combustível.'], ['A ordem importa', 'Em geral, f(g(x)) é diferente de g(f(x)).'], ['As unidades precisam combinar', 'O que sai de g precisa ser do tipo que f recebe (se f recebe km, g precisa entregar km).']],
   steps: [
     ['Calcule a função de dentro, g(x).', 'Primeira etapa.'],
     ['Use o resultado como entrada de f.', 'Segunda etapa.'],
@@ -232,11 +204,7 @@ const t04 = lesson(22, 4, {
   objective: 'Montar uma função a partir de um problema real e encontrar o máximo ou o mínimo, principalmente pelo vértice da parábola.',
   diagnostic: ['Com 20 m de cerca, qual retângulo tem maior área?', 'O quadrado de 5 m de lado', 'Área 25 m².'],
   intro: 'Maximizar lucro, área ou volume e minimizar custo são problemas de otimização. Em muitos casos, a função montada é quadrática e o ótimo está no vértice.',
-  concepts: [
-    ['Montagem', 'Escreva a grandeza a otimizar em função de uma variável só.'],
-    ['Vértice', 'Em f(x) = ax² + bx + c, o ótimo ocorre em x = −b/(2a).'],
-    ['Domínio', 'Confira se o valor ótimo faz sentido no contexto (positivo, inteiro…).'],
-  ],
+  concepts: [['Montar', 'Escreva o que você quer maximizar ou minimizar (lucro, área, custo) usando uma letra só.'], ['Vértice', 'Se ficou uma função do 2º grau, o melhor valor está em x = −b/(2a).'], ['Faz sentido?', 'Confira se a resposta serve na prática: positiva, inteira quando for número de pessoas ou objetos, dentro dos limites do problema.']],
   steps: [
     ['Defina a variável e escreva a função a otimizar.', 'Use as restrições para eliminar variáveis.'],
     ['Ache o vértice: x = −b/(2a).', 'Máximo se a < 0; mínimo se a > 0.'],

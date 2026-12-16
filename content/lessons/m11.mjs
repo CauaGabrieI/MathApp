@@ -6,12 +6,7 @@ const t01 = lesson(11, 1, {
   objective: 'Reconhecer situações em que uma grandeza é multiplicada por um fator fixo a cada período e escrever o modelo V(t) = V₀·aᵗ.',
   diagnostic: ['Uma colônia de 100 bactérias dobra a cada hora. Quantas há após 3 horas?', '800', '100·2³ = 800.'],
   intro: 'Vírus que se espalham, dinheiro com juros compostos, medicamento eliminado pelo corpo: quando a mudança é proporcional ao que já existe, a grandeza é multiplicada por um mesmo fator a cada período. Isso é crescimento (ou decaimento) exponencial.',
-  concepts: [
-    ['Modelo', 'V(t) = V₀·aᵗ: V₀ é o valor inicial, a o fator por período e t o número de períodos.'],
-    ['Crescimento', 'a > 1: cresce (ex.: a = 1,05 para +5% por período).'],
-    ['Decaimento', '0 < a < 1: diminui (ex.: a = 0,5 para meia-vida).'],
-    ['Meia-vida e tempo de duplicação', 'Tempo para a grandeza cair à metade ou dobrar.'],
-  ],
+  concepts: [['O modelo', 'Valor = valor inicial × fatorᵗ. O fator é quanto o valor é multiplicado a cada período, e t é o número de períodos.'], ['Crescimento', 'Fator maior que 1: o valor cresce. Ex.: +5% por ano é fator 1,05.'], ['Decaimento', 'Fator entre 0 e 1: o valor diminui. Ex.: cair pela metade a cada período é fator 0,5.'], ['Meia-vida e dobra', 'Meia-vida é o tempo para a quantidade cair à metade. Tempo de duplicação é o tempo para ela dobrar.']],
   steps: [
     ['Ache o valor inicial V₀.', 'É o valor em t = 0.'],
     ['Ache o fator a por período (1 + taxa ou 1 − taxa).', 'É o que multiplica a cada período.'],
@@ -44,12 +39,7 @@ const t02 = lesson(11, 2, {
   objective: 'Estudar f(x) = aˣ (a > 0, a ≠ 1): domínio, imagem, gráfico, crescimento e o ponto (0, 1).',
   diagnostic: ['Quanto vale 2⁰? E 2⁻¹?', '1 e 1/2', 'Qualquer base não nula a 0 dá 1; expoente negativo inverte.'],
   intro: 'Depois de ver crescimentos exponenciais em situações, olhamos a função f(x) = aˣ por inteiro, para qualquer x real. O gráfico tem forma inconfundível: começa colado ao eixo x e dispara (ou o contrário).',
-  concepts: [
-    ['Definição', 'f(x) = aˣ, com a > 0 e a ≠ 1. Domínio: todos os reais.'],
-    ['Imagem', 'aˣ > 0 sempre: imagem (0, +∞). O gráfico nunca toca o eixo x.'],
-    ['Ponto fixo', 'f(0) = 1: todo gráfico passa por (0, 1).'],
-    ['Crescimento', 'a > 1: crescente; 0 < a < 1: decrescente.'],
-  ],
+  concepts: [['O que é', 'f(x) = aˣ: o x fica no expoente. A base a precisa ser positiva e diferente de 1. Pode-se usar qualquer número real no lugar do x.'], ['Sempre positiva', 'aˣ nunca dá zero nem negativo. O gráfico chega perto do eixo x, mas nunca encosta.'], ['Ponto em comum', 'Todo número elevado a zero dá 1, então todo gráfico passa por (0, 1).'], ['Sobe ou desce', 'Base maior que 1: a função cresce. Base entre 0 e 1: a função decresce.']],
   steps: [
     ['Veja se a base é maior ou menor que 1.', 'Decide crescente ou decrescente.'],
     ['Marque (0, 1), (1, a) e (−1, 1/a).', 'Três pontos fáceis para o esboço.'],
@@ -82,12 +72,7 @@ const t03 = lesson(11, 3, {
   objective: 'Resolver equações com a incógnita no expoente igualando as bases ou usando troca de variável.',
   diagnostic: ['Para que x temos 2ˣ = 32?', 'x = 5', '32 = 2⁵.'],
   intro: 'Perguntas como "em quanto tempo dobra?" levam a equações em que x está no expoente. Quando dá para escrever os dois lados na mesma base, basta igualar os expoentes.',
-  concepts: [
-    ['Mesma base', 'aᵐ = aⁿ ⇔ m = n (a > 0, a ≠ 1), porque a exponencial é injetora.'],
-    ['Reescrever bases', '8 = 2³, 1/9 = 3⁻², √5 = 5^(1/2).'],
-    ['Troca de variável', 'Em 4ˣ − 3·2ˣ − 4 = 0, faça y = 2ˣ: y² − 3y − 4 = 0.'],
-    ['Quando não dá', 'Se as bases não se igualam (2ˣ = 5), usamos logaritmos.'],
-  ],
+  concepts: [['Mesma base, mesmo expoente', 'Se 2ˣ = 2⁵, então x = 5. Com bases iguais, basta igualar os expoentes.'], ['Reescrever as bases', 'Escreva os números como potências da mesma base: 8 = 2³; 1/9 = 3⁻²; √5 = 5^(1/2).'], ['Troca de letra', 'Em 4ˣ − 3 · 2ˣ − 4 = 0, chame 2ˣ de y (e 4ˣ vira y²): fica y² − 3y − 4 = 0, do 2º grau.'], ['Quando não dá', 'Se não dá para igualar as bases (como 2ˣ = 5), usamos logaritmo.']],
   steps: [
     ['Escreva os dois lados como potências da mesma base.', 'Use as propriedades das potências.'],
     ['Iguale os expoentes e resolva.', 'Vira uma equação comum.'],
@@ -120,12 +105,7 @@ const t04 = lesson(11, 4, {
   objective: 'Entender o logaritmo como expoente: log_b a = x ⇔ bˣ = a, e calcular logaritmos simples.',
   diagnostic: ['A que expoente 10 deve ser elevado para dar 1 000?', '3', '10³ = 1 000.'],
   intro: 'O logaritmo responde a uma pergunta: "a que expoente devo elevar a base para obter esse número?". É a ferramenta que resolve 2ˣ = 5 e mede coisas que variam em escalas enormes.',
-  concepts: [
-    ['Definição', 'log_b a = x ⇔ bˣ = a, com a > 0, b > 0 e b ≠ 1.'],
-    ['Nomes', 'b é a base, a o logaritmando, x o logaritmo.'],
-    ['Decimal', 'log a (sem base escrita) é base 10: log 100 = 2.'],
-    ['Consequências', 'log_b 1 = 0; log_b b = 1; log_b bⁿ = n.'],
-  ],
+  concepts: [['O que é', 'O logaritmo responde: “a que expoente devo elevar a base para obter este número?”. log₂ 8 = 3, porque 2³ = 8.'], ['Nomes', 'Em log_b a = x: b é a base, a é o logaritmando (o número) e x é o logaritmo (o expoente). O número precisa ser positivo, e a base, positiva e diferente de 1.'], ['Logaritmo decimal', 'Quando não aparece a base, ela é 10: log 100 = 2, porque 10² = 100.'], ['Casos fáceis', 'log de 1 é sempre 0; log da própria base é 1; log_b bⁿ = n.']],
   steps: [
     ['Transforme em potência: log_b a = x ⇔ bˣ = a.', 'É a definição.'],
     ['Escreva a como potência de b.', 'O expoente é a resposta.'],
@@ -158,12 +138,7 @@ const t05 = lesson(11, 5, {
   objective: 'Usar as propriedades do produto, do quociente, da potência e da mudança de base para calcular e simplificar logaritmos.',
   diagnostic: ['Sabendo que log 2 ≈ 0,301, quanto vale log 20?', '≈ 1,301', '20 = 2·10, e log 10 = 1.'],
   intro: 'As propriedades dos logaritmos transformam multiplicação em soma e potência em multiplicação. Foi assim que, antes das calculadoras, astrônomos faziam contas enormes.',
-  concepts: [
-    ['Produto', 'log_b (MN) = log_b M + log_b N.'],
-    ['Quociente', 'log_b (M/N) = log_b M − log_b N.'],
-    ['Potência', 'log_b (Mᵏ) = k·log_b M.'],
-    ['Mudança de base', 'log_b a = log a / log b (em qualquer base comum, como 10).'],
-  ],
+  concepts: [['Produto vira soma', 'log (M · N) = log M + log N. Ex.: log 200 = log 2 + log 100 = log 2 + 2.'], ['Divisão vira subtração', 'log (M ÷ N) = log M − log N.'], ['Expoente vai para a frente', 'log (Mᵏ) = k · log M. Ex.: log 2⁵ = 5 · log 2.'], ['Mudar de base', 'log_b a = log a ÷ log b. Assim dá para calcular qualquer logaritmo usando a base 10 da calculadora.']],
   steps: [
     ['Fatore o número em potências de números com log conhecido.', 'Ex.: 72 = 2³·3².'],
     ['Aplique produto, quociente e potência.', 'Separa em logs conhecidos.'],
@@ -196,12 +171,7 @@ const t06 = lesson(11, 6, {
   objective: 'Estudar f(x) = log_a x: domínio, imagem, gráfico, crescimento e sua relação de inversa com a exponencial.',
   diagnostic: ['Quanto vale log₂ 1?', '0', '2⁰ = 1.'],
   intro: 'A função logarítmica desfaz a exponencial. Se a exponencial dispara, a logarítmica cresce cada vez mais devagar. Seu gráfico é o da exponencial espelhado na reta y = x.',
-  concepts: [
-    ['Definição', 'f(x) = log_a x, com a > 0, a ≠ 1. Domínio: x > 0. Imagem: ℝ.'],
-    ['Ponto fixo', 'f(1) = 0: passa por (1, 0).'],
-    ['Crescimento', 'a > 1: crescente (cada vez mais devagar); 0 < a < 1: decrescente.'],
-    ['Inversa', 'log_a x e aˣ são inversas: gráficos simétricos em relação a y = x.'],
-  ],
+  concepts: [['O que é', 'f(x) = log_a x. Só aceita x positivo, e a saída pode ser qualquer número real.'], ['Ponto em comum', 'log de 1 é 0, então todo gráfico passa por (1, 0).'], ['Sobe ou desce', 'Base maior que 1: cresce, mas cada vez mais devagar. Base entre 0 e 1: decresce.'], ['Par da exponencial', 'log_a x desfaz aˣ (é a função inversa). Os dois gráficos são espelhados pela reta y = x.']],
   steps: [
     ['Ache o domínio: o logaritmando precisa ser positivo.', 'Não há log de zero ou negativo.'],
     ['Marque (1, 0), (a, 1) e (1/a, −1).', 'Pontos fáceis para o esboço.'],
@@ -234,12 +204,7 @@ const t07 = lesson(11, 7, {
   objective: 'Interpretar escalas logarítmicas: cada unidade a mais multiplica a grandeza por um fator fixo.',
   diagnostic: ['Um terremoto de magnitude 6 tem amplitude quantas vezes maior que um de magnitude 5 (escala Richter de amplitude)?', '10 vezes', 'Cada ponto multiplica a amplitude por 10.'],
   intro: 'A acidez varia bilhões de vezes, sons vão de um sussurro a um avião. Para caber num número simples, usamos escalas logarítmicas: cada passo não soma, multiplica.',
-  concepts: [
-    ['pH', 'pH = −log [H⁺]. Cada unidade a menos de pH significa 10 vezes mais acidez.'],
-    ['Decibéis', 'N = 10·log (I/I₀). +10 dB multiplica a intensidade por 10; +3 dB, aproximadamente por 2.'],
-    ['Richter', 'Cada ponto multiplica a amplitude registrada por 10 (e a energia por cerca de 32).'],
-    ['Ideia geral', 'Diferença de Δ na escala ↔ razão de 10^Δ (ajustada pelo fator da fórmula).'],
-  ],
+  concepts: [['pH', 'pH = −log da concentração de H⁺. Cada ponto a menos no pH quer dizer 10 vezes mais ácido.'], ['Decibéis', 'O som é medido por N = 10 · log (I/I₀). Somar 10 dB multiplica a intensidade por 10; somar 3 dB, mais ou menos por 2.'], ['Richter', 'Cada ponto a mais na escala multiplica a amplitude do tremor por 10 (e a energia por cerca de 32).'], ['A ideia geral', 'Nessas escalas, somar na escala é multiplicar na realidade. Elas cabem numa régua números que vão de muito pequenos a enormes.']],
   steps: [
     ['Identifique a fórmula e a base (10 na maioria).', 'Define o fator por unidade.'],
     ['Calcule a diferença entre os dois valores da escala.', 'Na escala log, diferença vira razão.'],
@@ -272,11 +237,7 @@ const t08 = lesson(11, 8, {
   objective: 'Usar logaritmos para descobrir o tempo em modelos exponenciais de juros, populações e decaimento.',
   diagnostic: ['Em quanto tempo R$ 1 000 a 100% ao ano (composto) viram R$ 8 000?', '3 anos', '1 000·2³ = 8 000.'],
   intro: '"Em quanto tempo meu dinheiro dobra?" "Quando a cidade chega a 1 milhão?" Nessas perguntas, a incógnita é o tempo, que está no expoente. O logaritmo é a ferramenta que traz o expoente para baixo.',
-  concepts: [
-    ['Isolar o tempo', 'De M = C·(1 + i)ᵗ: t = log (M/C) / log (1 + i).'],
-    ['Tempo de duplicação', 't = log 2 / log (1 + i).'],
-    ['Regra prática do 70', 'Para taxas pequenas, o tempo de duplicação ≈ 70 ÷ (taxa em %).'],
-  ],
+  concepts: [['Achar o tempo', 'Em M = C · (1 + i)ᵗ, o tempo está no expoente. Use logaritmo: t = log (M/C) ÷ log (1 + i).'], ['Tempo para dobrar', 'Dobrar é M/C = 2. Então t = log 2 ÷ log (1 + i).'], ['Regra do 70', 'Atalho para taxas pequenas: o tempo para dobrar é cerca de 70 ÷ (taxa em %). A 7% ao ano, dobra em uns 10 anos.']],
   steps: [
     ['Monte o modelo e isole a potência: (1 + i)ᵗ = M/C.', 'Deixa só a potência de um lado.'],
     ['Aplique log nos dois lados: t·log (1 + i) = log (M/C).', 'A propriedade da potência baixa o t.'],

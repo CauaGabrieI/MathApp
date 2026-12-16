@@ -6,12 +6,7 @@ const t01 = lesson(17, 1, {
   objective: 'Calcular a distância entre dois pontos do plano cartesiano usando Pitágoras.',
   diagnostic: ['Qual a distância entre (0, 0) e (3, 4)?', '5', 'Catetos 3 e 4, hipotenusa 5.'],
   intro: 'No plano cartesiano, dois pontos formam com as diferenças de x e de y um triângulo retângulo. A distância é a hipotenusa: é Pitágoras escrito com coordenadas.',
-  concepts: [
-    ['Diferenças', 'Δx = x₂ − x₁ e Δy = y₂ − y₁ são os catetos.'],
-    ['Fórmula', 'd = √(Δx² + Δy²).'],
-    ['Sinal', 'Como as diferenças são elevadas ao quadrado, a ordem dos pontos não importa.'],
-    ['Mesma linha', 'Se y₁ = y₂, d = |x₂ − x₁|; se x₁ = x₂, d = |y₂ − y₁|.'],
-  ],
+  concepts: [['A ideia', 'Ligue os dois pontos e desenhe um triângulo retângulo embaixo: os catetos são a diferença dos x (Δx = x₂ − x₁) e a diferença dos y (Δy = y₂ − y₁).'], ['Fórmula', 'Pelo Teorema de Pitágoras: d = √(Δx² + Δy²). Ex.: de (1, 1) até (4, 5): √(3² + 4²) = √25 = 5.'], ['A ordem não importa', 'Como as diferenças são elevadas ao quadrado, o sinal some. Tanto faz qual ponto é o primeiro.'], ['Pontos na mesma linha', 'Se os dois têm o mesmo y, a distância é só a diferença dos x (sem sinal). Se têm o mesmo x, é a diferença dos y.']],
   steps: [
     ['Calcule Δx e Δy.', 'São os catetos.'],
     ['Eleve ao quadrado e some.', 'Pitágoras.'],
@@ -44,11 +39,7 @@ const t02 = lesson(17, 2, {
   objective: 'Calcular o ponto médio de um segmento e usá-lo para achar extremidades e centros.',
   diagnostic: ['Qual o número no meio entre 2 e 8?', '5', '(2 + 8)/2 = 5.'],
   intro: 'O ponto médio fica exatamente no meio de um segmento. Basta fazer a média das coordenadas x e a média das coordenadas y.',
-  concepts: [
-    ['Fórmula', 'M = ((x₁ + x₂)/2, (y₁ + y₂)/2).'],
-    ['Extremidade', 'Se M e A são conhecidos, B = (2x_M − x_A, 2y_M − y_A).'],
-    ['Usos', 'Centro de circunferência dado o diâmetro; mediana de triângulo; diagonais de paralelogramo se cortam no ponto médio.'],
-  ],
+  concepts: [['Fórmula', 'O ponto do meio tem x = média dos x e y = média dos y: M = ((x₁ + x₂)/2, (y₁ + y₂)/2). Ex.: entre (2, 4) e (6, 8), M = (4, 6).'], ['Achar a outra ponta', 'Se você sabe o meio M e uma ponta A, a outra ponta é B = (2 · x do meio − x de A, 2 · y do meio − y de A).'], ['Onde aparece', 'Centro de uma circunferência a partir do diâmetro; mediana de triângulo; e as diagonais de um paralelogramo se cortam no ponto médio.']],
   steps: [
     ['Some os x e divida por 2.', 'Média.'],
     ['Some os y e divida por 2.', 'Média.'],
@@ -81,11 +72,7 @@ const t03 = lesson(17, 3, {
   objective: 'Calcular a inclinação de uma reta a partir de dois pontos e interpretar seu sinal e valor.',
   diagnostic: ['Uma rampa sobe 2 m a cada 10 m na horizontal. Qual a inclinação?', '0,2', '2/10 = 0,2.'],
   intro: 'O coeficiente angular m mede quanto a reta sobe (ou desce) para cada unidade andada para a direita. É a mesma ideia da taxa de variação da função afim.',
-  concepts: [
-    ['Fórmula', 'm = Δy/Δx = (y₂ − y₁)/(x₂ − x₁).'],
-    ['Sinal', 'm > 0: sobe; m < 0: desce; m = 0: horizontal; reta vertical: m não existe.'],
-    ['Ângulo', 'm = tg θ, sendo θ o ângulo com o eixo x.'],
-  ],
+  concepts: [['O que é', 'É a inclinação da reta: quanto o y sobe (ou desce) para cada 1 que o x anda para a direita. m = (y₂ − y₁) ÷ (x₂ − x₁).'], ['O sinal', 'm positivo: a reta sobe. m negativo: desce. m = 0: reta deitada. Reta em pé (vertical): não tem m.'], ['Ligação com ângulo', 'm é a tangente do ângulo que a reta faz com o eixo x. Ex.: uma reta a 45° tem m = 1.']],
   steps: [
     ['Calcule Δy e Δx na mesma ordem.', 'Trocar a ordem só num deles inverte o sinal.'],
     ['Divida Δy por Δx.', 'Subida por avanço.'],
@@ -118,12 +105,7 @@ const t04 = lesson(17, 4, {
   objective: 'Escrever a equação da reta nas formas reduzida, ponto-inclinação e geral, e passar de uma forma a outra.',
   diagnostic: ['Na reta y = 2x + 3, quanto vale y quando x = 0?', '3', 'É o coeficiente linear.'],
   intro: 'Toda reta não vertical pode ser escrita como y = mx + n: m é a inclinação e n é onde ela corta o eixo y. Conhecendo um ponto e a inclinação, a equação sai na hora.',
-  concepts: [
-    ['Reduzida', 'y = mx + n (n: corte no eixo y).'],
-    ['Ponto-inclinação', 'y − y₀ = m(x − x₀).'],
-    ['Geral', 'ax + by + c = 0; se b ≠ 0, m = −a/b.'],
-    ['Especiais', 'Horizontal: y = k. Vertical: x = k.'],
-  ],
+  concepts: [['Forma reduzida', 'y = mx + n: m é a inclinação e n é onde a reta corta o eixo y.'], ['Com um ponto e a inclinação', 'y − y₀ = m(x − x₀), onde (x₀, y₀) é um ponto da reta.'], ['Forma geral', 'ax + by + c = 0. Se b não for zero, a inclinação é m = −a/b.'], ['Retas especiais', 'Deitada (horizontal): y = k. Em pé (vertical): x = k.']],
   steps: [
     ['Ache m (dado ou por dois pontos).', 'É a inclinação.'],
     ['Use y − y₀ = m(x − x₀) com um ponto conhecido.', 'Fórmula direta.'],
@@ -156,11 +138,7 @@ const t05 = lesson(17, 5, {
   objective: 'Reconhecer retas paralelas e perpendiculares pelos coeficientes angulares e escrever suas equações.',
   diagnostic: ['As retas y = 2x + 1 e y = 2x − 5 se cruzam?', 'Não', 'Mesma inclinação: são paralelas.'],
   intro: 'Retas com a mesma inclinação nunca se encontram; retas perpendiculares formam 90° e têm inclinações que, multiplicadas, dão −1.',
-  concepts: [
-    ['Paralelas', 'm₁ = m₂ (e n₁ ≠ n₂).'],
-    ['Coincidentes', 'Mesmo m e mesmo n: são a mesma reta.'],
-    ['Perpendiculares', 'm₁·m₂ = −1, ou seja, m₂ = −1/m₁.'],
-  ],
+  concepts: [['Paralelas', 'Mesma inclinação (mesmo m) e cortes diferentes no eixo y. Nunca se encontram.'], ['Coincidentes', 'Mesmo m e mesmo n: são a mesma reta.'], ['Perpendiculares', 'Cruzam formando 90°. A inclinação de uma é a outra invertida e com o sinal trocado: se uma tem m = 2, a outra tem m = −1/2. (Multiplicadas, dão −1.)']],
   steps: [
     ['Ache o m de cada reta (forma reduzida).', 'Compare.'],
     ['Paralela: mesmo m. Perpendicular: inverta e troque o sinal.', 'm₂ = −1/m₁.'],
@@ -193,11 +171,7 @@ const t06 = lesson(17, 6, {
   objective: 'Encontrar o ponto de encontro de duas retas resolvendo o sistema formado por suas equações.',
   diagnostic: ['Onde y = x e y = 4 se cruzam?', '(4, 4)', 'y = 4 e x = y.'],
   intro: 'O ponto onde duas retas se cruzam satisfaz as duas equações ao mesmo tempo. Achar esse ponto é resolver um sistema de duas equações.',
-  concepts: [
-    ['Sistema', 'Interseção = solução comum das duas equações.'],
-    ['Casos', 'Concorrentes: 1 ponto; paralelas: nenhum; coincidentes: infinitos.'],
-    ['Métodos', 'Igualar (quando as duas estão em y = ...), substituição ou adição.'],
-  ],
+  concepts: [['O encontro', 'O ponto onde duas retas se cruzam é a solução comum das duas equações (um sistema).'], ['Casos', 'Inclinações diferentes: um ponto de encontro. Paralelas: nenhum. Coincidentes: infinitos.'], ['Como achar', 'Se as duas estão na forma y = …, iguale os dois lados direitos. Também dá por substituição ou adição.']],
   steps: [
     ['Escreva as duas equações.', 'Forma reduzida facilita.'],
     ['Resolva o sistema (igualando, substituindo ou somando).', 'Ache x.'],
@@ -230,11 +204,7 @@ const t07 = lesson(17, 7, {
   objective: 'Escrever e interpretar a equação reduzida da circunferência e verificar a posição de pontos.',
   diagnostic: ['Todos os pontos a distância 3 da origem formam que figura?', 'Uma circunferência', 'Centro na origem e raio 3.'],
   intro: 'A circunferência é o conjunto dos pontos a uma mesma distância r do centro (a, b). Usando a fórmula da distância, chegamos à equação dela.',
-  concepts: [
-    ['Equação reduzida', '(x − a)² + (y − b)² = r².'],
-    ['Centro e raio', 'O centro é (a, b), com os sinais trocados em relação à equação; o raio é √(r²).'],
-    ['Posição de um ponto', 'Substitua: resultado < r² está dentro; = r² está na circunferência; > r² está fora.'],
-  ],
+  concepts: [['Equação', '(x − a)² + (y − b)² = r²: são todos os pontos a uma distância r do centro (a, b).'], ['Ler centro e raio', 'O centro tem os sinais trocados em relação à equação: (x − 3)² + (y + 2)² = 16 tem centro (3, −2). O raio é a raiz do número da direita: √16 = 4.'], ['Ponto dentro ou fora', 'Coloque o ponto no lado esquerdo. Deu menos que r²: está dentro. Deu igual: está na circunferência. Deu mais: está fora.']],
   steps: [
     ['Identifique a e b (cuidado com o sinal).', '(x + 2)² significa a = −2.'],
     ['Identifique r² e tire a raiz.', 'O lado direito é r², não r.'],
@@ -267,11 +237,7 @@ const t08 = lesson(17, 8, {
   objective: 'Calcular a área de triângulos e polígonos a partir das coordenadas dos vértices.',
   diagnostic: ['Área do triângulo de vértices (0, 0), (4, 0) e (0, 3)?', '6', 'Base 4, altura 3: 4·3/2.'],
   intro: 'Quando os vértices de um polígono são dados por coordenadas, podemos calcular a área direto, sem medir alturas: com um determinante (para triângulos) ou com a fórmula do cadarço.',
-  concepts: [
-    ['Triângulo', 'A = |D|/2, com D = x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂).'],
-    ['Cadarço (shoelace)', 'Liste os vértices em ordem; some os produtos cruzados x_i·y_{i+1} − x_{i+1}·y_i; a área é metade do valor absoluto.'],
-    ['Alinhamento', 'Se D = 0, os três pontos estão alinhados (área zero).'],
-  ],
+  concepts: [['Triângulo pelos vértices', 'Área = |D| ÷ 2, com D = x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂). As barras | | querem dizer “sem o sinal”.'], ['Método do cadarço', 'Para qualquer polígono: liste os vértices em ordem, faça os produtos “cruzados” (x de um vezes y do próximo, menos x do próximo vezes y de um), some tudo e divida por 2, sem o sinal.'], ['Pontos alinhados', 'Se D = 0, a “área” é zero: os três pontos estão na mesma reta.']],
   steps: [
     ['Liste os vértices em ordem (horário ou anti-horário).', 'Ordem fora de sequência dá área errada.'],
     ['Calcule D (ou a soma do cadarço).', 'Produtos cruzados.'],

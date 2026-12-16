@@ -6,12 +6,7 @@ const t01 = lesson(10, 1, {
   objective: 'Reconhecer a função quadrática f(x) = ax² + bx + c, seu gráfico (parábola) e a concavidade dada pelo sinal de a.',
   diagnostic: ['Para f(x) = x², quanto valem f(−2) e f(2)?', '4 e 4', 'Números opostos têm o mesmo quadrado.'],
   intro: 'A trajetória de uma bola, o formato de uma antena e a curva do lucro de uma empresa têm algo em comum: são parábolas. Elas são o gráfico da função quadrática, a próxima depois da afim.',
-  concepts: [
-    ['Função quadrática', 'f(x) = ax² + bx + c, com a ≠ 0.'],
-    ['Concavidade', 'a > 0: parábola com a "boca" para cima (tem ponto mais baixo). a < 0: boca para baixo (tem ponto mais alto).'],
-    ['Corte no eixo y', 'f(0) = c: ponto (0, c).'],
-    ['Simetria', 'A parábola é simétrica em relação a uma reta vertical que passa pelo vértice.'],
-  ],
+  concepts: [['Função quadrática', 'f(x) = ax² + bx + c, com a diferente de zero. O gráfico é uma curva chamada parábola.'], ['Para onde abre (concavidade)', 'a positivo: a parábola abre para cima, como um sorriso, e tem um ponto mais baixo. a negativo: abre para baixo e tem um ponto mais alto.'], ['Onde corta o eixo y', 'Trocando x por 0, sobra c. Então a parábola corta o eixo y no ponto (0, c).'], ['Simetria', 'A parábola é espelhada: uma linha em pé passando pelo vértice (o bico) divide a curva em duas metades iguais.']],
   steps: [
     ['Identifique a, b e c.', 'Cada um dá uma informação.'],
     ['Use o sinal de a para a concavidade.', 'É a leitura mais rápida.'],
@@ -44,12 +39,7 @@ const t02 = lesson(10, 2, {
   objective: 'Calcular os zeros e o vértice V = (−b/(2a), −Δ/(4a)) de uma função quadrática e usar esses pontos para esboçar a parábola.',
   diagnostic: ['Quais os zeros de f(x) = x² − 6x + 8?', '2 e 4', 'x² − 6x + 8 = 0 → x = 2 ou 4.'],
   intro: 'Três pontos resumem uma parábola: os cortes no eixo x (zeros) e a "ponta" (vértice). Com eles você desenha o gráfico e responde quase qualquer pergunta sobre a função.',
-  concepts: [
-    ['Zeros', 'Soluções de ax² + bx + c = 0 (Bhaskara). Dependem de Δ: 2, 1 ou 0 zeros reais.'],
-    ['x do vértice', 'xᵥ = −b/(2a), que é também a média dos zeros.'],
-    ['y do vértice', 'yᵥ = f(xᵥ) = −Δ/(4a).'],
-    ['Eixo de simetria', 'Reta vertical x = xᵥ.'],
-  ],
+  concepts: [['Zeros', 'São os x onde a parábola corta o eixo x: as soluções de ax² + bx + c = 0 (por Bhaskara). Pelo Δ, podem ser 2, 1 ou nenhum.'], ['x do vértice', 'O vértice é o bico da parábola. Seu x é −b/(2a), que é exatamente o meio entre os dois zeros.'], ['y do vértice', 'É só calcular f no x do vértice. (Também dá para usar −Δ/(4a).)'], ['Eixo de simetria', 'É a linha em pé x = x do vértice, que divide a parábola ao meio.']],
   steps: [
     ['Calcule Δ e os zeros (se existirem).', 'Mostram onde a parábola cruza o eixo x.'],
     ['Calcule xᵥ = −b/(2a) e depois yᵥ = f(xᵥ).', 'Substituir é muitas vezes mais fácil que −Δ/(4a).'],
@@ -82,12 +72,7 @@ const t03 = lesson(10, 3, {
   objective: 'Usar o vértice para achar o valor máximo ou mínimo de uma função quadrática e o ponto em que ocorre.',
   diagnostic: ['f(x) = x² + 1 tem valor mínimo ou máximo? Qual?', 'Mínimo 1', 'x² ≥ 0, então f(x) ≥ 1, com igualdade em x = 0.'],
   intro: 'Maior lucro, menor custo, maior área com uma cerca fixa: todas essas perguntas pedem o vértice de uma parábola. É uma das aplicações mais cobradas da função quadrática.',
-  concepts: [
-    ['Mínimo', 'Se a > 0, o menor valor de f é yᵥ, atingido em x = xᵥ.'],
-    ['Máximo', 'Se a < 0, o maior valor de f é yᵥ, atingido em x = xᵥ.'],
-    ['Imagem', 'a > 0: Im = [yᵥ, +∞); a < 0: Im = (−∞, yᵥ].'],
-    ['Pergunta certa', '"Qual o valor máximo" pede yᵥ; "para que x é máximo" pede xᵥ.'],
-  ],
+  concepts: [['Valor mínimo', 'Se a é positivo (abre para cima), o menor valor da função é o y do vértice.'], ['Valor máximo', 'Se a é negativo (abre para baixo), o maior valor da função é o y do vértice.'], ['Imagem', 'Com a positivo, a função vai do y do vértice para cima; com a negativo, do y do vértice para baixo.'], ['Leia a pergunta', '“Qual é o valor máximo?” pede o y do vértice. “Para qual x ele acontece?” pede o x do vértice.']],
   steps: [
     ['Veja o sinal de a: máximo (a < 0) ou mínimo (a > 0).', 'Define o tipo de extremo.'],
     ['Calcule xᵥ e yᵥ.', 'São o "onde" e o "quanto".'],
@@ -120,11 +105,7 @@ const t04 = lesson(10, 4, {
   objective: 'Ler no gráfico da parábola onde a função quadrática é positiva, negativa ou nula.',
   diagnostic: ['Se a parábola tem boca para cima e zeros 1 e 5, ela é negativa em que intervalo?', '1 < x < 5', 'Entre os zeros ela fica abaixo do eixo.'],
   intro: 'Olhando a parábola, os trechos acima do eixo x são onde a função é positiva; abaixo, negativa. Com os zeros e a concavidade, você resolve o estudo do sinal sem tabela.',
-  concepts: [
-    ['Δ > 0', 'Sinal de a fora dos zeros e sinal oposto entre eles.'],
-    ['Δ = 0', 'Sinal de a em todo x, menos no zero (toca o eixo).'],
-    ['Δ < 0', 'Sinal de a para todo x (não toca o eixo).'],
-  ],
+  concepts: [['Com dois zeros (Δ > 0)', 'Fora dos zeros, a função tem o sinal de a; entre eles, o sinal contrário.'], ['Com um zero (Δ = 0)', 'A parábola só encosta no eixo x. Tem o sinal de a em todo lugar, menos no zero.'], ['Sem zeros (Δ < 0)', 'A parábola não toca o eixo x: tem sempre o sinal de a.']],
   steps: [
     ['Ache os zeros e a concavidade.', 'São o esboço.'],
     ['Desenhe a parábola sobre o eixo x.', 'A posição mostra os sinais.'],
@@ -157,12 +138,7 @@ const t05 = lesson(10, 5, {
   objective: 'Usar a forma canônica f(x) = a(x − h)² + k para ler o vértice e entender translações e aberturas da parábola.',
   diagnostic: ['Onde está o vértice de f(x) = (x − 2)² + 3?', '(2, 3)', 'O menor valor de (x − 2)² é 0, em x = 2.'],
   intro: 'Toda parábola é a parábola y = x² "movida" e "esticada". Escrevendo a função na forma a(x − h)² + k, você enxerga o vértice e o tipo de deslocamento sem contas.',
-  concepts: [
-    ['Forma canônica', 'f(x) = a(x − h)² + k, com vértice (h, k).'],
-    ['Translação horizontal', '(x − h)² desloca h unidades para a direita (para a esquerda se h < 0).'],
-    ['Translação vertical', '+ k desloca k unidades para cima.'],
-    ['Abertura', '|a| > 1 fecha a parábola; 0 < |a| < 1 abre; a < 0 inverte.'],
-  ],
+  concepts: [['Forma com o vértice à vista', 'f(x) = a(x − h)² + k. Escrita assim, o vértice é o ponto (h, k).'], ['Mover para os lados', 'Trocar x por (x − h) empurra a parábola h casas para a direita (para a esquerda se h for negativo).'], ['Mover para cima e para baixo', 'Somar k no final sobe a parábola k casas (desce, se k for negativo).'], ['Mais aberta ou mais fechada', 'Com a grande (sem contar o sinal), a parábola fica mais fechada; com a entre 0 e 1, mais aberta. a negativo vira de cabeça para baixo.']],
   steps: [
     ['Compare com a(x − h)² + k e leia h e k (atenção ao sinal de h).', '(x + 3)² = (x − (−3))², então h = −3.'],
     ['Para passar da forma geral à canônica, complete o quadrado.', 'h = −b/(2a) e k = f(h).'],
@@ -195,11 +171,7 @@ const t06 = lesson(10, 6, {
   objective: 'Modelar problemas de área, receita e custo com funções quadráticas e encontrar o valor ótimo pelo vértice.',
   diagnostic: ['Um retângulo tem perímetro 20. Se um lado é x, quanto mede o outro?', '10 − x', 'Dois lados somam metade do perímetro.'],
   intro: 'Qual o maior cercado possível com 100 m de tela? Qual preço maximiza a receita? Problemas assim viram uma função quadrática, e a resposta está no vértice.',
-  concepts: [
-    ['Modelagem', 'Escreva a grandeza a otimizar (área, receita) em função de uma variável usando a restrição do problema.'],
-    ['Ótimo no vértice', 'Se a função é quadrática, o máximo ou mínimo está em xᵥ.'],
-    ['Domínio', 'A variável precisa fazer sentido: medidas positivas, quantidades possíveis.'],
-  ],
+  concepts: [['Montar a função', 'Escreva o que você quer maximizar ou minimizar (área, lucro) usando uma letra só. A condição do problema (por exemplo, o tamanho da cerca) ajuda a eliminar a outra letra.'], ['O melhor está no vértice', 'Se a função ficou do 2º grau, o máximo ou o mínimo está no vértice: x = −b/(2a).'], ['Faz sentido?', 'A resposta precisa caber na realidade: medidas positivas e quantidades possíveis.']],
   steps: [
     ['Nomeie a variável e use a restrição para escrever as outras medidas.', 'Fica uma única variável.'],
     ['Monte a função a otimizar e simplifique.', 'Deve virar ax² + bx + c.'],
@@ -232,12 +204,7 @@ const t07 = lesson(10, 7, {
   objective: 'Interpretar trajetórias e movimentos com funções quadráticas: altura máxima, tempo de voo e alcance.',
   diagnostic: ['Uma bola tem altura h(t) = 20t − 5t². Quando ela volta ao chão?', 't = 4 s', '5t(4 − t) = 0 → t = 0 ou 4.'],
   intro: 'Uma bola chutada, a água de um chafariz e um salto em distância descrevem parábolas. Com a função da altura, descobrimos a altura máxima, o tempo no ar e o alcance.',
-  concepts: [
-    ['Altura no tempo', 'h(t) = −(g/2)t² + v₀t + h₀; com g ≈ 10 m/s², h(t) = −5t² + v₀t + h₀.'],
-    ['Altura máxima', 'É o y do vértice; ocorre em tᵥ = −b/(2a).'],
-    ['Tempo de voo', 'É o zero positivo de h(t).'],
-    ['Trajetória no espaço', 'y em função da distância horizontal x também é parábola; o alcance é o zero positivo.'],
-  ],
+  concepts: [['Altura ao longo do tempo', 'Algo lançado para cima segue h(t) = −5t² + v₀t + h₀ (usando gravidade de 10 m/s²): v₀ é a velocidade inicial e h₀ a altura inicial.'], ['Altura máxima', 'É o y do vértice. Ela acontece no instante t = −b/(2a).'], ['Tempo no ar', 'É o zero positivo de h(t): o momento em que a altura volta a ser zero (bate no chão).'], ['Caminho no espaço', 'A altura em função da distância percorrida também é uma parábola. O alcance (até onde vai) é o zero positivo.']],
   steps: [
     ['Identifique a variável (tempo ou distância) e o que se pede.', 'Altura máxima, instante, alcance.'],
     ['Use o vértice para máximos e os zeros para chegadas ao chão.', 'Cada pergunta tem sua ferramenta.'],

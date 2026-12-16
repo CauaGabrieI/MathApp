@@ -6,12 +6,7 @@ const t01 = lesson(9, 1, {
   objective: 'Reconhecer a função afim f(x) = ax + b e interpretar a (taxa de variação) e b (valor inicial).',
   diagnostic: ['Em f(x) = 3x + 5, quanto vale f(0)?', '5', 'Com x = 0, sobra só o b.'],
   intro: 'Muitas situações têm uma parte fixa e uma parte que cresce sempre no mesmo ritmo: taxa de entrega mais preço por km, assinatura mais valor por minuto. Essa é a função afim, f(x) = ax + b.',
-  concepts: [
-    ['Forma', 'f(x) = ax + b, com a e b números reais. Se b = 0, chama-se função linear (f(x) = ax).'],
-    ['Coeficiente linear b', 'É f(0): o valor inicial ou parte fixa. No gráfico, onde a reta corta o eixo y.'],
-    ['Coeficiente angular a', 'É quanto f(x) muda quando x aumenta 1. Define a inclinação da reta.'],
-    ['Sinal de a', 'a > 0: crescente; a < 0: decrescente; a = 0: constante.'],
-  ],
+  concepts: [['A forma da função afim', 'f(x) = ax + b, onde a e b são números. Ex.: corrida de táxi = 4 + 2,5 × km. Se b = 0, chamamos de função linear (f(x) = ax).'], ['O b (coeficiente linear)', 'É o valor quando x = 0: a parte fixa, o “valor de partida”. No táxi, é a bandeirada de R$ 4. No gráfico, é onde a reta corta o eixo y.'], ['O a (coeficiente angular)', 'É quanto o resultado muda quando x aumenta 1. No táxi, cada km a mais soma R$ 2,50. Ele define a inclinação da reta.'], ['O sinal de a', 'a positivo: a reta sobe (crescente). a negativo: desce (decrescente). a = 0: fica deitada (constante).']],
   steps: [
     ['Identifique a parte fixa (b) e a parte que depende de x (a).', 'São os dois ingredientes da função.'],
     ['Interprete a como "por unidade de x".', 'Ex.: R$ 2 por km.'],
@@ -44,11 +39,7 @@ const t02 = lesson(9, 2, {
   objective: 'Determinar a lei de uma função afim a partir de dois pontos ou de um ponto e da inclinação.',
   diagnostic: ['Qual a inclinação da reta que passa por (1, 2) e (3, 8)?', '3', '(8 − 2)/(3 − 1) = 3.'],
   intro: 'Dois pontos bastam para traçar uma reta. Com eles calculamos a inclinação a e depois o b. Esse é o caminho para transformar dados reais (dois registros) num modelo que prevê outros valores.',
-  concepts: [
-    ['Inclinação por dois pontos', 'a = (y₂ − y₁)/(x₂ − x₁).'],
-    ['Achando b', 'Substitua um ponto em y = ax + b e isole b.'],
-    ['Forma ponto-inclinação', 'y − y₁ = a(x − x₁): útil quando se conhece um ponto e a.'],
-  ],
+  concepts: [['Inclinação com dois pontos', 'a = (diferença dos y) ÷ (diferença dos x) = (y₂ − y₁)/(x₂ − x₁). Ex.: de (1, 3) para (3, 7): a = 4 ÷ 2 = 2.'], ['Achar o b', 'Coloque um dos pontos em y = ax + b e isole o b. Com (1, 3) e a = 2: 3 = 2 · 1 + b, então b = 1.'], ['Atalho com um ponto e a inclinação', 'y − y₁ = a(x − x₁). É útil quando você já sabe a e um ponto (x₁, y₁).']],
   steps: [
     ['Calcule a com os dois pontos.', 'A inclinação é a mesma em toda a reta.'],
     ['Substitua um dos pontos para achar b.', 'O ponto precisa satisfazer a equação.'],
@@ -81,12 +72,7 @@ const t03 = lesson(9, 3, {
   objective: 'Ler o gráfico de uma função afim: inclinação, corte no eixo y, crescimento e comparação de retas.',
   diagnostic: ['Uma reta corta o eixo y em 4 e sobe 2 unidades a cada 1 para a direita. Qual a lei?', 'y = 2x + 4', 'b = 4 e a = 2.'],
   intro: 'O gráfico de toda função afim é uma reta. Olhando para ela você descobre de uma vez o valor inicial, a velocidade de variação e quando ela cruza outras retas.',
-  concepts: [
-    ['Gráfico', 'Reta não vertical. Dois pontos bastam para desenhá-la.'],
-    ['Corte no eixo y', '(0, b).'],
-    ['Inclinação no gráfico', 'Ande 1 para a direita: a reta sobe a (ou desce, se a < 0). Quanto maior |a|, mais "em pé".'],
-    ['Retas paralelas', 'Mesmo a e b diferentes: nunca se cruzam.'],
-  ],
+  concepts: [['Gráfico', 'O gráfico de uma função afim é uma reta (nunca em pé). Dois pontos bastam para desenhá-la.'], ['Onde corta o eixo y', 'No ponto (0, b).'], ['Ver a inclinação', 'Ande 1 casa para a direita: a reta sobe a casas (ou desce, se a for negativo). Quanto maior o a, sem contar o sinal, mais “em pé” fica a reta.'], ['Retas paralelas', 'Têm o mesmo a e b diferentes: andam lado a lado e nunca se cruzam.']],
   steps: [
     ['Marque (0, b).', 'É o ponto mais fácil.'],
     ['A partir dele, ande 1 na horizontal e a na vertical.', 'Isso dá o segundo ponto.'],
@@ -119,11 +105,7 @@ const t04 = lesson(9, 4, {
   objective: 'Calcular e interpretar o zero da função afim, x = −b/a.',
   diagnostic: ['Qual o zero de f(x) = 4x − 12?', 'x = 3', '4x − 12 = 0 → x = 3.'],
   intro: 'O zero da função afim é o valor de x em que ela vale zero: o ponto de equilíbrio entre gasto e receita, o momento em que um tanque esvazia. No gráfico, é onde a reta cruza o eixo x.',
-  concepts: [
-    ['Zero', 'ax + b = 0 → x = −b/a (com a ≠ 0).'],
-    ['No gráfico', 'A reta corta o eixo x em (−b/a, 0).'],
-    ['Função constante', 'Se a = 0, ou não há zero (b ≠ 0) ou todo x é zero (b = 0).'],
-  ],
+  concepts: [['O zero', 'É o x que faz ax + b dar zero. Resolvendo, x = −b/a (com a diferente de 0). Ex.: 2x − 6 = 0 → x = 3.'], ['No gráfico', 'É onde a reta corta o eixo x, no ponto (−b/a, 0).'], ['Se a = 0', 'A função é constante. Se b também for 0, todo x é zero; se b não for 0, não existe zero.']],
   steps: [
     ['Iguale f(x) a zero.', 'É a definição de zero.'],
     ['Resolva a equação do 1º grau.', 'x = −b/a.'],
@@ -156,11 +138,7 @@ const t05 = lesson(9, 5, {
   objective: 'Determinar onde a função afim é positiva, negativa ou nula, usando o zero e o sinal de a.',
   diagnostic: ['Para f(x) = x − 3, f(5) é positivo ou negativo?', 'Positivo', 'f(5) = 2 > 0.'],
   intro: 'Saber o sinal de uma função responde perguntas como "quando há lucro?" ou "quando o tanque ainda tem água?". Na função afim, basta o zero e o sinal de a.',
-  concepts: [
-    ['Regra', 'Se a > 0, f é negativa antes do zero e positiva depois. Se a < 0, é o contrário.'],
-    ['Esquema de sinais', 'Marque o zero na reta e coloque − e + de cada lado conforme o sinal de a.'],
-    ['Inequações', 'Resolver ax + b > 0 é encontrar onde f é positiva.'],
-  ],
+  concepts: [['A regra', 'Se a é positivo, a função é negativa antes do zero e positiva depois (a reta sobe). Se a é negativo, é o contrário.'], ['Esquema de sinais', 'Desenhe uma reta, marque o zero e escreva − de um lado e + do outro, conforme o sinal de a.'], ['Para que serve', 'Resolver ax + b > 0 é descobrir para quais x a função é positiva. O esquema dá a resposta direto.']],
   steps: [
     ['Calcule o zero x₀ = −b/a.', 'É onde o sinal troca.'],
     ['Veja o sinal de a.', 'a > 0: "sobe" de − para +.'],
@@ -193,11 +171,7 @@ const t06 = lesson(9, 6, {
   objective: 'Reconhecer que a função afim tem taxa de variação constante e identificar modelos afins em tabelas.',
   diagnostic: ['Na tabela x: 0, 1, 2, 3 e y: 5, 8, 11, 14, quanto y aumenta por unidade de x?', '3', 'Cada passo soma 3.'],
   intro: 'A marca registrada da função afim é que ela cresce (ou decresce) sempre no mesmo ritmo. Se numa tabela os acréscimos iguais de x geram acréscimos iguais de y, o modelo é afim.',
-  concepts: [
-    ['Taxa constante', 'Para qualquer par de pontos, Δy/Δx = a.'],
-    ['Teste em tabela', 'Com x em passos iguais, as diferenças de y devem ser iguais.'],
-    ['Proporcionalidade', 'Na função linear (b = 0), y/x é constante: grandezas diretamente proporcionais. Na afim com b ≠ 0, só as variações são proporcionais.'],
-  ],
+  concepts: [['Sempre o mesmo ritmo', 'Na função afim, a taxa de variação é sempre a mesma, entre quaisquer dois pontos: é o próprio a.'], ['Teste na tabela', 'Se os x andam de passo igual (1, 2, 3…), os y também andam de passo igual. Se as diferenças dos y mudam, não é afim.'], ['Proporcional ou não?', 'Na função linear (b = 0), y e x são diretamente proporcionais: y ÷ x é sempre igual. Com b diferente de 0, isso não vale; só as variações são proporcionais.']],
   steps: [
     ['Calcule Δy/Δx entre pontos consecutivos.', 'Precisa dar sempre o mesmo valor.'],
     ['Se der, use esse valor como a e ache b.', 'A tabela vira fórmula.'],
@@ -230,12 +204,7 @@ const t07 = lesson(9, 7, {
   objective: 'Interpretar a solução de um sistema 2x2 como a interseção de duas retas e classificar o sistema pelo gráfico.',
   diagnostic: ['As retas y = x + 1 e y = −x + 5 se cruzam em que ponto?', '(2, 3)', 'x + 1 = −x + 5 → x = 2; y = 3.'],
   intro: 'Cada equação do 1º grau com duas incógnitas é uma reta. Resolver o sistema é achar o ponto que está nas duas retas ao mesmo tempo: o cruzamento.',
-  concepts: [
-    ['Interseção', 'O ponto comum às duas retas é a solução do sistema.'],
-    ['Concorrentes', 'Inclinações diferentes: um ponto de encontro (sistema possível e determinado).'],
-    ['Paralelas distintas', 'Mesma inclinação e b diferente: sem encontro (impossível).'],
-    ['Coincidentes', 'Mesma reta: infinitos pontos comuns (indeterminado).'],
-  ],
+  concepts: [['Solução = encontro', 'Cada equação do sistema é uma reta. O ponto onde as duas se cruzam é a solução.'], ['Retas que se cruzam', 'Inclinações diferentes: um único ponto de encontro. O sistema tem uma solução.'], ['Retas paralelas', 'Mesma inclinação e b diferente: nunca se encontram. O sistema não tem solução (impossível).'], ['Retas iguais', 'É a mesma reta desenhada duas vezes: infinitos pontos em comum (indeterminado).']],
   steps: [
     ['Escreva cada equação na forma y = ax + b.', 'Fica fácil comparar inclinações.'],
     ['Compare os a: diferentes → um ponto; iguais → paralelas ou coincidentes.', 'Classifica sem resolver.'],
@@ -268,11 +237,7 @@ const t08 = lesson(9, 8, {
   objective: 'Modelar tarifas, contas e consumos com funções afins (inclusive por faixas) e usá-las para decidir.',
   diagnostic: ['Uma conta tem taxa fixa de R$ 15 e R$ 0,80 por kWh. Quanto custa 200 kWh?', 'R$ 175,00', '15 + 0,8·200 = 175.'],
   intro: 'Contas de luz, água, planos de telefone e corridas por aplicativo quase sempre seguem uma função afim. Saber modelá-las permite comparar planos e prever gastos.',
-  concepts: [
-    ['Tarifa afim', 'Valor = parte fixa + preço unitário × consumo.'],
-    ['Tarifa por faixas', 'O preço por unidade muda a partir de certo consumo; cada faixa é um trecho de reta (função definida por partes).'],
-    ['Comparação de planos', 'O ponto em que dois planos custam o mesmo é a interseção das retas.'],
-  ],
+  concepts: [['Tarifa com parte fixa', 'Valor a pagar = parte fixa + preço por unidade × consumo. Ex.: plano de R$ 30 + R$ 0,50 por minuto.'], ['Tarifa por faixas', 'O preço por unidade muda depois de certo consumo (como na conta de luz). Cada faixa é um pedaço de reta diferente.'], ['Comparar planos', 'O consumo em que dois planos custam o mesmo é o ponto onde as retas se cruzam. Antes dele, um é mais barato; depois, o outro.']],
   steps: [
     ['Separe a parte fixa e o preço por unidade.', 'São b e a.'],
     ['Se houver faixas, calcule cada faixa separadamente e some.', 'Cada faixa tem seu preço.'],

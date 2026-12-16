@@ -6,13 +6,7 @@ const t01 = lesson(25, 1, {
   objective: 'Ler e operar matrizes (soma, multiplicação por número e produto simples) e calcular determinantes 2 × 2 e 3 × 3.',
   diagnostic: ['Numa tabela com 2 linhas e 3 colunas, quantos números há?', '6', '2·3 = 6.'],
   intro: 'Uma matriz é uma tabela de números organizada em linhas e colunas. Ela organiza dados (notas por bimestre, vendas por loja) e resolve sistemas. O determinante é um número associado a matrizes quadradas.',
-  concepts: [
-    ['Ordem', 'Matriz m × n: m linhas e n colunas; aᵢⱼ está na linha i, coluna j.'],
-    ['Soma e escalar', 'Soma elemento a elemento (mesma ordem); k·A multiplica todos os elementos.'],
-    ['Produto', 'A·B existe se colunas de A = linhas de B; cada elemento é linha × coluna.'],
-    ['Determinante 2 × 2', 'det [[a, b], [c, d]] = ad − bc.'],
-    ['Determinante 3 × 3', 'Regra de Sarrus: soma das diagonais principais menos soma das secundárias.'],
-  ],
+  concepts: [['Matriz', 'É uma tabela de números em linhas e colunas. Uma matriz 2 × 3 tem 2 linhas e 3 colunas. O elemento aᵢⱼ fica na linha i e na coluna j.'], ['Soma e número vezes matriz', 'Para somar, as matrizes precisam ter o mesmo tamanho: some posição com posição. Para multiplicar por um número, multiplique todos os elementos.'], ['Multiplicar matrizes', 'A · B só existe se o número de colunas de A for igual ao número de linhas de B. Cada elemento do resultado é “linha de A vezes coluna de B”: multiplica elemento a elemento e soma.'], ['Determinante 2 × 2', 'É um número calculado da matriz: det [[a, b], [c, d]] = a · d − b · c (diagonal principal menos a outra diagonal).'], ['Determinante 3 × 3', 'Regra de Sarrus: copie as duas primeiras colunas ao lado, some os produtos das três diagonais que descem para a direita e subtraia os das três que sobem.']],
   steps: [
     ['Confira a ordem das matrizes.', 'Define se a operação existe.'],
     ['Opere elemento a elemento ou linha por coluna.', 'Soma ou produto.'],
@@ -45,11 +39,7 @@ const t02 = lesson(25, 2, {
   objective: 'Escrever sistemas na forma matricial, resolvê-los pela regra de Cramer e classificá-los pelo determinante.',
   diagnostic: ['Resolva x + y = 5 e x − y = 1.', 'x = 3, y = 2', 'Somando: 2x = 6.'],
   intro: 'Todo sistema linear pode ser escrito como uma matriz dos coeficientes vezes o vetor das incógnitas. O determinante dessa matriz diz se a solução é única, e a regra de Cramer a calcula.',
-  concepts: [
-    ['Forma matricial', 'ax + by = e; cx + dy = f ⇔ [[a, b], [c, d]]·[x, y] = [e, f].'],
-    ['Cramer', 'x = Dₓ/D e y = D_y/D, trocando a coluna da incógnita pelos termos independentes.'],
-    ['Classificação', 'D ≠ 0: solução única. D = 0: nenhuma ou infinitas soluções.'],
-  ],
+  concepts: [['Sistema como matriz', 'O sistema ax + by = e e cx + dy = f pode ser escrito com a matriz dos números que acompanham x e y: [[a, b], [c, d]].'], ['Regra de Cramer', 'x = Dₓ ÷ D e y = D_y ÷ D. D é o determinante da matriz; para Dₓ, troque a coluna do x pelos resultados (e, f); para D_y, troque a coluna do y.'], ['Quantas soluções', 'D diferente de zero: uma única solução. D = 0: nenhuma ou infinitas.']],
   steps: [
     ['Monte a matriz dos coeficientes e calcule D.', 'Decide se há solução única.'],
     ['Calcule Dₓ e D_y trocando colunas.', 'Numeradores de Cramer.'],
@@ -82,13 +72,7 @@ const t04 = lesson(25, 4, {
   objective: 'Usar a relação fundamental sen²x + cos²x = 1 e as definições de tg, sec, cossec e cotg para calcular valores e simplificar expressões.',
   diagnostic: ['Quanto vale sen²30° + cos²30°?', '1', '1/4 + 3/4 = 1.'],
   intro: 'Identidades são igualdades válidas para todos os ângulos. A principal vem do ciclo trigonométrico e de Pitágoras: sen²x + cos²x = 1. Com ela, conhecendo um valor, achamos os outros.',
-  concepts: [
-    ['Fundamental', 'sen²x + cos²x = 1.'],
-    ['Tangente', 'tg x = sen x/cos x (cos x ≠ 0).'],
-    ['Inversas', 'sec x = 1/cos x; cossec x = 1/sen x; cotg x = cos x/sen x.'],
-    ['Derivadas', '1 + tg²x = sec²x.'],
-    ['Sinal', 'O quadrante define o sinal de sen e cos.'],
-  ],
+  concepts: [['A principal', 'sen²x + cos²x = 1, para qualquer ângulo. Sabendo o seno, dá para achar o cosseno (e vice-versa).'], ['Tangente', 'tg x = sen x ÷ cos x (quando cos x não é zero).'], ['As “inversas”', 'secante = 1 ÷ cos x; cossecante = 1 ÷ sen x; cotangente = cos x ÷ sen x.'], ['Outra útil', 'Dividindo a principal por cos²x: 1 + tg²x = sec²x.'], ['Sinal', 'O quadrante onde o ângulo está diz se seno e cosseno são positivos ou negativos.']],
   steps: [
     ['Use sen²x + cos²x = 1 para achar o valor que falta.', 'Isola sen² ou cos².'],
     ['Tire a raiz e escolha o sinal pelo quadrante.', 'Evita sinal errado.'],
@@ -121,12 +105,7 @@ const t05 = lesson(25, 5, {
   objective: 'Resolver equações e inequações com módulo, incluindo casos com variável dos dois lados, verificando as soluções.',
   diagnostic: ['Quais números têm módulo 6?', '6 e −6', 'Distância 6 do zero.'],
   intro: 'Equações modulares aparecem quando falamos de distância ou erro. A estratégia é abrir o módulo em casos e verificar as soluções, porque nem todas sobrevivem.',
-  concepts: [
-    ['|A| = k', 'Com k ≥ 0: A = k ou A = −k. Com k < 0: sem solução.'],
-    ['|A| = |B|', 'A = B ou A = −B.'],
-    ['|A| = B (B com x)', 'Exige B ≥ 0; resolva A = B ou A = −B e verifique.'],
-    ['Substituição', '|x|² = x², então x² − 5|x| + 6 = 0 vira y² − 5y + 6 = 0 com y = |x| ≥ 0.'],
-  ],
+  concepts: [['|algo| = número', 'Se o número é positivo, “algo” vale o número ou o oposto dele. Se o número é negativo, não há solução (módulo nunca é negativo).'], ['|A| = |B|', 'Então A = B ou A = −B.'], ['|A| = expressão com x', 'O lado direito precisa ser positivo ou zero. Resolva A = B e A = −B e confira cada resposta na equação original.'], ['Troca de letra', 'Como |x|² = x², a equação x² − 5|x| + 6 = 0 vira y² − 5y + 6 = 0, com y = |x| (e y não pode ser negativo).']],
   steps: [
     ['Isole o módulo.', 'Deixa a forma |A| = algo.'],
     ['Abra em casos.', 'Positivo e negativo.'],
@@ -159,13 +138,7 @@ const t03 = lesson(25, 3, {
   objective: 'Entender a unidade imaginária i (i² = −1), escrever números na forma a + bi e fazer operações básicas.',
   diagnostic: ['Existe número real cujo quadrado é −1?', 'Não', 'Todo quadrado real é ≥ 0.'],
   intro: 'A equação x² = −1 não tem solução real. Inventou-se a unidade imaginária i, com i² = −1, criando os números complexos a + bi. Eles resolvem toda equação do 2º grau e são usados em eletricidade e engenharia.',
-  concepts: [
-    ['Unidade imaginária', 'i² = −1; √(−4) = 2i.'],
-    ['Forma algébrica', 'z = a + bi: a é a parte real, b a imaginária.'],
-    ['Operações', 'Soma: partes reais com reais, imaginárias com imaginárias. Produto: distributiva, trocando i² por −1.'],
-    ['Conjugado', 'z̄ = a − bi; z·z̄ = a² + b².'],
-    ['Potências de i', 'i⁰ = 1, i¹ = i, i² = −1, i³ = −i; repete a cada 4.'],
-  ],
+  concepts: [['A unidade imaginária', 'Criou-se um número i tal que i² = −1. Com ele, raiz de negativo passa a existir: √(−4) = 2i.'], ['Forma a + bi', 'Todo número complexo é escrito como a + bi: a é a parte real e b é a parte imaginária.'], ['Contas', 'Para somar, junte real com real e imaginário com imaginário. Para multiplicar, use a distributiva e troque i² por −1.'], ['Conjugado', 'O conjugado de a + bi é a − bi. Multiplicando os dois, sai um número real: a² + b².'], ['Potências de i', 'i⁰ = 1, i¹ = i, i² = −1, i³ = −i, e depois tudo se repete de 4 em 4.']],
   steps: [
     ['Escreva os números na forma a + bi.', 'Organiza as partes.'],
     ['Opere como polinômios em i.', 'Distributiva.'],
@@ -198,12 +171,7 @@ const t06 = lesson(25, 6, {
   objective: 'Reconhecer circunferência, elipse, parábola e hipérbole por suas equações e propriedades e identificar aplicações.',
   diagnostic: ['Cortando um cone com um plano inclinado, que figura aparece?', 'Uma elipse', 'Cortes de cone geram as cônicas.'],
   intro: 'Cônicas são as curvas obtidas cortando um cone com um plano: circunferência, elipse, parábola e hipérbole. Aparecem em órbitas de planetas, antenas parabólicas, faróis e navegação.',
-  concepts: [
-    ['Circunferência', '(x − a)² + (y − b)² = r²: pontos à mesma distância do centro.'],
-    ['Elipse', 'x²/a² + y²/b² = 1: soma das distâncias a dois focos é constante. Órbitas.'],
-    ['Parábola', 'y = ax² ou x² = 4py: distância ao foco = distância à diretriz. Antenas.'],
-    ['Hipérbole', 'x²/a² − y²/b² = 1: diferença das distâncias aos focos é constante.'],
-  ],
+  concepts: [['Circunferência', '(x − a)² + (y − b)² = r²: todos os pontos à mesma distância do centro.'], ['Elipse', 'x²/a² + y²/b² = 1: uma “circunferência achatada”. A soma das distâncias até dois pontos fixos (os focos) é sempre a mesma. É a forma das órbitas dos planetas.'], ['Parábola', 'y = ax²: cada ponto está à mesma distância de um ponto (o foco) e de uma reta (a diretriz). Por isso antenas parabólicas concentram o sinal no foco.'], ['Hipérbole', 'x²/a² − y²/b² = 1: duas curvas abertas. A diferença das distâncias até os dois focos é sempre a mesma.']],
   steps: [
     ['Veja quais variáveis aparecem ao quadrado.', 'Só uma: parábola. Duas: as outras.'],
     ['Observe os sinais e coeficientes.', 'Soma com coeficientes iguais: circunferência; diferentes: elipse; diferença: hipérbole.'],
@@ -236,13 +204,7 @@ const t07 = lesson(25, 7, {
   objective: 'Identificar proposições, usar conectivos (não, e, ou, se… então) com tabelas-verdade e negar proposições corretamente.',
   diagnostic: ['"Está chovendo e faz frio" é verdade se só estiver chovendo?', 'Não', 'O "e" exige as duas partes verdadeiras.'],
   intro: 'A lógica organiza o raciocínio: diz quando uma frase composta é verdadeira a partir das partes. É a base de provas matemáticas, programação e questões de concursos.',
-  concepts: [
-    ['Proposição', 'Frase declarativa que é verdadeira (V) ou falsa (F). Perguntas e ordens não são.'],
-    ['Conectivos', 'Negação (~p), conjunção (p ∧ q, "e"), disjunção (p ∨ q, "ou"), condicional (p → q, "se… então").'],
-    ['Regras', 'p ∧ q: V só se ambas V. p ∨ q: F só se ambas F. p → q: F só quando p é V e q é F.'],
-    ['Negações', '~(p ∧ q) = ~p ∨ ~q; ~(p ∨ q) = ~p ∧ ~q; ~(p → q) = p ∧ ~q.'],
-    ['Quantificadores', 'A negação de "todo A é B" é "algum A não é B".'],
-  ],
+  concepts: [['Proposição', 'É uma frase que afirma algo e pode ser verdadeira (V) ou falsa (F). “2 + 2 = 5” é proposição (falsa). Perguntas e ordens não são.'], ['Conectivos', 'Juntam proposições: “não” (~p), “e” (p ∧ q), “ou” (p ∨ q) e “se… então” (p → q).'], ['Quando é verdade', '“p e q” só é V se as duas forem V. “p ou q” só é F se as duas forem F. “se p então q” só é F quando p é V e q é F (a promessa foi quebrada).'], ['Negar frases compostas', 'Negar “p e q” dá “não p ou não q”. Negar “p ou q” dá “não p e não q”. Negar “se p então q” dá “p e não q”.'], ['Negar “todo”', 'O contrário de “todo A é B” é “algum A não é B” (e não “nenhum A é B”).']],
   steps: [
     ['Separe as proposições simples.', 'Dê nomes: p, q.'],
     ['Identifique o conectivo principal.', 'Define a regra.'],

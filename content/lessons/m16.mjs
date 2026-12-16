@@ -6,12 +6,7 @@ const t02 = lesson(16, 2, {
   objective: 'Reconhecer elementos do cubo e do paralelepípedo e calcular área total, volume e diagonal.',
   diagnostic: ['Quantos cubinhos de 1 cm cabem numa caixa de 3 × 2 × 4 cm?', '24', '3·2·4 = 24.'],
   intro: 'Caixas de sapato, tijolos, salas e aquários são paralelepípedos; dados são cubos. São os sólidos mais simples e a porta de entrada para áreas e volumes no espaço.',
-  concepts: [
-    ['Elementos', 'Faces (6 retângulos), arestas (12) e vértices (8).'],
-    ['Volume', 'Paralelepípedo: V = a·b·c. Cubo: V = a³.'],
-    ['Área total', 'Paralelepípedo: 2(ab + ac + bc). Cubo: 6a².'],
-    ['Diagonal', 'Paralelepípedo: D = √(a² + b² + c²). Cubo: D = a√3.'],
-  ],
+  concepts: [['As partes', 'Uma caixa de sapato (paralelepípedo) tem 6 faces retangulares, 12 arestas (as “quinas” retas) e 8 vértices (os cantos).'], ['Volume', 'Comprimento × largura × altura. No cubo, como tudo é igual: aresta × aresta × aresta = a³.'], ['Área total', 'É a soma das áreas das 6 faces: 2 · (ab + ac + bc). No cubo: 6 · a².'], ['Diagonal', 'A diagonal que atravessa a caixa de um canto ao canto oposto mede √(a² + b² + c²). No cubo: a · √3.']],
   steps: [
     ['Anote as três dimensões na mesma unidade.', 'Evita erros de conversão.'],
     ['Escolha a fórmula: volume (cabe dentro), área (reveste), diagonal (maior segmento interno).', 'Cada pergunta usa uma.'],
@@ -44,12 +39,7 @@ const t01 = lesson(16, 1, {
   objective: 'Reconhecer prismas e pirâmides, seus elementos, e usar a relação de Euler V − A + F = 2.',
   diagnostic: ['Quantas faces tem uma pirâmide de base quadrada?', '5', '4 triângulos e 1 quadrado.'],
   intro: 'Prisma tem duas bases iguais e paralelas ligadas por retângulos; pirâmide tem uma base e faces triangulares que se encontram num ponto, o vértice. Barras de chocolate, telhados e tendas são exemplos.',
-  concepts: [
-    ['Prisma', 'Duas bases poligonais iguais e paralelas; faces laterais são paralelogramos (retângulos no prisma reto).'],
-    ['Pirâmide', 'Uma base poligonal e faces laterais triangulares que se encontram no vértice.'],
-    ['Contagem', 'Prisma de base com n lados: 2n vértices, 3n arestas, n + 2 faces. Pirâmide: n + 1 vértices, 2n arestas, n + 1 faces.'],
-    ['Euler', 'Em poliedros convexos: V − A + F = 2.'],
-  ],
+  concepts: [['Prisma', 'Tem duas bases iguais e paralelas (em cima e embaixo), ligadas por faces laterais que são paralelogramos (retângulos, se o prisma for reto). Ex.: uma caixa, uma barra de chocolate triangular.'], ['Pirâmide', 'Tem uma base e faces triangulares que se juntam num ponto lá em cima (o vértice).'], ['Contagem', 'Se a base tem n lados: o prisma tem 2n vértices, 3n arestas e n + 2 faces; a pirâmide tem n + 1 vértices, 2n arestas e n + 1 faces.'], ['Relação de Euler', 'Em poliedros convexos: vértices − arestas + faces = 2. Ex.: cubo: 8 − 12 + 6 = 2.']],
   steps: [
     ['Identifique o polígono da base e seu número de lados n.', 'Todos os elementos dependem de n.'],
     ['Conte vértices, arestas e faces pelas fórmulas.', 'Evita contar no desenho.'],
@@ -82,12 +72,7 @@ const t03 = lesson(16, 3, {
   objective: 'Reconhecer os corpos redondos e seus elementos (raio, altura, geratriz) e calcular volumes básicos.',
   diagnostic: ['Que figura plana é a base de um cilindro?', 'Um círculo', 'Cilindro tem duas bases circulares.'],
   intro: 'Latas, casquinhas de sorvete e bolas são corpos redondos. Eles têm superfícies curvas, mas seus volumes seguem as mesmas ideias de prismas e pirâmides.',
-  concepts: [
-    ['Cilindro', 'Duas bases circulares paralelas. V = πr²h.'],
-    ['Cone', 'Uma base circular e um vértice. V = πr²h/3. Geratriz: g² = r² + h².'],
-    ['Esfera', 'Todos os pontos a distância r do centro. V = (4/3)πr³.'],
-    ['Comparação', 'Cone tem 1/3 do volume do cilindro de mesma base e altura.'],
-  ],
+  concepts: [['Cilindro', 'Como uma lata: duas bases redondas e paralelas. Volume = área da base × altura = π · r² · h.'], ['Cone', 'Como uma casquinha de sorvete: uma base redonda e uma ponta. Volume = π · r² · h ÷ 3. A geratriz g (a “lateral inclinada”) obedece g² = r² + h².'], ['Esfera', 'Como uma bola: todos os pontos à mesma distância r do centro. Volume = (4/3) · π · r³.'], ['Cone × cilindro', 'Com a mesma base e a mesma altura, o cone tem 1/3 do volume do cilindro.']],
   steps: [
     ['Identifique o sólido e seus elementos (r, h, g).', 'Cada fórmula usa elementos diferentes.'],
     ['Use o raio, não o diâmetro.', 'Erro mais comum.'],
@@ -120,12 +105,7 @@ const t04 = lesson(16, 4, {
   objective: 'Reconhecer planificações de sólidos e associar cada figura plana à face correspondente.',
   diagnostic: ['Ao desmontar uma caixa de sapatos, quantos retângulos aparecem?', '6', 'Uma caixa tem 6 faces retangulares.'],
   intro: 'Planificar é "abrir" um sólido e deitá-lo no plano, como desmontar uma caixa. As planificações mostram todas as faces e são a base para calcular áreas de superfície.',
-  concepts: [
-    ['Cubo', 'Há 11 planificações diferentes do cubo, todas com 6 quadrados.'],
-    ['Prisma', 'Duas bases iguais e um retângulo (ou vários) com as faces laterais.'],
-    ['Pirâmide', 'Uma base e triângulos em volta.'],
-    ['Cilindro e cone', 'Cilindro: 2 círculos e um retângulo de comprimento 2πr. Cone: um círculo e um setor circular.'],
-  ],
+  concepts: [['O que é', 'É o “molde” do sólido aberto e esticado na mesa, como uma caixa desmontada.'], ['Cubo', 'Sempre 6 quadrados. Existem 11 jeitos diferentes de arrumá-los num molde.'], ['Prisma e pirâmide', 'Prisma: as duas bases iguais mais os retângulos das laterais. Pirâmide: a base com triângulos em volta.'], ['Cilindro e cone', 'Cilindro: 2 círculos e um retângulo, cujo comprimento é o contorno da base (2πr). Cone: um círculo e uma “fatia de pizza” (setor circular).']],
   steps: [
     ['Conte as faces e identifique suas formas.', 'Compare com o sólido.'],
     ['Imagine dobrar a planificação: as faces se sobrepõem?', 'Faces sobrepostas indicam planificação errada.'],
@@ -158,12 +138,7 @@ const t09 = lesson(16, 9, {
   objective: 'Associar um sólido a suas vistas frontal, lateral e superior e reconstruir sólidos a partir de vistas.',
   diagnostic: ['Que forma tem a vista de cima de um cilindro em pé?', 'Um círculo', 'Olhando de cima vemos a base.'],
   intro: 'Arquitetos e engenheiros desenham objetos vistos de frente, de lado e de cima. Cada vista é uma projeção ortogonal: o objeto "achatado" num plano, como uma sombra sob luz perpendicular.',
-  concepts: [
-    ['Projeção ortogonal', 'Cada ponto do sólido é levado ao plano por uma linha perpendicular a ele.'],
-    ['Vistas principais', 'Frontal (de frente), lateral (de lado) e superior (de cima).'],
-    ['Sólidos comuns', 'Cilindro em pé: frente e lado retângulos, cima círculo. Cone em pé: frente e lado triângulos, cima círculo (com ponto central). Esfera: círculo em todas.'],
-    ['Reconstrução', 'Duas vistas podem não bastar; três vistas costumam definir o sólido.'],
-  ],
+  concepts: [['Projeção ortogonal', 'É a “sombra” do objeto num plano, com a luz vindo reta (perpendicular). Ela mostra o contorno do objeto visto de um lado.'], ['As três vistas', 'Frontal (olhando de frente), lateral (de lado) e superior (de cima).'], ['Sólidos comuns', 'Cilindro em pé: de frente e de lado é um retângulo; de cima, um círculo. Cone em pé: de frente e de lado, um triângulo; de cima, um círculo com um ponto no meio. Esfera: um círculo de qualquer lado.'], ['Reconstruir o sólido', 'Duas vistas às vezes não bastam para saber qual é o sólido; com três, em geral dá.']],
   steps: [
     ['Imagine-se olhando o objeto de frente, de lado e de cima.', 'Cada vista mostra só o contorno daquela direção.'],
     ['Desenhe o contorno em cada direção.', 'Profundidade não aparece na vista.'],
@@ -196,12 +171,7 @@ const t05 = lesson(16, 5, {
   objective: 'Calcular áreas lateral e total de prismas, pirâmides, cilindros, cones e esferas.',
   diagnostic: ['Qual a área de um retângulo de 2πr por h?', '2πrh', 'É a lateral do cilindro.'],
   intro: 'Para saber quanto papel embrulha uma caixa, quanta tinta cobre um tanque ou quanto material faz uma lata, calculamos a área da superfície do sólido.',
-  concepts: [
-    ['Prisma e pirâmide', 'Área lateral = soma das faces laterais; total = lateral + bases.'],
-    ['Cilindro', 'A_l = 2πrh; A_t = 2πrh + 2πr².'],
-    ['Cone', 'A_l = πrg; A_t = πrg + πr².'],
-    ['Esfera', 'A = 4πr².'],
-  ],
+  concepts: [['Lateral e total', 'Área lateral é só a “parede” do sólido. Área total é a parede mais as bases (tampa e fundo).'], ['Cilindro', 'Lateral: 2πr · h (o retângulo do molde). Total: lateral + 2 círculos (2πr²).'], ['Cone', 'Lateral: π · r · g, com g a geratriz. Total: lateral + o círculo da base (πr²).'], ['Esfera', 'Área = 4πr².']],
   steps: [
     ['Separe lateral e bases (use a planificação).', 'Facilita somar.'],
     ['Calcule cada parte com a fórmula da figura plana.', 'Retângulos, triângulos, círculos, setores.'],
@@ -234,12 +204,7 @@ const t06 = lesson(16, 6, {
   objective: 'Calcular volumes de prismas, pirâmides, cilindros, cones e esferas e usar o princípio de Cavalieri.',
   diagnostic: ['Volume de um prisma com base de área 12 e altura 5?', '60', 'V = área da base × altura.'],
   intro: 'Volume é quanto cabe dentro. Para prismas e cilindros, multiplica-se a área da base pela altura; pirâmides e cones são um terço disso; a esfera tem fórmula própria.',
-  concepts: [
-    ['Prisma e cilindro', 'V = A_b·h.'],
-    ['Pirâmide e cone', 'V = A_b·h/3.'],
-    ['Esfera', 'V = (4/3)πr³.'],
-    ['Cavalieri', 'Sólidos com mesma altura e seções de mesma área em cada nível têm o mesmo volume.'],
-  ],
+  concepts: [['Prisma e cilindro', 'Volume = área da base × altura. É como empilhar a base várias vezes.'], ['Pirâmide e cone', 'Volume = área da base × altura ÷ 3.'], ['Esfera', 'Volume = (4/3) · π · r³.'], ['Princípio de Cavalieri', 'Dois sólidos com a mesma altura que, cortados em qualquer nível, dão fatias de mesma área, têm o mesmo volume. Pense numa pilha de moedas reta e outra torta: o volume é o mesmo.']],
   steps: [
     ['Calcule a área da base.', 'É a parte que muda de sólido para sólido.'],
     ['Multiplique pela altura (e divida por 3 para pirâmide e cone).', 'Altura perpendicular à base.'],
@@ -272,11 +237,7 @@ const t07 = lesson(16, 7, {
   objective: 'Identificar seções planas de sólidos e usar a semelhança: em sólidos semelhantes de razão k, áreas multiplicam por k² e volumes por k³.',
   diagnostic: ['Se um cubo tem aresta duplicada, quantas vezes cresce o volume?', '8', '2³ = 8.'],
   intro: 'Cortar um sólido com um plano gera uma seção: fatiar um pão, cortar uma laranja. E maquetes ou miniaturas são sólidos semelhantes: medidas proporcionais, mas áreas e volumes crescem muito mais rápido.',
-  concepts: [
-    ['Seções', 'Cubo pode gerar quadrado, retângulo, triângulo, hexágono; cilindro: círculo (corte paralelo à base), retângulo (corte pelo eixo) ou elipse; esfera: sempre círculo.'],
-    ['Seção paralela à base', 'Numa pirâmide ou cone, a seção paralela à base é semelhante à base.'],
-    ['Razão k', 'Comprimentos ×k; áreas ×k²; volumes ×k³.'],
-  ],
+  concepts: [['Seção', 'É a forma que aparece quando se corta o sólido com um plano (uma “fatia”). No cubo pode dar quadrado, retângulo, triângulo ou até hexágono. No cilindro: círculo, retângulo ou elipse. Na esfera: sempre círculo.'], ['Corte paralelo à base', 'Numa pirâmide ou num cone, cortando paralelo à base, a fatia tem a mesma forma da base, só que menor.'], ['Ampliar k vezes', 'Comprimentos ficam k vezes maiores; áreas, k² vezes; volumes, k³ vezes. Dobrar as medidas de uma caixa multiplica o volume por 8.']],
   steps: [
     ['Ache a razão k entre comprimentos correspondentes.', 'É a base de tudo.'],
     ['Use k² para áreas e k³ para volumes.', 'Cada dimensão contribui com um fator k.'],
@@ -309,11 +270,7 @@ const t08 = lesson(16, 8, {
   objective: 'Calcular o volume de troncos como diferença entre o sólido completo e a parte superior semelhante.',
   diagnostic: ['Um copo de plástico tem forma de quê?', 'Tronco de cone', 'Um cone com a ponta cortada.'],
   intro: 'Baldes, copos, abajures e vasos têm forma de tronco: um cone ou pirâmide cujo topo foi cortado paralelamente à base. O volume sai de uma subtração.',
-  concepts: [
-    ['Tronco', 'Parte entre a base e uma seção paralela a ela.'],
-    ['Pela diferença', 'V_tronco = V_grande − V_pequeno, com o pequeno semelhante ao grande.'],
-    ['Fórmula direta', 'V = (h/3)·(B + √(B·b) + b), sendo B e b as áreas das bases e h a altura do tronco.'],
-  ],
+  concepts: [['Tronco', 'É o que sobra de um cone ou de uma pirâmide quando se corta a ponta com um corte paralelo à base. Ex.: um balde.'], ['Pela diferença', 'Volume do tronco = volume do sólido inteiro − volume da ponta que foi tirada. A ponta é uma miniatura do sólido.'], ['Fórmula direta', 'V = (h ÷ 3) · (B + √(B · b) + b), com B e b as áreas das duas bases e h a altura do tronco.']],
   steps: [
     ['Calcule as áreas das duas bases.', 'Ambas entram na fórmula.'],
     ['Use a fórmula direta ou complete o sólido e subtraia.', 'As duas dão o mesmo resultado.'],

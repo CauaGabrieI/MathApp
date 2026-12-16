@@ -6,12 +6,7 @@ const t01 = lesson(15, 1, {
   objective: 'Definir seno, cosseno e tangente de um ângulo agudo como razões entre lados do triângulo retângulo e usá-los para calcular medidas.',
   diagnostic: ['Num triângulo retângulo de catetos 3 e 4 e hipotenusa 5, qual a razão cateto oposto/hipotenusa para o ângulo oposto ao lado 3?', '3/5', 'Oposto 3, hipotenusa 5.'],
   intro: 'Triângulos retângulos com os mesmos ângulos são semelhantes, então as razões entre seus lados só dependem do ângulo. Essas razões têm nome: seno, cosseno e tangente. Com elas medimos alturas e distâncias sem chegar perto.',
-  concepts: [
-    ['Seno', 'sen θ = cateto oposto / hipotenusa.'],
-    ['Cosseno', 'cos θ = cateto adjacente / hipotenusa.'],
-    ['Tangente', 'tg θ = cateto oposto / cateto adjacente = sen θ / cos θ.'],
-    ['Relação fundamental', 'sen²θ + cos²θ = 1 (vem de Pitágoras).'],
-  ],
+  concepts: [['Os lados, vistos de um ângulo', 'Escolha um ângulo agudo θ do triângulo retângulo. O cateto oposto fica de frente para ele; o cateto adjacente encosta nele; a hipotenusa é o maior lado.'], ['Seno', 'sen θ = cateto oposto ÷ hipotenusa.'], ['Cosseno e tangente', 'cos θ = cateto adjacente ÷ hipotenusa. tg θ = cateto oposto ÷ cateto adjacente. Para lembrar: “SOH CAH TOA” (Seno = Oposto/Hipotenusa, Cosseno = Adjacente/Hipotenusa, Tangente = Oposto/Adjacente).'], ['Relação fundamental', 'sen²θ + cos²θ = 1, para qualquer ângulo. Ela vem do Teorema de Pitágoras.']],
   steps: [
     ['Marque o ângulo θ e identifique oposto, adjacente e hipotenusa.', 'Os nomes dependem do ângulo escolhido.'],
     ['Escolha a razão que liga o dado conhecido ao lado procurado.', 'Ex.: sabe a hipotenusa e quer o oposto → seno.'],
@@ -44,12 +39,7 @@ const t02 = lesson(15, 2, {
   objective: 'Memorizar e usar os valores de seno, cosseno e tangente de 30°, 45° e 60°.',
   diagnostic: ['Quanto vale sen 30°?', '1/2', 'Metade de um triângulo equilátero.'],
   intro: 'Três ângulos aparecem o tempo todo: 30°, 45° e 60°. Seus valores vêm do quadrado (cortado pela diagonal) e do triângulo equilátero (cortado pela altura), e vale tê-los de cor.',
-  concepts: [
-    ['30°', 'sen = 1/2; cos = √3/2; tg = √3/3.'],
-    ['45°', 'sen = cos = √2/2; tg = 1.'],
-    ['60°', 'sen = √3/2; cos = 1/2; tg = √3.'],
-    ['Complementares', 'sen 30° = cos 60° e sen 60° = cos 30°: em geral, sen θ = cos(90° − θ).'],
-  ],
+  concepts: [['30°', 'sen 30° = 1/2; cos 30° = √3/2; tg 30° = √3/3.'], ['45°', 'sen 45° = cos 45° = √2/2; tg 45° = 1. (É a metade de um quadrado.)'], ['60°', 'sen 60° = √3/2; cos 60° = 1/2; tg 60° = √3. (Vem da metade de um triângulo equilátero.)'], ['A troca entre 30° e 60°', 'O seno de um é o cosseno do outro, porque 30° + 60° = 90°. Em geral, sen θ = cos(90° − θ).']],
   steps: [
     ['Reconheça o ângulo notável.', 'Os valores são exatos.'],
     ['Escolha a razão adequada aos lados.', 'Como no triângulo retângulo.'],
@@ -82,12 +72,7 @@ const t03 = lesson(15, 3, {
   objective: 'Aplicar a lei dos senos, a/sen A = b/sen B = c/sen C = 2R, em triângulos quaisquer.',
   diagnostic: ['Num triângulo, ao maior ângulo se opõe qual lado?', 'O maior lado', 'Lado e ângulo opostos crescem juntos.'],
   intro: 'Fora do triângulo retângulo, seno e cosseno ainda servem. A lei dos senos diz que cada lado dividido pelo seno do ângulo oposto dá sempre o mesmo valor.',
-  concepts: [
-    ['Lei dos senos', 'a/sen A = b/sen B = c/sen C.'],
-    ['Raio da circunscrita', 'Esse valor comum é 2R, o diâmetro da circunferência que passa pelos vértices.'],
-    ['Quando usar', 'Quando se conhece um par lado–ângulo oposto e mais um lado ou ângulo.'],
-    ['Seno de obtuso', 'sen(180° − θ) = sen θ: sen 120° = sen 60°.'],
-  ],
+  concepts: [['Para qualquer triângulo', 'Em qualquer triângulo (não só no retângulo), cada lado dividido pelo seno do ângulo de frente para ele dá o mesmo número: a/sen A = b/sen B = c/sen C.'], ['O número comum', 'Esse número é o diâmetro (2R) da circunferência que passa pelos três vértices.'], ['Quando usar', 'Quando você conhece um lado e o ângulo de frente para ele, e mais um lado ou um ângulo.'], ['Seno de ângulo obtuso', 'sen(180° − θ) = sen θ. Ex.: sen 120° = sen 60°.']],
   steps: [
     ['Ache um par completo (lado e ângulo oposto).', 'É a "chave" da proporção.'],
     ['Escreva a proporção com o que se quer.', 'Lado sobre seno do oposto.'],
@@ -120,11 +105,7 @@ const t04 = lesson(15, 4, {
   objective: 'Aplicar a² = b² + c² − 2bc·cos A para achar lados e ângulos de triângulos quaisquer.',
   diagnostic: ['Se o ângulo entre dois lados for 90°, a que fórmula a lei dos cossenos se reduz?', 'Pitágoras', 'cos 90° = 0.'],
   intro: 'Se você conhece dois lados e o ângulo entre eles, ou os três lados, a lei dos cossenos resolve o triângulo. É um Pitágoras "corrigido" para qualquer ângulo.',
-  concepts: [
-    ['Lei dos cossenos', 'a² = b² + c² − 2bc·cos A (A é o ângulo entre b e c, oposto a a).'],
-    ['Casos', 'Dois lados e o ângulo entre eles → terceiro lado. Três lados → ângulos.'],
-    ['Obtuso', 'cos de ângulo obtuso é negativo: cos 120° = −1/2. Então o termo −2bc·cos A soma.'],
-  ],
+  concepts: [['A fórmula', 'a² = b² + c² − 2 · b · c · cos A, onde A é o ângulo entre os lados b e c (de frente para o lado a). É um “Pitágoras com correção”.'], ['Quando usar', 'Sabe dois lados e o ângulo entre eles? Ache o terceiro lado. Sabe os três lados? Ache os ângulos.'], ['Ângulo obtuso', 'O cosseno de um ângulo obtuso é negativo (cos 120° = −1/2). Aí o termo “− 2bc · cos A” acaba somando, e o lado fica maior.']],
   steps: [
     ['Identifique o ângulo entre os dois lados conhecidos.', 'A fórmula usa exatamente esse ângulo.'],
     ['Substitua com cuidado no sinal do cosseno.', 'Ângulo obtuso muda o sinal.'],
@@ -157,12 +138,7 @@ const t07 = lesson(15, 7, {
   objective: 'Converter ângulos entre graus e radianos e entender o radiano como razão entre arco e raio.',
   diagnostic: ['Quantos graus tem meia volta?', '180°', 'Uma volta tem 360°.'],
   intro: 'O grau divide a volta em 360 partes, uma escolha antiga. O radiano mede o ângulo pelo arco: quantos raios cabem no arco. Ele é a unidade natural das funções trigonométricas.',
-  concepts: [
-    ['Radiano', 'Ângulo cujo arco tem comprimento igual ao raio. Em geral, θ (rad) = arco/raio.'],
-    ['Volta completa', '360° = 2π rad; 180° = π rad.'],
-    ['Conversão', 'graus → rad: multiplique por π/180. rad → graus: multiplique por 180/π.'],
-    ['Arco', 'ℓ = θ·r (θ em radianos).'],
-  ],
+  concepts: [['Radiano', 'É outra forma de medir ângulos: 1 radiano é o ângulo cujo arco tem o mesmo comprimento do raio. Em geral, ângulo em radianos = arco ÷ raio.'], ['A volta', 'Uma volta inteira, 360°, é 2π radianos. Meia volta, 180°, é π radianos.'], ['Converter', 'De graus para radianos, multiplique por π/180. De radianos para graus, multiplique por 180/π. Ex.: 90° = π/2 rad.'], ['Comprimento do arco', 'Com o ângulo em radianos, arco = ângulo × raio.']],
   steps: [
     ['Use a proporção 180° ↔ π rad.', 'É a única relação a lembrar.'],
     ['Simplifique a fração com π.', 'Ex.: 60° = 60π/180 = π/3.'],
@@ -195,12 +171,7 @@ const t05 = lesson(15, 5, {
   objective: 'Localizar ângulos no ciclo trigonométrico e determinar o sinal e os valores de seno e cosseno por simetria.',
   diagnostic: ['Em que quadrante fica o ângulo de 150°?', '2º quadrante', 'Entre 90° e 180°.'],
   intro: 'Para ângulos maiores que 90°, usamos uma circunferência de raio 1 centrada na origem. O cosseno é a coordenada x do ponto e o seno, a coordenada y. Assim seno e cosseno valem para qualquer ângulo.',
-  concepts: [
-    ['Ciclo', 'Circunferência de raio 1; ângulos medidos a partir do eixo x positivo, no sentido anti-horário.'],
-    ['Seno e cosseno', 'Para o ponto P do ângulo θ: cos θ = x, sen θ = y. Ambos entre −1 e 1.'],
-    ['Sinais', '1º: sen +, cos +. 2º: sen +, cos −. 3º: sen −, cos −. 4º: sen −, cos +.'],
-    ['Simetria', 'sen(180° − θ) = sen θ; cos(180° − θ) = −cos θ; ângulos que diferem de 360° são equivalentes.'],
-  ],
+  concepts: [['O ciclo', 'É uma circunferência de raio 1 com centro na origem. Os ângulos começam no eixo x positivo e giram no sentido contrário ao do relógio.'], ['Seno e cosseno no ciclo', 'Cada ângulo marca um ponto P no ciclo. O cosseno é o x desse ponto e o seno é o y. Por isso os dois ficam sempre entre −1 e 1.'], ['Sinais por quadrante', '1º quadrante: seno + e cosseno +. 2º: seno +, cosseno −. 3º: seno −, cosseno −. 4º: seno −, cosseno +.'], ['Ângulos espelhados', 'sen(180° − θ) = sen θ e cos(180° − θ) = −cos θ. Ângulos que diferem por uma volta (360°) caem no mesmo ponto.']],
   steps: [
     ['Reduza o ângulo a uma volta (subtraia 360°).', 'Ângulos côngruos têm os mesmos valores.'],
     ['Ache o quadrante e o ângulo de referência no 1º quadrante.', 'O valor absoluto vem dele.'],
@@ -233,12 +204,7 @@ const t06 = lesson(15, 6, {
   objective: 'Conhecer os gráficos de y = sen x e y = cos x e interpretar amplitude, período e deslocamento em y = a + b·sen(cx).',
   diagnostic: ['Qual o maior valor que sen x pode ter?', '1', 'No ciclo de raio 1, a ordenada máxima é 1.'],
   intro: 'Ao percorrer o ciclo várias vezes, seno e cosseno repetem seus valores. Desenhados num gráfico, formam ondas: a base para modelar marés, sons e temperaturas.',
-  concepts: [
-    ['Gráficos', 'y = sen x e y = cos x são ondas que oscilam entre −1 e 1, com período 2π.'],
-    ['Imagem e período', 'Em y = a + b·sen(cx): imagem [a − |b|, a + |b|]; período 2π/|c|.'],
-    ['Amplitude', '|b|: metade da distância entre máximo e mínimo.'],
-    ['Deslocamento vertical', 'a é o valor médio (a "linha central" da onda).'],
-  ],
+  concepts: [['Os gráficos', 'y = sen x e y = cos x são ondas que sobem e descem entre −1 e 1, repetindo-se a cada 2π.'], ['Imagem e período', 'Em y = a + b · sen(cx), a onda vai de a − |b| até a + |b| e se repete a cada 2π ÷ |c|.'], ['Amplitude', '|b| é a altura da onda acima da linha do meio: metade da distância entre o ponto mais alto e o mais baixo.'], ['Linha do meio', 'a é o valor médio: a linha central em torno da qual a onda oscila.']],
   steps: [
     ['Identifique a, b e c.', 'Cada um muda um aspecto da onda.'],
     ['Imagem: a ± |b|.', 'Dá máximo e mínimo.'],
@@ -271,12 +237,7 @@ const t08 = lesson(15, 8, {
   objective: 'Modelar e interpretar fenômenos que se repetem (marés, rodas, batimentos, estações) com funções seno e cosseno.',
   diagnostic: ['Se uma maré se repete a cada 12 horas, qual é o período?', '12 horas', 'Período é o tempo de um ciclo completo.'],
   intro: 'Marés sobem e descem, a altura de uma cadeira na roda-gigante sobe e desce, a pressão do sangue oscila a cada batimento. Fenômenos assim são bem descritos por senos e cossenos.',
-  concepts: [
-    ['Modelo', 'f(t) = a + b·sen(ct) ou a + b·cos(ct).'],
-    ['Leitura', 'a = valor médio; |b| = amplitude; período T = 2π/|c|, ou seja, c = 2π/T.'],
-    ['Frequência', 'Número de ciclos por unidade de tempo: 1/T.'],
-    ['Seno ou cosseno', 'Cosseno começa no máximo (se b > 0); seno começa no valor médio, subindo.'],
-  ],
+  concepts: [['O modelo', 'Fenômenos que se repetem (marés, temperatura ao longo do dia, roda-gigante) podem ser descritos por f(t) = a + b · sen(ct) ou a + b · cos(ct).'], ['Ler o modelo', 'a é o valor médio; |b| é a amplitude (quanto sobe e desce); o período, tempo de um ciclo completo, é T = 2π ÷ |c|.'], ['Frequência', 'Quantos ciclos acontecem por unidade de tempo: 1 ÷ T.'], ['Seno ou cosseno?', 'O cosseno (com b positivo) começa no ponto mais alto. O seno começa no valor médio, subindo.']],
   steps: [
     ['Ache máximo e mínimo: a = (máx + mín)/2 e |b| = (máx − mín)/2.', 'São os valores extremos do fenômeno.'],
     ['Ache o período T e calcule c = 2π/T.', 'Ajusta o "ritmo" da onda.'],

@@ -6,11 +6,7 @@ const t03 = lesson(8, 3, {
   objective: 'Entender o par ordenado (x, y) como dois valores em ordem fixa e usá-lo para registrar relações entre grandezas.',
   diagnostic: ['Os pares (2, 5) e (5, 2) são iguais?', 'Não', 'Num par ordenado, a ordem importa: o primeiro é x e o segundo é y.'],
   intro: 'Para marcar um lugar num cinema, dizemos a fila e a poltrona; para registrar quanto custa cada quantidade de pães, anotamos (quantidade, preço). Um par ordenado guarda duas informações na ordem certa.',
-  concepts: [
-    ['Par ordenado', '(a, b) tem primeiro elemento a (abscissa) e segundo b (ordenada). (a, b) = (c, d) só se a = c e b = d.'],
-    ['Ordem importa', '(3, 1) e (1, 3) são pares diferentes, como fila 3 poltrona 1 e fila 1 poltrona 3.'],
-    ['Pares de uma relação', 'Uma regra gera pares: se y = 2x + 1, então x = 3 gera o par (3, 7).'],
-  ],
+  concepts: [['Par ordenado', 'São dois números escritos numa ordem certa: (a, b). O primeiro se chama abscissa e o segundo, ordenada. Dois pares só são iguais se o primeiro for igual ao primeiro e o segundo igual ao segundo.'], ['A ordem importa', '(3, 1) e (1, 3) são pares diferentes, assim como “fila 3, poltrona 1” e “fila 1, poltrona 3” são lugares diferentes no cinema.'], ['Pares que vêm de uma regra', 'Uma regra gera pares: se y = 2x + 1, escolhendo x = 3 temos y = 7, e o par é (3, 7).']],
   steps: [
     ['Identifique qual grandeza vem primeiro (x) e qual vem depois (y).', 'Trocar a ordem muda o par.'],
     ['Para gerar pares de uma regra, escolha x e calcule y.', 'Cada x produz o y correspondente.'],
@@ -43,12 +39,7 @@ const t04 = lesson(8, 4, {
   objective: 'Localizar pontos no plano cartesiano, identificar quadrantes e calcular distâncias horizontais e verticais.',
   diagnostic: ['Em que quadrante fica o ponto (−3, 2)?', '2º quadrante', 'x negativo (esquerda) e y positivo (acima).'],
   intro: 'O plano cartesiano é um "mapa" formado por duas retas numéricas perpendiculares. Cada par ordenado vira um ponto, e assim regras e tabelas viram desenhos que podemos enxergar.',
-  concepts: [
-    ['Eixos', 'Eixo x (horizontal, abscissas) e eixo y (vertical, ordenadas). Eles se cruzam na origem (0, 0).'],
-    ['Localizar (x, y)', 'Ande x na horizontal (direita se positivo) e depois y na vertical (para cima se positivo).'],
-    ['Quadrantes', '1º (+, +), 2º (−, +), 3º (−, −), 4º (+, −), contados no sentido anti-horário. Pontos sobre os eixos não estão em quadrante.'],
-    ['Distância horizontal e vertical', 'Entre (1, 2) e (6, 2) a distância é |6 − 1| = 5, porque o y é o mesmo.'],
-  ],
+  concepts: [['Os eixos', 'São duas retas numeradas que se cruzam: o eixo x (deitado) e o eixo y (em pé). O ponto onde se cruzam é a origem, (0, 0).'], ['Achar o ponto (x, y)', 'Saia da origem, ande x na horizontal (direita se positivo, esquerda se negativo) e depois y na vertical (para cima se positivo, para baixo se negativo).'], ['Quadrantes', 'Os eixos dividem o plano em 4 partes, contadas no sentido contrário ao do relógio: 1º (+, +), 2º (−, +), 3º (−, −), 4º (+, −). Pontos em cima dos eixos não estão em nenhum quadrante.'], ['Distância na horizontal ou na vertical', 'Se dois pontos têm o mesmo y, a distância é a diferença dos x: de (1, 2) até (6, 2) são 6 − 1 = 5.']],
   steps: [
     ['Leia o sinal de x e de y.', 'Os sinais decidem o quadrante.'],
     ['Marque primeiro o deslocamento horizontal e depois o vertical.', 'É a ordem do par (x, y).'],
@@ -81,12 +72,7 @@ const t01 = lesson(8, 1, {
   objective: 'Reconhecer quando uma relação é função (cada entrada tem exatamente uma saída) e usar a notação f(x).',
   diagnostic: ['Se f(x) = 3x + 1, quanto vale f(2)?', '7', 'Troque x por 2: 3·2 + 1 = 7.'],
   intro: 'Uma função é uma "máquina": você coloca um valor de entrada e sai exatamente um valor. O preço depende da quantidade, a área depende do lado, a conta de luz depende do consumo. Dizemos que y é função de x.',
-  concepts: [
-    ['Definição', 'Uma relação de A em B é função quando cada elemento de A tem exatamente uma imagem em B.'],
-    ['Notação', 'f(x) = 2x − 1 é a regra; f(5) = 9 significa "a imagem de 5 é 9".'],
-    ['Variável independente e dependente', 'x é a entrada (escolhida); y = f(x) é a saída (depende de x).'],
-    ['Teste da reta vertical', 'Um gráfico é de função se nenhuma reta vertical o corta em mais de um ponto.'],
-  ],
+  concepts: [['Função', 'É uma regra que pega cada entrada e dá exatamente uma saída. Como uma máquina: coloca um número, sai um resultado, sempre o mesmo para a mesma entrada.'], ['Notação f(x)', 'f(x) = 2x − 1 é a regra. f(5) = 9 se lê “f de 5 vale 9”: a entrada 5 gera a saída 9 (chamada imagem de 5).'], ['Entrada e saída', 'x é a entrada, que você escolhe (variável independente). y = f(x) é a saída, que depende de x (variável dependente).'], ['Teste da reta vertical', 'Um gráfico é de função se nenhuma linha em pé corta o gráfico em mais de um ponto. Se cortar em dois, uma entrada teria duas saídas.']],
   steps: [
     ['Verifique se cada entrada tem uma saída, e só uma.', 'É a condição para ser função.'],
     ['Para calcular f(a), substitua x por a (com parênteses).', 'É o valor numérico da regra.'],
@@ -119,12 +105,7 @@ const t02 = lesson(8, 2, {
   objective: 'Determinar o domínio de funções com frações e raízes e distinguir contradomínio e imagem.',
   diagnostic: ['Qual valor de x não pode entrar em f(x) = 1/(x − 3)?', 'x = 3', 'Com x = 3 o denominador seria zero.'],
   intro: 'Nem todo número pode entrar numa função. Não dá para dividir por zero, não existe raiz quadrada real de número negativo, e numa situação real não há −2 pessoas. O domínio diz quais entradas valem.',
-  concepts: [
-    ['Domínio', 'Conjunto de entradas permitidas. Sem restrição dada, é o maior conjunto de reais em que a regra faz sentido.'],
-    ['Contradomínio', 'Conjunto onde as saídas "podem" estar, definido junto com a função (f: A → B, B é o contradomínio).'],
-    ['Imagem', 'Conjunto das saídas que realmente acontecem; está dentro do contradomínio.'],
-    ['Restrições comuns', 'Denominador ≠ 0; radicando de raiz de índice par ≥ 0; no contexto, só valores com sentido.'],
-  ],
+  concepts: [['Domínio', 'São as entradas permitidas. Se ninguém disser nada, são todos os números para os quais a conta faz sentido.'], ['Contradomínio', 'É o conjunto onde as saídas podem cair, escolhido junto com a função. Em f: A → B, o B é o contradomínio.'], ['Imagem', 'São as saídas que realmente aparecem. A imagem fica dentro do contradomínio, mas pode ser menor. Ex.: f(x) = x² nunca dá negativo, então sua imagem são os números maiores ou iguais a zero.'], ['Entradas proibidas', 'Não pode dividir por zero; não pode tirar raiz quadrada de negativo; e, num problema real, não vale, por exemplo, número negativo de pessoas.']],
   steps: [
     ['Procure denominadores e raízes de índice par.', 'São as fontes de restrição.'],
     ['Escreva as condições (≠ 0 ou ≥ 0) e resolva.', 'Cada condição é uma equação ou inequação.'],
@@ -157,12 +138,7 @@ const t05 = lesson(8, 5, {
   objective: 'Construir tabelas e gráficos de funções e ler informações (valores, pontos, comportamento) a partir deles.',
   diagnostic: ['O ponto (2, 7) está no gráfico de f(x) = 3x + 1?', 'Sim', 'f(2) = 7.'],
   intro: 'Fórmula, tabela e gráfico são três jeitos de mostrar a mesma função. A tabela dá valores exatos; o gráfico mostra de relance onde ela sobe, desce e cruza os eixos.',
-  concepts: [
-    ['Tabela', 'Lista de valores de x e de f(x) correspondentes.'],
-    ['Gráfico', 'Todos os pontos (x, f(x)) desenhados no plano cartesiano.'],
-    ['Ponto do gráfico', '(a, b) pertence ao gráfico de f exatamente quando f(a) = b.'],
-    ['Leitura', 'Para achar f(a), suba (ou desça) de x = a até o gráfico e leia a altura.'],
-  ],
+  concepts: [['Tabela', 'Uma lista com valores de x e as saídas f(x) correspondentes, lado a lado.'], ['Gráfico', 'É o desenho de todos os pontos (x, f(x)) no plano cartesiano.'], ['Ponto do gráfico', 'O ponto (a, b) está no gráfico quando f(a) = b. Ex.: se f(2) = 5, o ponto (2, 5) está no gráfico.'], ['Ler o gráfico', 'Para achar f(a), parta de x = a no eixo deitado, suba (ou desça) até a curva e leia a altura no eixo y.']],
   steps: [
     ['Escolha valores de x espalhados (negativos, zero, positivos) e calcule f(x).', 'Mostra o comportamento todo.'],
     ['Marque os pontos e ligue conforme o tipo da função.', 'Reta para afim, curva para as outras.'],
@@ -195,11 +171,7 @@ const t08 = lesson(8, 8, {
   objective: 'Encontrar os zeros de uma função e os pontos em que o gráfico corta os eixos x e y.',
   diagnostic: ['Qual o zero de f(x) = 2x − 8?', 'x = 4', '2x − 8 = 0 → x = 4.'],
   intro: 'Os zeros de uma função são as entradas que dão saída zero: o momento em que o lucro deixa de ser prejuízo, a hora em que a bola toca o chão. No gráfico, são os pontos sobre o eixo x.',
-  concepts: [
-    ['Zero (raiz)', 'Valor de x com f(x) = 0.'],
-    ['Intercepto em x', 'Ponto (r, 0), onde r é um zero. Uma função pode ter nenhum, um ou vários.'],
-    ['Intercepto em y', 'Ponto (0, f(0)). Uma função tem no máximo um, porque x = 0 tem uma só imagem.'],
-  ],
+  concepts: [['Zero (ou raiz)', 'É a entrada que faz a saída dar zero: f(x) = 0. Ex.: em f(x) = x − 3, o zero é 3.'], ['Onde corta o eixo x', 'É no ponto (zero, 0). Uma função pode cortar o eixo x nenhuma, uma ou várias vezes.'], ['Onde corta o eixo y', 'É no ponto (0, f(0)). Basta trocar x por 0. Uma função corta o eixo y no máximo uma vez.']],
   steps: [
     ['Para o corte em y, calcule f(0).', 'No eixo y, x vale zero.'],
     ['Para os zeros, resolva f(x) = 0.', 'No eixo x, y vale zero.'],
@@ -232,12 +204,7 @@ const t06 = lesson(8, 6, {
   objective: 'Identificar intervalos em que uma função cresce, decresce ou é constante, a partir do gráfico ou de valores.',
   diagnostic: ['f(1) = 3 e f(4) = 9. Entre 1 e 4, a função parece crescer ou decrescer?', 'Crescer', 'Quando x aumenta, f(x) aumenta.'],
   intro: 'Saber onde uma grandeza aumenta ou diminui é uma das leituras mais úteis: quando o preço sobe, em que meses as vendas caem, quando a temperatura começa a baixar. Isso é o estudo de crescimento.',
-  concepts: [
-    ['Crescente', 'Num intervalo, se x₁ < x₂ implica f(x₁) < f(x₂): o gráfico sobe da esquerda para a direita.'],
-    ['Decrescente', 'Se x₁ < x₂ implica f(x₁) > f(x₂): o gráfico desce.'],
-    ['Constante', 'f(x) não muda no intervalo: trecho horizontal.'],
-    ['Pontos de virada', 'Onde a função deixa de crescer e passa a decrescer há um máximo local; o contrário, um mínimo local.'],
-  ],
+  concepts: [['Crescente', 'Andando para a direita, o gráfico sobe: quanto maior o x, maior o y.'], ['Decrescente', 'Andando para a direita, o gráfico desce: quanto maior o x, menor o y.'], ['Constante', 'O y não muda: o gráfico fica reto, na horizontal.'], ['Pontos de virada', 'Onde o gráfico para de subir e começa a descer há um máximo (um “topo”). Onde para de descer e começa a subir há um mínimo (um “fundo”).']],
   steps: [
     ['Leia o gráfico sempre da esquerda para a direita.', 'O sentido de x aumentando é a referência.'],
     ['Marque os x onde o gráfico muda de subir para descer (ou o contrário).', 'Eles separam os intervalos.'],
@@ -270,12 +237,7 @@ const t07 = lesson(8, 7, {
   objective: 'Calcular a taxa média de variação de uma função entre dois pontos e interpretá-la como "quanto y muda por unidade de x".',
   diagnostic: ['Um carro estava no km 40 às 2 h e no km 160 às 4 h. Quantos km por hora, em média?', '60 km/h', '(160 − 40) ÷ (4 − 2) = 60.'],
   intro: 'Velocidade, aumento de preço por mês, crescimento de uma planta por semana: todas são taxas de variação. Elas dizem quanto a saída muda para cada unidade de entrada.',
-  concepts: [
-    ['Taxa média de variação', 'Entre x₁ e x₂: [f(x₂) − f(x₁)] ÷ (x₂ − x₁) = Δy/Δx.'],
-    ['Unidade', 'A unidade é "unidade de y por unidade de x": km/h, reais/mês, cm/semana.'],
-    ['Sinal', 'Positiva: f aumentou; negativa: diminuiu; zero: mesmo valor nos extremos.'],
-    ['No gráfico', 'É a inclinação da reta que liga os dois pontos.'],
-  ],
+  concepts: [['Taxa média de variação', 'Diz quanto a saída muda, em média, para cada 1 de mudança na entrada: (diferença dos y) ÷ (diferença dos x). Ex.: a planta cresceu 12 cm em 4 semanas → 3 cm por semana.'], ['Unidade', 'É “unidade de y por unidade de x”: km/h, reais por mês, cm por semana.'], ['Sinal', 'Positiva: a saída aumentou. Negativa: diminuiu. Zero: terminou no mesmo valor em que começou.'], ['No gráfico', 'É a inclinação da reta que liga os dois pontos: quanto mais inclinada, maior a taxa.']],
   steps: [
     ['Ache os valores f(x₁) e f(x₂).', 'São as duas alturas.'],
     ['Calcule Δy = f(x₂) − f(x₁) e Δx = x₂ − x₁, na mesma ordem.', 'A ordem igual garante o sinal certo.'],
@@ -308,12 +270,7 @@ const t09 = lesson(8, 9, {
   objective: 'Calcular funções compostas e encontrar a inversa de funções simples, entendendo quando ela existe.',
   diagnostic: ['Se f(x) = x + 3 e g(x) = 2x, quanto vale g(f(1))?', '8', 'f(1) = 4; g(4) = 8.'],
   intro: 'Muitas situações encadeiam regras: o preço em dólar vira reais, e os reais recebem imposto. Isso é composição. E às vezes queremos o caminho de volta: dado o resultado, achar a entrada. Isso é a função inversa.',
-  concepts: [
-    ['Composição', '(g ∘ f)(x) = g(f(x)): primeiro aplica f, depois g. Em geral g(f(x)) ≠ f(g(x)).'],
-    ['Inversa', 'f⁻¹ desfaz f: se f(a) = b, então f⁻¹(b) = a.'],
-    ['Quando existe', 'f precisa ser bijetora: entradas diferentes dão saídas diferentes e toda saída é atingida.'],
-    ['Como achar', 'Escreva y = f(x), troque x e y e isole y.'],
-  ],
+  concepts: [['Composição', 'É usar uma função e depois outra, em sequência: g(f(x)) quer dizer “aplique f e, no resultado, aplique g”. A ordem importa: em geral g(f(x)) é diferente de f(g(x)).'], ['Inversa', 'É a função que desfaz a outra. Se f leva 2 em 7, a inversa leva 7 de volta em 2. Ex.: a inversa de “somar 5” é “subtrair 5”.'], ['Quando existe', 'Só existe inversa se entradas diferentes sempre derem saídas diferentes (senão, não dá para saber de onde veio). Essa propriedade, junto com “toda saída é atingida”, se chama ser bijetora.'], ['Como achar', 'Escreva y = f(x), troque x por y e y por x, e isole o y.']],
   steps: [
     ['Na composição, calcule de dentro para fora.', 'A função de dentro é aplicada primeiro.'],
     ['Para a inversa, troque x por y e isole y.', 'Trocar as letras inverte entrada e saída.'],

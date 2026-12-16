@@ -6,11 +6,7 @@ const t01 = lesson(24, 1, {
   objective: 'Resolver problemas que combinam razões, escalas e semelhança com cálculos de comprimento e área.',
   diagnostic: ['Num mapa de escala 1 : 1 000, 5 cm representam quantos metros?', '50 m', '5 000 cm = 50 m.'],
   intro: 'Problemas integrados misturam assuntos. Aqui, proporção e geometria andam juntas: escalas de plantas, sombras de prédios e ampliações de fotos. A chave é lembrar que comprimentos variam com k e áreas com k².',
-  concepts: [
-    ['Escala', 'Medida no desenho : medida real. Converta para a mesma unidade.'],
-    ['Semelhança', 'Triângulos com os mesmos ângulos têm lados proporcionais (sombras ao mesmo tempo).'],
-    ['Área e escala', 'Se os comprimentos são multiplicados por k, as áreas são multiplicadas por k².'],
-  ],
+  concepts: [['Escala', 'Escala = medida no desenho : medida real, as duas na mesma unidade.'], ['Semelhança', 'Triângulos com os mesmos ângulos têm lados proporcionais. É assim que se mede a altura de um prédio pela sombra: sombras medidas na mesma hora formam triângulos semelhantes.'], ['Área e escala', 'Se os comprimentos são multiplicados por k, as áreas são multiplicadas por k · k.']],
   steps: [
     ['Identifique a razão de proporcionalidade (escala ou semelhança).', 'É o elo entre as partes.'],
     ['Converta as medidas para a realidade.', 'Atenção às unidades.'],
@@ -43,11 +39,7 @@ const t02 = lesson(24, 2, {
   objective: 'Resolver problemas de probabilidade em que os casos possíveis e favoráveis são contados com técnicas de combinatória.',
   diagnostic: ['Quantas senhas de 4 dígitos (0 a 9) existem?', '10 000', '10⁴.'],
   intro: 'Senhas, sorteios, loterias e comissões: quando os casos são muitos, contamos com o princípio multiplicativo, arranjos e combinações e depois dividimos favoráveis por possíveis.',
-  concepts: [
-    ['Roteiro', '1) Conte o total. 2) Conte os favoráveis do mesmo jeito. 3) Divida.'],
-    ['Ordem', 'Senhas e filas: ordem importa. Grupos e apostas: não importa.'],
-    ['Complemento', '"Pelo menos um" costuma ser 1 − P(nenhum).'],
-  ],
+  concepts: [['Roteiro', '1) Conte todos os casos possíveis. 2) Conte os favoráveis do mesmo jeito. 3) Divida favoráveis por possíveis.'], ['A ordem importa?', 'Em senhas e filas, sim (arranjo/permutação). Em grupos e apostas, não (combinação).'], ['Pelo contrário', '“Pelo menos um” costuma ser mais fácil como 1 − P(nenhum).']],
   steps: [
     ['Decida se a ordem importa.', 'Escolhe o método de contagem.'],
     ['Conte total e favoráveis com o mesmo método.', 'Coerência.'],
@@ -80,12 +72,7 @@ const t03 = lesson(24, 3, {
   objective: 'Modelar situações financeiras com funções afins, quadráticas e exponenciais e comparar opções.',
   diagnostic: ['Um plano cobra R$ 40 fixos mais R$ 2 por GB. Quanto custa com 5 GB?', 'R$ 50', '40 + 2·5.'],
   intro: 'Contas de celular, lucro de empresas e investimentos são funções. Escrever a lei da função permite comparar planos, achar o ponto de equilíbrio e prever o futuro.',
-  concepts: [
-    ['Afim', 'Custo = fixo + variável·x (planos, tarifas).'],
-    ['Quadrática', 'Lucro = receita − custo, muitas vezes com máximo no vértice.'],
-    ['Exponencial', 'Montante = C·(1 + i)ⁿ.'],
-    ['Equilíbrio', 'Igualar funções acha o ponto em que as opções se igualam.'],
-  ],
+  concepts: [['Afim', 'Custo = parte fixa + preço por unidade × quantidade. Aparece em planos e tarifas.'], ['Quadrática', 'Lucro = receita − custo. Muitas vezes dá uma parábola, com o lucro máximo no vértice.'], ['Exponencial', 'Montante = capital × (1 + taxa)ⁿ, nos juros compostos.'], ['Ponto de equilíbrio', 'Igualando as funções de duas opções, você descobre a partir de quando uma passa a compensar mais que a outra.']],
   steps: [
     ['Escreva a função de cada opção.', 'Modelo.'],
     ['Iguale ou compare valores.', 'Ponto de equilíbrio ou melhor opção.'],
@@ -118,11 +105,7 @@ const t04 = lesson(24, 4, {
   objective: 'Calcular volumes e áreas de sólidos em situações reais e converter entre cm³, dm³, m³ e litros e entre unidades de tempo.',
   diagnostic: ['Quantos litros cabem em 1 m³?', '1 000 L', '1 m³ = 1 000 dm³ = 1 000 L.'],
   intro: 'Caixas d’água, piscinas, latas e embalagens: calcular volumes e converter unidades é uma das aplicações mais frequentes da matemática. A geometria dá o volume; as conversões dão a resposta na unidade pedida.',
-  concepts: [
-    ['Conversões', '1 L = 1 dm³ = 1 000 cm³; 1 m³ = 1 000 L; 1 mL = 1 cm³.'],
-    ['Volumes', 'Prisma e cilindro: base × altura; pirâmide e cone: base × altura ÷ 3; esfera: (4/3)πr³.'],
-    ['Vazão', 'Tempo = volume ÷ vazão (mesmas unidades).'],
-  ],
+  concepts: [['Conversões', '1 L = 1 dm³ = 1 000 cm³; 1 m³ = 1 000 L; 1 mL = 1 cm³.'], ['Volumes', 'Prisma e cilindro: área da base × altura. Pirâmide e cone: área da base × altura ÷ 3. Esfera: (4/3) · π · r³.'], ['Vazão', 'Tempo para encher = volume ÷ vazão, com as unidades combinando (litros com litros por minuto).']],
   steps: [
     ['Converta as medidas para a mesma unidade.', 'De preferência a que facilita (dm para litros).'],
     ['Calcule o volume.', 'Fórmula do sólido.'],
@@ -155,11 +138,7 @@ const t05 = lesson(24, 5, {
   objective: 'Calcular alturas e distâncias inacessíveis com razões trigonométricas e as leis dos senos e dos cossenos.',
   diagnostic: ['Num triângulo retângulo, qual razão relaciona cateto oposto e cateto adjacente?', 'Tangente', 'tg = oposto/adjacente.'],
   intro: 'Topógrafos e engenheiros medem alturas de prédios, larguras de rios e distâncias entre pontos sem chegar até eles. Com um ângulo e uma distância conhecida, a trigonometria faz o resto.',
-  concepts: [
-    ['Ângulo de elevação', 'Ângulo entre a horizontal e a linha de visada para cima.'],
-    ['Altura', 'h = distância·tg(ângulo); some a altura do observador se for o caso.'],
-    ['Triângulos quaisquer', 'Lei dos cossenos: a² = b² + c² − 2bc·cos A. Lei dos senos: a/sen A = b/sen B.'],
-  ],
+  concepts: [['Ângulo de elevação', 'É o ângulo entre a linha do chão (horizontal) e a linha do olhar, quando olhamos para cima.'], ['Calcular a altura', 'Altura = distância até o objeto × tangente do ângulo. Se a pessoa mediu da altura dos olhos, some a altura dela no final.'], ['Triângulos sem ângulo reto', 'Use a lei dos cossenos (a² = b² + c² − 2bc · cos A) ou a lei dos senos (a/sen A = b/sen B).']],
   steps: [
     ['Desenhe o triângulo e marque o que é conhecido.', 'Organiza o problema.'],
     ['Escolha a razão ou a lei adequada.', 'Retângulo: sen, cos, tg. Qualquer: leis.'],
@@ -192,11 +171,7 @@ const t06 = lesson(24, 6, {
   objective: 'Interpretar dados combinando medidas de centro e dispersão, gráficos e contexto para tirar conclusões corretas.',
   diagnostic: ['Salários 2, 2, 3, 3, 30 (mil). A média representa bem o grupo?', 'Não', 'O 30 puxa a média; a mediana (3) representa melhor.'],
   intro: 'Interpretar dados é mais do que calcular: é escolher a medida certa, desconfiar de gráficos e considerar a variação. Esta aula junta tudo o que você viu em estatística.',
-  concepts: [
-    ['Centro', 'Média para dados simétricos; mediana quando há valores extremos.'],
-    ['Dispersão', 'Amplitude, quartis e desvio padrão mostram se os dados são parecidos.'],
-    ['Leitura crítica', 'Eixos, amostra e correlação × causa.'],
-  ],
+  concepts: [['O valor típico', 'Use a média quando os dados são equilibrados; use a mediana quando há valores extremos que puxam a média.'], ['O espalhamento', 'Amplitude, quartis e desvio padrão mostram se os dados são parecidos entre si ou muito diferentes.'], ['Leitura crítica', 'Confira os eixos do gráfico, se a amostra representa bem a população e se a relação entre duas coisas é mesmo de causa ou só uma correlação.']],
   steps: [
     ['Leia o contexto e os dados com atenção.', 'O que se quer saber.'],
     ['Escolha e calcule as medidas adequadas.', 'Centro e dispersão.'],
@@ -229,12 +204,7 @@ const t07 = lesson(24, 7, {
   objective: 'Fazer estimativas com ordem de grandeza e usar as unidades para checar se uma conta faz sentido.',
   diagnostic: ['Quantos segundos há aproximadamente em um dia?', 'Cerca de 86 000', '24·60·60 = 86 400.'],
   intro: 'Muitas vezes não precisamos de um valor exato, mas de uma boa estimativa. E as unidades funcionam como um verificador: se o resultado de uma conta de velocidade sai em kg, algo está errado.',
-  concepts: [
-    ['Ordem de grandeza', 'A potência de 10 mais próxima do valor.'],
-    ['Estimativa', 'Arredonde os dados para números fáceis e calcule.'],
-    ['Análise dimensional', 'As unidades se multiplicam e se cancelam como números; o resultado deve ter a unidade esperada.'],
-    ['Fator de conversão', 'Multiplique por frações iguais a 1 (ex.: 1 h/60 min).'],
-  ],
+  concepts: [['Ordem de grandeza', 'É a potência de 10 mais perto do valor: ajuda a saber se a resposta está na casa das centenas, dos milhares ou dos milhões.'], ['Estimar', 'Arredonde os dados para números fáceis e faça a conta de cabeça.'], ['Análise dimensional', 'As unidades entram na conta como se fossem números: multiplicam e se cancelam. Ex.: km/h × h = km. Se a unidade final não é a esperada, a conta está errada.'], ['Fator de conversão', 'Multiplique por uma fração que vale 1, como (1 h ÷ 60 min). O número muda, mas o valor fica igual.']],
   steps: [
     ['Arredonde os dados.', 'Facilita a conta.'],
     ['Escreva as unidades junto aos números.', 'Permite checar.'],

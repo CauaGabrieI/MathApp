@@ -6,12 +6,7 @@ const t01 = lesson(7, 1, {
   objective: 'Reconhecer equações do 2º grau ax² + bx + c = 0 e resolver as incompletas por fatoração ou raiz quadrada.',
   diagnostic: ['Quais números ao quadrado dão 49?', '7 e −7', '7² = 49 e (−7)² = 49.'],
   intro: 'Quando a incógnita aparece ao quadrado, a equação é do 2º grau. Ela surge em áreas, em movimento de objetos lançados e em lucros. Pode ter duas, uma ou nenhuma solução real.',
-  concepts: [
-    ['Forma geral', 'ax² + bx + c = 0, com a ≠ 0. a, b e c são os coeficientes.'],
-    ['Incompleta com b = 0', 'ax² + c = 0 → x² = −c/a → x = ±√(−c/a), se −c/a ≥ 0.'],
-    ['Incompleta com c = 0', 'ax² + bx = 0 → x(ax + b) = 0 → x = 0 ou x = −b/a.'],
-    ['Produto zero', 'Se A·B = 0, então A = 0 ou B = 0. É o que permite resolver por fatoração.'],
-  ],
+  concepts: [['Forma geral', 'É toda equação que pode ser escrita como ax² + bx + c = 0, com a diferente de zero (senão não teria x²). Os números a, b e c são os coeficientes. Ex.: em 2x² − 3x + 1 = 0, a = 2, b = −3 e c = 1.'], ['Quando falta o b', 'ax² + c = 0: isole o x² e tire a raiz dos dois lados, lembrando do ±. Ex.: x² − 9 = 0 → x² = 9 → x = 3 ou x = −3. Se der x² negativo, não há solução real.'], ['Quando falta o c', 'ax² + bx = 0: coloque x em evidência: x(ax + b) = 0. Uma raiz é sempre 0; a outra é −b/a. Ex.: x² − 5x = 0 → x = 0 ou x = 5.'], ['Produto igual a zero', 'Se uma multiplicação dá zero, pelo menos um dos fatores é zero. É por isso que fatorar ajuda a resolver.']],
   steps: [
     ['Passe tudo para um lado, deixando = 0, e identifique a, b, c.', 'Só assim as regras se aplicam.'],
     ['Se b = 0, isole x² e tire a raiz (com ±).', 'Os dois sinais dão quadrado igual.'],
@@ -44,12 +39,7 @@ const t04 = lesson(7, 4, {
   objective: 'Calcular Δ = b² − 4ac e usá-lo para saber quantas raízes reais a equação do 2º grau tem.',
   diagnostic: ['Em x² − 6x + 9 = 0, quanto vale b² − 4ac?', '0', '36 − 36 = 0.'],
   intro: 'Antes de resolver, dá para saber quantas soluções reais existem. O número Δ (delta), calculado com os coeficientes, é o "detector de raízes".',
-  concepts: [
-    ['Discriminante', 'Δ = b² − 4ac.'],
-    ['Δ > 0', 'Duas raízes reais diferentes.'],
-    ['Δ = 0', 'Uma raiz real (raiz dupla): o trinômio é quadrado perfeito.'],
-    ['Δ < 0', 'Nenhuma raiz real.'],
-  ],
+  concepts: [['O que é', 'É o número Δ (delta) = b² − 4ac. Ele aparece dentro da raiz na fórmula de Bhaskara e conta quantas soluções a equação tem, antes mesmo de resolver.'], ['Δ positivo', 'Duas soluções reais diferentes.'], ['Δ igual a zero', 'Uma solução só (as duas raízes coincidem).'], ['Δ negativo', 'Nenhuma solução real, porque não existe raiz quadrada de número negativo.']],
   steps: [
     ['Coloque a equação na forma geral e identifique a, b, c com sinais.', 'Erro de sinal muda Δ.'],
     ['Calcule b² com parênteses: (−6)² = 36.', 'b² nunca é negativo.'],
@@ -82,11 +72,7 @@ const t02 = lesson(7, 2, {
   objective: 'Resolver qualquer equação do 2º grau com a fórmula x = (−b ± √Δ)/(2a).',
   diagnostic: ['Resolva x² − 5x + 6 = 0.', '2 e 3', 'Δ = 1; x = (5 ± 1)/2.'],
   intro: 'Quando a equação está completa e não se fatora de cabeça, a fórmula resolve sempre. Ela vem de completar quadrados e funciona para qualquer a ≠ 0.',
-  concepts: [
-    ['Fórmula', 'x = (−b ± √Δ)/(2a), com Δ = b² − 4ac.'],
-    ['Duas raízes', 'x₁ = (−b + √Δ)/(2a) e x₂ = (−b − √Δ)/(2a).'],
-    ['Origem', 'Completando o quadrado em ax² + bx + c = 0 chega-se a (x + b/(2a))² = Δ/(4a²).'],
-  ],
+  concepts: [['A fórmula', 'x = (−b ± √Δ) ÷ (2a), com Δ = b² − 4ac. Ela resolve qualquer equação do 2º grau.'], ['As duas raízes', 'O ± dá duas contas: uma com + (x₁ = (−b + √Δ)/(2a)) e outra com − (x₂ = (−b − √Δ)/(2a)).'], ['De onde vem', 'Ela sai de uma técnica chamada “completar o quadrado”: arrumar a equação para ficar (x + algo)² = número e tirar a raiz.']],
   steps: [
     ['Escreva na forma geral e anote a, b, c com sinais.', 'A fórmula usa os três.'],
     ['Calcule Δ. Se Δ < 0, pare: não há raízes reais.', 'Não existe √ de negativo nos reais.'],
@@ -120,11 +106,7 @@ const t03 = lesson(7, 3, {
   objective: 'Usar S = −b/a e P = c/a para achar raízes de cabeça, conferir respostas e montar equações a partir das raízes.',
   diagnostic: ['Dois números somam 7 e multiplicam 12. Quais são?', '3 e 4', '3 + 4 = 7 e 3·4 = 12.'],
   intro: 'As raízes de uma equação do 2º grau estão ligadas aos coeficientes por duas relações simples. Com elas, muitas equações se resolvem de cabeça.',
-  concepts: [
-    ['Soma', 'x₁ + x₂ = −b/a.'],
-    ['Produto', 'x₁ · x₂ = c/a.'],
-    ['Montar a equação', 'Com a = 1: x² − Sx + P = 0.'],
-  ],
+  concepts: [['Soma', 'As duas raízes somadas dão −b/a. Ex.: em x² − 5x + 6 = 0, a soma é 5.'], ['Produto', 'As duas raízes multiplicadas dão c/a. No mesmo exemplo, o produto é 6. Dois números que somam 5 e multiplicam 6: 2 e 3.'], ['Montar a equação', 'Sabendo a soma S e o produto P, com a = 1, a equação é x² − Sx + P = 0.']],
   steps: [
     ['Calcule S = −b/a e P = c/a.', 'São as pistas.'],
     ['Procure dois números com esse produto e essa soma, começando pelos divisores de P.', 'O produto restringe as opções.'],
@@ -157,12 +139,7 @@ const t06 = lesson(7, 6, {
   objective: 'Identificar grau e coeficientes de polinômios, somar, multiplicar, calcular valor numérico e dividir por (x − a).',
   diagnostic: ['Qual o grau de 4x³ − x + 7?', '3', 'O maior expoente de x é 3.'],
   intro: 'Polinômios são somas de termos do tipo axⁿ. Expressões que você já usa (2x + 1, x² − 4) são polinômios. Saber operar com eles é a base para equações de grau maior e para funções.',
-  concepts: [
-    ['Polinômio', 'P(x) = aₙxⁿ + … + a₁x + a₀, com expoentes naturais. O grau é o maior expoente com coeficiente não nulo.'],
-    ['Valor numérico', 'P(a) é o resultado ao trocar x por a. P(1) é a soma dos coeficientes.'],
-    ['Operações', 'Somar: junta termos semelhantes. Multiplicar: distributiva, somando expoentes.'],
-    ['Teorema do resto', 'O resto da divisão de P(x) por (x − a) é P(a). Se P(a) = 0, a é raiz e (x − a) divide P.'],
-  ],
+  concepts: [['Polinômio', 'É uma soma de termos com x elevado a números naturais, como 3x³ − 2x + 5. O grau é o maior expoente que aparece (aqui, 3).'], ['Valor numérico', 'P(2) é o resultado de trocar x por 2. Curiosidade útil: P(1) é a soma de todos os coeficientes.'], ['Contas', 'Somar: junte os termos com a mesma potência de x. Multiplicar: use a distributiva e some os expoentes (x² · x³ = x⁵).'], ['Teorema do resto', 'O resto da divisão de P(x) por (x − a) é P(a). Se P(a) = 0, então a é raiz e (x − a) divide P certinho.']],
   steps: [
     ['Ordene os termos pelo expoente, do maior para o menor.', 'Facilita somar e achar o grau.'],
     ['Para somar, junte semelhantes; para multiplicar, distribua.', 'São as regras da álgebra.'],
@@ -195,11 +172,7 @@ const t05 = lesson(7, 5, {
   objective: 'Resolver sistemas em que uma das equações é do 2º grau, usando substituição.',
   diagnostic: ['Se x + y = 5 e y = 2, quanto vale x?', '3', 'Substitua y.'],
   intro: 'Quando um problema dá a soma e o produto de dois números, ou cruza uma reta com uma parábola, surge um sistema com uma equação do 2º grau. A substituição transforma tudo numa equação do 2º grau que você já sabe resolver.',
-  concepts: [
-    ['Estratégia', 'Isole uma incógnita na equação do 1º grau e substitua na do 2º.'],
-    ['Número de soluções', 'Pode haver 0, 1 ou 2 pares; o Δ da equação final decide.'],
-    ['Interpretação gráfica', 'É o encontro de uma reta com uma parábola (ou outra curva).'],
-  ],
+  concepts: [['Estratégia', 'Isole uma letra na equação mais simples (a de 1º grau) e substitua na outra. Sobra uma equação do 2º grau com uma letra só.'], ['Quantas soluções', 'Pode haver nenhum, um ou dois pares de solução. Quem decide é o Δ dessa equação final.'], ['No gráfico', 'É o encontro de uma reta com uma parábola: elas podem não se tocar, se tocar em um ponto ou se cruzar em dois.']],
   steps: [
     ['Isole x ou y na equação do 1º grau.', 'É a mais simples.'],
     ['Substitua na outra e resolva a equação do 2º grau.', 'Sobra uma só incógnita.'],
@@ -232,11 +205,7 @@ const t07 = lesson(7, 7, {
   objective: 'Resolver equações ax⁴ + bx² + c = 0 pela troca de variável y = x².',
   diagnostic: ['Se x² = 9, quais os valores de x?', '3 e −3', 'Dois números têm quadrado 9.'],
   intro: 'Algumas equações de grau 4 só têm potências pares de x. Chamando x² de y, elas viram uma equação do 2º grau. Depois, voltamos para x.',
-  concepts: [
-    ['Biquadrada', 'ax⁴ + bx² + c = 0: só aparecem x⁴, x² e constante.'],
-    ['Troca de variável', 'y = x² transforma em ay² + by + c = 0.'],
-    ['Voltar para x', 'Para cada y ≥ 0, x = ±√y; y negativo não dá raiz real.'],
-  ],
+  concepts: [['Biquadrada', 'É uma equação com x⁴, x² e um número, mas sem x³ nem x. Ex.: x⁴ − 5x² + 4 = 0.'], ['Troca de letra', 'Chame x² de y. Como x⁴ = (x²)² = y², a equação vira y² − 5y + 4 = 0, que é do 2º grau.'], ['Voltar para o x', 'Para cada y positivo (ou zero), x = ±√y. Se o y der negativo, não gera solução real.']],
   steps: [
     ['Faça y = x² e resolva a equação em y.', 'É do 2º grau.'],
     ['Descarte valores de y negativos.', 'x² não pode ser negativo.'],
@@ -269,11 +238,7 @@ const t08 = lesson(7, 8, {
   objective: 'Resolver inequações do 2º grau estudando o sinal de ax² + bx + c a partir das raízes e da concavidade.',
   diagnostic: ['Para x = 0, a expressão x² − 4 é positiva ou negativa?', 'Negativa', '0 − 4 = −4.'],
   intro: 'Perguntas como "para quais preços o lucro é positivo?" levam a inequações do 2º grau. A resposta sai das raízes e de um esboço da parábola: ela fica acima do eixo de um lado e abaixo do outro.',
-  concepts: [
-    ['Regra do sinal (Δ > 0)', 'Com raízes x₁ < x₂: fora das raízes o sinal é o de a; entre as raízes, o contrário de a.'],
-    ['Δ = 0', 'O trinômio tem o sinal de a, exceto na raiz, onde vale 0.'],
-    ['Δ < 0', 'O trinômio tem sempre o sinal de a.'],
-  ],
+  concepts: [['A ideia', 'Queremos saber onde ax² + bx + c é positivo ou negativo. Pense no desenho da parábola em relação ao eixo x.'], ['Com duas raízes (Δ > 0)', 'Fora das raízes, o sinal é o mesmo de a; entre as raízes, é o contrário. Ex.: x² − 4 é negativo entre −2 e 2.'], ['Com uma raiz (Δ = 0)', 'O sinal é o de a em todo lugar, menos na raiz, onde vale zero.'], ['Sem raízes (Δ < 0)', 'O sinal é sempre o de a: a parábola nem toca o eixo x.']],
   steps: [
     ['Passe tudo para um lado (… > 0, < 0, ≥ 0 ou ≤ 0).', 'Só se estuda sinal comparando com zero.'],
     ['Ache as raízes e veja o sinal de a.', 'Elas desenham o esboço.'],

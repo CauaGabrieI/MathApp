@@ -6,13 +6,7 @@ const t01 = lesson(23, 1, {
   objective: 'Distinguir população e amostra e reconhecer amostras representativas e os principais tipos de amostragem.',
   diagnostic: ['Para saber o gosto de uma panela de sopa, é preciso tomar tudo?', 'Não', 'Basta uma colherada, se a sopa estiver bem mexida.'],
   intro: 'Raramente dá para perguntar a todos. Estudamos uma amostra e usamos o resultado para estimar a população. Para funcionar, a amostra precisa representar bem a população, como uma colherada de sopa bem mexida.',
-  concepts: [
-    ['População e amostra', 'População: todos os elementos de interesse. Amostra: parte estudada.'],
-    ['Aleatória simples', 'Todos têm a mesma chance de ser escolhidos (sorteio).'],
-    ['Estratificada', 'Divide em grupos (estratos) e sorteia em cada um, na proporção da população.'],
-    ['Sistemática', 'Escolhe a cada k elementos de uma lista (ex.: a cada 10º cliente).'],
-    ['Tamanho', 'Amostras maiores tendem a dar estimativas mais precisas, se forem bem escolhidas.'],
-  ],
+  concepts: [['População e amostra', 'População é o grupo inteiro que você quer conhecer (todos os alunos da escola). Amostra é a parte que você realmente pesquisa (100 alunos).'], ['Aleatória simples', 'Todo mundo tem a mesma chance de ser escolhido, como num sorteio.'], ['Estratificada', 'Divida a população em grupos (por exemplo, por série) e sorteie em cada grupo, na mesma proporção que ele tem na população.'], ['Sistemática', 'Escolha um a cada k de uma lista: a cada 10º cliente que entra, por exemplo.'], ['Tamanho', 'Amostras maiores costumam dar resultados mais precisos, desde que sejam bem escolhidas.']],
   steps: [
     ['Defina a população de interesse.', 'Sobre quem se quer concluir.'],
     ['Escolha um método que dê chance a todos os grupos.', 'Evita viés.'],
@@ -45,13 +39,7 @@ const t02 = lesson(23, 2, {
   objective: 'Identificar fontes de viés em pesquisas: seleção, não resposta, autosseleção, sobrevivência e perguntas tendenciosas.',
   diagnostic: ['Se uma pesquisa sobre uso da internet for feita só por e-mail, ela tende a superestimar ou subestimar o uso?', 'Superestimar', 'Quem não usa internet fica de fora.'],
   intro: 'Viés é um erro sistemático: a amostra ou o método puxam o resultado sempre para o mesmo lado. Diferente do erro aleatório, ele não diminui aumentando a amostra.',
-  concepts: [
-    ['Seleção', 'Parte da população tem menos chance de entrar.'],
-    ['Autosseleção', 'Só participa quem quer (enquetes online), em geral quem tem opinião forte.'],
-    ['Não resposta', 'Quem não responde pode ser diferente de quem responde.'],
-    ['Sobrevivência', 'Analisar só os casos que "sobreviveram" (empresas que deram certo).'],
-    ['Pergunta tendenciosa', 'A forma de perguntar induz a resposta.'],
-  ],
+  concepts: [['Viés de seleção', 'Uma parte da população tem menos chance de entrar na amostra. Ex.: pesquisa por telefone fixo deixa de fora quem só usa celular.'], ['Autosseleção', 'Só participa quem quer, como em enquetes online. Em geral, responde quem tem opinião forte.'], ['Não resposta', 'Quem não responde pode pensar diferente de quem responde.'], ['Sobrevivência', 'Olhar só os casos que “sobreviveram”, como estudar só as empresas que deram certo e esquecer as que fecharam.'], ['Pergunta tendenciosa', 'O jeito de perguntar empurra a resposta: “Você concorda que…?”.']],
   steps: [
     ['Pergunte quem ficou de fora da amostra.', 'Revela viés de seleção.'],
     ['Pergunte como as pessoas entraram.', 'Revela autosseleção.'],
@@ -84,12 +72,7 @@ const t03 = lesson(23, 3, {
   objective: 'Interpretar a correlação entre duas variáveis e não confundi-la com relação de causa e efeito.',
   diagnostic: ['Venda de sorvete e afogamentos sobem juntos no verão. Sorvete causa afogamento?', 'Não', 'O calor causa os dois.'],
   intro: 'Duas variáveis estão correlacionadas quando variam juntas. Isso não prova que uma causa a outra: pode haver uma terceira variável, coincidência ou causa no sentido inverso.',
-  concepts: [
-    ['Correlação positiva', 'Quando uma aumenta, a outra tende a aumentar.'],
-    ['Correlação negativa', 'Quando uma aumenta, a outra tende a diminuir.'],
-    ['Coeficiente r', 'Vai de −1 a 1; perto de ±1 indica relação linear forte; perto de 0, fraca.'],
-    ['Variável de confusão', 'Uma terceira variável que influencia as duas.'],
-  ],
+  concepts: [['Correlação positiva', 'Quando uma aumenta, a outra tende a aumentar (horas de estudo e nota).'], ['Correlação negativa', 'Quando uma aumenta, a outra tende a diminuir (velocidade e tempo de viagem).'], ['Coeficiente r', 'Um número de −1 a 1 que mede essa relação. Perto de 1 ou de −1: relação forte, quase em linha reta. Perto de 0: relação fraca.'], ['Variável escondida', 'Uma terceira coisa pode causar as duas. No verão vende mais sorvete e há mais afogamentos; quem causa os dois é o calor, e não o sorvete.']],
   steps: [
     ['Observe o gráfico de dispersão.', 'Mostra a tendência.'],
     ['Avalie direção e força (sinal e tamanho de r).', 'Descreve a relação.'],
@@ -122,11 +105,7 @@ const t04 = lesson(23, 4, {
   objective: 'Estimar valores dentro do intervalo dos dados (interpolação) e reconhecer os riscos de prever fora dele (extrapolação).',
   diagnostic: ['Uma criança tinha 100 cm aos 4 anos e 110 cm aos 6. Quanto media aos 5, aproximadamente?', '105 cm', 'Meio do caminho.'],
   intro: 'Com dados que seguem uma tendência, podemos estimar valores intermediários (interpolar) ou futuros (extrapolar). Interpolar costuma ser seguro; extrapolar pode falhar, porque a tendência pode mudar.',
-  concepts: [
-    ['Interpolação', 'Estimar entre valores conhecidos.'],
-    ['Interpolação linear', 'Supor que entre dois pontos a variação é constante: usar a reta que os liga.'],
-    ['Extrapolação', 'Estimar fora do intervalo observado; mais arriscado.'],
-  ],
+  concepts: [['Interpolação', 'Estimar um valor que fica entre valores que você já conhece.'], ['Interpolação linear', 'Supor que, entre dois pontos conhecidos, a mudança é constante, e usar a reta que liga os dois.'], ['Extrapolação', 'Estimar um valor fora dos dados que você tem (por exemplo, o futuro). É bem mais arriscado, porque a tendência pode mudar.']],
   steps: [
     ['Ache a taxa de variação entre os pontos.', 'Δy/Δx.'],
     ['Multiplique pela distância até o valor procurado e some ao ponto inicial.', 'Reta entre os pontos.'],
@@ -159,12 +138,7 @@ const t05 = lesson(23, 5, {
   objective: 'Ler dados ao longo do tempo identificando tendência, sazonalidade e variações irregulares, e usar médias móveis.',
   diagnostic: ['Vendas de sorvete são maiores no verão todo ano. Como se chama esse padrão?', 'Sazonalidade', 'Repete-se a cada ano.'],
   intro: 'Séries temporais são dados medidos em sequência no tempo: temperatura diária, vendas mensais, inflação anual. Separar a tendência de longo prazo dos ciclos e do ruído ajuda a entender e a prever.',
-  concepts: [
-    ['Tendência', 'Direção geral de longo prazo (subida, queda, estabilidade).'],
-    ['Sazonalidade', 'Padrão que se repete em períodos fixos (meses, estações).'],
-    ['Irregular', 'Variações aleatórias ou eventos únicos.'],
-    ['Média móvel', 'Média dos últimos k valores; suaviza o ruído e mostra a tendência.'],
-  ],
+  concepts: [['Tendência', 'É a direção geral ao longo de muito tempo: subindo, caindo ou estável.'], ['Sazonalidade', 'É um padrão que se repete sempre na mesma época, como as vendas que sobem todo dezembro.'], ['Variações irregulares', 'São altos e baixos por acaso ou por eventos únicos.'], ['Média móvel', 'É a média dos últimos k valores, recalculada a cada período. Ela suaviza os sobe e desce e deixa a tendência mais visível.']],
   steps: [
     ['Plote os dados no tempo (gráfico de linhas).', 'Visualiza o padrão.'],
     ['Procure repetições periódicas e a direção geral.', 'Sazonalidade e tendência.'],
@@ -197,12 +171,7 @@ const t06 = lesson(23, 6, {
   objective: 'Ler boxplots (diagramas de caixa), identificando mínimo, quartis, mediana, máximo e valores atípicos, e comparar grupos.',
   diagnostic: ['O que a mediana divide?', 'Os dados ordenados ao meio', '50% abaixo e 50% acima.'],
   intro: 'O boxplot resume um conjunto de dados em cinco números: mínimo, Q1, mediana, Q3 e máximo. A caixa mostra a metade central dos dados; as hastes mostram o resto. É ótimo para comparar grupos lado a lado.',
-  concepts: [
-    ['Caixa', 'Vai de Q1 a Q3; contém os 50% centrais. A linha dentro é a mediana.'],
-    ['Hastes', 'Vão até o menor e o maior valor não atípicos.'],
-    ['Pontos isolados', 'Valores atípicos (outliers).'],
-    ['Assimetria', 'Mediana fora do centro da caixa ou haste longa de um lado indicam assimetria.'],
-  ],
+  concepts: [['A caixa', 'Vai do Q1 ao Q3 e guarda os 50% de dados do meio. A linha dentro da caixa é a mediana.'], ['As hastes', 'São os “bigodes” que saem da caixa e vão até o menor e o maior valor que não são atípicos.'], ['Pontos soltos', 'São os valores atípicos (outliers), muito diferentes do resto.'], ['Assimetria', 'Se a mediana não está no meio da caixa, ou um bigode é bem mais comprido, os dados estão mais espalhados para um lado.']],
   steps: [
     ['Leia os cinco números no eixo.', 'Mín, Q1, Mediana, Q3, Máx.'],
     ['Calcule AIQ = Q3 − Q1 e a amplitude.', 'Dispersão.'],
@@ -235,11 +204,7 @@ const t07 = lesson(23, 7, {
   objective: 'Reconhecer a distribuição normal e usar a regra 68–95–99,7 para estimar porcentagens.',
   diagnostic: ['Alturas de adultos: há mais pessoas perto da média ou nos extremos?', 'Perto da média', 'Extremos são raros.'],
   intro: 'Muitas medidas naturais (altura, erros de medida, notas de grandes provas) se distribuem em forma de sino: a maioria perto da média, poucos nos extremos. É a distribuição normal, descrita pela média e pelo desvio padrão.',
-  concepts: [
-    ['Forma', 'Curva em sino, simétrica em torno da média; média = mediana = moda.'],
-    ['Regra 68–95–99,7', 'Cerca de 68% dos dados ficam a até 1 desvio padrão da média; 95% a até 2; 99,7% a até 3.'],
-    ['Escore z', 'z = (x − média)/σ: quantos desvios padrão x está da média.'],
-  ],
+  concepts: [['Forma de sino', 'Muitos dados (altura, notas, erros de medida) se distribuem num formato de sino: a maioria perto da média e poucos nos extremos. Média, mediana e moda ficam no mesmo lugar.'], ['Regra 68–95–99,7', 'Cerca de 68% dos dados ficam a até 1 desvio padrão da média; 95% a até 2; e 99,7% a até 3.'], ['Escore z', 'z = (valor − média) ÷ desvio padrão. Diz quantos desvios padrão o valor está acima (z positivo) ou abaixo (z negativo) da média.']],
   steps: [
     ['Ache a média e o desvio padrão.', 'Parâmetros da curva.'],
     ['Calcule quantos desvios o valor está da média (z).', 'Posição relativa.'],
@@ -272,12 +237,7 @@ const t08 = lesson(23, 8, {
   objective: 'Usar média, dispersão e margem de erro para tomar decisões e avaliar se diferenças são relevantes.',
   diagnostic: ['Duas lâmpadas duram em média 1 000 h. Uma varia entre 950 e 1 050 h; outra entre 200 e 1 800 h. Qual você compraria?', 'A primeira', 'É mais previsível.'],
   intro: 'Decidir bem com dados exige olhar além da média: quanto os resultados variam, quão grande é a amostra e qual a margem de erro. Diferenças pequenas podem ser só acaso.',
-  concepts: [
-    ['Média e dispersão juntas', 'A média diz o centro; o desvio padrão diz o risco.'],
-    ['Margem de erro', 'Pesquisas dão um intervalo: 52% ± 3 pontos significa algo entre 49% e 55%.'],
-    ['Empate técnico', 'Se os intervalos se sobrepõem, a diferença pode ser acaso.'],
-    ['Amostra maior', 'Reduz a margem de erro (aproximadamente pela raiz do tamanho).'],
-  ],
+  concepts: [['Centro e espalhamento', 'A média diz onde está o centro; o desvio padrão diz o quanto os valores variam, ou seja, o “risco” ou a imprevisibilidade.'], ['Margem de erro', 'Uma pesquisa dá uma faixa, não um número exato: 52% com margem de 3 pontos quer dizer algo entre 49% e 55%.'], ['Empate técnico', 'Se as faixas de dois candidatos se encostam ou se cruzam, a diferença pode ser só acaso.'], ['Amostra maior', 'Diminui a margem de erro. Mas, para cortar a margem pela metade, é preciso uma amostra cerca de 4 vezes maior.']],
   steps: [
     ['Compare as médias.', 'Centro.'],
     ['Compare as dispersões ou as margens de erro.', 'Risco e incerteza.'],

@@ -6,12 +6,7 @@ const t01 = lesson(20, 1, {
   objective: 'Descrever o espaço amostral de um experimento aleatório e identificar eventos como subconjuntos dele.',
   diagnostic: ['Ao lançar um dado, quais resultados são possíveis?', '1, 2, 3, 4, 5, 6', 'Esse é o espaço amostral.'],
   intro: 'Um experimento aleatório tem resultados que não sabemos de antemão, como lançar um dado. O conjunto de todos os resultados possíveis é o espaço amostral Ω; um evento é qualquer parte dele.',
-  concepts: [
-    ['Experimento aleatório', 'Repetido nas mesmas condições, pode dar resultados diferentes.'],
-    ['Espaço amostral (Ω)', 'Conjunto de todos os resultados possíveis.'],
-    ['Evento', 'Subconjunto de Ω. Ex.: "sair par" = {2, 4, 6}.'],
-    ['Eventos especiais', 'Certo (= Ω), impossível (vazio), e eventos excludentes (sem elementos em comum).'],
-  ],
+  concepts: [['Experimento aleatório', 'É algo que, repetido do mesmo jeito, pode dar resultados diferentes: jogar um dado, sortear um nome.'], ['Espaço amostral (Ω)', 'É a lista de todos os resultados possíveis. Num dado: {1, 2, 3, 4, 5, 6}.'], ['Evento', 'É um pedaço do espaço amostral que nos interessa. “Sair par” = {2, 4, 6}.'], ['Eventos especiais', 'Certo: sempre acontece (é o Ω inteiro). Impossível: nunca acontece (vazio). Excludentes: não podem acontecer juntos.']],
   steps: [
     ['Liste todos os resultados possíveis (use PFC ou árvore se forem muitos).', 'Forma Ω.'],
     ['Escreva o evento como conjunto.', 'Destaca os resultados favoráveis.'],
@@ -44,11 +39,7 @@ const t02 = lesson(20, 2, {
   objective: 'Calcular probabilidades quando todos os resultados têm a mesma chance: P = casos favoráveis ÷ casos possíveis.',
   diagnostic: ['Qual a chance de sair cara numa moeda honesta?', '1/2', '1 favorável em 2 possíveis.'],
   intro: 'Se todos os resultados são igualmente prováveis, a probabilidade de um evento é a fração dos resultados que o favorecem. Ela vai de 0 (impossível) a 1 (certo).',
-  concepts: [
-    ['Fórmula de Laplace', 'P(A) = n(A)/n(Ω).'],
-    ['Escala', '0 ≤ P ≤ 1; também se escreve em porcentagem.'],
-    ['Condição', 'Só vale se os resultados forem equiprováveis (dado honesto, sorteio justo).'],
-  ],
+  concepts: [['A conta básica', 'Probabilidade = casos favoráveis ÷ casos possíveis. Sair par num dado: 3 ÷ 6 = 1/2.'], ['De 0 a 1', 'A probabilidade fica entre 0 (impossível) e 1 (certo). Também se escreve em porcentagem: 1/2 = 50%.'], ['Condição', 'Só vale se todos os resultados tiverem a mesma chance (dado honesto, sorteio justo). Isso é ser “equiprovável”.']],
   steps: [
     ['Conte n(Ω).', 'Total de resultados equiprováveis.'],
     ['Conte n(A).', 'Resultados favoráveis.'],
@@ -81,10 +72,7 @@ const t03 = lesson(20, 3, {
   objective: 'Usar P(não A) = 1 − P(A) para simplificar cálculos, especialmente com "pelo menos um".',
   diagnostic: ['Se a chance de chover é 30%, qual a de não chover?', '70%', '100% − 30%.'],
   intro: 'Um evento e o seu complementar cobrem todos os resultados. Muitas vezes é bem mais fácil calcular a chance de algo não acontecer e subtrair de 1.',
-  concepts: [
-    ['Complementar', 'Ā é "A não acontece". P(A) + P(Ā) = 1.'],
-    ['Pelo menos um', 'P(pelo menos um) = 1 − P(nenhum).'],
-  ],
+  concepts: [['O contrário', 'O complementar de A é “A não acontecer”. As duas chances somam 1: P(não A) = 1 − P(A).'], ['Pelo menos um', 'É mais fácil pelo contrário: P(pelo menos um) = 1 − P(nenhum).']],
   steps: [
     ['Veja se o complementar é mais simples.', '"Pelo menos um" é o caso típico.'],
     ['Calcule P do complementar.', 'Geralmente um só caso.'],
@@ -117,12 +105,7 @@ const t04 = lesson(20, 4, {
   objective: 'Calcular P(A ∪ B) e P(A ∩ B) usando P(A ∪ B) = P(A) + P(B) − P(A ∩ B).',
   diagnostic: ['Num dado, quantos números são pares ou maiores que 4?', '4', '{2, 4, 5, 6}.'],
   intro: 'A união "A ou B" reúne os resultados de qualquer um dos eventos; a interseção "A e B" pega os comuns. Somando P(A) e P(B), a interseção conta duas vezes, por isso subtraímos uma vez.',
-  concepts: [
-    ['União', 'A ∪ B: acontece A, B ou ambos.'],
-    ['Interseção', 'A ∩ B: acontecem A e B.'],
-    ['Fórmula', 'P(A ∪ B) = P(A) + P(B) − P(A ∩ B).'],
-    ['Excludentes', 'Se A ∩ B = ∅, P(A ∪ B) = P(A) + P(B).'],
-  ],
+  concepts: [['União (“ou”)', 'A ∪ B: acontece A, ou B, ou os dois.'], ['Interseção (“e”)', 'A ∩ B: acontecem A e B ao mesmo tempo.'], ['Fórmula da união', 'P(A ou B) = P(A) + P(B) − P(A e B). Tira-se a interseção porque ela foi contada duas vezes.'], ['Sem nada em comum', 'Se A e B não podem acontecer juntos, basta somar: P(A ou B) = P(A) + P(B).']],
   steps: [
     ['Calcule P(A) e P(B).', 'Partes da união.'],
     ['Encontre a interseção.', 'Resultados comuns.'],
@@ -155,12 +138,7 @@ const t05 = lesson(20, 5, {
   objective: 'Reconhecer eventos independentes e calcular P(A ∩ B) = P(A)·P(B).',
   diagnostic: ['Lançando uma moeda duas vezes, qual a chance de duas caras?', '1/4', '1/2·1/2.'],
   intro: 'Dois eventos são independentes quando um acontecer não muda a chance do outro, como lançamentos de moeda ou sorteios com reposição. Nesse caso, a chance de ambos é o produto.',
-  concepts: [
-    ['Independência', 'P(A ∩ B) = P(A)·P(B).'],
-    ['Com reposição', 'Sorteios com reposição são independentes.'],
-    ['Sem reposição', 'A segunda retirada depende da primeira: não são independentes.'],
-    ['Falácia do apostador', 'Uma moeda não "lembra" resultados anteriores.'],
-  ],
+  concepts: [['Independentes', 'Um não muda a chance do outro. Aí P(A e B) = P(A) × P(B). Duas moedas: cara e cara = 1/2 × 1/2 = 1/4.'], ['Com reposição', 'Sortear, devolver e sortear de novo: os sorteios são independentes.'], ['Sem reposição', 'Sem devolver, o segundo sorteio depende do primeiro (sobrou menos coisa): não são independentes.'], ['A moeda não tem memória', 'Depois de 5 caras seguidas, a chance de cara na próxima continua 1/2.']],
   steps: [
     ['Verifique se um evento afeta o outro.', 'Condição para multiplicar direto.'],
     ['Calcule cada probabilidade isoladamente.', 'P(A) e P(B).'],
@@ -193,12 +171,7 @@ const t06 = lesson(20, 6, {
   objective: 'Calcular P(A | B), a probabilidade de A sabendo que B ocorreu, por redução do espaço amostral ou por P(A ∩ B)/P(B).',
   diagnostic: ['Saiu um número par no dado. Qual a chance de ser o 2?', '1/3', 'Os pares são 2, 4, 6.'],
   intro: 'Uma informação nova muda as chances. Sabendo que B aconteceu, o espaço amostral fica restrito a B, e só contam os casos de A dentro de B.',
-  concepts: [
-    ['Definição', 'P(A | B) = P(A ∩ B)/P(B).'],
-    ['Redução', 'Com casos equiprováveis: P(A | B) = n(A ∩ B)/n(B).'],
-    ['Multiplicação', 'P(A ∩ B) = P(B)·P(A | B).'],
-    ['Tabelas', 'Tabelas de dupla entrada facilitam: olhe só a linha ou coluna da condição.'],
-  ],
+  concepts: [['A ideia', 'P(A | B) é a chance de A sabendo que B já aconteceu. A informação nova diminui o espaço amostral.'], ['Contando casos', 'Com casos igualmente prováveis: P(A | B) = casos de A e B ÷ casos de B. Ex.: num dado, sabendo que saiu par, a chance de ser 6 é 1/3.'], ['Fórmula', 'P(A | B) = P(A e B) ÷ P(B). Ao contrário: P(A e B) = P(B) × P(A | B).'], ['Tabelas ajudam', 'Numa tabela de dupla entrada, olhe só a linha (ou coluna) da condição dada.']],
   steps: [
     ['Identifique a condição (o que já se sabe).', 'Ela vira o novo espaço amostral.'],
     ['Conte os casos de A dentro da condição.', 'Interseção.'],
@@ -231,11 +204,7 @@ const t07 = lesson(20, 7, {
   objective: 'Usar permutações, arranjos e combinações para contar casos favoráveis e possíveis.',
   diagnostic: ['Quantos grupos de 2 pessoas existem entre 5?', '10', 'C(5, 2) = 10.'],
   intro: 'Quando os casos são muitos para listar, usamos a análise combinatória para contar o numerador e o denominador da probabilidade. A regra de ouro: os dois devem ser contados do mesmo jeito (com ou sem ordem).',
-  concepts: [
-    ['Coerência', 'Se o total usa combinação, os favoráveis também devem usar.'],
-    ['Loteria', 'P(acertar) = 1/C(n, p).'],
-    ['Grupos com condição', 'Favoráveis = produto das combinações de cada tipo.'],
-  ],
+  concepts: [['Mesmo jeito de contar', 'Se você contou os casos possíveis com combinação, conte os favoráveis com combinação também.'], ['Loteria', 'A chance de acertar é 1 ÷ (número de jogos possíveis). Ex.: 6 números entre 60: 1 em C(60, 6) = 1 em 50 063 860.'], ['Grupos com condição', 'Favoráveis = multiplicação das combinações de cada tipo. Ex.: 2 meninas de 5 e 1 menino de 4: C(5, 2) × C(4, 1).']],
   steps: [
     ['Conte o total de resultados (geralmente uma combinação).', 'Denominador.'],
     ['Conte os favoráveis com o mesmo método.', 'Numerador.'],
@@ -268,11 +237,7 @@ const t08 = lesson(20, 8, {
   objective: 'Calcular probabilidades em experimentos de várias etapas com árvores, multiplicando ao longo dos ramos e somando caminhos.',
   diagnostic: ['Em uma árvore, como combinamos as probabilidades ao longo de um mesmo caminho?', 'Multiplicando', 'Etapas sucessivas multiplicam.'],
   intro: 'Muitos problemas têm etapas: tirar duas cartas, passar por dois semáforos, fazer um exame. Na árvore de probabilidades, multiplicamos ao longo de um caminho e somamos os caminhos que levam ao mesmo resultado.',
-  concepts: [
-    ['Ao longo do caminho', 'Multiplique (usando probabilidades condicionais se as etapas dependem).'],
-    ['Entre caminhos', 'Some os caminhos que dão o evento desejado.'],
-    ['Probabilidade total', 'P(A) = P(B)·P(A | B) + P(B̄)·P(A | B̄).'],
-  ],
+  concepts: [['Ao longo de um caminho', 'Na árvore, multiplique as probabilidades dos galhos de um mesmo caminho (usando a condicional se uma etapa depende da outra).'], ['Entre caminhos', 'Some os caminhos que levam ao resultado que você quer.'], ['Probabilidade total', 'P(A) = P(B) × P(A | B) + P(não B) × P(A | não B): some as chances de chegar em A por cada caminho.']],
   steps: [
     ['Desenhe a árvore com as probabilidades em cada galho.', 'Os galhos de cada nó somam 1.'],
     ['Multiplique ao longo dos caminhos que interessam.', 'Chance de cada caminho.'],

@@ -6,12 +6,7 @@ const t01 = lesson(12, 1, {
   objective: 'Reconhecer padrões em sequências numéricas e de figuras, escrever termos seguintes e uma regra para o termo geral.',
   diagnostic: ['Qual o próximo termo de 3, 7, 11, 15, …?', '19', 'Cada termo soma 4.'],
   intro: 'Uma sequência é uma lista ordenada: 1º termo, 2º termo, 3º… Descobrir a regra que gera os termos permite prever qualquer posição sem escrever todos.',
-  concepts: [
-    ['Sequência', 'Lista ordenada (a₁, a₂, a₃, …); aₙ é o termo da posição n.'],
-    ['Lei de formação por posição', 'aₙ dado por uma fórmula em n: aₙ = 2n + 1 dá 3, 5, 7, …'],
-    ['Lei por recorrência', 'Cada termo depende do anterior: a₁ = 2 e aₙ = aₙ₋₁ + 3.'],
-    ['Padrões geométricos', 'Contar elementos de figuras (palitos, bolinhas) gera sequências.'],
-  ],
+  concepts: [['Sequência', 'É uma lista de números em ordem: 1º termo, 2º termo, 3º termo… Escrevemos a₁, a₂, a₃, e aₙ é o termo que está na posição n.'], ['Regra pela posição', 'Uma fórmula diz o termo a partir da posição: aₙ = 2n + 1 gera 3, 5, 7, … (para n = 1, 2, 3, …).'], ['Regra pelo anterior', 'Cada termo é calculado a partir do anterior: começa em 2 e soma 3 a cada passo → 2, 5, 8, 11, …'], ['Padrões com figuras', 'Contar palitos ou bolinhas de figuras que vão crescendo também gera sequências.']],
   steps: [
     ['Compare termos vizinhos: diferença ou razão constantes?', 'Revela o tipo de padrão.'],
     ['Escreva a regra em palavras e depois em fórmula.', 'A fórmula permite calcular qualquer termo.'],
@@ -44,12 +39,7 @@ const t02 = lesson(12, 2, {
   objective: 'Reconhecer progressões aritméticas, calcular a razão e usar aₙ = a₁ + (n − 1)r.',
   diagnostic: ['Qual a razão da PA 10, 7, 4, 1, …?', '−3', 'Cada termo menos o anterior: 7 − 10 = −3.'],
   intro: 'Uma progressão aritmética (PA) é uma sequência em que se soma sempre o mesmo número. Prestações fixas somadas, degraus de uma escada, salários com aumento fixo: tudo PA.',
-  concepts: [
-    ['PA', 'Sequência em que aₙ − aₙ₋₁ = r (razão) é constante.'],
-    ['Termo geral', 'aₙ = a₁ + (n − 1)r: do 1º termo, dão-se n − 1 passos de tamanho r.'],
-    ['Tipo', 'r > 0 crescente; r < 0 decrescente; r = 0 constante.'],
-    ['Termo médio', 'Em três termos consecutivos, o do meio é a média dos outros dois.'],
-  ],
+  concepts: [['PA (progressão aritmética)', 'É uma sequência em que se soma sempre o mesmo número para ir de um termo ao próximo. Esse número é a razão r. Ex.: 3, 7, 11, 15… tem r = 4.'], ['Termo geral', 'aₙ = a₁ + (n − 1) · r. Do 1º termo até o termo n você dá n − 1 passos de tamanho r. Ex.: 10º termo de 3, 7, 11… = 3 + 9 · 4 = 39.'], ['Tipos', 'r positivo: a PA cresce. r negativo: diminui. r = 0: todos os termos são iguais.'], ['Termo do meio', 'Em três termos seguidos, o do meio é a média dos outros dois: 7 = (3 + 11) ÷ 2.']],
   steps: [
     ['Calcule r = a₂ − a₁ e confira em outro par.', 'Confirma que é PA.'],
     ['Use aₙ = a₁ + (n − 1)r para o termo pedido ou para achar n.', 'Evita listar todos os termos.'],
@@ -82,11 +72,7 @@ const t03 = lesson(12, 3, {
   objective: 'Calcular a soma dos n primeiros termos de uma PA com Sₙ = (a₁ + aₙ)·n/2.',
   diagnostic: ['Quanto é 1 + 2 + 3 + … + 10?', '55', 'Pares 1 + 10, 2 + 9… dão 11; são 5 pares.'],
   intro: 'Diz a história que Gauss, criança, somou 1 a 100 em segundos: juntou o primeiro com o último, o segundo com o penúltimo, e cada par dava 101. Essa é a ideia da soma da PA.',
-  concepts: [
-    ['Fórmula', 'Sₙ = (a₁ + aₙ)·n/2.'],
-    ['Por quê', 'Termos equidistantes dos extremos têm a mesma soma a₁ + aₙ; há n/2 desses pares.'],
-    ['Sem aₙ', 'Se não souber aₙ, calcule antes: aₙ = a₁ + (n − 1)r.'],
-  ],
+  concepts: [['Fórmula', 'Soma = (primeiro + último) × quantidade de termos ÷ 2. Ex.: 1 + 2 + … + 100 = (1 + 100) × 100 ÷ 2 = 5 050.'], ['Por que funciona', 'Junte o primeiro com o último, o segundo com o penúltimo e assim por diante: todos esses pares dão a mesma soma. Há metade da quantidade de termos em pares.'], ['Sem o último termo', 'Se você não sabe o último termo, calcule antes com aₙ = a₁ + (n − 1) · r.']],
   steps: [
     ['Identifique a₁, n e r.', 'São os dados da PA.'],
     ['Calcule aₙ se necessário.', 'A fórmula precisa do último termo.'],
@@ -119,12 +105,7 @@ const t04 = lesson(12, 4, {
   objective: 'Reconhecer progressões geométricas, calcular a razão q e usar aₙ = a₁·qⁿ⁻¹.',
   diagnostic: ['Qual a razão da PG 3, 6, 12, 24, …?', '2', 'Cada termo dividido pelo anterior dá 2.'],
   intro: 'Uma progressão geométrica (PG) multiplica sempre pelo mesmo número. É o padrão de bactérias que dobram, de juros compostos e de um boato que se espalha.',
-  concepts: [
-    ['PG', 'Sequência em que aₙ ÷ aₙ₋₁ = q (razão) é constante.'],
-    ['Termo geral', 'aₙ = a₁·qⁿ⁻¹: n − 1 multiplicações por q.'],
-    ['Comportamento', 'q > 1 (com a₁ > 0) cresce; 0 < q < 1 decresce; q < 0 alterna sinais.'],
-    ['Termo médio', 'Em três termos consecutivos, o do meio ao quadrado é o produto dos outros dois.'],
-  ],
+  concepts: [['PG (progressão geométrica)', 'É uma sequência em que se multiplica sempre pelo mesmo número para ir ao próximo termo. Esse número é a razão q. Ex.: 2, 6, 18, 54… tem q = 3.'], ['Termo geral', 'aₙ = a₁ · qⁿ⁻¹: do 1º termo até o termo n há n − 1 multiplicações por q. Ex.: 5º termo de 2, 6, 18… = 2 · 3⁴ = 162.'], ['Como se comporta', 'q maior que 1 (com termos positivos): cresce cada vez mais rápido. q entre 0 e 1: diminui. q negativo: os sinais vão alternando.'], ['Termo do meio', 'Em três termos seguidos, o do meio ao quadrado é igual ao produto dos outros dois: 6² = 2 · 18.']],
   steps: [
     ['Calcule q = a₂/a₁ e confira em outro par.', 'Confirma que é PG.'],
     ['Use aₙ = a₁·qⁿ⁻¹.', 'Potências substituem multiplicações repetidas.'],
@@ -157,11 +138,7 @@ const t05 = lesson(12, 5, {
   objective: 'Calcular a soma dos n primeiros termos de uma PG com Sₙ = a₁(qⁿ − 1)/(q − 1).',
   diagnostic: ['Quanto é 1 + 2 + 4 + 8 + 16?', '31', 'É 2⁵ − 1.'],
   intro: 'Se você guarda 1 real hoje, 2 amanhã, 4 depois… quanto terá em 10 dias? Somar termos de PG cresce muito rápido, e a fórmula evita somar um por um.',
-  concepts: [
-    ['Fórmula', 'Sₙ = a₁(qⁿ − 1)/(q − 1), para q ≠ 1.'],
-    ['Por quê', 'Sₙ·q − Sₙ cancela quase todos os termos: sobra a₁qⁿ − a₁.'],
-    ['q = 1', 'Todos os termos iguais: Sₙ = n·a₁.'],
-  ],
+  concepts: [['Fórmula', 'Sₙ = a₁ · (qⁿ − 1) ÷ (q − 1), para q diferente de 1. Ex.: 1 + 2 + 4 + 8 + 16 = 1 · (2⁵ − 1) ÷ (2 − 1) = 31.'], ['Por que funciona', 'Multiplicando a soma por q, quase todos os termos se repetem. Ao subtrair as duas somas, eles se cancelam e sobra só a₁qⁿ − a₁.'], ['Se q = 1', 'Todos os termos são iguais: a soma é n vezes o primeiro termo.']],
   steps: [
     ['Identifique a₁, q e n.', 'São os dados da fórmula.'],
     ['Calcule qⁿ com cuidado.', 'É a parte que mais cresce.'],
@@ -194,11 +171,7 @@ const t06 = lesson(12, 6, {
   objective: 'Modelar aumentos e reduções percentuais repetidos como PG e comparar crescimento geométrico com aritmético.',
   diagnostic: ['Um valor de 100 aumenta 10% duas vezes seguidas. Quanto fica?', '121', '100·1,1·1,1 = 121.'],
   intro: 'Quando algo cresce uma porcentagem fixa por período (população, preços, seguidores), cada valor é o anterior multiplicado pelo mesmo fator: é uma PG. Com o tempo, ela sempre ultrapassa qualquer crescimento por soma fixa.',
-  concepts: [
-    ['Fator de crescimento', 'Aumento de i%: multiplica por (1 + i/100). Redução de i%: por (1 − i/100).'],
-    ['Modelo', 'Vₙ = V₀·(1 + i)ⁿ, com i em decimal: uma PG de razão 1 + i.'],
-    ['Geométrico × aritmético', 'Somar sempre o mesmo valor (PA) cresce em linha reta; multiplicar (PG) cresce cada vez mais rápido.'],
-  ],
+  concepts: [['Fator de crescimento', 'Aumentar 5% por período é multiplicar por 1,05 a cada período. Diminuir 5% é multiplicar por 0,95.'], ['O modelo', 'Valor depois de n períodos = valor inicial × (1 + taxa)ⁿ. É uma PG de razão 1 + taxa.'], ['Somar × multiplicar', 'Somar sempre o mesmo valor (PA) cresce em linha reta. Multiplicar sempre pelo mesmo fator (PG) cresce cada vez mais rápido.']],
   steps: [
     ['Transforme a taxa em fator: 5% → 1,05; −20% → 0,8.', 'É a razão da PG.'],
     ['Escreva Vₙ = V₀·fatorⁿ.', 'n é o número de períodos.'],
@@ -231,12 +204,7 @@ const t07 = lesson(12, 7, {
   objective: 'Calcular termos de sequências definidas por recorrência, incluindo a de Fibonacci, e reconhecer PA e PG nessa forma.',
   diagnostic: ['Se a₁ = 1, a₂ = 1 e cada termo é a soma dos dois anteriores, qual é a₆?', '8', '1, 1, 2, 3, 5, 8.'],
   intro: 'Algumas sequências são mais fáceis de descrever dizendo como passar de um termo ao próximo. Saldo do mês = saldo anterior + depósito; população = população anterior × fator. Isso é uma recorrência.',
-  concepts: [
-    ['Recorrência', 'Regra que dá aₙ a partir de termos anteriores, mais o(s) termo(s) inicial(is).'],
-    ['PA e PG', 'PA: aₙ = aₙ₋₁ + r. PG: aₙ = q·aₙ₋₁.'],
-    ['Fibonacci', 'F₁ = F₂ = 1 e Fₙ = Fₙ₋₁ + Fₙ₋₂: 1, 1, 2, 3, 5, 8, 13, …'],
-    ['Mistas', 'aₙ = q·aₙ₋₁ + c combina multiplicação e soma (ex.: saldo com juros e depósitos).'],
-  ],
+  concepts: [['Recorrência', 'É uma regra que calcula cada termo a partir dos anteriores. Para funcionar, precisa dizer também por onde começa.'], ['PA e PG nesse formato', 'PA: próximo = anterior + r. PG: próximo = anterior × q.'], ['Fibonacci', 'Começa com 1, 1 e cada termo é a soma dos dois anteriores: 1, 1, 2, 3, 5, 8, 13, …'], ['Mistas', 'Próximo = anterior × q + c junta multiplicação e soma. Ex.: saldo que rende juros e ainda recebe um depósito fixo todo mês.']],
   steps: [
     ['Anote os termos iniciais.', 'Sem eles a recorrência não começa.'],
     ['Aplique a regra passo a passo, em ordem.', 'Cada termo depende do anterior.'],
@@ -269,11 +237,7 @@ const t08 = lesson(12, 8, {
   objective: 'Usar PA e PG para modelar juros simples, juros compostos e depósitos periódicos.',
   diagnostic: ['R$ 1 000 a 10% ao ano, juros compostos, viram quanto em 2 anos?', 'R$ 1 210,00', '1 000·1,1² = 1 210.'],
   intro: 'Juros simples geram uma PA: a cada período soma-se o mesmo juro. Juros compostos geram uma PG: a cada período multiplica-se pelo mesmo fator. E guardar todo mês um valor fixo vira uma soma de PG.',
-  concepts: [
-    ['Juros simples (PA)', 'Mₙ = C + n·C·i: razão C·i.'],
-    ['Juros compostos (PG)', 'Mₙ = C(1 + i)ⁿ: razão 1 + i.'],
-    ['Depósitos periódicos', 'Depositando D no fim de cada período por n períodos a taxa i: total = D[(1 + i)ⁿ − 1]/i (soma de PG).'],
-  ],
+  concepts: [['Juros simples são uma PA', 'Todo período soma o mesmo valor de juros (capital × taxa). O montante cresce como uma PA.'], ['Juros compostos são uma PG', 'Todo período multiplica o saldo por (1 + taxa). O montante cresce como uma PG.'], ['Depósitos todo mês', 'Depositando o mesmo valor D no fim de cada mês, por n meses, a uma taxa i, o total acumulado é D · [(1 + i)ⁿ − 1] ÷ i. É a soma de uma PG.']],
   steps: [
     ['Decida se o juro é sobre o capital inicial (simples) ou sobre o saldo (composto).', 'Define PA ou PG.'],
     ['Escreva os primeiros termos para conferir o padrão.', 'Evita usar a fórmula errada.'],

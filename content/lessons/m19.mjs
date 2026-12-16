@@ -6,11 +6,7 @@ const t01 = lesson(19, 1, {
   objective: 'Contar possibilidades de escolhas em etapas multiplicando o número de opções de cada etapa.',
   diagnostic: ['Com 3 camisas e 2 calças, quantos looks diferentes?', '6', '3·2 = 6.'],
   intro: 'Quando uma escolha é feita em etapas independentes, o total de possibilidades é o produto das opções de cada etapa. É a regra mais importante da contagem: todas as outras derivam dela.',
-  concepts: [
-    ['Etapas', 'Divida a decisão em etapas sucessivas.'],
-    ['Multiplicação', 'Se a etapa 1 tem m opções e a etapa 2 tem n, o total é m·n.'],
-    ['Restrição na etapa', 'Comece pela etapa mais restrita.'],
-  ],
+  concepts: [['Em etapas', 'Divida a escolha em etapas, uma depois da outra. Ex.: montar um lanche = escolher o pão, depois o recheio, depois a bebida.'], ['Multiplique', 'Se a 1ª etapa tem 3 opções e a 2ª tem 4, o total de combinações é 3 × 4 = 12. Com mais etapas, continue multiplicando.'], ['Comece pelo mais difícil', 'Se alguma etapa tem restrição (por exemplo, “não pode começar com zero”), resolva essa primeiro.']],
   steps: [
     ['Liste as etapas da escolha.', 'Organiza o problema.'],
     ['Conte as opções de cada etapa.', 'Considere o que já foi usado.'],
@@ -43,11 +39,7 @@ const t08 = lesson(19, 8, {
   objective: 'Decidir quando somar (casos separados, "ou") e quando multiplicar (etapas, "e").',
   diagnostic: ['Vou de ônibus (3 linhas) ou de metrô (2 linhas). Quantas opções?', '5', 'Escolhas alternativas somam.'],
   intro: 'Contar exige decidir entre somar e multiplicar. Casos que não acontecem juntos ("ou") somam; etapas que acontecem em sequência ("e") multiplicam.',
-  concepts: [
-    ['Aditivo', 'Casos disjuntos (sem sobreposição): total = soma.'],
-    ['Multiplicativo', 'Etapas sucessivas: total = produto.'],
-    ['Combinação dos dois', 'Separe em casos; multiplique dentro de cada caso; some os casos.'],
-  ],
+  concepts: [['Soma: “ou”', 'Se a escolha é uma coisa OU outra, e os casos não se misturam, some. 5 sabores de sorvete ou 3 de picolé: 5 + 3 = 8 opções.'], ['Multiplicação: “e”', 'Se a escolha tem etapas, uma E depois outra, multiplique. Um sorvete e uma cobertura: 5 × 4 = 20.'], ['Juntando os dois', 'Separe em casos; multiplique dentro de cada caso; depois some os casos.']],
   steps: [
     ['Pergunte: é "um caso ou outro" ou "uma etapa e outra"?', 'Define a operação.'],
     ['Garanta que os casos não se sobrepõem.', 'Senão haveria contagem dupla.'],
@@ -80,11 +72,7 @@ const t02 = lesson(19, 2, {
   objective: 'Usar a árvore de possibilidades para listar e contar resultados de escolhas em etapas.',
   diagnostic: ['Lançando uma moeda duas vezes, quais os resultados?', 'CC, CK, KC, KK', '4 resultados.'],
   intro: 'A árvore desenha cada etapa como galhos. Cada caminho do início ao fim é uma possibilidade. Ela ajuda a visualizar e a não esquecer casos, especialmente quando as etapas têm opções diferentes.',
-  concepts: [
-    ['Galhos', 'Cada nível é uma etapa; cada galho é uma opção.'],
-    ['Caminhos', 'Cada caminho completo é um resultado.'],
-    ['Árvores irregulares', 'Quando uma escolha muda as opções seguintes, a árvore mostra isso.'],
-  ],
+  concepts: [['Galhos', 'Cada nível da árvore é uma etapa, e cada galho é uma opção daquela etapa.'], ['Caminhos', 'Cada caminho do começo até a ponta de um galho é um resultado possível. Contar as pontas é contar os resultados.'], ['Árvores tortas', 'Quando uma escolha muda as opções seguintes (ex.: sem repetir), a árvore mostra isso claramente: alguns galhos têm menos ramos.']],
   steps: [
     ['Desenhe a primeira etapa com seus galhos.', 'Início da árvore.'],
     ['De cada galho, desenhe as opções da etapa seguinte.', 'Considere o que já foi escolhido.'],
@@ -117,11 +105,7 @@ const t09 = lesson(19, 9, {
   objective: 'Calcular fatoriais e simplificar expressões com fatorial.',
   diagnostic: ['Quanto é 4·3·2·1?', '24', 'Isso é 4!.'],
   intro: 'O fatorial n! é o produto de todos os naturais de n até 1. Ele aparece sempre que contamos maneiras de ordenar coisas, e simplificar frações com fatoriais poupa muito cálculo.',
-  concepts: [
-    ['Definição', 'n! = n·(n − 1)·…·2·1.'],
-    ['Casos especiais', '1! = 1 e, por convenção, 0! = 1.'],
-    ['Recorrência', 'n! = n·(n − 1)!. Ex.: 7! = 7·6!.'],
-  ],
+  concepts: [['O que é', 'n! (lê-se “n fatorial”) é a multiplicação de n até 1: 5! = 5 · 4 · 3 · 2 · 1 = 120.'], ['Casos especiais', '1! = 1 e, por combinação, 0! = 1.'], ['Atalho', 'n! = n · (n − 1)!. Ex.: 7! = 7 · 6!. Isso ajuda a simplificar divisões: 7! ÷ 5! = 7 · 6 = 42.']],
   steps: [
     ['Escreva o fatorial maior até chegar ao menor.', 'Ex.: 8! = 8·7·6!.'],
     ['Corte os fatoriais iguais.', 'Simplifica sem calcular números enormes.'],
@@ -154,11 +138,7 @@ const t03 = lesson(19, 3, {
   objective: 'Contar as maneiras de ordenar n elementos distintos: Pₙ = n!.',
   diagnostic: ['De quantas formas 3 pessoas podem fazer fila?', '6', '3·2·1 = 6.'],
   intro: 'Permutar é trocar de lugar. Ordenando todos os n elementos distintos, há n opções para o primeiro lugar, n − 1 para o segundo, e assim por diante: n!.',
-  concepts: [
-    ['Permutação', 'Pₙ = n!.'],
-    ['Anagramas', 'Anagramas de uma palavra sem letras repetidas: n!.'],
-    ['Bloco', 'Elementos que devem ficar juntos viram um bloco; depois permute dentro do bloco.'],
-  ],
+  concepts: [['Permutar', 'É arrumar todos os elementos em fila, de todos os jeitos possíveis. Com n elementos diferentes, são n! jeitos. 3 pessoas numa fila: 3! = 6.'], ['Anagramas', 'Anagrama é uma “palavra” com as mesmas letras em outra ordem. Se não há letras repetidas, são n!: AMOR tem 4! = 24.'], ['Elementos grudados', 'Se alguns precisam ficar juntos, trate-os como um bloco só. Arrume os blocos e depois arrume quem está dentro do bloco.']],
   steps: [
     ['Verifique se todos os elementos são usados e distintos.', 'Condição da permutação simples.'],
     ['Aplique restrições primeiro (posições fixas, blocos).', 'Reduz o problema.'],
@@ -191,10 +171,7 @@ const t04 = lesson(19, 4, {
   objective: 'Contar ordenações quando há elementos repetidos, dividindo pelas trocas que não mudam o resultado.',
   diagnostic: ['Quantos anagramas tem OVO?', '3', 'OVO, OOV, VOO.'],
   intro: 'Se há letras iguais, trocá-las de lugar não cria uma palavra nova. Por isso dividimos n! pelos fatoriais das repetições.',
-  concepts: [
-    ['Fórmula', 'P = n!/(a!·b!·…), sendo a, b, … as quantidades de cada elemento repetido.'],
-    ['Caminhos em grade', 'Ir de um canto a outro com d passos à direita e c para cima: (d + c)!/(d!·c!).'],
-  ],
+  concepts: [['Fórmula', 'Quando há elementos repetidos, trocar dois iguais de lugar não cria nada novo. Divida pelos fatoriais das repetições: n! ÷ (a! · b! · …). Ex.: ARARA: 5! ÷ (3! · 2!) = 10.'], ['Caminhos numa grade', 'Ir de um canto ao outro dando d passos para a direita e c para cima: (d + c)! ÷ (d! · c!) caminhos.']],
   steps: [
     ['Conte o total de elementos n.', 'Numerador.'],
     ['Conte quantas vezes cada elemento se repete.', 'Denominador.'],
@@ -227,11 +204,7 @@ const t05 = lesson(19, 5, {
   objective: 'Contar escolhas ordenadas de p elementos entre n distintos: A(n, p) = n!/(n − p)!.',
   diagnostic: ['Entre 5 atletas, de quantas formas se distribuem ouro e prata?', '20', '5·4 = 20.'],
   intro: 'Arranjo é escolher parte dos elementos quando a ordem (ou a posição, ou o cargo) importa. Pódio, presidente e vice, senhas sem repetição: tudo arranjo.',
-  concepts: [
-    ['Fórmula', 'A(n, p) = n!/(n − p)! = n·(n − 1)·…, com p fatores.'],
-    ['Ordem importa', 'Trocar dois escolhidos gera um resultado diferente.'],
-    ['Teste', 'Troque dois escolhidos: mudou? Arranjo. Não mudou? Combinação.'],
-  ],
+  concepts: [['O que é', 'Escolher p elementos de n, numa ordem que importa. Ex.: 1º, 2º e 3º lugar entre 10 corredores: 10 · 9 · 8 = 720.'], ['Fórmula', 'A(n, p) = n! ÷ (n − p)!, que é o mesmo que multiplicar p números a partir de n, descendo.'], ['Como saber se é arranjo', 'Troque dois escolhidos de lugar. Mudou o resultado? É arranjo. Ficou igual? É combinação.']],
   steps: [
     ['Confirme que a ordem importa.', 'Teste da troca.'],
     ['Multiplique p fatores decrescentes a partir de n.', 'PFC sem repetição.'],
@@ -264,11 +237,7 @@ const t06 = lesson(19, 6, {
   objective: 'Contar escolhas de p elementos entre n quando a ordem não importa: C(n, p) = n!/(p!·(n − p)!).',
   diagnostic: ['Entre 4 amigos, quantas duplas diferentes?', '6', 'AB, AC, AD, BC, BD, CD.'],
   intro: 'Combinação é escolher um grupo sem se importar com a ordem: comissões, times, apostas de loteria. Partimos do arranjo e dividimos pelas p! ordens de cada grupo.',
-  concepts: [
-    ['Fórmula', 'C(n, p) = A(n, p)/p! = n!/(p!·(n − p)!).'],
-    ['Simetria', 'C(n, p) = C(n, n − p): escolher quem entra é escolher quem fica de fora.'],
-    ['Casos básicos', 'C(n, 0) = C(n, n) = 1; C(n, 1) = n.'],
-  ],
+  concepts: [['O que é', 'Escolher p elementos de n, quando a ordem não importa (um grupo, uma comissão). Ex.: escolher 3 de 5 amigos: C(5, 3) = 10.'], ['Fórmula', 'C(n, p) = n! ÷ [p! · (n − p)!]. É o arranjo dividido por p!, porque cada grupo foi contado p! vezes em ordens diferentes.'], ['Simetria', 'C(n, p) = C(n, n − p): escolher quem entra é o mesmo que escolher quem fica de fora.'], ['Casos fáceis', 'C(n, 0) = C(n, n) = 1 e C(n, 1) = n.']],
   steps: [
     ['Confirme que a ordem não importa.', 'Teste da troca.'],
     ['Calcule o arranjo e divida por p!.', 'Remove as ordens.'],
@@ -301,11 +270,7 @@ const t07 = lesson(19, 7, {
   objective: 'Resolver contagens com condições (incluir, excluir, "pelo menos um") usando casos, complemento e restrições primeiro.',
   diagnostic: ['De 10 senhas possíveis, 3 são proibidas. Quantas são válidas?', '7', 'Total menos proibidas.'],
   intro: 'Problemas reais vêm com condições: "pelo menos um", "sem que", "deve incluir". Três estratégias resolvem quase todos: tratar a restrição primeiro, dividir em casos e contar o complemento.',
-  concepts: [
-    ['Restrição primeiro', 'Resolva as posições ou escolhas obrigatórias antes.'],
-    ['Complemento', 'Desejados = total − indesejados. Ótimo para "pelo menos um".'],
-    ['Casos', 'Separe em casos que não se sobrepõem e some.'],
-  ],
+  concepts: [['Restrição primeiro', 'Resolva antes as posições ou escolhas obrigatórias, e depois o resto.'], ['Contar o contrário', 'Às vezes é mais fácil: desejados = total − indesejados. Ótimo para “pelo menos um”.'], ['Separar em casos', 'Divida em casos que não se misturam, conte cada um e some.']],
   steps: [
     ['Identifique a restrição.', 'É ela que muda a conta.'],
     ['Escolha a estratégia: fixar, complemento ou casos.', '"Pelo menos" costuma pedir complemento.'],

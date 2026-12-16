@@ -6,12 +6,7 @@ const t01 = lesson(13, 1, {
   objective: 'Reconhecer os elementos básicos da geometria e classificar e relacionar ângulos (complementares, suplementares e opostos pelo vértice).',
   diagnostic: ['Dois ângulos opostos pelo vértice medem 3x e 60°. Quanto vale x?', '20', 'Ângulos opostos pelo vértice são iguais: 3x = 60°.'],
   intro: 'Toda figura geométrica é feita de pontos, retas e ângulos. Antes de calcular áreas ou usar Pitágoras, vale dominar essa linguagem e as relações mais simples entre ângulos.',
-  concepts: [
-    ['Ponto, reta, semirreta e segmento', 'A reta é infinita nos dois sentidos; a semirreta tem origem e segue num sentido; o segmento AB tem duas extremidades e medida.'],
-    ['Ângulo', 'Abertura entre duas semirretas de mesma origem (vértice). Agudo < 90°, reto = 90°, obtuso entre 90° e 180°, raso = 180°.'],
-    ['Complementares e suplementares', 'Somam 90° (complementares) ou 180° (suplementares). Ângulos lado a lado sobre uma reta são suplementares.'],
-    ['Opostos pelo vértice', 'Quando duas retas se cruzam, os ângulos opostos são iguais.'],
-  ],
+  concepts: [['Reta, semirreta e segmento', 'A reta não tem começo nem fim. A semirreta tem um ponto de partida e segue para um lado só (como um raio de lanterna). O segmento AB vai de A até B: tem começo, fim e medida.'], ['Ângulo', 'É a abertura entre duas semirretas que saem do mesmo ponto (o vértice). Agudo: menos de 90°. Reto: 90° (canto de folha). Obtuso: entre 90° e 180°. Raso: 180° (meia volta).'], ['Complementares e suplementares', 'Complementares somam 90°; suplementares somam 180°. Dois ângulos lado a lado sobre uma reta sempre somam 180°.'], ['Opostos pelo vértice', 'Quando duas retas se cruzam, formam um “X”. Os ângulos de frente um para o outro são iguais.']],
   steps: [
     ['Identifique no desenho quais ângulos estão juntos numa reta (somam 180°) ou opostos (iguais).', 'São as duas relações mais usadas.'],
     ['Escreva a equação com as medidas.', 'Transforma o desenho em álgebra.'],
@@ -44,12 +39,7 @@ const t02 = lesson(13, 2, {
   objective: 'Identificar ângulos correspondentes, alternos e colaterais formados por paralelas e uma transversal, e usá-los para calcular medidas.',
   diagnostic: ['Duas paralelas são cortadas por uma transversal; um dos ângulos agudos mede 50°. Quanto medem os obtusos?', '130°', 'Agudo e obtuso somam 180°.'],
   intro: 'Trilhos de trem, linhas de um caderno e as ruas de um bairro planejado são paralelas. Quando uma reta as atravessa, formam-se 8 ângulos com apenas duas medidas diferentes.',
-  concepts: [
-    ['Paralelas', 'Retas no mesmo plano que nunca se encontram.'],
-    ['Correspondentes', 'Ocupam a mesma posição em cada cruzamento: são iguais.'],
-    ['Alternos internos e externos', 'Em lados opostos da transversal, ambos dentro (ou fora) das paralelas: são iguais.'],
-    ['Colaterais', 'Do mesmo lado da transversal, ambos internos (ou externos): somam 180°.'],
-  ],
+  concepts: [['Paralelas e transversal', 'Paralelas são retas que nunca se encontram, como trilhos de trem. A transversal é uma reta que corta as duas.'], ['Correspondentes', 'Estão na mesma posição em cada cruzamento (por exemplo, “em cima, à direita” nos dois). São iguais.'], ['Alternos', 'Ficam em lados opostos da transversal, os dois entre as paralelas (internos) ou os dois fora (externos). São iguais. Formam um “Z”.'], ['Colaterais', 'Ficam do mesmo lado da transversal, os dois entre as paralelas (ou os dois fora). Somam 180°.']],
   steps: [
     ['Confirme que as retas são paralelas.', 'As igualdades só valem com paralelas.'],
     ['Classifique os ângulos pela posição.', 'A posição diz se são iguais ou suplementares.'],
@@ -82,12 +72,7 @@ const t03 = lesson(13, 3, {
   objective: 'Classificar triângulos pelos lados e pelos ângulos e verificar a condição de existência (desigualdade triangular).',
   diagnostic: ['Existe triângulo com lados 2, 3 e 7?', 'Não', '2 + 3 = 5 < 7: os lados não se fecham.'],
   intro: 'O triângulo é a figura mais simples e mais rígida: por isso aparece em telhados, pontes e torres. Saber classificá-lo e reconhecer quando ele existe é o primeiro passo.',
-  concepts: [
-    ['Pelos lados', 'Equilátero (3 lados iguais), isósceles (2 iguais), escaleno (todos diferentes).'],
-    ['Pelos ângulos', 'Acutângulo (3 agudos), retângulo (um de 90°), obtusângulo (um obtuso).'],
-    ['Desigualdade triangular', 'Cada lado é menor que a soma dos outros dois. Basta conferir o maior.'],
-    ['Lados e ângulos', 'Ao maior lado opõe-se o maior ângulo; no isósceles, os ângulos da base são iguais.'],
-  ],
+  concepts: [['Pelos lados', 'Equilátero: os 3 lados iguais. Isósceles: 2 lados iguais. Escaleno: os 3 lados diferentes.'], ['Pelos ângulos', 'Acutângulo: os 3 ângulos agudos. Retângulo: tem um ângulo de 90°. Obtusângulo: tem um ângulo maior que 90°.'], ['Existe ou não existe?', 'Cada lado precisa ser menor que a soma dos outros dois. Basta conferir o maior lado: com 2, 3 e 6 não dá, porque 6 é maior que 2 + 3.'], ['Lado grande, ângulo grande', 'De frente para o maior lado fica o maior ângulo. No isósceles, os dois ângulos da base são iguais.']],
   steps: [
     ['Ordene os lados e verifique se o maior é menor que a soma dos outros.', 'Garante que o triângulo existe.'],
     ['Classifique pelos lados comparando as medidas.', 'Conta quantos são iguais.'],
@@ -120,12 +105,7 @@ const t04 = lesson(13, 4, {
   objective: 'Usar a soma dos ângulos internos do triângulo (180°), o ângulo externo e a soma dos ângulos internos de polígonos.',
   diagnostic: ['Dois ângulos de um triângulo medem 50° e 60°. Quanto mede o terceiro?', '70°', '180 − 110 = 70.'],
   intro: 'Recorte os três cantos de um triângulo de papel e junte-os: eles formam um ângulo raso, 180°. Essa propriedade resolve muitos problemas e se estende a qualquer polígono.',
-  concepts: [
-    ['Triângulo', 'Â + B̂ + Ĉ = 180°.'],
-    ['Ângulo externo', 'Cada ângulo externo é igual à soma dos dois internos não adjacentes.'],
-    ['Polígonos', 'Soma dos internos de um polígono de n lados: Sᵢ = (n − 2)·180°.'],
-    ['Externos', 'A soma dos ângulos externos de qualquer polígono convexo é 360°.'],
-  ],
+  concepts: [['No triângulo', 'Os três ângulos de qualquer triângulo somam 180°.'], ['Ângulo externo', 'É o ângulo de fora, formado ao prolongar um lado. Ele é igual à soma dos dois ângulos internos que não estão encostados nele.'], ['Nos polígonos', 'Um polígono de n lados pode ser dividido em n − 2 triângulos. Por isso a soma dos ângulos internos é (n − 2) · 180°. Quadrilátero: 2 · 180° = 360°.'], ['Ângulos externos', 'Em qualquer polígono convexo (sem “bico para dentro”), os ângulos externos somam 360°: é uma volta completa.']],
   steps: [
     ['Identifique quantos lados tem a figura.', 'Define a soma total.'],
     ['Escreva a equação: soma dos ângulos = total.', 'Traduz o problema.'],
@@ -158,11 +138,7 @@ const t06 = lesson(13, 6, {
   objective: 'Aplicar o teorema de Tales: um feixe de paralelas determina segmentos proporcionais em duas transversais.',
   diagnostic: ['Se a/b = 3/4 e b = 12, quanto vale a?', '9', 'a = 3·12/4.'],
   intro: 'Tales teria medido a altura de uma pirâmide comparando sombras. O teorema que leva seu nome diz que retas paralelas "cortam" outras retas em partes proporcionais.',
-  concepts: [
-    ['Feixe de paralelas', 'Três ou mais retas paralelas.'],
-    ['Teorema', 'Se duas transversais cortam um feixe de paralelas, os segmentos correspondentes são proporcionais: AB/BC = A′B′/B′C′.'],
-    ['No triângulo', 'Uma reta paralela a um lado divide os outros dois lados na mesma razão.'],
-  ],
+  concepts: [['Feixe de paralelas', 'São três ou mais retas paralelas, como as linhas de um caderno.'], ['O teorema', 'Se duas retas transversais cortam essas paralelas, os pedaços que se formam numa transversal são proporcionais aos pedaços da outra. Ex.: se numa os pedaços medem 2 e 3, e na outra o primeiro mede 4, o segundo mede 6.'], ['No triângulo', 'Uma reta paralela a um dos lados divide os outros dois lados na mesma proporção.']],
   steps: [
     ['Identifique as paralelas e as transversais.', 'O teorema exige paralelas.'],
     ['Escreva a proporção ligando segmentos correspondentes.', 'Mesma posição nas duas transversais.'],
@@ -195,11 +171,7 @@ const t05 = lesson(13, 5, {
   objective: 'Reconhecer triângulos congruentes e semelhantes pelos casos clássicos e calcular medidas pela razão de semelhança.',
   diagnostic: ['Um triângulo tem lados 3, 4 e 5; outro, semelhante, tem o menor lado 6. Quais os outros?', '8 e 10', 'Razão 2: tudo dobra.'],
   intro: 'Uma foto ampliada, uma maquete e um mapa são figuras semelhantes: mesma forma, tamanhos diferentes. Quando também o tamanho é igual, as figuras são congruentes.',
-  concepts: [
-    ['Congruência', 'Mesma forma e mesmo tamanho. Casos: LLL, LAL, ALA, LAAo.'],
-    ['Semelhança', 'Ângulos iguais e lados proporcionais. Para triângulos, basta AA (dois ângulos iguais).'],
-    ['Razão de semelhança k', 'Lados correspondentes: k. Perímetros: k. Áreas: k².'],
-  ],
+  concepts: [['Congruentes', 'Mesma forma e mesmo tamanho: um encaixa perfeitamente sobre o outro. Para triângulos, basta conferir alguns casos: LLL (três lados iguais), LAL, ALA ou LAAo (L = lado, A = ângulo).'], ['Semelhantes', 'Mesma forma, tamanhos diferentes, como uma foto ampliada. Os ângulos são iguais e os lados são proporcionais. Para triângulos, basta ter dois ângulos iguais (caso AA).'], ['Razão de semelhança', 'Se os lados de um são k vezes os do outro, o perímetro também é k vezes maior, mas a área é k · k vezes maior.']],
   steps: [
     ['Ache os ângulos iguais para identificar os lados correspondentes.', 'Lados opostos a ângulos iguais se correspondem.'],
     ['Calcule k com um par de lados conhecidos.', 'É a razão de ampliação.'],
@@ -232,12 +204,7 @@ const t07 = lesson(13, 7, {
   objective: 'Usar a² = b² + c² para calcular lados de triângulos retângulos e verificar se um triângulo é retângulo.',
   diagnostic: ['Um triângulo retângulo tem catetos 3 e 4. Quanto mede a hipotenusa?', '5', '3² + 4² = 25 = 5².'],
   intro: 'Quanto mede a diagonal da TV? Qual o comprimento da escada encostada no muro? Sempre que aparece um ângulo reto, Pitágoras liga os três lados.',
-  concepts: [
-    ['Hipotenusa e catetos', 'A hipotenusa é o lado oposto ao ângulo reto, o maior. Os outros dois são catetos.'],
-    ['Teorema', 'a² = b² + c² (hipotenusa ao quadrado = soma dos quadrados dos catetos).'],
-    ['Recíproca', 'Se a² = b² + c² vale para os lados, o triângulo é retângulo.'],
-    ['Ternas pitagóricas', '3-4-5, 5-12-13, 8-15-17 e múltiplos (6-8-10…).'],
-  ],
+  concepts: [['Hipotenusa e catetos', 'Num triângulo retângulo, a hipotenusa é o lado de frente para o ângulo reto, o maior de todos. Os outros dois lados são os catetos.'], ['O teorema', 'Hipotenusa² = cateto² + cateto² (a² = b² + c²). Ex.: catetos 3 e 4 → a² = 9 + 16 = 25 → a = 5.'], ['Ao contrário também vale', 'Se os lados de um triângulo obedecem a a² = b² + c², então ele é retângulo.'], ['Ternas famosas', '3-4-5, 5-12-13, 8-15-17 e seus múltiplos (6-8-10, 9-12-15…). Decorar ajuda a ganhar tempo.']],
   steps: [
     ['Identifique o ângulo reto e a hipotenusa.', 'A hipotenusa fica sozinha num lado da igualdade.'],
     ['Escreva a² = b² + c² com os dados.', 'Monta a equação.'],
@@ -270,11 +237,7 @@ const t08 = lesson(13, 8, {
   objective: 'Usar as relações entre altura, projeções, catetos e hipotenusa: h² = mn, b² = am, c² = an e ah = bc.',
   diagnostic: ['Num triângulo retângulo de catetos 6 e 8, quanto mede a altura relativa à hipotenusa?', '4,8', 'ah = bc: 10h = 48.'],
   intro: 'A altura baixada do ângulo reto divide o triângulo retângulo em dois triângulos semelhantes ao original. Dessa semelhança saem relações rápidas entre todas as medidas.',
-  concepts: [
-    ['Elementos', 'a = hipotenusa; b, c = catetos; h = altura sobre a hipotenusa; m, n = projeções dos catetos (m + n = a).'],
-    ['Relações', 'h² = m·n; b² = a·m; c² = a·n; a·h = b·c.'],
-    ['Origem', 'Os três triângulos (o grande e os dois menores) são semelhantes.'],
-  ],
+  concepts: [['Os nomes', 'a é a hipotenusa; b e c são os catetos; h é a altura que sai do ângulo reto até a hipotenusa; m e n são os dois pedaços em que a altura divide a hipotenusa (m + n = a).'], ['As relações', 'h² = m · n; b² = a · m; c² = a · n; a · h = b · c.'], ['De onde vêm', 'A altura divide o triângulo grande em dois menores, e os três são semelhantes (mesma forma). As relações saem das proporções entre eles.']],
   steps: [
     ['Desenhe e nomeie a, b, c, h, m, n.', 'Evita trocar as projeções.'],
     ['Escolha a relação que liga os dados ao que se pede.', 'Cada relação usa três medidas.'],

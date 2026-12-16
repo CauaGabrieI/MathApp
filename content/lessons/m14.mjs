@@ -6,12 +6,7 @@ const t01 = lesson(14, 1, {
   objective: 'Reconhecer polígonos e quadriláteros notáveis (paralelogramo, retângulo, losango, quadrado, trapézio) e suas propriedades, e contar diagonais.',
   diagnostic: ['Todo quadrado é retângulo?', 'Sim', 'O quadrado tem quatro ângulos retos, que é o que define o retângulo.'],
   intro: 'Polígonos são figuras planas fechadas formadas por segmentos. Os quadriláteros são os mais comuns no dia a dia: pisos, telas, terrenos. Cada tipo tem propriedades que ajudam nos cálculos.',
-  concepts: [
-    ['Polígono', 'Figura plana fechada por segmentos (lados). Nomes: triângulo (3), quadrilátero (4), pentágono (5), hexágono (6)…'],
-    ['Paralelogramo', 'Lados opostos paralelos e iguais; ângulos opostos iguais; diagonais se cortam ao meio.'],
-    ['Casos especiais', 'Retângulo: 4 ângulos retos. Losango: 4 lados iguais (diagonais perpendiculares). Quadrado: os dois ao mesmo tempo.'],
-    ['Trapézio e diagonais', 'Trapézio: só um par de lados paralelos (as bases). Um polígono de n lados tem d = n(n − 3)/2 diagonais.'],
-  ],
+  concepts: [['Polígono', 'É uma figura plana fechada formada por segmentos (os lados). Nomes pelo número de lados: triângulo (3), quadrilátero (4), pentágono (5), hexágono (6)…'], ['Paralelogramo', 'Quadrilátero com os lados opostos paralelos. Lados opostos são iguais, ângulos opostos são iguais, e as diagonais se cortam no meio.'], ['Retângulo, losango e quadrado', 'Retângulo: 4 ângulos retos. Losango: 4 lados iguais (e as diagonais se cruzam em 90°). Quadrado: é as duas coisas ao mesmo tempo.'], ['Trapézio e diagonais', 'Trapézio tem só um par de lados paralelos (as bases). Um polígono de n lados tem n(n − 3)/2 diagonais: o hexágono tem 6 · 3 ÷ 2 = 9.']],
   steps: [
     ['Verifique quais lados são paralelos e quais são iguais.', 'Define o tipo de quadrilátero.'],
     ['Confira ângulos e diagonais.', 'Distingue retângulo, losango e quadrado.'],
@@ -44,12 +39,7 @@ const t02 = lesson(14, 2, {
   objective: 'Calcular ângulos internos, externos e centrais de polígonos regulares e reconhecer quais pavimentam o plano.',
   diagnostic: ['Quanto mede cada ângulo interno de um hexágono regular?', '120°', '720° ÷ 6.'],
   intro: 'Polígono regular tem todos os lados e todos os ângulos iguais: o hexágono das colmeias, o octógono da placa "PARE". Por serem iguais, basta dividir as somas pelo número de lados.',
-  concepts: [
-    ['Regular', 'Lados iguais e ângulos iguais.'],
-    ['Ângulo interno', 'aᵢ = (n − 2)·180°/n.'],
-    ['Ângulo externo e central', 'aₑ = 360°/n; o ângulo central (no centro, entre dois vértices) também mede 360°/n.'],
-    ['Pavimentação', 'Um polígono regular cobre o plano sozinho se 360° for múltiplo do ângulo interno: só triângulo, quadrado e hexágono.'],
-  ],
+  concepts: [['Regular', 'Todos os lados iguais e todos os ângulos iguais, como o quadrado e o hexágono de um favo de mel.'], ['Ângulo interno', 'Divida a soma dos ângulos pelo número de lados: (n − 2) · 180° ÷ n. No hexágono: 720° ÷ 6 = 120°.'], ['Ângulo externo e central', 'Os dois medem 360° ÷ n. O central é o ângulo no centro da figura entre dois vértices vizinhos.'], ['Cobrir o chão', 'Um polígono regular cobre o piso sozinho, sem buracos, só se o ângulo interno couber certinho em 360°. Isso só acontece com triângulo, quadrado e hexágono.']],
   steps: [
     ['Ache n.', 'Tudo depende do número de lados.'],
     ['Comece pelo externo: 360°/n.', 'É a conta mais simples.'],
@@ -82,12 +72,7 @@ const t03 = lesson(14, 3, {
   objective: 'Calcular perímetros e áreas de retângulo, quadrado, paralelogramo, triângulo, losango e trapézio, inclusive de figuras compostas.',
   diagnostic: ['Qual a área de um retângulo de 8 m por 5 m?', '40 m²', '8 × 5.'],
   intro: 'Perímetro é o contorno (quanto de rodapé), área é o que está dentro (quanto de piso). As fórmulas das figuras principais derivam todas da área do retângulo.',
-  concepts: [
-    ['Retângulo e quadrado', 'A = b·h; quadrado A = ℓ².'],
-    ['Paralelogramo e triângulo', 'Paralelogramo A = b·h; triângulo A = b·h/2 (metade de um paralelogramo).'],
-    ['Losango e trapézio', 'Losango A = D·d/2; trapézio A = (B + b)·h/2.'],
-    ['Figuras compostas', 'Divida em figuras conhecidas e some (ou subtraia o que falta).'],
-  ],
+  concepts: [['Perímetro e área', 'Perímetro é a medida do contorno (some os lados). Área é o tamanho da superfície (quantos quadradinhos cabem dentro).'], ['Retângulo, quadrado e paralelogramo', 'Base × altura. No quadrado, lado × lado. A altura é sempre em pé, a 90° da base.'], ['Triângulo, losango e trapézio', 'Triângulo: base × altura ÷ 2 (é meio paralelogramo). Losango: diagonal maior × diagonal menor ÷ 2. Trapézio: (base maior + base menor) × altura ÷ 2.'], ['Figuras compostas', 'Divida a figura em pedaços conhecidos e some as áreas (ou calcule a figura grande e tire o que falta).']],
   steps: [
     ['Identifique a figura (ou divida em partes).', 'Cada parte tem fórmula própria.'],
     ['Use a altura perpendicular à base.', 'O lado inclinado não é altura.'],
@@ -120,12 +105,7 @@ const t04 = lesson(14, 4, {
   objective: 'Calcular a área de triângulos pela fórmula de Heron (conhecendo os 3 lados) e por A = (1/2)·a·b·sen θ.',
   diagnostic: ['Qual o semiperímetro de um triângulo de lados 5, 6 e 7?', '9', '(5 + 6 + 7)/2.'],
   intro: 'Nem sempre a altura do triângulo é conhecida. Com os três lados, a fórmula de Heron dá a área; com dois lados e o ângulo entre eles, usa-se o seno.',
-  concepts: [
-    ['Semiperímetro', 'p = (a + b + c)/2.'],
-    ['Heron', 'A = √[p(p − a)(p − b)(p − c)].'],
-    ['Com ângulo', 'A = (1/2)·a·b·sen θ, sendo θ o ângulo entre os lados a e b.'],
-    ['Equilátero', 'A = ℓ²√3/4.'],
-  ],
+  concepts: [['Semiperímetro', 'É a metade do perímetro: p = (a + b + c) ÷ 2.'], ['Fórmula de Heron', 'Área = √[p(p − a)(p − b)(p − c)]. Serve quando você sabe os três lados, mas não a altura. Ex.: lados 3, 4, 5 → p = 6 → área = √(6 · 3 · 2 · 1) = 6.'], ['Com dois lados e o ângulo entre eles', 'Área = ½ · a · b · sen θ.'], ['Triângulo equilátero', 'Área = lado² · √3 ÷ 4.']],
   steps: [
     ['Calcule p.', 'É o primeiro passo de Heron.'],
     ['Calcule p − a, p − b, p − c (todos devem ser positivos).', 'Se um for ≤ 0, o triângulo não existe.'],
@@ -158,12 +138,7 @@ const t05 = lesson(14, 5, {
   objective: 'Calcular o comprimento da circunferência (C = 2πr) e a área do círculo (A = πr²).',
   diagnostic: ['Se o diâmetro mede 10 cm, quanto mede o raio?', '5 cm', 'O raio é metade do diâmetro.'],
   intro: 'Rodas, pizzas, relógios: em qualquer forma redonda, o contorno é cerca de 3,14 vezes o diâmetro. Esse número é π, e com ele calculamos comprimentos e áreas.',
-  concepts: [
-    ['Circunferência e círculo', 'Circunferência é a linha (contorno); círculo é a região dentro dela.'],
-    ['Raio e diâmetro', 'd = 2r.'],
-    ['Comprimento', 'C = 2πr = πd.'],
-    ['Área', 'A = πr². Use π ≈ 3,14 quando pedirem valor aproximado.'],
-  ],
+  concepts: [['Circunferência e círculo', 'Circunferência é só a linha de contorno (o aro). Círculo é a região de dentro (a pizza inteira).'], ['Raio e diâmetro', 'O raio vai do centro até a borda. O diâmetro atravessa passando pelo centro e vale dois raios.'], ['Comprimento do contorno', 'C = 2 · π · r. O π vale cerca de 3,14.'], ['Área', 'A = π · r². Ex.: raio 10 cm → área ≈ 3,14 · 100 = 314 cm².']],
   steps: [
     ['Ache o raio (metade do diâmetro, se for o caso).', 'As fórmulas usam r.'],
     ['Escolha: contorno → 2πr; superfície → πr².', 'Perguntas diferentes, fórmulas diferentes.'],
@@ -196,12 +171,7 @@ const t07 = lesson(14, 7, {
   objective: 'Relacionar ângulo central, ângulo inscrito e arco: o inscrito mede metade do central que enxerga o mesmo arco.',
   diagnostic: ['Um ângulo central mede 80°. Quanto mede o arco correspondente?', '80°', 'O ângulo central tem a mesma medida do arco.'],
   intro: 'Numa circunferência, um ângulo com vértice no centro e outro com vértice na própria circunferência podem "olhar" o mesmo arco. O segundo sempre mede metade do primeiro.',
-  concepts: [
-    ['Ângulo central', 'Vértice no centro; mede o mesmo que o arco que determina.'],
-    ['Ângulo inscrito', 'Vértice na circunferência e lados cortando-a; mede metade do arco.'],
-    ['Mesmo arco', 'Inscritos que enxergam o mesmo arco são iguais.'],
-    ['Semicircunferência', 'Inscrito que enxerga um diâmetro é reto (90°).'],
-  ],
+  concepts: [['Ângulo central', 'Tem o vértice no centro da circunferência. Mede o mesmo que o arco que ele “abraça”.'], ['Ângulo inscrito', 'Tem o vértice em cima da circunferência. Mede a metade do arco que ele “enxerga”.'], ['Mesmo arco, mesmo ângulo', 'Ângulos inscritos que enxergam o mesmo arco são iguais.'], ['Olhando um diâmetro', 'Um ângulo inscrito que enxerga um diâmetro (meia volta, 180°) mede 90°.']],
   steps: [
     ['Localize o vértice: no centro ou na circunferência?', 'Define se é central ou inscrito.'],
     ['Ache o arco que ele enxerga.', 'A medida depende do arco.'],
@@ -234,11 +204,7 @@ const t06 = lesson(14, 6, {
   objective: 'Calcular comprimento de arco, área de setor circular e área de coroa circular por proporção com a volta completa.',
   diagnostic: ['Que fração do círculo é um setor de 90°?', '1/4', '90/360 = 1/4.'],
   intro: 'Uma fatia de pizza é um setor; a borda dela é um arco; o espaço entre duas circunferências de mesmo centro é uma coroa, como uma pista em volta de um lago.',
-  concepts: [
-    ['Arco', 'Comprimento ℓ = (α/360°)·2πr.'],
-    ['Setor', 'Área A = (α/360°)·πr².'],
-    ['Coroa', 'A = π(R² − r²), com R raio maior e r menor.'],
-  ],
+  concepts: [['Arco', 'É um pedaço do contorno. Seu comprimento é a fração da volta (ângulo ÷ 360°) vezes 2πr. Um ângulo de 90° é 1/4 da volta.'], ['Setor', 'É uma “fatia de pizza”. Área = (ângulo ÷ 360°) · πr².'], ['Coroa', 'É o anel entre duas circunferências de mesmo centro. Área = π · (R² − r²), com R o raio maior e r o menor.']],
   steps: [
     ['Calcule a fração α/360.', 'O setor é essa fração do círculo.'],
     ['Multiplique pelo comprimento total (2πr) ou pela área total (πr²).', 'Depende do que se pede.'],
@@ -271,12 +237,7 @@ const t08 = lesson(14, 8, {
   objective: 'Usar a perpendicularidade entre raio e tangente, a igualdade dos segmentos tangentes e a posição relativa de circunferências.',
   diagnostic: ['A tangente a uma circunferência forma que ângulo com o raio no ponto de contato?', '90°', 'Raio e tangente são perpendiculares.'],
   intro: 'Uma roda tocando o chão, uma correia passando por duas polias: tangência é encostar sem cortar. Isso cria ângulos retos e segmentos iguais que resolvem muitos problemas.',
-  concepts: [
-    ['Raio e tangente', 'No ponto de tangência, a reta tangente é perpendicular ao raio.'],
-    ['Segmentos tangentes', 'De um ponto externo, os dois segmentos tangentes até a circunferência são iguais.'],
-    ['Distância do centro', 'Reta a distância d do centro: d < r secante; d = r tangente; d > r externa.'],
-    ['Duas circunferências', 'Tangentes externas: distância dos centros = R + r; internas: R − r.'],
-  ],
+  concepts: [['Raio e tangente', 'Tangente é a reta que só encosta na circunferência, num ponto. Nesse ponto, ela forma 90° com o raio.'], ['Tangentes de um ponto de fora', 'De um ponto fora da circunferência saem duas tangentes, e os dois pedaços até a circunferência têm o mesmo tamanho.'], ['Reta e circunferência', 'Compare a distância d do centro até a reta com o raio r. d menor que r: a reta corta em dois pontos (secante). d = r: encosta (tangente). d maior que r: não toca (externa).'], ['Duas circunferências encostadas', 'Encostadas por fora: a distância entre os centros é R + r. Uma dentro da outra, encostadas: R − r.']],
   steps: [
     ['Ligue o centro ao ponto de tangência.', 'Aparece o ângulo reto.'],
     ['Procure triângulos retângulos e aplique Pitágoras.', 'É a ferramenta usual.'],
@@ -309,12 +270,7 @@ const t09 = lesson(14, 9, {
   objective: 'Reconhecer eixos de simetria e aplicar reflexões, rotações e translações a figuras e a pontos do plano cartesiano.',
   diagnostic: ['Quantos eixos de simetria tem um quadrado?', '4', '2 pelas diagonais e 2 pelos pontos médios dos lados.'],
   intro: 'Borboletas, logotipos, azulejos e mandalas usam simetria. Mover uma figura sem deformá-la (refletir, girar ou deslizar) é uma transformação que preserva forma e tamanho.',
-  concepts: [
-    ['Reflexão (simetria axial)', 'Cada ponto vai para o lado oposto do eixo, à mesma distância. No plano: em relação ao eixo x, (a, b) → (a, −b); ao eixo y, (a, b) → (−a, b).'],
-    ['Rotação', 'Gira a figura em torno de um centro por um ângulo. 90° anti-horário em torno da origem: (a, b) → (−b, a). 180°: (a, b) → (−a, −b).'],
-    ['Translação', 'Desliza a figura: (a, b) → (a + h, b + k).'],
-    ['Isometrias', 'Reflexão, rotação e translação preservam distâncias, ângulos e áreas.'],
-  ],
+  concepts: [['Reflexão (espelho)', 'Cada ponto vai para o outro lado de uma reta (o eixo), à mesma distância, como num espelho. Pelo eixo x: (a, b) vira (a, −b). Pelo eixo y: (a, b) vira (−a, b).'], ['Rotação (giro)', 'Gira a figura em torno de um ponto. Girando 90° no sentido anti-horário em torno da origem: (a, b) vira (−b, a). Girando 180°: (a, b) vira (−a, −b).'], ['Translação (deslizar)', 'Arrasta a figura sem girar: (a, b) vira (a + h, b + k).'], ['O que não muda', 'Nesses três movimentos a figura não muda de tamanho nem de forma: distâncias, ângulos e áreas continuam iguais.']],
   steps: [
     ['Identifique o tipo de movimento: espelhar, girar ou deslizar.', 'Cada tipo tem uma regra.'],
     ['Aplique a regra a cada vértice.', 'A figura é definida pelos vértices.'],

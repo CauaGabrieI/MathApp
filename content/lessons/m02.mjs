@@ -6,25 +6,14 @@ const t01 = lesson(2, 1, {
   objective: 'Comparar grandezas por meio de razões, simplificá-las e interpretar taxas com unidades.',
   diagnostic: ['Numa sala há 12 meninas e 18 meninos. Qual a razão meninas/meninos?', '2/3', '12/18 simplificado por 6 é 2/3.'],
   intro: 'Comparar por diferença diz “quanto a mais”; comparar por razão diz “quantas vezes”. Razões aparecem em receitas (2 xícaras de farinha para 1 de açúcar), em mapas e em preços por quilo. Quando as grandezas têm unidades diferentes, a razão vira uma taxa, como km/h ou R$/kg.',
-  concepts: [
-    ['Razão', 'A razão entre a e b (b ≠ 0) é a/b, também escrita a : b. A ordem importa: meninas para meninos é diferente de meninos para meninas.'],
-    ['Simplificação', 'Razões se simplificam como frações: 12 : 18 = 2 : 3.'],
-    ['Taxa', 'É uma razão entre grandezas de naturezas diferentes, sempre com unidade: 150 km em 2 h dá 75 km/h.'],
-  ],
-  steps: [
-    ['Escreva as grandezas na ordem pedida (“de a para b” = a/b).', 'Trocar a ordem inverte a razão.'],
-    ['Coloque as duas na mesma unidade quando forem da mesma natureza.', 'Uma razão de mesma natureza não tem unidade.'],
-    ['Simplifique e interprete: “para cada b, há a”.', 'A leitura em frase evita erros de interpretação.'],
-  ],
+  concepts: [['Razão', 'É uma comparação feita por divisão. A razão de a para b é a/b (também escrita a : b). A ordem importa: “meninas para meninos” é diferente de “meninos para meninas”.'], ['Simplificar', 'Uma razão se simplifica como uma fração: 12 : 18 = 2 : 3. Lemos assim: “para cada 2 de um, há 3 do outro”.'], ['Taxa', 'É uma razão entre coisas de tipos diferentes, por isso sempre tem unidade. 150 km em 2 h dá 150 ÷ 2 = 75 km/h. Preço por quilo (R$/kg) também é taxa.']],
+  steps: [['Escreva na ordem pedida: “de a para b” vira a/b.', 'Se trocar a ordem, a razão fica invertida.'], ['Se as duas medidas são do mesmo tipo (dois tempos, dois comprimentos), coloque na mesma unidade.', 'Não dá para comparar minutos com horas diretamente.'], ['Simplifique e leia em voz alta: “para cada b, há a”.', 'Falar em frase ajuda a não interpretar errado.']],
   examples: [
     ['Razão simplificada', 'direct', 'Escreva a razão entre 45 minutos e 2 horas.', ['2 h = 120 min.', '45/120 = 3/8.'], '3/8'],
     ['Preço por quilo', 'context', 'Um pacote de 2,5 kg de arroz custa R$ 15,00 e outro de 5 kg custa R$ 27,50. Qual é mais barato por quilo?', ['15 ÷ 2,5 = R$ 6,00/kg.', '27,50 ÷ 5 = R$ 5,50/kg.'], 'O pacote de 5 kg (R$ 5,50/kg)'],
   ],
-  mistakes: [
-    ['Inverter a ordem da razão.', '“Razão de A para B” é A/B.'],
-    ['Comparar grandezas em unidades diferentes sem converter.', 'Converta horas e minutos (ou metros e centímetros) antes de dividir.'],
-  ],
-  summary: ['Razão compara por divisão: a/b.', 'A ordem das grandezas importa.', 'Taxa é razão com unidade, como km/h ou R$/kg.'],
+  mistakes: [['Inverter a ordem da razão.', '“Razão de A para B” é A/B: o primeiro citado fica em cima.'], ['Comparar medidas em unidades diferentes sem converter.', 'Converta horas e minutos (ou metros e centímetros) antes de dividir.']],
+  summary: ['Razão compara por divisão: a/b.', 'A ordem importa: o primeiro citado vai em cima.', 'Taxa é uma razão com unidade, como km/h ou R$/kg.'],
   checks: [['Razão de 8 para 20?', '2/5'], ['300 km em 4 h: que taxa?', '75 km/h']],
   links: [['m01.t03', 'Razões são frações e se simplificam do mesmo jeito.'], [2, 'Razões iguais formam proporções.'], [7, 'Velocidade média é uma taxa.']],
   exercises: [
@@ -42,25 +31,14 @@ const t02 = lesson(2, 2, {
   objective: 'Reconhecer grandezas diretamente e inversamente proporcionais e usar a constante de proporcionalidade.',
   diagnostic: ['Se 3 cadernos custam R$ 24, quanto custam 6?', 'R$ 48', 'Dobrando a quantidade, o preço dobra: direta.'],
   intro: 'Antes de resolver um problema, pergunte: se uma grandeza dobra, o que acontece com a outra? Se também dobra, são diretamente proporcionais (quantidade e preço). Se cai pela metade, são inversamente proporcionais (velocidade e tempo de viagem).',
-  concepts: [
-    ['Diretamente proporcionais', 'y/x é constante (y = k·x). Ao multiplicar x por um número, y é multiplicado pelo mesmo número.'],
-    ['Inversamente proporcionais', 'x·y é constante (y = k/x). Ao multiplicar x por um número, y é dividido por ele.'],
-    ['Proporção', 'Igualdade de razões: a/b = c/d. Vale a propriedade fundamental a·d = b·c (produto dos meios = produto dos extremos).'],
-  ],
-  steps: [
-    ['Teste com o “dobro”: o que acontece com a outra grandeza?', 'Esse teste decide se a relação é direta ou inversa.'],
-    ['Na direta, iguale as razões; na inversa, iguale os produtos.', 'É o que se mantém constante em cada caso.'],
-    ['Cuidado: nem toda relação é proporcional.', 'Idade e altura crescem juntas, mas não na mesma razão.'],
-  ],
+  concepts: [['Diretamente proporcionais', 'Uma dobra, a outra dobra; uma triplica, a outra triplica. A divisão entre elas fica sempre igual. Ex.: 1 kg custa R$ 5, 2 kg custam R$ 10, 3 kg custam R$ 15.'], ['Inversamente proporcionais', 'Uma dobra, a outra cai pela metade. A multiplicação entre elas fica sempre igual. Ex.: a 60 km/h a viagem leva 2 h; a 120 km/h leva 1 h (60 × 2 = 120 × 1).'], ['Proporção', 'É uma igualdade entre duas razões: a/b = c/d. Nela vale a “multiplicação em cruz”: a·d = b·c. Ex.: 2/3 = 4/6, e 2·6 = 3·4.']],
+  steps: [['Faça o teste do dobro: se uma grandeza dobrar, o que acontece com a outra?', 'Se dobrar também, é direta. Se cair pela metade, é inversa.'], ['Na direta, iguale as divisões; na inversa, iguale as multiplicações.', 'É isso que fica constante em cada caso.'], ['Desconfie: nem tudo que cresce junto é proporcional.', 'Idade e altura crescem juntas, mas uma criança com o dobro da idade não tem o dobro da altura.']],
   examples: [
     ['Constante da direta', 'direct', 'x e y são diretamente proporcionais, e y = 12 quando x = 4. Quanto vale y quando x = 7?', ['k = 12/4 = 3.', 'y = 3 × 7 = 21.'], '21'],
     ['Pintores', 'context', '4 pintores pintam uma casa em 6 dias. Em quantos dias 3 pintores, no mesmo ritmo, pintariam a mesma casa?', ['Mais pintores → menos dias: inversa.', '4 × 6 = 24 pintor-dias.', '24 ÷ 3 = 8 dias.'], '8 dias'],
   ],
-  mistakes: [
-    ['Tratar toda relação como direta.', 'Teste o dobro: mais operários terminam em menos tempo (inversa).'],
-    ['Achar que grandezas que “crescem juntas” são proporcionais.', 'É preciso que a razão seja constante.'],
-  ],
-  summary: ['Direta: y/x constante.', 'Inversa: x·y constante.', 'Em a/b = c/d, vale a·d = b·c.', 'Teste do dobro identifica o tipo.'],
+  mistakes: [['Achar que toda relação é direta.', 'Faça o teste do dobro: mais pedreiros terminam a obra em menos tempo, então é inversa.'], ['Achar que coisas que “crescem juntas” são proporcionais.', 'Só é proporcional se a divisão entre elas for sempre a mesma.']],
+  summary: ['Direta: uma dobra, a outra dobra (divisão constante).', 'Inversa: uma dobra, a outra cai pela metade (multiplicação constante).', 'Em a/b = c/d, vale a·d = b·c.', 'O teste do dobro mostra o tipo.'],
   checks: [['Velocidade e tempo de viagem são…?', 'Inversamente proporcionais'], ['Resolva 3/5 = x/20.', 'x = 12']],
   links: [[1, 'Proporção é igualdade de razões.'], [3, 'A regra de três aplica proporções.'], ['m09.t06', 'Proporcionalidade direta é uma função linear.']],
   exercises: [
@@ -78,25 +56,14 @@ const t03 = lesson(2, 3, {
   objective: 'Montar e resolver regras de três simples, diretas e inversas.',
   diagnostic: ['5 kg de carne custam R$ 150. Quanto custam 3 kg?', 'R$ 90', '150/5 = 30 por kg; 30 × 3 = 90.'],
   intro: 'A regra de três é o jeito organizado de resolver problemas de proporção: você conhece três valores e quer descobrir o quarto. O segredo está em decidir se a relação é direta ou inversa antes de multiplicar.',
-  concepts: [
-    ['Montagem', 'Escreva as grandezas em colunas, com os valores correspondentes na mesma linha, e coloque x no valor desconhecido.'],
-    ['Direta', 'Setas no mesmo sentido: multiplica-se em cruz. 5/150 = 3/x.'],
-    ['Inversa', 'Inverta uma das razões antes de multiplicar em cruz (ou iguale os produtos de cada linha).'],
-  ],
-  steps: [
-    ['Organize uma tabela com duas colunas (uma por grandeza).', 'Valores da mesma situação ficam na mesma linha.'],
-    ['Decida se é direta ou inversa com o teste do “mais → mais?”.', 'É isso que define como a proporção é montada.'],
-    ['Monte a proporção e resolva. Confira se o resultado faz sentido.', 'Se mais operários derem mais dias, algo está errado.'],
-  ],
+  concepts: [['Montagem', 'Faça duas colunas, uma para cada grandeza (ex.: “kg” e “R$”). Cada linha é uma situação. Coloque x no valor que você quer descobrir.'], ['Regra de três direta', 'Quando as grandezas são diretamente proporcionais, multiplique em cruz. Ex.: 5 kg custam R$ 150; quanto custam 3 kg? 5/150 = 3/x, então 5x = 450 e x = 90.'], ['Regra de três inversa', 'Quando são inversamente proporcionais, multiplique na mesma linha e iguale: 4 pedreiros em 6 dias = 3 pedreiros em x dias → 4·6 = 3·x → x = 8.']],
+  steps: [['Monte a tabela com duas colunas e duas linhas.', 'Valores da mesma situação ficam na mesma linha.'], ['Decida se é direta ou inversa: “se uma aumenta, a outra aumenta ou diminui?”.', 'Isso define como a conta é montada.'], ['Monte a conta, resolva e veja se a resposta faz sentido.', 'Se mais pedreiros derem mais dias, algo está errado.']],
   examples: [
     ['Direta', 'direct', 'Com 12 litros de tinta pintam-se 90 m². Quantos litros são necessários para 150 m²?', ['Direta: 12/90 = x/150.', '90x = 1 800.', 'x = 20 L.'], '20 litros'],
     ['Inversa', 'context', 'A 60 km/h, uma viagem leva 4 h. A 80 km/h, quanto tempo leva?', ['Mais velocidade → menos tempo: inversa.', '60 × 4 = 80 × t.', 't = 3 h.'], '3 horas'],
   ],
-  mistakes: [
-    ['Multiplicar em cruz sem testar se a relação é inversa.', 'Em relações inversas, isso dá resultado absurdo (mais operários levando mais tempo).'],
-    ['Misturar unidades nas colunas.', 'Coloque todos os valores de uma coluna na mesma unidade.'],
-  ],
-  summary: ['Três valores conhecidos e um desconhecido.', 'Teste se é direta ou inversa.', 'Direta: multiplicação em cruz; inversa: produtos iguais.', 'Confira o sentido do resultado.'],
+  mistakes: [['Multiplicar em cruz sem ver se a relação é inversa.', 'Na inversa, a cruz dá respostas absurdas, como mais pedreiros levando mais tempo.'], ['Misturar unidades numa mesma coluna.', 'Coloque todos os valores de uma coluna na mesma unidade (tudo em horas, ou tudo em minutos).']],
+  summary: ['Você conhece três valores e quer achar o quarto.', 'Primeiro decida: direta ou inversa?', 'Direta: multiplique em cruz. Inversa: multiplique na linha e iguale.', 'Confira se o resultado faz sentido.'],
   checks: [['8 operários fazem um muro em 9 dias. 12 operários?', '6 dias'], ['2 L custam R$ 7. 5 L?', 'R$ 17,50']],
   links: [[2, 'A regra de três aplica a proporcionalidade direta e inversa.'], [4, 'A regra de três composta usa três ou mais grandezas.'], ['m03.t02', 'Cálculo percentual pode ser feito por regra de três.']],
   exercises: [
@@ -114,25 +81,14 @@ const t04 = lesson(2, 4, {
   objective: 'Resolver problemas com três ou mais grandezas, analisando cada uma em relação à incógnita.',
   diagnostic: ['Se 2 pessoas fazem 2 bolos em 2 horas, quantos bolos 4 pessoas fazem em 4 horas?', '8 bolos', 'Dobrar as pessoas dobra; dobrar as horas dobra de novo.'],
   intro: 'Quando o resultado depende de várias grandezas ao mesmo tempo — número de operários, horas por dia, dias de trabalho —, usamos a regra de três composta. A ideia é comparar cada grandeza com a incógnita, uma de cada vez.',
-  concepts: [
-    ['Comparação com a incógnita', 'Cada grandeza é comparada apenas com a coluna do x: ela é direta ou inversa em relação a ele, mantendo as outras fixas.'],
-    ['Montagem', 'A razão da incógnita é igual ao produto das razões das outras grandezas, invertendo as que forem inversas.'],
-    ['Pensamento por “unidade de trabalho”', 'Outra forma: calcule quanto 1 operário faz em 1 hora e escale para a nova situação.'],
-  ],
-  steps: [
-    ['Faça uma tabela com uma coluna por grandeza.', 'As duas situações ficam em linhas.'],
-    ['Compare cada coluna com a do x: direta ou inversa?', 'Analise uma grandeza por vez, como se as outras não mudassem.'],
-    ['Monte x/valor = produto das razões (invertendo as inversas) e resolva.', 'Cada razão traduz o efeito de uma grandeza.'],
-  ],
+  concepts: [['Quando usar', 'Quando a resposta depende de várias coisas ao mesmo tempo: número de pessoas, horas por dia, quantidade de trabalho…'], ['Comparar com o x, uma por vez', 'Compare cada coluna só com a coluna do x, fingindo que as outras não mudam. Pergunte: “se esta aumentar, o x aumenta ou diminui?”.'], ['Montagem', 'A razão do x é igual à multiplicação das outras razões, virando de cabeça para baixo as que forem inversas.'], ['Outro caminho: quanto rende 1', 'Calcule quanto 1 pessoa faz em 1 hora e depois multiplique para a nova situação. Muitas vezes é mais intuitivo.']],
+  steps: [['Faça uma tabela com uma coluna para cada grandeza e uma linha para cada situação.', 'Assim nada fica fora do lugar.'], ['Compare cada coluna com a do x: direta ou inversa?', 'Uma de cada vez, como se as outras ficassem paradas.'], ['Monte x/valor conhecido = multiplicação das razões (invertendo as inversas) e resolva.', 'Cada razão representa o efeito de uma grandeza sobre o x.']],
   examples: [
     ['Operários e dias', 'direct', '8 operários, trabalhando 6 h por dia, constroem um muro em 15 dias. Em quantos dias 10 operários, trabalhando 8 h por dia, constroem o mesmo muro?', ['Mais operários → menos dias (inversa).', 'Mais horas/dia → menos dias (inversa).', 'x = 15 × (8/10) × (6/8) = 9.'], '9 dias'],
     ['Produção de peças', 'context', '5 máquinas produzem 400 peças em 8 horas. Quantas peças 3 máquinas produzem em 10 horas?', ['Por máquina-hora: 400 ÷ (5 × 8) = 10 peças.', '3 × 10 × 10 = 300 peças.'], '300 peças'],
   ],
-  mistakes: [
-    ['Comparar grandezas entre si em vez de com a incógnita.', 'Cada coluna se compara só com a coluna do x.'],
-    ['Esquecer de inverter as razões inversas.', 'Uma razão inversa não invertida leva a resultado absurdo.'],
-  ],
-  summary: ['Compare cada grandeza com a incógnita.', 'Inverta as razões inversas.', 'Multiplique as razões.', 'Alternativa: calcule a produção por unidade (pessoa-hora).'],
+  mistakes: [['Comparar as colunas entre si.', 'Cada coluna se compara só com a coluna do x.'], ['Esquecer de inverter as razões inversas.', 'Sem inverter, a resposta sai absurda. Confira se faz sentido.']],
+  summary: ['Compare cada grandeza com o x, uma por vez.', 'Inverta as razões inversas.', 'Multiplique as razões.', 'Alternativa: descubra quanto rende 1 pessoa em 1 hora.'],
   checks: [['3 torneiras enchem 2 tanques em 4 h. 6 torneiras, 4 tanques?', '4 h']],
   links: [[3, 'Estende a regra de três simples.'], [2, 'Cada comparação é direta ou inversa.']],
   exercises: [
@@ -150,25 +106,14 @@ const t05 = lesson(2, 5, {
   objective: 'Repartir uma quantia em partes diretamente ou inversamente proporcionais a números dados.',
   diagnostic: ['Dividir R$ 100 entre duas pessoas na razão 2 : 3. Quanto recebe cada uma?', 'R$ 40 e R$ 60', 'São 5 partes de R$ 20.'],
   intro: 'Sócios que investiram valores diferentes dividem o lucro de forma proporcional ao que investiram. Prêmios, heranças e contas de condomínio também são repartidos assim. A ideia é calcular quanto vale uma “parte” e multiplicar.',
-  concepts: [
-    ['Partes diretamente proporcionais', 'Para dividir N em partes proporcionais a a, b, c: cada parte vale N/(a + b + c), e as quantias são a, b e c vezes esse valor.'],
-    ['Partes inversamente proporcionais', 'Divida proporcionalmente aos inversos: 1/a, 1/b, 1/c. Quem tem o maior número recebe menos.'],
-    ['Conferência', 'A soma das partes deve voltar a N.'],
-  ],
-  steps: [
-    ['Some os pesos (ou os inversos, no caso inverso).', 'A soma é o total de partes.'],
-    ['Divida a quantia pelo total de partes.', 'Esse é o valor de uma parte (constante k).'],
-    ['Multiplique cada peso por k e confira a soma.', 'A soma das parcelas tem de dar o total.'],
-  ],
+  concepts: [['Partes diretamente proporcionais', 'Quem tem peso maior recebe mais. Para dividir R$ 900 entre pesos 2, 3 e 4: são 2 + 3 + 4 = 9 partes, cada parte vale 900 ÷ 9 = 100, e cada um recebe 200, 300 e 400.'], ['Partes inversamente proporcionais', 'Quem tem o número maior recebe menos (por exemplo, quem faltou mais dias). Use os inversos dos números: 1/a, 1/b, 1/c.'], ['Conferir', 'Somando o que cada um recebeu, tem que voltar ao total.']],
+  steps: [['Some os pesos (no caso inverso, some os inversos).', 'Essa soma é o número total de partes.'], ['Divida a quantia pelo total de partes.', 'O resultado é quanto vale uma parte.'], ['Multiplique cada peso pelo valor de uma parte e confira a soma.', 'A soma das parcelas tem que dar o total.']],
   examples: [
     ['Lucro de sócios', 'context', 'Ana investiu R$ 20 mil e Beto R$ 30 mil. O lucro de R$ 15 mil é dividido proporcionalmente ao investimento. Quanto recebe cada um?', ['Pesos 2 e 3: 5 partes.', '15 000 ÷ 5 = 3 000 por parte.', 'Ana: 6 000; Beto: 9 000.'], 'Ana R$ 6 000 e Beto R$ 9 000'],
     ['Inversamente proporcional', 'direct', 'Divida 260 em partes inversamente proporcionais a 2, 3 e 4.', ['Use os inversos 1/2, 1/3 e 1/4; com denominador 12 eles viram 6, 4 e 3 (13 partes).', '260 ÷ 13 = 20.', 'Partes: 120, 80 e 60.'], '120, 80 e 60'],
   ],
-  mistakes: [
-    ['Dividir igualmente quando a divisão é proporcional.', 'Cada um recebe conforme seu peso.'],
-    ['No inverso, usar os próprios números.', 'Use os inversos: quem tem número maior recebe menos.'],
-  ],
-  summary: ['Some os pesos e calcule o valor de uma parte.', 'Multiplique cada peso pelo valor da parte.', 'No caso inverso, use os inversos dos números.', 'A soma das parcelas é o total.'],
+  mistakes: [['Dividir igualmente quando a divisão é proporcional.', 'Cada um recebe conforme o seu peso.'], ['No caso inverso, usar os próprios números.', 'Use os inversos: quem tem o número maior recebe menos.']],
+  summary: ['Some os pesos e descubra quanto vale uma parte.', 'Multiplique cada peso pelo valor da parte.', 'No caso inverso, use os inversos dos números.', 'A soma das parcelas é o total.'],
   checks: [['Divida 90 na razão 1 : 2.', '30 e 60'], ['Divida 70 em partes proporcionais a 2, 5 e 7.', '10, 25 e 35']],
   links: [[1, 'Usa razões entre as partes.'], ['m01.t12', 'Os inversos e o MMC aparecem no caso inverso.'], ['m24.t01', 'Problemas integrados combinam proporção com geometria.']],
   exercises: [
@@ -186,25 +131,14 @@ const t06 = lesson(2, 6, {
   objective: 'Usar escalas numéricas para converter medidas entre mapas, plantas e a realidade.',
   diagnostic: ['Numa escala 1 : 100, 3 cm no desenho valem quanto na realidade?', '300 cm = 3 m', 'Cada centímetro do desenho vale 100 cm reais.'],
   intro: 'Mapas, plantas de casas e maquetes são versões reduzidas da realidade. A escala diz quantas vezes foi reduzido: em 1 : 50 000, 1 cm no mapa corresponde a 50 000 cm (500 m) no terreno.',
-  concepts: [
-    ['Escala', 'Escala = medida no desenho / medida real, nas mesmas unidades. 1 : 200 significa que o real é 200 vezes maior.'],
-    ['Conversão', 'Real = desenho × denominador da escala; desenho = real ÷ denominador. Depois converta a unidade (cm → m → km).'],
-    ['Áreas em escala', 'Se as medidas lineares são reduzidas k vezes, a área é reduzida k² vezes.'],
-  ],
-  steps: [
-    ['Escreva a escala como 1 : N.', 'N diz quantas vezes a realidade é maior.'],
-    ['Multiplique (ou divida) por N mantendo a unidade.', 'A escala não tem unidade; vale para qualquer uma.'],
-    ['Converta para a unidade pedida no fim.', 'Evita errar a quantidade de zeros.'],
-  ],
+  concepts: [['O que é escala', 'Diz quantas vezes o desenho foi reduzido. Na escala 1 : 200, cada 1 cm do desenho vale 200 cm (2 m) na realidade. A escala não tem unidade: vale para cm, m, o que for.'], ['Converter', 'Do desenho para o real: multiplique pelo número da escala. Do real para o desenho: divida. Depois troque a unidade se precisar (cm → m → km).'], ['Áreas', 'Se os comprimentos foram reduzidos k vezes, a área foi reduzida k × k vezes. Na escala 1 : 100, 1 cm² do desenho vale 10 000 cm² (1 m²) de verdade.']],
+  steps: [['Escreva a escala como 1 : N.', 'N diz quantas vezes a realidade é maior.'], ['Multiplique (ou divida) por N, mantendo a mesma unidade.', 'Se o desenho está em cm, o resultado sai em cm.'], ['No fim, converta para a unidade pedida.', 'Deixar para o fim evita errar o número de zeros.']],
   examples: [
     ['Mapa', 'direct', 'Num mapa de escala 1 : 250 000, duas cidades estão a 6 cm. Qual a distância real?', ['6 × 250 000 = 1 500 000 cm.', '1 500 000 cm = 15 km.'], '15 km'],
     ['Planta de casa', 'context', 'Uma sala real de 5 m de comprimento aparece com 10 cm numa planta. Qual é a escala?', ['5 m = 500 cm.', '10 : 500 = 1 : 50.'], '1 : 50'],
   ],
-  mistakes: [
-    ['Comparar medidas em unidades diferentes.', 'Coloque desenho e real na mesma unidade antes de montar a escala.'],
-    ['Aplicar a escala linear às áreas.', 'Áreas usam o quadrado da escala.'],
-  ],
-  summary: ['Escala = desenho : real, na mesma unidade.', 'Real = desenho × N.', 'Converta unidades no final.', 'Área escala com k².'],
+  mistakes: [['Usar unidades diferentes no desenho e no real ao montar a escala.', 'Coloque os dois na mesma unidade antes de dividir.'], ['Usar a escala normal para áreas.', 'Para áreas, use o quadrado da escala.']],
+  summary: ['Escala = desenho : real, na mesma unidade.', 'Real = desenho × N.', 'Converta as unidades no final.', 'Áreas mudam com o quadrado da escala.'],
   checks: [['Escala 1 : 1 000; 4 cm no desenho = ?', '40 m'], ['20 m reais em escala 1 : 200 = ?', '10 cm']],
   links: [[1, 'Escala é uma razão.'], ['m05.t02', 'As conversões de comprimento finalizam o cálculo.'], ['m13.t05', 'Desenhos em escala são figuras semelhantes.']],
   exercises: [
@@ -222,25 +156,13 @@ const t07 = lesson(2, 7, {
   objective: 'Calcular velocidade média, distância e tempo e converter entre km/h e m/s.',
   diagnostic: ['Um carro percorre 180 km em 2 h. Qual a velocidade média?', '90 km/h', 'v = d/t = 180/2.'],
   intro: 'Velocidade média é a razão entre a distância percorrida e o tempo gasto. Ela não diz se o carro parou no caminho; diz como seria se ele andasse sempre no mesmo ritmo.',
-  concepts: [
-    ['Fórmula', 'v = d/t. Daí d = v·t e t = d/v.'],
-    ['Unidades', 'km/h e m/s são as mais comuns. Para passar de km/h para m/s, divida por 3,6; de m/s para km/h, multiplique por 3,6.'],
-    ['Média do percurso todo', 'A velocidade média de uma viagem com trechos é a distância total dividida pelo tempo total — não a média das velocidades.'],
-  ],
-  steps: [
-    ['Identifique distância e tempo e coloque em unidades compatíveis.', 'km com h, ou m com s.'],
-    ['Aplique v = d/t (ou isole a grandeza pedida).', 'A relação é a mesma, só muda o que se procura.'],
-    ['Converta a unidade, se necessário.', '1 km/h = 1 000 m / 3 600 s = 1/3,6 m/s.'],
-  ],
+  concepts: [['Fórmula', 'Velocidade média = distância ÷ tempo (v = d/t). Daí também saem d = v·t e t = d/v.'], ['Unidades', 'As mais comuns são km/h e m/s. Para passar de km/h para m/s, divida por 3,6. De m/s para km/h, multiplique por 3,6. Ex.: 72 km/h = 20 m/s.'], ['Viagem com trechos', 'A velocidade média da viagem toda é a distância total dividida pelo tempo total. Não é a média das velocidades dos trechos.']],
+  steps: [['Ache a distância e o tempo e deixe em unidades que combinam (km com h, ou m com s).', 'Misturar km com minutos dá resultado errado.'], ['Use v = d/t, ou isole o que for pedido.', 'A fórmula é a mesma; só muda o que você procura.'], ['Converta a unidade, se o problema pedir.', 'Lembre: 1 km/h é 1 000 m em 3 600 s, por isso o 3,6.']],
   examples: [
     ['Tempo de viagem', 'direct', 'Quanto tempo leva para percorrer 270 km a 90 km/h?', ['t = d/v = 270/90.', 't = 3 h.'], '3 horas'],
     ['Corrida', 'context', 'Um corredor faz 100 m em 10 s. Qual a velocidade em km/h?', ['v = 100/10 = 10 m/s.', '10 × 3,6 = 36 km/h.'], '36 km/h'],
   ],
-  mistakes: [
-    ['Fazer a média simples das velocidades de dois trechos.', 'Use distância total ÷ tempo total.'],
-    ['Usar 60 em vez de 3,6 na conversão km/h ↔ m/s.', '1 km/h = 1 000 m / 3 600 s.'],
-    ['Escrever 1 h 30 min como 1,30 h.', '30 min = 0,5 h, então 1 h 30 min = 1,5 h.'],
-  ],
+  mistakes: [['Fazer a média simples das velocidades dos trechos.', 'Use distância total ÷ tempo total.'], ['Usar 60 em vez de 3,6 para converter km/h e m/s.', 'O número certo é 3,6.'], ['Escrever 1 h 30 min como 1,30 h.', '30 min é meia hora: 1 h 30 min = 1,5 h.']],
   summary: ['v = d/t.', 'km/h ÷ 3,6 = m/s.', 'Velocidade média = distância total ÷ tempo total.', 'Minutos viram horas dividindo por 60.'],
   checks: [['72 km/h em m/s?', '20 m/s'], ['A 60 km/h, quantos km em 45 min?', '45 km']],
   links: [[1, 'Velocidade é uma taxa.'], [3, 'Problemas de velocidade são regras de três.'], ['m09.t06', 'Velocidade constante é uma taxa constante de uma função afim.']],
@@ -259,25 +181,14 @@ const t08 = lesson(2, 8, {
   objective: 'Calcular densidade (massa/volume) e vazão (volume/tempo) e usá-las para resolver problemas.',
   diagnostic: ['Uma torneira enche um balde de 12 L em 3 min. Qual a vazão?', '4 L/min', 'Vazão = volume ÷ tempo.'],
   intro: 'Por que o óleo boia na água? Porque é menos denso: tem menos massa em cada litro. E quanto tempo leva para encher uma piscina? Depende da vazão da mangueira. Densidade e vazão são taxas do dia a dia.',
-  concepts: [
-    ['Densidade', 'd = m/V. A água tem d = 1 g/cm³ = 1 kg/L. Um material com d maior que 1 g/cm³ afunda na água.'],
-    ['Densidade demográfica', 'Também se fala em habitantes por km²: população ÷ área.'],
-    ['Vazão', 'Q = V/t, em L/min, L/s ou m³/h. O tempo para encher é t = V/Q.'],
-  ],
-  steps: [
-    ['Identifique a taxa pedida e sua fórmula (d = m/V ou Q = V/t).', 'Cada taxa tem numerador e denominador próprios.'],
-    ['Converta as unidades (1 m³ = 1 000 L; 1 L = 1 000 cm³).', 'As unidades devem combinar com a resposta.'],
-    ['Isole a grandeza desconhecida e calcule.', 'm = d·V; V = Q·t.'],
-  ],
+  concepts: [['Densidade', 'É quanta massa cabe em cada pedaço de volume: d = massa ÷ volume. A água tem 1 g/cm³ (ou 1 kg/L). O que tem densidade maior que a da água afunda; o que tem menor boia.'], ['Densidade demográfica', 'É quantas pessoas vivem em cada km²: população ÷ área.'], ['Vazão', 'É quanto líquido passa em cada unidade de tempo: Q = volume ÷ tempo (L/min, L/s, m³/h). O tempo para encher algo é t = volume ÷ vazão.']],
+  steps: [['Veja qual taxa o problema pede e escreva a fórmula (d = m/V ou Q = V/t).', 'Cada taxa tem o seu “em cima” e o seu “embaixo”.'], ['Converta as unidades: 1 m³ = 1 000 L e 1 L = 1 000 cm³.', 'As unidades precisam combinar com a resposta.'], ['Isole o que falta e calcule (m = d·V; V = Q·t).', 'É a mesma fórmula, lida ao contrário.']],
   examples: [
     ['Densidade', 'direct', 'Um bloco de 540 g ocupa 200 cm³. Qual a densidade?', ['d = 540 ÷ 200.', 'd = 2,7 g/cm³ (alumínio).'], '2,7 g/cm³'],
     ['Piscina', 'context', 'Uma piscina de 36 m³ é enchida com vazão de 20 L/min. Quanto tempo leva?', ['36 m³ = 36 000 L.', 't = 36 000 ÷ 20 = 1 800 min.', '1 800 min = 30 h.'], '30 horas'],
   ],
-  mistakes: [
-    ['Inverter a fórmula da densidade.', 'Densidade é massa por volume: d = m/V.'],
-    ['Esquecer que 1 m³ = 1 000 L.', 'Converta antes de dividir.'],
-  ],
-  summary: ['Densidade: d = m/V.', 'Vazão: Q = V/t.', '1 m³ = 1 000 L e 1 L = 1 000 cm³.', 'Densidade demográfica = habitantes/área.'],
+  mistakes: [['Inverter a fórmula da densidade.', 'Densidade é massa dividida por volume: d = m/V.'], ['Esquecer que 1 m³ = 1 000 L.', 'Converta antes de dividir.']],
+  summary: ['Densidade: d = m/V.', 'Vazão: Q = V/t.', '1 m³ = 1 000 L e 1 L = 1 000 cm³.', 'Densidade demográfica = habitantes ÷ área.'],
   checks: [['Massa de 3 L de água?', '3 kg'], ['Vazão de 600 L em 2 h, em L/min?', '5 L/min']],
   links: [[1, 'Densidade e vazão são taxas.'], ['m05.t03', 'Usa a relação entre litro e metro cúbico.']],
   exercises: [

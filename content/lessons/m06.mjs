@@ -6,12 +6,7 @@ const t01 = lesson(6, 1, {
   objective: 'Usar letras para representar números, traduzir frases em expressões algébricas e calcular o valor numérico de uma expressão.',
   diagnostic: ['Se x = 4, quanto vale 3x + 2?', '14', '3x significa 3 vezes x: 3·4 + 2 = 14.'],
   intro: 'Uma letra em Matemática é um número que ainda não conhecemos ou que pode mudar. Em vez de escrever "o preço de 3 cadernos mais a taxa de entrega", escrevemos 3c + 5. Assim uma única expressão serve para qualquer preço.',
-  concepts: [
-    ['Variável', 'Letra que representa um número: o preço c, a idade x, o tempo t. Ela pode assumir valores diferentes.'],
-    ['Expressão algébrica', 'Combinação de números, letras e operações, como 2x + 7 ou a² − 3b. Entre número e letra, a multiplicação fica implícita: 3x = 3·x.'],
-    ['Valor numérico', 'Trocar cada letra pelo seu valor e fazer as contas, respeitando a ordem das operações.'],
-    ['Termos semelhantes', 'Termos com a mesma parte literal (5x e −2x) podem ser somados: 5x − 2x = 3x. Termos diferentes (3x e 3x²) não se juntam.'],
-  ],
+  concepts: [['Variável', 'É uma letra que representa um número que pode mudar ou que ainda não sabemos: o preço c, a idade x, o tempo t.'], ['Expressão algébrica', 'É uma “conta com letras”, como 2x + 7 ou a² − 3b. Número colado na letra quer dizer multiplicação: 3x = 3 · x.'], ['Valor numérico', 'É o resultado quando trocamos cada letra por um número. Se x = 4, então 2x + 7 = 2 · 4 + 7 = 15.'], ['Termos semelhantes', 'São termos com a mesma parte de letras (a mesma “parte literal”), como 5x e −2x. Só eles podem ser juntados: 5x − 2x = 3x. Já 3x e 3x² são diferentes e não se juntam.']],
   steps: [
     ['Leia a frase e dê nome (letra) ao valor desconhecido.', 'Sem nomear o valor não dá para escrevê-lo nas contas.'],
     ['Traduza cada parte: "o dobro" → 2x, "a metade" → x/2, "mais 5" → + 5, "o quadrado" → x².', 'Cada palavra corresponde a uma operação.'],
@@ -44,12 +39,7 @@ const t02 = lesson(6, 2, {
   objective: 'Aplicar a propriedade distributiva para eliminar parênteses e colocar um fator comum em evidência.',
   diagnostic: ['Quanto é 3·(x + 4)?', '3x + 12', 'O 3 multiplica cada termo de dentro: 3·x + 3·4.'],
   intro: 'Comprar 3 kits com caderno e caneta custa o mesmo que comprar 3 cadernos e 3 canetas. Isso é a distributiva: a(b + c) = ab + ac. Ela é a ferramenta que mais se usa para simplificar expressões e resolver equações.',
-  concepts: [
-    ['Distributiva', 'a(b + c) = ab + ac e a(b − c) = ab − ac. O fator de fora multiplica todos os termos de dentro.'],
-    ['Sinal de menos na frente', '−(x − 5) = −x + 5: o menos troca o sinal de cada termo de dentro.'],
-    ['Produto de dois parênteses', '(a + b)(c + d) = ac + ad + bc + bd: cada termo do primeiro multiplica cada termo do segundo.'],
-    ['Fator comum em evidência', 'É a distributiva ao contrário: 6x + 9 = 3(2x + 3).'],
-  ],
+  concepts: [['Distributiva', 'O número de fora multiplica cada termo de dentro do parêntese: 3(x + 4) = 3x + 12. Funciona igual com subtração: 2(x − 5) = 2x − 10.'], ['Menos na frente do parêntese', 'O sinal de menos troca o sinal de tudo o que está dentro: −(x − 5) = −x + 5.'], ['Dois parênteses', 'Cada termo do primeiro multiplica cada termo do segundo: (x + 3)(x + 2) = x² + 2x + 3x + 6 = x² + 5x + 6.'], ['Pôr em evidência', 'É a distributiva ao contrário: tirar para fora o número que divide todos os termos. 6x + 9 = 3(2x + 3).']],
   steps: [
     ['Multiplique o fator de fora por cada termo de dentro, um de cada vez.', 'Esquecer um termo é o erro mais comum.'],
     ['Cuide dos sinais: (−)·(−) = (+).', 'É a regra de sinais da multiplicação.'],
@@ -82,12 +72,7 @@ const t06 = lesson(6, 6, {
   objective: 'Resolver equações do 1º grau com uma incógnita, inclusive com parênteses e frações, e conferir a solução.',
   diagnostic: ['Qual número somado a 7 dá 19?', '12', 'x + 7 = 19 → x = 19 − 7 = 12.'],
   intro: 'Uma equação é como uma balança em equilíbrio: o lado esquerdo pesa o mesmo que o direito. Para descobrir o valor da incógnita, fazemos a mesma operação nos dois lados até sobrar só x de um lado.',
-  concepts: [
-    ['Equação', 'Igualdade com uma incógnita, como 3x + 5 = 20. Resolver é achar o valor que torna a igualdade verdadeira.'],
-    ['Princípio da balança', 'Somar, subtrair, multiplicar ou dividir os dois lados pelo mesmo número (não nulo, na divisão) mantém a igualdade.'],
-    ['"Passar para o outro lado"', 'É um atalho do princípio da balança: o que soma passa subtraindo; o que multiplica passa dividindo.'],
-    ['Conferência', 'Substituir a solução na equação original deve dar uma igualdade verdadeira.'],
-  ],
+  concepts: [['Equação', 'É uma igualdade com um valor desconhecido (a incógnita, em geral x), como 3x + 5 = 20. Resolver é descobrir o número que deixa a igualdade verdadeira. Aqui, x = 5.'], ['A balança', 'Pense numa balança equilibrada: se você fizer a mesma coisa dos dois lados (somar, tirar, multiplicar ou dividir pelo mesmo número), ela continua equilibrada.'], ['“Passar para o outro lado”', 'É um atalho da balança: o que está somando passa subtraindo, e o que está multiplicando passa dividindo.'], ['Conferir', 'Troque x pela resposta na equação original. Se os dois lados derem o mesmo número, está certo.']],
   steps: [
     ['Elimine parênteses (distributiva) e denominadores (multiplique tudo pelo MMC).', 'Assim a equação fica só com termos simples.'],
     ['Junte os termos com x de um lado e os números do outro.', 'Isola a incógnita.'],
@@ -121,11 +106,7 @@ const t09 = lesson(6, 9, {
   objective: 'Transformar problemas escritos em equações do 1º grau, resolvê-las e responder ao que foi perguntado.',
   diagnostic: ['A soma de um número com o seu dobro é 27. Que número é esse?', '9', 'x + 2x = 27 → 3x = 27 → x = 9.'],
   intro: 'A maior dificuldade dos problemas não é a conta, é a tradução. Quando você escolhe bem a incógnita e escreve a equação, o resto é o que já aprendeu na aula anterior.',
-  concepts: [
-    ['Escolha da incógnita', 'Chame de x a quantidade mais simples; as outras são escritas a partir dela (o dobro: 2x; 5 a mais: x + 5).'],
-    ['Montar a equação', 'Procure no texto a informação que é uma igualdade: "a soma é", "o total dá", "custam o mesmo".'],
-    ['Responder à pergunta', 'Depois de achar x, veja o que o problema pediu; às vezes é 2x ou x + 5.'],
-  ],
+  concepts: [['Escolher o x', 'Chame de x a quantidade mais simples do problema e escreva as outras a partir dela: o dobro é 2x; cinco a mais é x + 5.'], ['Achar a igualdade', 'Procure no texto a frase que diz que duas coisas são iguais: “a soma é…”, “o total dá…”, “custam o mesmo”. É ela que vira a equação.'], ['Responder a pergunta', 'Depois de achar x, releia a pergunta: às vezes o problema quer 2x ou x + 5, e não o próprio x.']],
   steps: [
     ['Leia o problema e diga em palavras o que é x.', 'Evita confundir as quantidades no final.'],
     ['Escreva as demais quantidades em função de x.', 'Fica uma só incógnita.'],
@@ -159,12 +140,7 @@ const t07 = lesson(6, 7, {
   objective: 'Resolver inequações do 1º grau, representar a solução na reta e lembrar de inverter o sinal ao multiplicar ou dividir por negativo.',
   diagnostic: ['Quais números inteiros positivos satisfazem x + 3 < 7?', '1, 2 e 3', 'x < 4; positivos: 1, 2 e 3.'],
   intro: 'Nem toda pergunta tem uma única resposta. "Quantas horas posso usar o plano sem passar de R$ 50?" tem várias respostas: todas as que ficam abaixo de um limite. Isso é uma inequação.',
-  concepts: [
-    ['Sinais de desigualdade', '< (menor), > (maior), ≤ (menor ou igual), ≥ (maior ou igual).'],
-    ['Resolução', 'Igual à equação: somar ou subtrair dos dois lados não muda o sinal.'],
-    ['Inversão do sinal', 'Multiplicar ou dividir os dois lados por um número negativo inverte o sinal: −2x > 6 → x < −3.'],
-    ['Conjunto solução', 'É um intervalo: x < −3 são todos os números à esquerda de −3 na reta (bolinha aberta em −3).'],
-  ],
+  concepts: [['Os sinais', '< menor que; > maior que; ≤ menor ou igual; ≥ maior ou igual. Uma inequação pergunta “para quais números isto é verdade?”, e a resposta costuma ter infinitos números.'], ['Como resolver', 'Do mesmo jeito que uma equação: pode somar ou subtrair o mesmo número dos dois lados sem mexer no sinal.'], ['A regra especial', 'Multiplicou ou dividiu os dois lados por um número negativo? Vire o sinal. Ex.: −2x > 6 vira x < −3. (Pense: 2 < 3, mas −2 > −3.)'], ['A resposta é um intervalo', 'x < −3 são todos os números à esquerda de −3 na reta. Bolinha aberta em −3, porque o −3 não entra.']],
   steps: [
     ['Resolva como equação: tire parênteses, junte termos.', 'As mesmas regras valem.'],
     ['Ao dividir pelo coeficiente, veja o sinal dele; se for negativo, inverta a desigualdade.', 'Multiplicar por negativo inverte a ordem: 2 < 3, mas −2 > −3.'],
@@ -197,12 +173,7 @@ const t08 = lesson(6, 8, {
   objective: 'Resolver sistemas de duas equações do 1º grau com duas incógnitas pelos métodos da substituição e da adição.',
   diagnostic: ['Dois números somam 10 e diferem de 2. Quais são?', '6 e 4', 'x + y = 10 e x − y = 2: somando, 2x = 12.'],
   intro: 'Quando um problema tem duas quantidades desconhecidas e duas informações, montamos duas equações. A solução do sistema é o par (x, y) que satisfaz as duas ao mesmo tempo.',
-  concepts: [
-    ['Sistema 2x2', 'Duas equações com duas incógnitas: {x + y = 10; x − y = 2}. A solução é um par ordenado.'],
-    ['Substituição', 'Isole uma letra em uma equação e substitua na outra; sobra uma equação com uma letra.'],
-    ['Adição', 'Some (ou subtraia) as equações para eliminar uma letra; às vezes é preciso multiplicar uma delas antes.'],
-    ['Tipos de sistema', 'Possível e determinado (uma solução), impossível (nenhuma) ou indeterminado (infinitas).'],
-  ],
+  concepts: [['O que é', 'São duas equações com duas incógnitas que precisam ser verdadeiras ao mesmo tempo, como x + y = 10 e x − y = 2. A resposta é um par de números (x, y); aqui, (6, 4).'], ['Método da substituição', 'Isole uma letra numa equação (y = 10 − x) e coloque esse valor na outra. Sobra uma equação com uma letra só.'], ['Método da adição', 'Some (ou subtraia) as duas equações para uma letra sumir. Às vezes é preciso multiplicar uma delas antes, para os números ficarem opostos.'], ['Quantas soluções', 'Em geral há uma solução. Mas um sistema pode não ter nenhuma (impossível) ou ter infinitas (indeterminado).']],
   steps: [
     ['Escolha o método: substituição quando uma letra já está isolada ou tem coeficiente 1; adição quando os coeficientes se cancelam facilmente.', 'O método certo deixa as contas menores.'],
     ['Elimine uma incógnita e resolva a equação que sobra.', 'Uma equação do 1º grau você já sabe resolver.'],
@@ -236,12 +207,7 @@ const t03 = lesson(6, 3, {
   objective: 'Reconhecer e desenvolver rapidamente o quadrado da soma, o quadrado da diferença e o produto da soma pela diferença.',
   diagnostic: ['Desenvolva (x + 3)².', 'x² + 6x + 9', '(x + 3)(x + 3) = x² + 3x + 3x + 9.'],
   intro: 'Alguns produtos aparecem tanto que vale decorar o resultado. Eles são só a distributiva feita uma vez; depois você usa o "atalho" e economiza tempo e erros.',
-  concepts: [
-    ['Quadrado da soma', '(a + b)² = a² + 2ab + b²: quadrado do primeiro, mais duas vezes o primeiro pelo segundo, mais o quadrado do segundo.'],
-    ['Quadrado da diferença', '(a − b)² = a² − 2ab + b²: só o termo do meio fica negativo.'],
-    ['Produto da soma pela diferença', '(a + b)(a − b) = a² − b²: os termos do meio se cancelam.'],
-    ['Visão geométrica', 'Um quadrado de lado a + b se divide em um quadrado a², um b² e dois retângulos ab.'],
-  ],
+  concepts: [['Quadrado da soma', '(a + b)² = a² + 2ab + b²: o quadrado do primeiro, mais duas vezes o primeiro vezes o segundo, mais o quadrado do segundo. Ex.: (x + 3)² = x² + 6x + 9.'], ['Quadrado da diferença', '(a − b)² = a² − 2ab + b²: igual ao anterior, só o termo do meio fica negativo.'], ['Soma vezes diferença', '(a + b)(a − b) = a² − b²: os termos do meio se cancelam. Ex.: (x + 5)(x − 5) = x² − 25.'], ['Desenho', 'Um quadrado de lado a + b pode ser dividido em um quadrado a², um quadrado b² e dois retângulos ab. Por isso aparece o 2ab.']],
   steps: [
     ['Identifique o formato: (a + b)², (a − b)² ou (a + b)(a − b).', 'Cada formato tem sua regra.'],
     ['Descubra quem é a e quem é b (podem ser 2x, 3y…).', 'O quadrado de 2x é 4x², não 2x².'],
@@ -274,12 +240,7 @@ const t04 = lesson(6, 4, {
   objective: 'Fatorar expressões por fator comum, agrupamento, diferença de quadrados e trinômio quadrado perfeito.',
   diagnostic: ['Fatore 5x + 15.', '5(x + 3)', '5 é fator comum: 5x = 5·x e 15 = 5·3.'],
   intro: 'Fatorar é escrever uma soma como produto. É o caminho inverso dos produtos notáveis e serve para simplificar frações, resolver equações do 2º grau e fazer contas de cabeça.',
-  concepts: [
-    ['Fator comum', 'ax + ay = a(x + y). Tire o maior fator que divide todos os termos.'],
-    ['Agrupamento', 'ax + ay + bx + by = a(x + y) + b(x + y) = (a + b)(x + y).'],
-    ['Diferença de quadrados', 'a² − b² = (a + b)(a − b).'],
-    ['Trinômio quadrado perfeito', 'a² ± 2ab + b² = (a ± b)². Confira se o termo do meio é 2ab.'],
-  ],
+  concepts: [['Fatorar', 'É transformar uma soma numa multiplicação. É o caminho contrário da distributiva.'], ['Fator comum', 'Tire para fora o que divide todos os termos: ax + ay = a(x + y); 4x + 6 = 2(2x + 3).'], ['Agrupamento', 'Com 4 termos, junte dois a dois e tire o fator comum de cada par: ax + ay + bx + by = a(x + y) + b(x + y) = (a + b)(x + y).'], ['Diferença de quadrados e quadrado perfeito', 'a² − b² = (a + b)(a − b). E a² + 2ab + b² = (a + b)², mas só se o termo do meio for mesmo 2ab.']],
   steps: [
     ['Procure sempre primeiro um fator comum.', 'Ele simplifica tudo o que vem depois.'],
     ['Conte os termos: 2 termos → diferença de quadrados; 3 → trinômio; 4 → agrupamento.', 'O número de termos sugere o método.'],
@@ -312,12 +273,7 @@ const t05 = lesson(6, 5, {
   objective: 'Simplificar, somar, multiplicar e dividir frações algébricas, indicando os valores proibidos.',
   diagnostic: ['Simplifique 6x/9.', '2x/3', 'Divida numerador e denominador por 3.'],
   intro: 'Frações algébricas seguem exatamente as regras das frações numéricas. A diferença é que, para simplificar, precisamos fatorar, e o denominador nunca pode ser zero.',
-  concepts: [
-    ['Condição de existência', 'O denominador não pode valer zero: em 3/(x − 2), x ≠ 2.'],
-    ['Simplificação', 'Fatore numerador e denominador e cancele fatores iguais. Só se cancelam fatores (multiplicação), nunca parcelas.'],
-    ['Soma e subtração', 'Use o MMC dos denominadores, como em frações numéricas.'],
-    ['Multiplicação e divisão', 'Multiplique numeradores e denominadores; para dividir, multiplique pelo inverso.'],
-  ],
+  concepts: [['O denominador não pode ser zero', 'Em 3/(x − 2), x não pode ser 2, porque daria divisão por zero. Esses valores proibidos são a “condição de existência”.'], ['Simplificar', 'Fatore em cima e embaixo e cancele os fatores iguais. Só se cancela o que está multiplicando, nunca o que está somando.'], ['Somar e subtrair', 'Como nas frações de números: deixe os denominadores iguais (MMC) e depois some os de cima.'], ['Multiplicar e dividir', 'Multiplique em cima com em cima e embaixo com embaixo. Para dividir, multiplique pela segunda fração invertida.']],
   steps: [
     ['Anote os valores que zeram o denominador.', 'A resposta só vale fora deles.'],
     ['Fatore tudo o que for possível.', 'Os fatores comuns aparecem.'],
