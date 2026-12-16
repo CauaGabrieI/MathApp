@@ -992,3 +992,19 @@ select option{background:var(--eq-color-surface);color:var(--eq-color-text)}
 }
 @media (prefers-reduced-motion:no-preference) and (hover:hover){.answer-option:not(:disabled):hover{transform:translateX(3px)}.button:not(:disabled):hover{transform:translateY(-2px)}}
 @media(max-width:650px){#learning-dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;padding:max(14px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom))}}
+/* Busca: uma borda só, que acende ao focar */
+.search-box input:focus,.search-box input:focus-visible{outline:none;box-shadow:none}
+.search-box{transition:border-color .2s ease,box-shadow .2s ease}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px color-mix(in srgb,var(--primary) 28%,transparent)}
+@keyframes eq-zoom{0%{opacity:0;transform:translateY(24px) scale(.9)}100%{opacity:1;transform:none}}
+@keyframes eq-unfold{0%{opacity:0;transform:translateY(-10px);clip-path:inset(0 0 100% 0)}100%{opacity:1;transform:none;clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:no-preference){
+ #dialog[open]{animation:eq-zoom .45s var(--eq-spring) both}
+ #dialog[open]::backdrop{animation:eq-fade .3s ease both}
+ #dialog[open] .settings-row,#dialog[open] .dialog-copy{animation:eq-rise .5s var(--eq-spring) both}
+ #dialog[open] .settings-row:nth-of-type(2){animation-delay:.06s}#dialog[open] .settings-row:nth-of-type(3){animation-delay:.12s}#dialog[open] .settings-row:nth-of-type(n+4),#dialog[open] .dialog-copy{animation-delay:.18s}
+ .journey-path-module[open]>.journey-path-module-body{animation:eq-unfold .45s var(--eq-out) both}
+ .journey-path-module[open]>.journey-path-module-body .journey-lesson{animation:eq-rise .5s var(--eq-spring) both}
+ .journey-path-module>.journey-path-module-summary>.journey-chevron{transition:transform .35s var(--eq-spring)}
+ .search-box:focus-within{animation:eq-pop .35s var(--eq-spring)}
+}
