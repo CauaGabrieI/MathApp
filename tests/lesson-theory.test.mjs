@@ -24,16 +24,19 @@ const lesson = {
 
 test('renderiza o schema estruturado com HTML semântico e resposta recolhida', () => {
   const html = renderLessonTheory(lesson, {lessonById: {'math.m01.t04': {id: 'math.m01.t04', title: 'Decimais'}}});
-  assert.match(html, /class="lesson-guide"/);
+  assert.match(html, /class="lesson-guide lesson-roteiro"/);
   assert.match(html, /<h3 id="lesson-theory-title">Entenda a ideia<\/h3>/);
-  assert.match(html, /Objetivo:/);
-  assert.match(html, /<dl>/);
+  assert.match(html, /NESTA AULA VOCÊ VAI/);
+  assert.match(html, /<dl class="lesson-terms">/);
+  assert.match(html, /data-theory-jump="lesson-part-ideia"/);
+  assert.match(html, /id="lesson-part-exemplos"/);
+  assert.match(html, /Erro comum:/);
   assert.match(html, /data-journey-lesson="math\.m01\.t04"/);
   assert.match(html, /A lógica continua nos decimais/);
   assert.match(html, /<details class="lesson-example lesson-diagnostic">/);
-  assert.match(html, /<details class="lesson-example">/);
+  assert.match(html, /<details class="lesson-example" open>/);
   assert.match(html, /<details class="lesson-example lesson-check">/);
-  assert.match(html, /Resposta:<\/strong> 6 000/);
+  assert.match(html, /Resposta:<\/strong> 6\u00A0000/u); // milhar não quebra linha
   assert.match(html, /RASCUNHO/);
   assert.doesNotMatch(html, /data-lesson-answer|data-lesson-submit|<input|<form/);
 });

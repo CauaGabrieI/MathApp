@@ -74,3 +74,14 @@ O catálogo anterior registra 646 vídeos únicos e correspondências por títul
 - Revisão humana de gabaritos, linguagem e adequação didática das dez candidatas continua necessária antes de produção. As 189 aulas restantes exigem revisão integral, uma a uma, começando pelas dependências do módulo 01 e pelas lacunas de exercícios registradas no inventário. Não há afirmação de domínio do aluno por marcar uma aula como estudada.
 
 Este lote constitui as fases A/B e uma versão candidata de C, com correções de infraestrutura em E/F. A fase D não foi apresentada como concluída.
+
+## Layout da aba Teoria e guia de linguagem
+
+A aba Teoria (`public/lesson-theory.js`) segue sempre o mesmo **roteiro da aula**: cartão "Nesta aula você vai" com o roteiro clicável → aquecimento → 1 A ideia em palavras simples → 2 Palavras-chave → 3 Passo a passo (com "Por quê?") → 4 Exemplos resolvidos (o primeiro já aberto) → 5 Cuidado com estes erros (✗ erro comum / ✓ como acertar) → 6 Para lembrar → 7 Teste rápido → "Para ir além" (aulas ligadas, ENEM, referências), recolhido.
+
+Guia de linguagem para o texto das aulas:
+- Frases curtas, em segunda pessoa ("você"), voz ativa.
+- Todo termo técnico é explicado em palavras simples na primeira vez, com um exemplo numérico ou do dia a dia.
+- Passos no imperativo e concretos; o "por quê" cabe em uma frase.
+- Erros comuns descritos como o estudante os comete (com um exemplo), seguidos da forma certa.
+- Resumo com 3 a 5 "regras de bolso".

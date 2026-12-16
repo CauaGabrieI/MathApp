@@ -1,4 +1,4 @@
-import {renderLessonTheory} from './lesson-theory.js?v=pedagogy2';
+import {renderLessonTheory} from './lesson-theory.js?v=pedagogy3';
 import {journeyProgress,nextLesson,validateRoadmap,lessonState,examComparison,orderedLessons} from './journey-model.js?v=math27';
 import * as contentVideo from './videos.js?v=math27';
 import {subjectRoute,subjectForModule} from './journey-navigation.js?v=math27';
@@ -135,6 +135,7 @@ async function handleClick(event){
  const tab=event.target.closest?.('[data-lesson-tab]');if(tab){event.preventDefault();setLessonTab(tab.dataset.lessonTab);return;}
  const button=event.target.closest('button');if(!button)return;
  try{
+ if(button.dataset.theoryJump){document.getElementById(button.dataset.theoryJump)?.scrollIntoView({behavior:'smooth',block:'start'});return;}
  if(button.dataset.journeySubject){if(config.navigate)config.navigate(subjectRoute(button.dataset.journeySubject));else await loadJourney(button.dataset.journeySubject);return;}
  if(button.dataset.journey==='subjects'){const returnId=subjectId;if(config.navigate)config.navigate('mapa');else await loadJourney(null);const target=document.getElementById('journey-subject-'+returnId);target?.focus({preventScroll:true});return;}
  if(button.dataset.journeyModule){await openJourneyModule(button.dataset.journeyModule);return;}

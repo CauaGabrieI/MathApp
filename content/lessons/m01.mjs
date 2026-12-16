@@ -15,12 +15,7 @@ const t11 = (() => {
     objective: 'Somar, subtrair, multiplicar e dividir números inteiros com segurança, usando a reta numérica e a regra de sinais.',
     diagnostic: ['Quanto é (−4)·(−5)?', '20', 'O produto de dois números negativos é positivo.'],
     intro: 'Saldo bancário, temperatura e altitude usam números negativos. Para fazer contas com eles, só precisamos de duas ideias: na soma, pensamos em andar para a direita ou para a esquerda na reta; no produto e na divisão, contamos quantos sinais negativos aparecem.',
-    concepts: [
-      ['Soma de inteiros', 'Sinais iguais: somam-se os módulos e mantém-se o sinal (−3 + (−5) = −8). Sinais diferentes: subtraem-se os módulos e fica o sinal do número de maior módulo (−9 + 4 = −5).'],
-      ['Subtração', 'Subtrair é somar o oposto: a − b = a + (−b). Assim, 7 − (−2) = 7 + 2 = 9 e −3 − 5 = −3 + (−5) = −8.'],
-      ['Produto e divisão', 'Sinais iguais dão resultado positivo; sinais diferentes, negativo. Com vários fatores, uma quantidade par de negativos dá positivo e uma quantidade ímpar dá negativo.'],
-      ['Potência de base negativa', '(−3)² = (−3)·(−3) = 9, mas −3² = −(3·3) = −9: o parêntese diz se o sinal faz parte da base.'],
-    ],
+    concepts: [['Soma de inteiros', 'Sinais iguais: some os números e repita o sinal (−3 + (−5) = −8). Sinais diferentes: subtraia o menor do maior e fique com o sinal de quem “ganhou”, isto é, do número mais longe do zero (−9 + 4 = −5).'], ['Subtração', 'Subtrair é o mesmo que somar o oposto: a − b = a + (−b). Assim, 7 − (−2) = 7 + 2 = 9 e −3 − 5 = −3 + (−5) = −8.'], ['Produto e divisão', 'Sinais iguais dão resultado positivo; sinais diferentes, negativo. Com vários números, conte os negativos: quantidade par dá positivo; quantidade ímpar dá negativo.'], ['Potência de base negativa', '(−3)² = (−3)·(−3) = 9, mas −3² = −(3·3) = −9. O parêntese diz se o sinal faz parte da base.']],
     steps: [
       ['Troque cada subtração pela soma do oposto.', 'Assim toda a conta vira uma soma, e a regra da soma resolve tudo.'],
       ['Resolva primeiro produtos e divisões, aplicando a regra de sinais.', 'A ordem das operações continua valendo com negativos.'],
@@ -55,12 +50,7 @@ const t12 = lesson(1, 12, {
   objective: 'Somar, subtrair, multiplicar e dividir frações, simplificando o resultado.',
   diagnostic: ['Quanto é 1/2 + 1/4?', '3/4', 'Escreva 1/2 como 2/4 e some: 2/4 + 1/4 = 3/4.'],
   intro: 'Receitas, medidas e divisões de contas usam frações. Para somar pedaços, eles precisam ter o mesmo tamanho; para multiplicar, basta tomar “uma fração de outra”. Com quatro regras simples, você resolve qualquer conta com frações.',
-  concepts: [
-    ['Mesmo denominador', 'Somam-se ou subtraem-se os numeradores e mantém-se o denominador: 3/7 + 2/7 = 5/7.'],
-    ['Denominadores diferentes', 'Use o MMC dos denominadores para obter frações equivalentes: 1/4 + 1/6 = 3/12 + 2/12 = 5/12.'],
-    ['Multiplicação', 'Multiplique numerador por numerador e denominador por denominador. “2/3 de 3/5” significa 2/3 × 3/5 = 6/15 = 2/5.'],
-    ['Divisão', 'Mantenha a primeira fração e multiplique pelo inverso da segunda: 3/4 ÷ 1/2 = 3/4 × 2/1 = 3/2.'],
-  ],
+  concepts: [['Mesmo denominador', 'Some ou subtraia só os numeradores e repita o denominador: 3/7 + 2/7 = 5/7.'], ['Denominadores diferentes', 'Primeiro deixe os pedaços do mesmo tamanho: troque cada fração por uma equivalente com o mesmo denominador (o MMC ajuda). 1/4 + 1/6 = 3/12 + 2/12 = 5/12.'], ['Multiplicação', 'Multiplique em linha: numerador com numerador, denominador com denominador. “2/3 de 3/5” é 2/3 × 3/5 = 6/15 = 2/5.'], ['Divisão', 'Repita a primeira fração e multiplique pela segunda virada de cabeça para baixo: 3/4 ÷ 1/2 = 3/4 × 2/1 = 3/2.']],
   steps: [
     ['Transforme números inteiros e mistos em frações (2 = 2/1; 1 1/2 = 3/2).', 'Assim todas as parcelas seguem a mesma regra.'],
     ['Na soma ou subtração, iguale os denominadores pelo MMC.', 'Só é possível juntar partes do mesmo tamanho.'],
