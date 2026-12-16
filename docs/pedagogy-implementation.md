@@ -75,9 +75,9 @@ O catálogo anterior registra 646 vídeos únicos e correspondências por títul
 
 Este lote constitui as fases A/B e uma versão candidata de C, com correções de infraestrutura em E/F. A fase D não foi apresentada como concluída.
 
-## Layout da aba Teoria e guia de linguagem
+## Layout da aula e guia de linguagem
 
-A aba Teoria (`public/lesson-theory.js`) mostra só um **resumo explicativo** em texto corrido, sem caixas: a ideia em um parágrafo, os pontos essenciais em lista simples e um exemplo resolvido (fechado). Todo o resto — objetivo, resumo em tópicos, aquecimento, passo a passo, mais exemplos, erros comuns, teste rápido, aulas ligadas, ENEM e referências — fica recolhido em "Quer se aprofundar?".
+A aula não tem abas. A tela mostra só três coisas, nesta ordem: a **explicação** (campo `introduction`, renderizado por `public/lesson-theory.js`), a **videoaula** da aula e o botão **"Ir para os exercícios da aula"**. O botão troca para o painel de exercícios na mesma tela e já abre a primeira questão; "← Voltar para a explicação" retorna. Os demais campos de conteúdo (conceitos, passos, exemplos, erros comuns, resumo, verificações) continuam nos dados e são validados, mas não são exibidos.
 
 Guia de linguagem para o texto das aulas:
 - Frases curtas, em segunda pessoa ("você"), voz ativa.
