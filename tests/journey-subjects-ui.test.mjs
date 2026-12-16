@@ -53,6 +53,7 @@ test('a aula onde o estudante parou é a destacada na lista e no botão de conti
   assert.match(root.innerHTML,new RegExp(`class="journey-continue-action" data-journey-lesson="${stopped.id.replace(/\./g,'\\.')}"`));
   const path=root.querySelector('#journey-path').innerHTML,resumed=[...path.matchAll(/class="journey-lesson [^"]*is-resume"[^>]*data-journey-lesson="([^"]+)"/g)].map(m=>m[1]);
   assert.deepEqual(resumed,[stopped.id]);
+  assert.match(root.innerHTML,/<small>Continuar<\/small>/);
   assert.match(path,new RegExp(`journey-lesson lesson-state-in_progress is-resume" data-journey-lesson="${stopped.id.replace(/\./g,'\\.')}"`));
  }finally{globalThis.document=previousDocument;globalThis.window=previousWindow;}
 });

@@ -80,7 +80,9 @@ export function learnedQuestions(roadmap,entries,bank,index){
   });
 }
 export function learnedCards(roadmap,entries){return journeyProgress(roadmap,entries).modules.filter(m=>m.learned).flatMap(m=>m.lessons.filter(l=>l.card?.question&&l.card?.answer).map(l=>({...l.card,id:l.id,moduleId:m.id,moduleTitle:m.title,lessonTitle:l.title})));}
-export function nextLesson(roadmap,entries,lastId){const byId=new Map(entries.map(e=>[e.id,e]));const all=orderedModules(roadmap).flatMap(m=>orderedLessons(m).map(l=>({...l,moduleId:m.id,moduleTitle:m.title})));return all.find(l=>l.id===lastId&&!byId.get(l.id)?.studied)||all.find(l=>!byId.get(l.id)?.studied)||all[0];}
+export function nextLesson(roadmap,entries,lastId){const byId=new Map(entries.map(e=>[e.id,e]));const all=orderedModules(roadmap).flatMap(m=>orderedLessons(m).map(l=>({...l,moduleId:m.id,moduleTitle:m.title})));const open=l=>!byId.get(l.id)?.studied,at=all.findIndex(l=>l.id===lastId);if(at>=0&&open(all[at]))return all[at];
+ // A aula salva já foi concluída: seguir em frente a partir dela, e só depois voltar ao início do curso.
+ return (at>=0?all.slice(at+1).find(open):null)||all.find(open)||all[0];}
 export function examSelection(module,bank,records=[],random=Math.random,options={}){
   const allowed=new Set(module.lessons.flatMap(l=>l.questionIds)),seen=new Set(records.map(r=>r.id)),prior=new Set(),priorKeys=new Set();
   if(Array.isArray(options.exams)) for(const exam of options.exams) if(exam.moduleId===module.id) for(const id of exam.questionIds??[]) {prior.add(id);const q=bank.find(row=>row.id===id);if(q?.dedupeKey)priorKeys.add(q.dedupeKey);}
