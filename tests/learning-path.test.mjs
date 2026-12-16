@@ -286,3 +286,17 @@ test('restauração atualiza o último tópico para o marcador mais recente do b
     assert.equal((await snapshot()).learningLastTopicId, 'math.m02.t01');
   });
 });
+
+test('depois de concluir a aula salva, o próximo estudo segue em frente a partir dela',()=>{
+  const path=JSON.parse(fs.readFileSync('public/learning-path.json','utf8'));
+  const [m01,m04]=['math.m01','math.m04'].map(id=>path.modules.find(m=>m.id===id));
+  const ordered=m=>[...m.lessons].sort((a,b)=>(a.displayOrder??a.order)-(b.displayOrder??b.order));
+  const done=id=>({id,studied:true,startedAt:1,updatedAt:1});
+  const skipped=ordered(m01)[4],m04Lessons=ordered(m04);
+  const entries=[...ordered(m01).filter(l=>l.id!==skipped.id).map(l=>done(l.id)),done(m04Lessons[0].id),{id:m04Lessons[1].id,studied:false,startedAt:2,updatedAt:2}];
+  assert.equal(nextLesson(path,entries,m04Lessons[0].id).id,m04Lessons[1].id);
+  assert.equal(nextLesson(path,entries,m04Lessons[1].id).id,m04Lessons[1].id);
+  assert.equal(nextLesson(path,entries).id,skipped.id);
+  const last=ordered([...path.modules].sort((a,b)=>(a.displayOrder??a.order)-(b.displayOrder??b.order)).at(-1)).at(-1);
+  assert.equal(nextLesson(path,[...entries,done(last.id)],last.id).id,skipped.id);
+});
