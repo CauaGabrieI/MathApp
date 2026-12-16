@@ -93,7 +93,8 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 - SVG, formas simples, só com cores dos tokens. Estilo "caderno": contorno de tinta de 2px (`text`) e até duas manchas chapadas claras (`primary-container`, `accent-container`).
 - Sem texto dentro das imagens, sem gradiente, sem sombra.
 - Capa: mesa com livro, caderno e luminária. Telas vazias: ilustração pequena (até 120px de altura), à esquerda do texto ou acima dele, sempre com `alt=""`/`aria-hidden` quando decorativa.
-- Ícone do app: símbolo de estudo sem texto, legível em 48px, fundo `primary` e desenho em `on-primary`.
+- Ícone do app: caderno com lápis, sem texto, legível em 48px. Fundo `primary` (#2F5D62), desenho em `surface` (#FFFDF8) e lápis em `accent` escuro (#E6A35C). Fonte única: `public/icon.svg`; dele saem `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` (desenho a 80%, fundo sem cantos) e o ícone adaptativo do Android (`android/app/src/main/res/drawable/ic_foreground.xml`, `ic_background.xml`, `ic_monochrome.xml`). O logo do app usa o mesmo `icon.svg`.
+- As ilustrações ficam em `public/illustrations.js` (`illustration('desk')`, `illustration('empty')`) e ganham cor pela classe `.eq-illustration`, então mudam com o tema.
 
 ## Onde o CSS vive
 

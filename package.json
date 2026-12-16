@@ -14,9 +14,11 @@
     "design:check": "node scripts/design-system.mjs --check",
     "privacy:check": "node scripts/check-privacy.mjs",
     "videos:curate": "node scripts/curate-lesson-videos.mjs",
-    "videos:check": "node scripts/curate-lesson-videos.mjs --check"
+    "videos:check": "node scripts/curate-lesson-videos.mjs --check",
+    "icons:build": "node scripts/build-icons.mjs"
   },
   "devDependencies": {
+    "@phosphor-icons/core": "^2.1.1",
     "fake-indexeddb": "^6.2.6"
   }
 }

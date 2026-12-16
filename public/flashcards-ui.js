@@ -1,3 +1,4 @@
+import {illustration} from './illustrations.js?v=ic2';
 const esc=value=>String(value??'').replace(/[&<>'"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
 
 const GRADES=[
@@ -31,8 +32,8 @@ export function initFlashcardsUI({root,onReview,onError,onLearn}={}){
   <span><strong>${state.counts.scheduled??0}</strong> agendados</span>
  </div>`;
  const emptyHTML=()=>{
-  if(state.total===0)return `<div class="flashcard-empty"><span class="flashcards-empty-mark" aria-hidden="true">✦</span><h2>Seus cards aparecem aqui.</h2><p>Conclua todas as aulas de um módulo para criar perguntas rápidas e começar a revisar.</p>${onLearn?'<button class="button primary" type="button" data-flashcard-learn>Ir para Aprender →</button>':''}</div>`;
-  return `<div class="flashcard-empty"><span class="flashcards-empty-mark" aria-hidden="true">✓</span><h2>Tudo em dia.</h2><p>Você revisou os cards disponíveis. Volte depois para a próxima rodada.</p></div>`;
+  if(state.total===0)return `<div class="flashcard-empty">${illustration('empty')}<h2>Seus cards aparecem aqui.</h2><p>Conclua todas as aulas de um módulo para criar perguntas rápidas e começar a revisar.</p>${onLearn?'<button class="button primary" type="button" data-flashcard-learn>Ir para Aprender <span class="i i-arrow-right" aria-hidden="true"></span></button>':''}</div>`;
+  return `<div class="flashcard-empty"><span class="flashcards-empty-mark" aria-hidden="true"><span class="i i-check" aria-hidden="true"></span></span><h2>Tudo em dia.</h2><p>Você revisou os cards disponíveis. Volte depois para a próxima rodada.</p></div>`;
  };
  const render=()=>{
   const card=current();
