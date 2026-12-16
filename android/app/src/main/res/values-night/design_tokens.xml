@@ -11,6 +11,10 @@
     <color name="eq_color_primary_hover">@color/eq_dark_primary_hover</color>
     <color name="eq_color_on_primary">@color/eq_dark_on_primary</color>
     <color name="eq_color_primary_container">@color/eq_dark_primary_container</color>
+    <color name="eq_color_accent">@color/eq_dark_accent</color>
+    <color name="eq_color_accent_hover">@color/eq_dark_accent_hover</color>
+    <color name="eq_color_on_accent">@color/eq_dark_on_accent</color>
+    <color name="eq_color_accent_container">@color/eq_dark_accent_container</color>
     <color name="eq_color_border">@color/eq_dark_border</color>
     <color name="eq_color_border_strong">@color/eq_dark_border_strong</color>
     <color name="eq_color_success">@color/eq_dark_success</color>

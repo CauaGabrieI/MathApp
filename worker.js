@@ -1,5 +1,5 @@
 // Same policy as the <meta> tag in public/index.html, plus frame-ancestors (header only).
-const HTML_CSP="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self'; worker-src 'self'; manifest-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'";
+const HTML_CSP="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self'; worker-src 'self'; manifest-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'";
 // Resolve the trusted local authorial bank from the same asset bundle used by
 // the worker. It stays separate from /api, which remains the ENEM endpoint.
 const decodeAssetJSON=path=>{try{const raw=typeof ASSETS==='undefined'?null:ASSETS[path]?.body;return raw?JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(raw),c=>c.charCodeAt(0)))):[];}catch{return[];}};

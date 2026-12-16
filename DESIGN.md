@@ -1,0 +1,84 @@
+# DESIGN.md · Equação
+
+Sistema visual do app (web e Android). **Direção: Papel e tinta**, calma, editorial e feita para leitura longa.
+Os valores vivem em `design/tokens.json`. `npm run design:build` gera `public/design-tokens.css` e as cores do Android.
+Nunca escreva um valor solto no CSS: use sempre a variável `--eq-*`.
+
+## Princípios
+
+1. **Leitura primeiro.** O texto da aula e o enunciado são o centro. Nada decorativo disputa atenção com eles.
+2. **Uma ação principal por tela.** Só ela usa a cor de destaque (âmbar). O resto é secundário ou link.
+3. **Progresso e próxima tarefa à vista.** O aluno sabe onde está e o que fazer sem procurar.
+4. **Proximidade.** O espaço dentro de um grupo é menor que o espaço entre grupos.
+5. **Um grid só.** Tudo alinha à mesma margem esquerda da página. Sem cartão dentro de cartão.
+6. **Calma.** Movimento curto e discreto; cores pouco saturadas; sem gradientes nem emoji como ícone.
+
+## Cor: 60 · 30 · 10
+
+| Papel | Uso | Claro | Escuro |
+| --- | --- | --- | --- |
+| Neutro (60%) | fundo, superfícies, texto | `canvas #F7F4EE`, `surface #FFFDF8`, `text #1F2328` | `canvas #17191B`, `surface #202326`, `text #E9E6DF` |
+| Secundária (30%) | navegação ativa, seleção, links, progresso | `primary #2F5D62` (petróleo) | `primary #8CC1C4` |
+| Destaque (10%) | **só** a ação principal da tela | `accent #9C4A12` (âmbar) | `accent #E6A35C` |
+
+- Estados: `success`, `error`, `warning`, `info`, cada um com seu `-container`. Nunca use cor como único sinal: acompanhe com texto ou ícone.
+- Contraste: texto ≥ 4.5:1 em `canvas`, `surface`, `surface-subtle` e `primary-container`; bordas de controle ≥ 3:1. O teste `tests/design-system.test.mjs` confere isso nos dois temas.
+- Tema escuro não é a inversão do claro: superfícies sobem de tom (`canvas` → `surface`) em vez de usar sombra.
+
+## Tipografia
+
+Duas famílias, locais (`public/literata.woff2`, `public/inter.woff2`, licença OFL):
+
+- **Literata**, `--eq-font-heading`: títulos e o texto da explicação da aula. Desenhada para leitura longa em tela.
+- **Inter**, `--eq-font-body`: interface, rótulos, botões, enunciados e alternativas.
+
+| Token | Tamanho | Uso |
+| --- | --- | --- |
+| `display-large` | 39px | título de destaque (desktop) |
+| `display` | 31px | título da página |
+| `headline` | 25px | título de seção, título da aula |
+| `title` | 20px | título de cartão/grupo |
+| `body` | 16px | texto corrido (mínimo para leitura) |
+| `label` | 14px | rótulos, botões, metadados importantes |
+| `caption` | 12px | metadado de apoio, **nunca menor que isto** |
+
+- Corpo: 16px, `line-height` 1.5, linha de até **65 caracteres** (`--eq-size-measure: 65ch`).
+- Títulos: `line-height` 1.25, peso 600. Sem espaçamento negativo entre letras na Literata.
+- Números de progresso usam algarismos tabulares (`font-variant-numeric: tabular-nums`).
+
+## Espaçamento
+
+Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 24`).
+
+- Dentro de um grupo (rótulo → valor, título → texto): 4–8.
+- Entre itens de uma lista: 8.
+- Padding de cartão e controles: 16 (celular) / 24 (largo).
+- Entre grupos/seções: 32–48. Entre blocos maiores da página: 48–64.
+- Margem lateral da página: 16 (celular), 32 (tablet), 48 (desktop).
+
+## Forma e profundidade
+
+- **3 raios:** `sm 8px` (selos, barras, controles pequenos), `md 12px` (botões, campos, cartões, diálogos), `full` (círculos e pílulas).
+- **2 sombras:** `card` (quase imperceptível, só no claro) e `dialog` (camadas sobrepostas). Separação normal se faz com borda de 1px ou mudança de superfície.
+
+## Interação e estados
+
+- Área de toque mínima **44×44px** (`--eq-size-touch`); controles principais 48px (`--eq-size-control`).
+- Todo componente interativo define: padrão, *hover* (só com mouse), foco visível (anel de 2px em `primary`), pressionado, desabilitado (opacidade e cursor) e carregando quando houver espera.
+- Telas com dados definem: vazio (o que fazer a seguir, alinhado à esquerda), carregando e erro com ação de tentar de novo.
+
+## Movimento
+
+- Durações: `fast 150ms` (cor, pressão), `normal 200ms` (aparecer/sumir), `slow 250ms` (troca de tela, diálogo). Nada acima de 250ms.
+- Só opacidade e deslocamento de 4–8px, `ease-out`. Sem molas, saltos, brilhos ou animações infinitas.
+- Tudo dentro de `@media (prefers-reduced-motion: no-preference)`.
+
+## Layout
+
+- Celular primeiro. Pontos de quebra: 760px (tablet) e 1190px (desktop com barra lateral).
+- Conteúdo de leitura limitado a `--eq-size-measure`; listas e painéis limitados a `--eq-size-content`.
+- Alinhamento à esquerda por padrão. Centralizar só elementos curtos e isolados (ex.: número grande de um indicador).
+
+## Evite
+
+Gradiente roxo (ou qualquer gradiente decorativo), cartão dentro de cartão, emoji como ícone, tudo centralizado, mais de uma ação em destaque por tela, valores fora dos tokens, texto abaixo de 12px.

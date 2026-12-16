@@ -1,4 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;650;700&family=Manrope:wght@400;500;600;700;750;800&display=swap');
+@font-face{font-family:'Literata';font-style:normal;font-weight:400 700;font-display:swap;src:url('/literata.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url('/inter.woff2') format('woff2')}
+500;600;650;700&family=Manrope:wght@400;500;600;700;750;800&display=swap');
 .ds-body { scroll-behavior: smooth; }
 .ds-header { display:flex; align-items:center; justify-content:space-between; gap:var(--eq-space-4); padding:var(--eq-space-5) var(--eq-space-8); border-bottom:1px solid var(--eq-color-border); background:var(--eq-color-surface); }
 .ds-brand { display:inline-flex; align-items:center; gap:var(--eq-space-2); text-decoration:none; font:800 25px var(--eq-font-heading); letter-spacing:-1px; color:var(--eq-color-text); }

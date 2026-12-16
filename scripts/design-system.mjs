@@ -26,9 +26,9 @@ export async function generateDesignSystem({check=false}={}) {
 
 export async function exportDesignGuide(output){
   let html=await fs.readFile(path.join(root,'public/design-system.html'),'utf8');
-  for(const file of ['design-tokens.css','components.css','design-system.css'])html=html.replace(new RegExp(`<link rel="stylesheet" href="/?${file.replaceAll('.','\\.')}[^\"]*">`),'<style>\n'+(await fs.readFile(path.join(root,'public',file),'utf8')).replace(/^@import[^;]+;\s*/, '')+'\n</style>');
+  for(const file of ['design-tokens.css','components.css','design-system.css'])html=html.replace(new RegExp(`<link rel="stylesheet" href="/?${file.replaceAll('.','\\.')}[^\"]*">`),'<style>\n'+(await fs.readFile(path.join(root,'public',file),'utf8')).replace(/^(@font-face\{[^}]*\}\s*)+/, '')+'\n</style>');
   let fonts='';
-  for(const [file,family,weight]of [['dm-sans','DM Sans','100 900'],['manrope','Manrope','200 800']])fonts+=`@font-face{font-family:'${family}';font-weight:${weight};src:url(data:font/woff2;base64,${(await fs.readFile(path.join(root,'android/fonts',file+'.woff2'))).toString('base64')})}\n`;
+  for(const [file,family,weight]of [['literata','Literata','400 700'],['inter','Inter','400 700']])fonts+=`@font-face{font-family:'${family}';font-weight:${weight};src:url(data:font/woff2;base64,${(await fs.readFile(path.join(root,'public',file+'.woff2'))).toString('base64')})}\n`;
   html=html.replace('<!-- fonts -->','<style>'+fonts+'</style>');
   html=html.replace(/<script type="module" src="\/?design-system\.js[^\"]*"><\/script>/,'<script type="module">\n'+await fs.readFile(path.join(root,'public/design-system.js'),'utf8')+'\n</script>');
   await fs.writeFile(output,html);

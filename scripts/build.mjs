@@ -35,7 +35,7 @@ await fs.writeFile('public/learning-path.json',JSON.stringify(learningPath));
 await fs.writeFile('public/learning-path-index.json',JSON.stringify(learningPathIndex));
 
 const files=(await fs.readdir('public')).filter(file=>!['questions.json','enemdev.json','enemhub.json'].includes(file));const assets={};
-const types={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',js:'text/javascript; charset=utf-8',json:'application/json; charset=utf-8',webmanifest:'application/manifest+json',svg:'image/svg+xml',png:'image/png'};
+const types={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',js:'text/javascript; charset=utf-8',json:'application/json; charset=utf-8',webmanifest:'application/manifest+json',svg:'image/svg+xml',png:'image/png',woff2:'font/woff2',txt:'text/plain; charset=utf-8'};
 for(const file of files){const buffer=await fs.readFile(`public/${file}`);assets['/'+(file==='index.html'?'':file)]={body:buffer.toString('base64'),type:types[file.split('.').pop()]??'application/octet-stream'};}
 const core=(await fs.readFile('public/core.js','utf8')).replace(/export /g,'');
 const videoTopics=(await fs.readFile('public/video-topics.js','utf8')).replace(/export /g,'');
