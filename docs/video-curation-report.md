@@ -2,9 +2,9 @@
 
 Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-roadmap.json` e `content/video-curation.mjs`. É uma curadoria **pelo título**: ninguém assistiu aos vídeos inteiros. A disponibilidade e o canal continuam sendo conferidos no YouTube quando o app mostra o vídeo.
 
-- Aulas com vídeo: **174 de 207**.
+- Aulas com vídeo: **176 de 207**.
 - Por aula: até 1 principal ("Comece por este"), 3 complementares e 2 de aprofundamento (vestibulares militares, olimpíadas, desafios).
-- Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (296 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (298). Os que excedem o limite ficam no catálogo, sem aparecer (364).
+- Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (302 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (309). Os que excedem o limite ficam no catálogo, sem aparecer (377).
 - Nenhum ID foi apagado do catálogo.
 
 ## Seleção por aula
@@ -25,19 +25,21 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | complementar | ARREDONDAMENTO DE NÚMEROS DECIMAIS \Prof. Gis/ MATEMÁTICA BÁSICA (`XDVjoRGAr14`) | Giscomgiz |
 |  | complementar | Como converter DECIMAIS em FRAÇÕES (`hyCBlWFfQso`) | UniversoNarrado |
 |  | complementar | DIVISÃO DE  NÚMEROS DECIMAIS EM 18 MINUTOS  (`Ij8Wa5WbhG4`) | sandrocuriodicasdemat |
-| math.m01.t05 Adição, subtração, multiplicação e divisão | principal | FÁCIL e RÁPIDO \| NOMENCLATURARA DAS OPERAÇÕES BÁSICAS (`AfeaRSZ8Ks8`) | sandrocuriodicasdemat |
+| math.m01.t05 Adição, subtração, multiplicação e divisão | principal | MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  \| Matemática Básica - Aula 2 (`0UGJRHq2PS4`) | professorferretto |
+|  | complementar | NÚMEROS POSITIVOS E NEGATIVOS \| OPERAÇÕES COM NÚMEROS INTEIROS 7º ANO \| MULTIPLICAÇÃO, ADIÇÃO (`8NcJEIsc8sQ`) | Giscomgiz |
+|  | complementar | FÁCIL e RÁPIDO \| NOMENCLATURARA DAS OPERAÇÕES BÁSICAS (`AfeaRSZ8Ks8`) | sandrocuriodicasdemat |
 |  | complementar | Pra quê serve o CHUVEIRINHO? (Propriedade Distributiva da Multiplicação - Matemática) (`GIKC5breQKo`) | UniversoNarrado |
-|  | complementar | PROPRIEDADE DISTRIBUTIVA DA MULTIPLICAÇÃO \Prof. Gis/ (`Bei45OrIDns`) | Giscomgiz |
-|  | complementar | NÚMEROS DECIMAIS SOMA SUBTRAÇÃO e MULTIPLICAÇÃO  (`gQz4gxQAZ9M`) | sandrocuriodicasdemat |
 | math.m01.t06 Ordem das operações e parênteses | principal | COMO RESOLVER EXPRESSÕES NUMÉRICAS \| EM 6 MINUTOS (`LwOvCw6dfiI`) | sandrocuriodicasdemat |
 |  | complementar | EXPRESSÕES NUMÉRICAS  \|  MATEMÁTICA BÁSICA \Prof. Gis/ (`fG3tzCME95Y`) | Giscomgiz |
 |  | complementar | EXPRESSÕES NUMÉRICAS 5º ANO \| MATEMÁTICA BÁSICA \| Gis com giz \| (`Gb0z_lNVbTk`) | Giscomgiz |
 |  | complementar | EXPRESSÕES NUMÉRICAS COM NÚMEROS INTEIROS - POSITIVOS E NEGATIVOS  7 ano \Prof. Gis/ (`TToR1RqcgrU`) | Giscomgiz |
 | math.m01.t07 Múltiplos e divisores | principal | MÚLTIPLOS E DIVISORES - RESUMÃO - 6º e 7º ano (`0QZVJFOE4cE`) | Giscomgiz |
+|  | complementar | FATORAÇÃO E DIVISORES DE UM NÚMERO: Números Inteiros \| Matemática Básica - Aula 21 (`kjg8a41wwjQ`) | professorferretto |
 |  | complementar | Quantos DIVISORES um NUMERO TEM (`OSAxbWy94Fs`) | UniversoNarrado |
 |  | aprofundamento | Divisores e MDC \| Aula de Teoria dos Números p/ IME/ITA (`_hG29vH0IN4`) | UniversoMilitares |
 | math.m01.t08 Critérios de divisibilidade | principal | CRITÉRIOS DE DIVISIBILIDADE \| RÁPIDO e FÁCIL  (`QPhp7NDwzNs`) | sandrocuriodicasdemat |
 |  | complementar | CRITÉRIOS de DIVISIBILIDADE \| REGRAS DE DIVISIBILIDADE \|  Matemática Básica  \Prof. Gis/ (`RAXp2qjhA1M`) | Giscomgiz |
+|  | complementar | CRITÉRIOS DE DIVISIBILIDADE: Números Inteiros \| Matemática Básica - Aula 19 (`6YnChMLDcos`) | professorferretto |
 |  | complementar | CRITÉRIOS DE DIVISIBILIDADE - EXERCÍCIOS \Prof. Gis/ (`g-2p87-lVtk`) | Giscomgiz |
 |  | aprofundamento | Critério de Divisibilidade do 11 e do 7   Aula de Teoria dos Números p  IME ITA (`SmjkZeLo0UQ`) | UniversoMilitares |
 | math.m01.t09 Números primos e fatoração | principal | DECOMPOSIÇÃO DE NÚMEROS EM FATORES PRIMOS - Método CONVENCIONAL e processo PRÁTICO \Prof. Gis/ (`IpBzPnM74PI`) | Giscomgiz |
@@ -50,13 +52,16 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | complementar | MMC e MDC (`ve4mzqNJark`) | sandrocuriodicasdemat |
 |  | complementar | MMC, MDC - Resolução da Lista 02! (`pCw8KYfypzo`) | UniversoMilitares |
 |  | aprofundamento | Divisores e MDC \| Aula de Teoria dos Números p/ IME/ITA (`_hG29vH0IN4`) | UniversoMilitares |
-| math.m01.t11 Regra de sinais e operações com inteiros | — | _sem vídeo confirmado_ | |
+| math.m01.t11 Regra de sinais e operações com inteiros | principal | Fácil e Rápido \| REGRA DOS SINAIS em 4 minutos (`RrjtgevcYjw`) | sandrocuriodicasdemat |
+|  | complementar | OPERAÇÕES COM NÚMEROS INTEIROS \| NÚMEROS NEGATIVOS \| (`FeEE5sJaUdM`) | Giscomgiz |
+|  | complementar | MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  \| Matemática Básica - Aula 2 (`0UGJRHq2PS4`) | professorferretto |
+|  | complementar | OPERAÇÕES COM NÚMEROS INTEIROS \| RÁPIDO E FÁCIL (`IOyR59NRb7M`) | sandrocuriodicasdemat |
 | math.m01.t12 Operações com frações | principal | OPERAÇÕES COM FRAÇÕES \| - VOCÊ SABE?  \Prof.Gis/ (`esFA9XaM08g`) | Giscomgiz |
 |  | complementar | Descomplicando Frações: Surpreendente expansão de uma fração em uma soma (`30WizpTJjKc`) | UniversoMilitares |
-| math.m01.t13 Operações com decimais | principal | DIVISÃO DE  NÚMEROS DECIMAIS EM 18 MINUTOS  (`Ij8Wa5WbhG4`) | sandrocuriodicasdemat |
+| math.m01.t13 Operações com decimais | principal | MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  \| Matemática Básica - Aula 2 (`0UGJRHq2PS4`) | professorferretto |
+|  | complementar | DIVISÃO DE  NÚMEROS DECIMAIS EM 18 MINUTOS  (`Ij8Wa5WbhG4`) | sandrocuriodicasdemat |
 |  | complementar | REVISE AS 6 OPERAÇÕES ESSENCIAIS COM NÚMEROS DECIMAIS (`19ksgzttJ_4`) | Giscomgiz |
 |  | complementar | MULTIPLICAÇÃO COM NÚMEROS DECIMAIS \| FÁCIL E RÁPIDO (`_IYxfahKDZE`) | sandrocuriodicasdemat |
-|  | complementar | NÚMEROS DECIMAIS SOMA SUBTRAÇÃO e MULTIPLICAÇÃO  (`gQz4gxQAZ9M`) | sandrocuriodicasdemat |
 | math.m01.t14 Conjuntos numéricos e reta numérica | principal | Conjuntos Numéricos: Números Naturais e Inteiros (Aula 1 de 4) (`Y_mYgLkuEl4`) | professorferretto |
 |  | complementar | NÚMEROS NATURAIS COMPARAÇÃO DE NÚMEROS NATURAIS \| O QUE É NÚMERO NATURAL? \| RETA NUMÉRICA (`zpaDtpNmqVk`) | Giscomgiz |
 |  | complementar | CONJUNTOS NUMÉRICOS \| RÁPIDO e FÁCIL  (`s5Xv1SIQnQE`) | sandrocuriodicasdemat |
@@ -507,7 +512,10 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | complementar | PROBABILIDADE COM PRINCÍPIO MULTIPLICATIVO  (`E_N2b59AolE`) | sandrocuriodicasdemat |
 |  | complementar | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) | UniversoNarrado |
 |  | complementar | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) | sandrocuriodicasdemat |
-| math.m19.t09 Fatorial | — | _sem vídeo confirmado_ | |
+| math.m19.t09 Fatorial | principal | ❗️❗️FATORIAL ❗️❗️\Prof. Gis/ (`oa03xtQsgU4`) | Giscomgiz |
+|  | complementar | FATORIAL DE UM NÚMERO NATURAL \| FÁCIL e RÁPIDO  (`NZT-EXV21OI`) | sandrocuriodicasdemat |
+|  | complementar | Zero Fatorial é igual a... (`lXc6hH-9Hjw`) | UniversoNarrado |
+|  | aprofundamento | Fatorial - Definição e Simplificações \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`yqAyt1pxDQc`) | UniversoMilitares |
 | math.m20.t01 Espaço amostral e eventos | principal | Qual a probabilidade do Engenheirão passar um café nesse espaço amostral? (`GpManOlb3dA`) | UniversoMilitares |
 |  | complementar | Eventos Complementares - Dica infalível de Probabilidade (`Vk2onHoRxD8`) | professorferretto |
 | math.m20.t02 Eventos equiprováveis | — | _sem vídeo confirmado_ | |
@@ -831,6 +839,10 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m19.t07 | shared | combina mais com math.m19.t01 | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) |
 | math.m19.t07 | shared | combina mais com math.m19.t01 | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) |
 | math.m19.t07 | shared | combina mais com math.m19.t01 | PRINCÍPIO FUNDAMENTAL DA CONTAGEM PFC \| ANÁLISE COMBINATÓRIA \| (`xC9RNdce-mg`) |
+| math.m19.t03 | shared | combina mais com math.m19.t09 | Zero Fatorial é igual a... (`lXc6hH-9Hjw`) |
+| math.m19.t03 | shared | combina mais com math.m19.t09 | ❗️❗️FATORIAL ❗️❗️\Prof. Gis/ (`oa03xtQsgU4`) |
+| math.m19.t03 | shared | combina mais com math.m19.t09 | Fatorial - Definição e Simplificações \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`yqAyt1pxDQc`) |
+| math.m19.t03 | shared | combina mais com math.m19.t09 | FATORIAL DE UM NÚMERO NATURAL \| FÁCIL e RÁPIDO  (`NZT-EXV21OI`) |
 | math.m20.t07 | shared | combina mais com math.m20.t06 | Probabilidade Condicional \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`YKjlusDJRpE`) |
 | math.m20.t05 | shared | combina mais com math.m20.t08 | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) |
 | math.m18.t01 | shared | combina mais com math.m18.t04 | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
@@ -897,6 +909,13 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m10.t06 | shared | combina mais com math.m10.t03 | Função do Segundo Grau (Função Quadrática) - Coordenadas do Vértice - Valor Máximo (`9Ovd2Pvx42I`) |
 | math.m14.t07 | shared | combina mais com math.m14.t02 | ÂNGULO CENTRAL NOS POLÍGONOS REGULARES (`RTECtV8mULg`) |
 | math.m20.t01 | shared | combina mais com math.m20.t03 | Eventos Complementares - Dica infalível de Probabilidade (`Vk2onHoRxD8`) |
+| math.m01.t11 | shared | combina mais com math.m01.t05 | NÚMEROS NEGATIVOS \| ADIÇÃO, SUBTRAÇÃO, MULTIPLICAÇÃO e DIVISÃO. (`ccAycbO4yMQ`) |
+| math.m01.t11 | shared | combina mais com math.m01.t05 | MULTIPLICAÇÃO  E DIVISÃO COM NÚMEROS POSITIVOS E NEGATIVOS \Prof. Gis/ (`rdisvw9Utnc`) |
+| math.m01.t11 | shared | combina mais com math.m01.t05 | MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  \| Matemática Básica - Aula 2 (`0UGJRHq2PS4`) |
+| math.m01.t11 | shared | combina mais com math.m01.t05 | ADIÇÃO E SUBTRAÇÃO COM NÚMEROS POSITIVOS E NEGATIVOS  7º e 8º ANOS \Prof. Gis/ (`68CP_MPzXqo`) |
+| math.m01.t11 | shared | combina mais com math.m01.t07 | FATORAÇÃO E DIVISORES DE UM NÚMERO: Números Inteiros \| Matemática Básica - Aula 21 (`kjg8a41wwjQ`) |
+| math.m01.t11 | shared | combina mais com math.m01.t08 | CRITÉRIOS DE DIVISIBILIDADE: Números Inteiros \| Matemática Básica - Aula 19 (`6YnChMLDcos`) |
+| math.m01.t11 | shared | combina mais com math.m01.t05 | NÚMEROS POSITIVOS E NEGATIVOS \| OPERAÇÕES COM NÚMEROS INTEIROS 7º ANO \| MULTIPLICAÇÃO, ADIÇÃO (`8NcJEIsc8sQ`) |
 | math.m01.t01 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS \| Números Naturais, inteiros, racionais e irracionais. (`GLYEff_w-dE`) |
 | math.m01.t01 | removed | não corresponde à aula | DECOMPOSIÇÃO de NÚMEROS em FATORES PRIMOS \Prof. Gis/ MATEMÁTICA (`PAwrTlW_cTw`) |
 | math.m01.t01 | removed | não corresponde à aula | DECOMPOSIÇÃO DE NÚMEROS EM FATORES PRIMOS \| Exercícios sobre  decomposição de números. (`LN7AKwg-_qc`) |
@@ -906,6 +925,8 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m01.t02 | removed | não corresponde à aula | Matemática Básica - Aula 8 - Fatoração de números inteiros (`74jrzl0yPlI`) |
 | math.m01.t07 | removed | não corresponde à aula | Mínimo Múltiplo Comum \| MMC I Matemática (`03lHucDFh10`) |
 | math.m01.t09 | removed | short (vídeo curto) | Você já viu os Primos Gêmeos? #shorts (`i1MZMbQYKDg`) |
+| math.m01.t11 | removed | não corresponde à aula | FATORAÇÃO E DIVISORES DE UM NÚMERO: Números Inteiros \| Matemática Básica - Aula 21 (`kjg8a41wwjQ`) |
+| math.m01.t11 | removed | não corresponde à aula | CRITÉRIOS DE DIVISIBILIDADE: Números Inteiros \| Matemática Básica - Aula 19 (`6YnChMLDcos`) |
 | math.m02.t01 | removed | não corresponde à aula | Aparece Razão/Proporção/Semelhança no ITA? MUITO! (`dqROevsk4q8`) |
 | math.m02.t01 | removed | não corresponde à aula | ESCALA CARTOGRÁFICA \| RAZÃO e PROPORÇÃO ENEM (`sEDRPZChK5M`) |
 | math.m02.t01 | removed | não corresponde à aula | SEMELHANÇA DE TRIÂNGULOS EXERCÍCIOS  \| RAZÃO DE SEMELHANÇA \| (`lYEJ19G9fck`) |
@@ -1143,6 +1164,10 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m19.t02 | removed | não corresponde à aula | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) |
 | math.m19.t02 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) |
 | math.m19.t02 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM PFC \| ANÁLISE COMBINATÓRIA \| (`xC9RNdce-mg`) |
+| math.m19.t03 | removed | não corresponde à aula | Zero Fatorial é igual a... (`lXc6hH-9Hjw`) |
+| math.m19.t03 | removed | não corresponde à aula | ❗️❗️FATORIAL ❗️❗️\Prof. Gis/ (`oa03xtQsgU4`) |
+| math.m19.t03 | removed | não corresponde à aula | Fatorial - Definição e Simplificações \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`yqAyt1pxDQc`) |
+| math.m19.t03 | removed | não corresponde à aula | FATORIAL DE UM NÚMERO NATURAL \| FÁCIL e RÁPIDO  (`NZT-EXV21OI`) |
 | math.m19.t07 | removed | não corresponde à aula | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) |
 | math.m19.t07 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) |
 | math.m19.t07 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM PFC \| ANÁLISE COMBINATÓRIA \| (`xC9RNdce-mg`) |

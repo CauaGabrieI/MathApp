@@ -31,6 +31,8 @@ const LESSON_REJECT={
  'math.m01.t01':text=>/fatores? primos|conjuntos numericos|racionais|irracionais/.test(text),
  // Factorisation "de números inteiros" is t09; rationals/irrationals overviews are number sets.
  'math.m01.t02':text=>/racionais e irracionais|fatoracao/.test(text),
+ // Factorisation, divisors and divisibility of integers are m01.t07–t10, not sign rules.
+ 'math.m01.t11':text=>/fatora|divisor|divisibilidade|criterios/.test(text),
  // Videos only about the sum of terms belong to the PA/PG sum lessons.
  'math.m12.t02':text=>/soma dos termos|interpolacao|\bpa e pg\b|progressao geometrica/.test(text)&&!/termo geral/.test(text),
  'math.m12.t04':text=>/soma dos termos|infinit|\bpa e pg\b|progressao aritmetica/.test(text)&&!/termo geral/.test(text),
