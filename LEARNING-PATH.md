@@ -10,7 +10,7 @@ Os exercícios aparecem dentro da aula e reutilizam o renderizador, a correção
 
 ## Conteúdo reutilizado e lacunas honestas
 
-O caminho reutiliza recursos relacionados de 154 aulas. Outras 45 aulas não têm teoria cadastrada e 35 ainda não têm exercícios associados; ambas as ausências são informadas explicitamente, sem remover conteúdos da trilha. A versão não afirma ter 199 teorias novas nem 199 videoaulas; sugestões de vídeo continuam sujeitas à confirmação dos catálogos e à disponibilidade de rede.
+Atualização: as 207 aulas agora têm teoria própria e pelo menos seis exercícios autorais cada; não há mais aulas sem teoria ou sem exercícios (veja `docs/pedagogy-review-status.md`). Na versão 1.5.1, o caminho reutilizava recursos de 154 aulas, e 45 não tinham teoria. A versão não afirma ter 199 teorias novas nem 199 videoaulas; sugestões de vídeo continuam sujeitas à confirmação dos catálogos e à disponibilidade de rede.
 
 ## Compatibilidade e migração
 

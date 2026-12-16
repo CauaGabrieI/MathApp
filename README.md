@@ -2,6 +2,12 @@
 
 Aplicativo Android e versão web instalável (PWA), em português, para **aprender no seu ritmo**: aulas organizadas por matéria, videoaulas escolhidas para cada aula, exercícios e cards de revisão. Hoje a matéria publicada é a Matemática, com 25 módulos e 207 aulas, e o app já está preparado para receber outras ([como adicionar uma matéria](docs/adding-a-subject.md)). Questões reais do ENEM (enem.dev e EnemHub) são uma das fontes de prática, não o foco do app. O mapa de aprendizagem é a página inicial. Layout responsivo inspirado no Material Design, com navegação inferior no celular, temas claro/escuro, prática por matéria, sorteio dentro do conteúdo e histórico de cards.
 
+## Caminho completo de Matemática
+
+As **207 aulas** dos 25 módulos têm conteúdo próprio, pensado para estudar só assistindo às aulas e fazendo os exercícios, do básico ao avançado. Cada aula traz para que serve, uma pergunta de partida, explicação simples com conceitos e passos (com o porquê de cada um), dois exemplos resolvidos, erros comuns, resumo, checagens rápidas e conexões com outras aulas. Também traz **seis exercícios**: dois fáceis, dois médios e dois difíceis, com resolução e explicação de cada alternativa errada. São 415 exemplos e 1 242 exercícios autorais. Na aula, eles aparecem primeiro, do fácil ao difícil; as questões antigas e do ENEM vêm depois.
+
+A sequência foi revisada para que nenhuma aula use algo ainda não ensinado: Números → Potências → Razões → Porcentagem → Medidas → Álgebra → Funções → Afim → 2º grau → Quadrática → Progressões → Exponencial e log → Geometria plana → Trigonometria → Espacial → Estatística → Contagem → Probabilidade → Analítica → Financeira → Modelagem → Inferência → Complementares → Problemas integrados. Os IDs não mudaram: progresso e backups antigos continuam valendo. Detalhes em [docs/pedagogy-implementation.md](docs/pedagogy-implementation.md); auditoria por aula em [docs/content-audit-current.md](docs/content-audit-current.md), gerada por `node scripts/pedagogy-status.mjs`.
+
 ## Fontes
 
 - **enem.dev é a fonte principal**. A seleção padrão “As duas fontes” inclui também a EnemHub. A API fornece contexto em Markdown, arquivos, alternativas, gabarito, ano e número da questão. Não fornece dificuldade: o app identifica explicitamente sua estimativa, baseada em extensão do texto, recursos visuais e termos do enunciado. Essa estimativa não tem validação pedagógica e não corresponde à classificação oficial do ENEM.
@@ -103,9 +109,9 @@ A ordem do Markdown foi preservada como sequência recomendada, mas não foi con
 
 O botão de prática envia os IDs de questões associadas ao mecanismo transacional existente. Mantém filtro de fonte, prevenção de repetições, alternativas e correção. A prática é escolhida por matéria e subtópico, sem filtro adicional de dificuldade: a etapa vem do currículo. Metadados de dificuldade das fontes continuam preservados nos registros antigos. O nível curricular Básico/Intermediário/Avançado é independente da dificuldade Fácil/Médio/Difícil da questão. O retorno ao mapa preserva os filtros e o progresso.
 
-A associação inicial alcança 102 dos 199 subtópicos; os demais exibem a ausência de exercícios. Todos os 25 módulos têm ao menos uma associação. As regras são automáticas e podem omitir questões ou produzir associações imprecisas: não constituem curadoria pedagógica. Não se pressupõe que o acervo cubra integralmente o currículo. Há casos vazios mesmo quando o módulo mais amplo contém questões.
+Hoje todas as 207 aulas têm ao menos seis exercícios autorais (veja *Caminho completo de Matemática*). Historicamente, a associação automática com o acervo alcançava 102 dos 199 subtópicos. Todos os 25 módulos têm ao menos uma associação. As regras são automáticas e podem omitir questões ou produzir associações imprecisas: não constituem curadoria pedagógica. Não se pressupõe que o acervo cubra integralmente o currículo. Há casos vazios mesmo quando o módulo mais amplo contém questões.
 
-Não há teoria própria cadastrada nem um modelo validado de domínio. A interface informa essas ausências. Marcar um tópico como estudado altera somente o checklist; abrir um tópico registra onde o aluno parou; respostas concluídas alimentam as contagens e a taxa de acerto. Nenhuma dessas ações gera domínio automaticamente.
+Cada aula tem teoria própria, mas não há um modelo validado de domínio. Marcar um tópico como estudado altera somente o checklist; abrir um tópico registra onde o aluno parou; respostas concluídas alimentam as contagens e a taxa de acerto. Nenhuma dessas ações gera domínio automaticamente.
 
 ### Persistência e migração
 

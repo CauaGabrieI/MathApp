@@ -10,6 +10,10 @@ O caminho de Matemática foi revisado para que cada módulo e cada aula usem ape
 - **Publicação direta**: não há mais trava de aprovação humana. `isPublished` aceita `reviewStatus: 'published'` (e o antigo `approved` com revisor e data). A integridade é obrigatória em todo build: `validateLessonCandidate` recusa aula incompleta, alternativas repetidas ou numericamente equivalentes e distratores sem explicação; os testes conferem banco, gabaritos e sequência.
 - **Conteúdo autoral**: `content/lessons/index.mjs` reúne todas as aulas publicadas. As novas usam o formato compacto de `content/lessons/authoring.mjs`, em que as respostas numéricas são calculadas pelo próprio código e a letra do gabarito varia de forma determinística. Cada aula publicada tem objetivo, diagnóstico, intuição, conceitos, passos com o porquê, dois exemplos, erros comuns, resumo, checagens, conexões e pelo menos seis exercícios (fácil, médio e difícil) com resolução e explicação de cada alternativa errada.
 
+- **Cobertura**: as 207 aulas estão publicadas, em seis etapas (estrutura e módulo 01; básico; álgebra e funções; geometria e trigonometria; dados e chance; avançado). São 415 exemplos resolvidos e 1 242 exercícios autorais. Nas aulas, os exercícios autorais aparecem primeiro, do fácil ao difícil (`lessonExerciseOrder` em `public/app.js`), e as questões antigas e do ENEM vêm depois.
+- **Auditoria**: `node scripts/pedagogy-status.mjs` regenera `docs/content-audit-current.{json,md}` e `docs/pedagogy-review-status.md` a partir do caminho publicado.
+- **Limite**: as respostas foram conferidas durante a escrita, e as numéricas delicadas recalculadas por código; uma revisão por professor ainda é recomendada antes de uso escolar formal.
+
 O texto abaixo registra o lote inicial (v2) e fica como histórico.
 
 ## Entrega real (lote inicial)

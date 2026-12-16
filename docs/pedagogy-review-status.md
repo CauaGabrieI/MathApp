@@ -2,27 +2,20 @@
 
 ## Estado atual
 
-O currículo mantém **199 aulas em 25 módulos**. O candidato editorial cobre **10 aulas do módulo 01**, com **20 exemplos** e **40 exercícios**.
+O caminho de Matemática tem **207 aulas em 25 módulos**. **207** têm conteúdo autoral publicado: objetivo, pergunta de partida, explicação, passos com o porquê, dois exemplos resolvidos, erros comuns, resumo, checagens, conexões e seis exercícios (dois fáceis, dois médios e dois difíceis) com resolução e explicação de cada alternativa errada.
 
-Há **0 aprovações humanas** registradas. As **10 candidatas** permanecem pendentes de revisão humana; as outras **189 aulas** aguardam revisão integral.
+No total são **415 exemplos resolvidos** e **1242 exercícios autorais**. Aulas com problema de validação: **0**. Aulas sem nenhuma questão: **0**.
 
-Nenhum gabarito novo foi publicado. O caminho público permanece sem candidata editorial publicada e a prévia é opt-in por `PEDAGOGY_PREVIEW=1`; a preparação Android rejeita uma prévia ativa.
+## Publicação
 
-## Identidade e sequência
+A publicação é direta: não há trava de aprovação humana. Todo build roda `validateLessonCandidate`, que recusa aula incompleta, alternativas repetidas ou numericamente equivalentes, distratores sem explicação, poucos tipos de exemplo ou de exercício e conexões para aulas inexistentes. Os testes conferem banco de questões, gabaritos e a sequência de pré-requisitos.
 
-- IDs e ordem de origem: **intactos**.
-- M01: `[1, 5, 2, 6, 7, 8, 9, 10, 3, 4]`; M07: `[1, 4, 2, 3, 6, 5, 7, 8]`.
-- Política de pré-requisitos: `recommended`, revisão 2.
+## Sequência
 
-## Auditoria de vídeos e referências
-
-O baseline registra 646 IDs únicos e 173 aulas com disponibilidade/autoria e correspondência pelo título registradas; 26 aulas permanecem pendentes. Duração, licença, idioma e embeddability não foram verificados.
-
-O portal de provas e gabaritos do Inep foi consultado online nesta revisão. O trecho indexado do relatório pedagógico oficial 2009–2010 foi consultado; a URL está no JSON. Não houve leitura integral do PDF. H1–H4 são correspondências editoriais não oficiais; não há afirmação de mapeamento oficial por aula.
+A ordem dos módulos e das aulas está em `MODULE_SEQUENCE` e `LESSON_SEQUENCE` (`content/pedagogy-policy.mjs`). Os pré-requisitos são recomendações e nunca apontam para uma aula exibida depois (`tests/learning-sequence.test.mjs`). Os IDs não mudam, então progresso e backups antigos continuam válidos.
 
 ## Limites
 
-- `aula_modelo_naturais_sistema_decimal.md` não foi encontrada.
-- Este status não declara revisão matemática completa das 199 aulas.
-- A aprovação humana continua pendente para todas as candidatas.
-- O inventário detalhado por ID está em `docs/content-audit-current.md` e no campo `lessons` de `docs/content-audit-current.json`.
+- As respostas foram conferidas uma a uma durante a escrita, e as numéricas mais delicadas foram recalculadas por código. Ainda assim, vale revisão de um professor antes de uso escolar formal.
+- Os vídeos são escolhidos automaticamente pelo título; veja `docs/video-curation-report.md`.
+- O inventário por aula está em `docs/content-audit-current.md` e `.json`.

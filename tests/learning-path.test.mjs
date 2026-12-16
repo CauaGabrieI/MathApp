@@ -85,7 +85,7 @@ test('a matéria única cobre cada módulo uma vez na ordem, com níveis preserv
   assert.throws(() => validateRoadmap(cyclic));
 });
 
-test('apoios e exercícios mantêm suas identidades e associações; tópicos sem material ficam explicitamente vazios', () => {
+test('apoios e exercícios mantêm suas identidades e associações; toda aula tem exercícios', () => {
   assert.equal(path.archiveModules.length, 11);
   assert.equal(path.archiveModules.flatMap(module => module.lessons).length, 98);
   assert.deepEqual(path.archiveModules.map(({ archived, ...module }) => module), legacyRoadmap.modules);
@@ -116,7 +116,7 @@ test('apoios e exercícios mantêm suas identidades e associações; tópicos se
   assert.equal(lessons.filter(lesson=>lesson.card).length,207);
   for (const [id, tags] of Object.entries(legacyIndex.questionTags)) if (tags.moduleIds.length) assert.deepEqual(index.requiredModules[id], tags.moduleIds, `Associação temática alterada: ${id}`);
   assert.ok(path.modules.flatMap(module => module.lessons).some(lesson => !lesson.resources.length));
-  assert.ok(path.modules.flatMap(module => module.lessons).some(lesson => !lesson.questionIds.length));
+  assert.ok(path.modules.flatMap(module => module.lessons).every(lesson => lesson.questionIds.length >= 6), 'Toda aula publicada tem pelo menos 6 exercícios');
   const integrated = 'enemhub:db6ce216-0136-4890-9025-392c7c8b614e';
   const moduleTwo = path.modules.find(module => module.id === 'math.m02');
   assert.equal(moduleTwo.lessons.flatMap(lesson => lesson.questionIds).includes(integrated), false);

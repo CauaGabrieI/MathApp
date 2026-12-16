@@ -21,6 +21,10 @@ import {M18_LESSONS} from './m18.mjs';
 import {M19_LESSONS} from './m19.mjs';
 import {M20_LESSONS} from './m20.mjs';
 import {M23_LESSONS} from './m23.mjs';
+import {M21_LESSONS} from './m21.mjs';
+import {M22_LESSONS} from './m22.mjs';
+import {M24_LESSONS} from './m24.mjs';
+import {M25_LESSONS} from './m25.mjs';
 
 export const LESSON_CONTENT = {
   ...MODULE01_LESSONS,
@@ -45,4 +49,8 @@ export const LESSON_CONTENT = {
   ...M19_LESSONS,
   ...M20_LESSONS,
   ...M23_LESSONS,
+  ...M21_LESSONS,
+  ...M22_LESSONS,
+  ...M25_LESSONS,
+  ...M24_LESSONS,
 };
