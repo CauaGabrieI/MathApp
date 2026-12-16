@@ -77,7 +77,7 @@ Este lote constitui as fases A/B e uma versão candidata de C, com correções d
 
 ## Layout da aba Teoria e guia de linguagem
 
-A aba Teoria (`public/lesson-theory.js`) mostra só um **resumo explicativo**: "Nesta aula você vai", a ideia em palavras simples, os pontos essenciais (palavras-chave) e um exemplo resolvido (fechado). Todo o resto da aula — resumo em tópicos, aquecimento, passo a passo, mais exemplos, erros comuns, teste rápido, aulas ligadas, ENEM e referências — fica recolhido em "Quer se aprofundar?".
+A aba Teoria (`public/lesson-theory.js`) mostra só um **resumo explicativo** em texto corrido, sem caixas: a ideia em um parágrafo, os pontos essenciais em lista simples e um exemplo resolvido (fechado). Todo o resto — objetivo, resumo em tópicos, aquecimento, passo a passo, mais exemplos, erros comuns, teste rápido, aulas ligadas, ENEM e referências — fica recolhido em "Quer se aprofundar?".
 
 Guia de linguagem para o texto das aulas:
 - Frases curtas, em segunda pessoa ("você"), voz ativa.

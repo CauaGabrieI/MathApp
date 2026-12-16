@@ -1,7 +1,7 @@
 // Pure renderer for the theory of a lesson. It deliberately does not render
 // exercises: the exercise tab owns attempts and answer submission.
 //
-// Layout: a short explanatory summary (goal, idea and key points)
+// Layout: a short explanatory summary (the idea and its key points)
 // and one worked example; the rest of the lesson stays collapsed under
 // "Quer se aprofundar?".
 
@@ -135,8 +135,8 @@ export function renderLessonTheory(lesson, {lessonById} = {}) {
   const examples = asArray(lesson.examples).filter(example => example && (filled(example.title) || filled(example.statement)));
   const summary = renderSummary(lesson.summary);
 
+  // Só o essencial: a explicação em um parágrafo e os pontos-chave em lista simples.
   const resumo = [
-    objective ? `<p class="lesson-objective"><span class="eyebrow">NESTA AULA VOCÊ VAI</span>${escapeHTML(objective)}</p>` : '',
     introduction ? `<p class="lesson-lead">${escapeHTML(introduction)}</p>` : '',
     renderKeyPoints(lesson.concepts),
   ].filter(Boolean).join('');
@@ -144,6 +144,7 @@ export function renderLessonTheory(lesson, {lessonById} = {}) {
 
   const prerequisites = prerequisiteIds.length ? `<aside class="journey-prerequisites" aria-labelledby="lesson-prerequisites-title"><strong id="lesson-prerequisites-title">Ajuda ter visto antes</strong><ul>${prerequisiteIds.map(id => lessonLink(id, '', lessonById)).join('')}</ul></aside>` : '';
   const deep = [
+    deepSection('Objetivo da aula', objective ? `<p>${escapeHTML(objective)}</p>` : null),
     deepSection('Para lembrar', summary),
     prerequisites,
     renderDiagnostic(lesson.diagnostic),
@@ -155,9 +156,9 @@ export function renderLessonTheory(lesson, {lessonById} = {}) {
     renderEnem(lesson.enemAlignment),
     renderReferences(lesson.references),
   ].filter(Boolean).join('');
-  const more = deep ? `<details class="lesson-more"><summary>Quer se aprofundar? Resumo em tópicos, passo a passo, mais exemplos, erros comuns e teste rápido</summary>${deep}</details>` : '';
+  const more = deep ? `<details class="lesson-more"><summary>Quer se aprofundar?</summary>${deep}</details>` : '';
 
-  const content = resumo ? `<div class="lesson-summary-card">${resumo}</div>${example}${more}` : (example + more);
+  const content = resumo ? `<div class="lesson-summary-text">${resumo}</div>${example}${more}` : (example + more);
   const fallback = content || '<p class="lesson-note">Conteúdo de teoria ainda não cadastrado para esta aula.</p>';
   return `<section class="lesson-guide lesson-resumo" aria-labelledby="lesson-theory-title"><h3 id="lesson-theory-title">Resumo da aula</h3>${fallback}${reviewNotice(lesson.reviewStatus)}</section>`;
 }

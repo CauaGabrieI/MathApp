@@ -1,4 +1,4 @@
-import {renderLessonTheory} from './lesson-theory.js?v=pedagogy4';
+import {renderLessonTheory} from './lesson-theory.js?v=pedagogy5';
 import {journeyProgress,nextLesson,validateRoadmap,lessonState,examComparison,orderedLessons} from './journey-model.js?v=math27';
 import * as contentVideo from './videos.js?v=math27';
 import {subjectRoute,subjectForModule} from './journey-navigation.js?v=math27';

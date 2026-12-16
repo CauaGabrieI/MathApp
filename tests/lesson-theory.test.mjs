@@ -26,13 +26,13 @@ test('mostra um resumo explicativo curto e deixa o resto recolhido', () => {
   const html = renderLessonTheory(lesson, {lessonById: {'math.m01.t04': {id: 'math.m01.t04', title: 'Decimais'}}});
   assert.match(html, /class="lesson-guide lesson-resumo"/);
   assert.match(html, /<h3 id="lesson-theory-title">Resumo da aula<\/h3>/);
-  assert.match(html, /NESTA AULA VOCÊ VAI/);
+  assert.doesNotMatch(html.slice(0, html.indexOf('lesson-more')), /NESTA AULA VOCÊ VAI|Ler números naturais e reconhecer/);
   assert.match(html, /<ul class="lesson-keypoints">/);
   assert.match(html, /VEJA UM EXEMPLO/);
   // Passo a passo, erros, teste e conexões ficam dentro de "Quer se aprofundar?", fechado.
   const deep = html.slice(html.indexOf('<details class="lesson-more">'));
   assert.ok(html.indexOf('<details class="lesson-more">') > 0);
-  for (const part of ['Para lembrar', 'Passo a passo', 'Erro comum:', 'Teste rápido', 'data-journey-lesson="math.m01.t04"', 'A lógica continua nos decimais', 'lesson-diagnostic']) {
+  for (const part of ['Objetivo da aula', 'Ler números naturais e reconhecer', 'Para lembrar', 'Passo a passo', 'Erro comum:', 'Teste rápido', 'data-journey-lesson="math.m01.t04"', 'A lógica continua nos decimais', 'lesson-diagnostic']) {
     assert.ok(deep.includes(part), part);
   }
   assert.doesNotMatch(html, /<details[^>]* open/);
