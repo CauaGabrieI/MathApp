@@ -1,6 +1,6 @@
-# Equação · Design system 1.0
+# Equação · Design system 2.0
 
-Uma interface calma e legível para estudar matemática no celular. O sistema mantém a identidade lilás do Equação e reúne fundamentos, componentes, estados e orientação de uso. A biblioteca é utilizada pelo app, não apenas pelo guia de demonstração.
+Uma interface calma e legível para estudar matemática no celular, na direção **Papel e tinta**. As regras de uso (cor 60·30·10, escala tipográfica, espaçamento, raios, sombras, movimento) estão em [`DESIGN.md`](../DESIGN.md); este arquivo descreve os arquivos e a geração dos tokens.
 
 ## Arquivos e execução
 
@@ -40,7 +40,7 @@ node scripts/design-system.mjs --export /caminho/equacao-design-system.html
 
 ## Cores por função
 
-Use papéis, não valores hexadecimais soltos. Por exemplo, `--eq-color-primary` se adapta ao tema; um lilás fixo pode perder contraste no modo escuro.
+Use papéis, não valores hexadecimais soltos. Por exemplo, `--eq-color-primary` se adapta ao tema; uma cor fixa pode perder contraste no modo escuro.
 
 | Papel | Uso |
 | --- | --- |
@@ -60,7 +60,7 @@ Os pares textuais principais têm teste de contraste mínimo de 4,5:1 nos dois t
 
 ## Tipografia, forma e ritmo
 
-**Manrope** nos títulos; **DM Sans** no corpo e nos controles. Pesos 400 para leitura, 600–700 para destaque e 750–800 para títulos/identidade. As fontes são incluídas no APK, com suas licenças.
+**Literata** nos títulos e no texto da explicação; **Inter** na interface. As duas ficam em `public/literata.woff2` e `public/inter.woff2` (licença OFL) e funcionam sem internet no site e no APK. Detalhes da escala em `DESIGN.md`.
 
 | Tamanho | Aplicação |
 | --- | --- |
@@ -80,8 +80,8 @@ O espaçamento de novos componentes usa uma base de 4 px, com passos de 4, 8, 12
 
 | Componente | Comportamento |
 | --- | --- |
-| Ação principal | Um botão de fundo lilás por tarefa. `button primary` / `learning-button` no app; `eq-button` no guia. |
-| Ação secundária | Fundo suave e texto lilás; não competir com a principal. |
+| Ação principal | Um botão âmbar (`accent`) por tela. `button primary` no app; `eq-button` no guia. |
+| Ação secundária | Fundo suave e texto em petróleo (`primary`); não competir com a principal. |
 | Ação de contorno | Navegação e prática de um tópico, com limite do controle visível. |
 | Ação destrutiva | Papel de erro, descrição clara e confirmação antes de apagar dados. |
 | Botão desabilitado | Não pode ser acionado. A aparência de uma alternativa já corrigida permanece legível. |

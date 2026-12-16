@@ -23,9 +23,8 @@ app=app.replace(' é a fonte alternativa e fornece a dificuldade.',' fornece a d
 app=app.replace('Conectando ao banco de questões…','Abrindo o banco incluído no app…');
 app+='\ndocument.addEventListener("change",async event=>{const toggle=event.target.closest("#auto-updates-toggle");if(!toggle||!window.EquacaoAndroid?.setAutoUpdates)return;const requested=toggle.checked;const previous=window.EquacaoAndroid.autoUpdateEnabled;toggle.disabled=true;try{toggle.checked=await window.EquacaoAndroid.setAutoUpdates(requested);}catch(error){toggle.checked=previous;toast(error?.message??"Não foi possível salvar essa preferência.");}finally{toggle.disabled=false;}});\n';
 await fs.writeFile(path.join(target,'app.js'),app);
-let css=await fs.readFile(path.join(target,'style.css'),'utf8');css=css.replace(/^@import[^;]+;\s*/,"@font-face{font-family:'DM Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url('/fonts/dm-sans.woff2') format('woff2')}\n@font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url('/fonts/manrope.woff2') format('woff2')}\n");
+let css=await fs.readFile(path.join(target,'style.css'),'utf8');
 css+='\nhtml{overscroll-behavior-y:none}.bottom-nav{padding-bottom:9px}html,body{min-height:100%}\n';await fs.writeFile(path.join(target,'style.css'),css);
-await fs.cp(path.join(root,'android/fonts'),path.join(target,'fonts'),{recursive:true});
 await fs.copyFile(path.join(root,'android/web/android-runtime.js'),path.join(target,'android-runtime.js'));
 let service=await fs.readFile(path.join(root,'video-service.js'),'utf8');service=service.replaceAll("'./public/","'./");await fs.writeFile(path.join(target,'android-video-service.js'),service);
 let extraVideos=[];try{extraVideos=JSON.parse(await fs.readFile(path.join(root,'video-catalog-roadmap.json'),'utf8'));}catch{}
