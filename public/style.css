@@ -947,33 +947,48 @@ select option{background:var(--eq-color-surface);color:var(--eq-color-text)}
 }
 #lesson-panel-exercises .journey-lesson-exercises{border-top:0;margin-top:4px;padding-top:0}#lesson-panel-exercises .lesson-back-theory{margin-bottom:8px}
 /* Animações (desligadas quando o sistema pede menos movimento) */
-@keyframes eq-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes eq-rise{0%{opacity:0;transform:translateY(26px) scale(.95)}60%{opacity:1}100%{opacity:1;transform:none}}
 @keyframes eq-fade{from{opacity:0}to{opacity:1}}
-@keyframes eq-sheet{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@keyframes eq-pop{0%{transform:scale(1)}40%{transform:scale(1.035)}100%{transform:scale(1)}}
-@keyframes eq-shake{0%,100%{transform:none}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@keyframes eq-sheet{0%{opacity:0;transform:translateY(70px) scale(.97)}100%{opacity:1;transform:none}}
+@keyframes eq-pop{0%{transform:scale(1)}35%{transform:scale(1.07)}65%{transform:scale(.98)}100%{transform:scale(1)}}
+@keyframes eq-glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--eq-color-success) 55%,transparent)}100%{box-shadow:0 0 0 16px transparent}}
+@keyframes eq-shake{0%,100%{transform:none}15%{transform:translateX(-11px) rotate(-1deg)}30%{transform:translateX(10px) rotate(1deg)}45%{transform:translateX(-8px)}60%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+@keyframes eq-attention{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--primary) 50%,transparent)}50%{box-shadow:0 0 0 10px transparent}}
+@keyframes eq-ring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--primary) 60%,transparent)}70%,100%{box-shadow:0 0 0 11px transparent}}
+@keyframes eq-bounce{0%{transform:scale(1)}30%{transform:scale(1.25) translateY(-3px)}60%{transform:scale(.92)}100%{transform:scale(1)}}
+@keyframes eq-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:no-preference){
- .page:not([hidden]){animation:eq-rise .32s cubic-bezier(.2,.7,.2,1) both}
- #learning-dialog[open]{animation:eq-sheet .34s cubic-bezier(.2,.8,.2,1) both}
- #learning-dialog[open]::backdrop{animation:eq-fade .25s ease both}
- .lesson-tab-panel:not([hidden]){animation:eq-rise .28s cubic-bezier(.2,.7,.2,1) both}
- .lesson-explicacao>*{animation:eq-rise .4s cubic-bezier(.2,.7,.2,1) both}
- .lesson-explicacao>:nth-child(2){animation-delay:.07s}.lesson-explicacao>:nth-child(3){animation-delay:.14s}.lesson-explicacao>:nth-child(4){animation-delay:.2s}
- .journey-path-module,.journey-subject-card,.journey-lesson{animation:eq-rise .36s cubic-bezier(.2,.7,.2,1) both}
- .journey-path-module:nth-child(2),.journey-lesson:nth-child(2){animation-delay:.04s}
- .journey-path-module:nth-child(3),.journey-lesson:nth-child(3){animation-delay:.08s}
- .journey-path-module:nth-child(4),.journey-lesson:nth-child(4){animation-delay:.12s}
- .journey-path-module:nth-child(5),.journey-lesson:nth-child(5){animation-delay:.16s}
- .journey-path-module:nth-child(n+6),.journey-lesson:nth-child(n+6){animation-delay:.2s}
- .exercise-card,.lesson-exercise-intro{animation:eq-rise .32s cubic-bezier(.2,.7,.2,1) both}
- .answer-option{transition:transform .12s ease,background-color .2s ease,border-color .2s ease}
- .answer-option:not(:disabled):active{transform:scale(.98)}
- .answer-option.correct{animation:eq-pop .45s ease both}
- .answer-option.incorrect{animation:eq-shake .4s ease both}
- .answer-feedback{animation:eq-rise .35s .1s cubic-bezier(.2,.7,.2,1) both}
- .button{transition:transform .12s ease,filter .2s ease,background-color .2s ease}
- .button:not(:disabled):active{transform:scale(.97)}
- .journey-lesson:active,.journey-path-module-summary:active{transform:scale(.99)}
- .progress-track>*{transition:width .6s cubic-bezier(.2,.7,.2,1)}
+ :root{--eq-spring:cubic-bezier(.34,1.56,.64,1);--eq-out:cubic-bezier(.16,1,.3,1)}
+ .page:not([hidden]){animation:eq-rise .55s var(--eq-out) both}
+ #learning-dialog[open]{animation:eq-sheet .5s var(--eq-spring) both}
+ #learning-dialog[open]::backdrop{animation:eq-fade .3s ease both}
+ .lesson-tab-panel:not([hidden]){animation:eq-rise .45s var(--eq-spring) both}
+ .lesson-explicacao>*{animation:eq-rise .6s var(--eq-spring) both}
+ .lesson-explicacao>:nth-child(2){animation-delay:.12s}.lesson-explicacao>:nth-child(3){animation-delay:.24s}.lesson-explicacao>:nth-child(4){animation-delay:.34s}
+ .lesson-go-exercises{animation:eq-rise .6s .24s var(--eq-spring) both,eq-attention 1.6s 1s ease-out 2!important}
+ .journey-path-module,.journey-subject-card,.journey-lesson{animation:eq-rise .55s var(--eq-spring) both}
+ .journey-path-module:nth-child(2),.journey-lesson:nth-child(2){animation-delay:.06s}
+ .journey-path-module:nth-child(3),.journey-lesson:nth-child(3){animation-delay:.12s}
+ .journey-path-module:nth-child(4),.journey-lesson:nth-child(4){animation-delay:.18s}
+ .journey-path-module:nth-child(5),.journey-lesson:nth-child(5){animation-delay:.24s}
+ .journey-path-module:nth-child(6),.journey-lesson:nth-child(6){animation-delay:.3s}
+ .journey-path-module:nth-child(n+7),.journey-lesson:nth-child(n+7){animation-delay:.36s}
+ .journey-path-module.is-next .journey-module-node{animation:eq-ring 1.8s ease-out infinite}
+ .exercise-card,.lesson-exercise-intro{animation:eq-rise .5s var(--eq-spring) both}
+ .answer-option{transition:transform .18s var(--eq-spring),background-color .25s ease,border-color .25s ease}
+ .answer-option:not(:disabled):active{transform:scale(.95)}
+ .answer-option.selected{animation:eq-pop .35s var(--eq-spring)}
+ .answer-option.correct{animation:eq-pop .6s var(--eq-spring) both,eq-glow .9s .1s ease-out 2}
+ .answer-option.incorrect{animation:eq-shake .55s ease both}
+ .answer-feedback{animation:eq-rise .55s .2s var(--eq-spring) both}
+ .answer-feedback>svg{animation:eq-bounce .6s .45s var(--eq-spring) both}
+ .button{transition:transform .18s var(--eq-spring),filter .2s ease,background-color .2s ease,box-shadow .2s ease}
+ .button:not(:disabled):active{transform:scale(.93)}
+ .journey-lesson,.journey-path-module-summary{transition:transform .18s var(--eq-spring)}
+ .journey-lesson:active,.journey-path-module-summary:active{transform:scale(.97)}
+ .progress-track>*{transition:width .9s var(--eq-spring)}
+ .progress-track>*{transform-origin:left;animation:eq-fill .9s .2s var(--eq-out) both}
+ .nav-item.active svg{animation:eq-bounce .5s var(--eq-spring)}
 }
+@media (prefers-reduced-motion:no-preference) and (hover:hover){.answer-option:not(:disabled):hover{transform:translateX(3px)}.button:not(:disabled):hover{transform:translateY(-2px)}}
 @media(max-width:650px){#learning-dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;padding:max(14px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom))}}
