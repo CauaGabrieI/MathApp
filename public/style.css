@@ -1008,3 +1008,4 @@ select option{background:var(--eq-color-surface);color:var(--eq-color-text)}
  .journey-path-module>.journey-path-module-summary>.journey-chevron{transition:transform .35s var(--eq-spring)}
  .search-box:focus-within{animation:eq-pop .35s var(--eq-spring)}
 }
+.journey-search+.journey-subject-overview{margin-top:-13px}
