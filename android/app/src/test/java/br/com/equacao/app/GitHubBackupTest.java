@@ -56,6 +56,17 @@ public class GitHubBackupTest {
     GitHubBackup g=new GitHubBackup("Ov23abc123456789",s,w,c);g.action("start",new JSONObject());c.now=5000;w.add(200,d("{access_token:'fixture-token',scope:'read',expires_in:900}"));
     try{g.action("poll",new JSONObject());fail();}catch(GitHubBackup.BackupError ignored){}assertFalse(s.v.has("token"));
   }
+  @Test public void unknownOAuthErrorStopsWithGitHubReason() throws Exception {
+    Store s=new Store();Clock c=new Clock();Wire w=new Wire();
+    w.add(200,d("{device_code:'fixture-device',user_code:'U',verification_uri:'https://github.com/login/device',expires_in:900,interval:5}"));
+    GitHubBackup g=new GitHubBackup("Ov23abc123456789",s,w,c);g.action("start",new JSONObject());c.now=5000;w.add(200,d("{error:'unsupported_grant_type',error_description:'The grant type is not supported.'}"));
+    try{g.action("poll",new JSONObject());fail();}catch(GitHubBackup.BackupError e){assertEquals(400,e.status);assertTrue(e.getMessage().contains("unsupported_grant_type"));}
+    assertFalse(s.v.has("device"));assertFalse(s.v.has("token"));
+  }
+  @Test public void oauthFieldsAreFormEncoded() throws Exception {
+    String body=GitHubBackup.form(new JSONObject().put("client_id","Ov23abc").put("grant_type","urn:ietf:params:oauth:grant-type:device_code"));
+    assertEquals(new HashSet<>(Arrays.asList("client_id=Ov23abc","grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Adevice_code")),new HashSet<>(Arrays.asList(body.split("&"))));
+  }
   @Test public void tokenIsSavedWhenProfileFailsAndNextPollUsesIt() throws Exception {
     Store s=new Store(); Clock c=new Clock(); Wire w=new Wire();
     w.add(200,d("{device_code:'x',user_code:'U',verification_uri:'https://github.com/login/device',expires_in:900,interval:5}"));

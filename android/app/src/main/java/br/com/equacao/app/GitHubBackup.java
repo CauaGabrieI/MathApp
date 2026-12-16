@@ -67,12 +67,21 @@ final class GitHubBackup {
         connection.setRequestProperty("Accept",raw?"application/vnd.github.raw+json":"application/json");connection.setRequestProperty("User-Agent","Equacao-Backup");
         if(!oauth){connection.setRequestProperty("Authorization","Bearer "+session.getString("token"));connection.setRequestProperty("X-GitHub-Api-Version","2022-11-28");}
         try{
-            if(body!=null){connection.setDoOutput(true);connection.setRequestProperty("Content-Type","application/json");try(OutputStream out=connection.getOutputStream()){out.write(body.toString().getBytes(StandardCharsets.UTF_8));}}
+            if(body!=null){connection.setDoOutput(true);byte[] payload;
+                // GitHub documents form fields for the OAuth device endpoints; the REST API takes JSON.
+                if(oauth){connection.setRequestProperty("Content-Type","application/x-www-form-urlencoded");payload=form(body).getBytes(StandardCharsets.UTF_8);}
+                else{connection.setRequestProperty("Content-Type","application/json");payload=body.toString().getBytes(StandardCharsets.UTF_8);}
+                try(OutputStream out=connection.getOutputStream()){out.write(payload);}}
             int code=connection.getResponseCode();if(code>=300&&code<400)throw new IOException("Redirecionamento recusado");
             checkStatus(code,oauth);
             byte[] bytes=read(code>=400?connection.getErrorStream():connection.getInputStream(),oauth?16384:12*1024*1024);
             JSONObject data;try{data=new JSONObject(new String(bytes,StandardCharsets.UTF_8));}catch(Exception ignored){data=new JSONObject();}return new Result(code,data);
         }finally{connection.disconnect();}
+    }
+    static String form(JSONObject body) throws Exception {
+        StringBuilder out=new StringBuilder();java.util.Iterator<String> keys=body.keys();
+        while(keys.hasNext()){String name=keys.next();if(out.length()>0)out.append('&');out.append(URLEncoder.encode(name,"UTF-8")).append('=').append(URLEncoder.encode(body.getString(name),"UTF-8"));}
+        return out.toString();
     }
     private void checkStatus(int status,boolean oauth) throws Exception {
         if(status==401&&!oauth){logout();throw new BackupError("Sua autorização expirou ou foi revogada. Conecte o GitHub novamente.",401);}
@@ -141,6 +150,12 @@ final class GitHubBackup {
             }
             if("access_denied".equals(error)||"expired_token".equals(error)||"bad_verification_code".equals(error)){
                 next=copy();next.remove("device");save(next);throw new BackupError("access_denied".equals(error)?"Você cancelou a autorização no GitHub.":"Código expirado ou inválido. Inicie a conexão novamente.",400);
+            }
+            if(!error.isEmpty()){
+                // Any other OAuth error is permanent for this code: show it instead of retrying forever.
+                next=copy();next.remove("device");save(next);
+                String detail=d.optString("error_description").replaceAll("[\\r\\n]+"," ").trim();if(detail.length()>200)detail=detail.substring(0,200);
+                throw new BackupError("O GitHub recusou a conexão ("+error.replaceAll("[^a-z_]","")+")."+(detail.isEmpty()?"":" "+detail)+" Inicie a conexão novamente.",400);
             }
             if(r.status!=200||d.optString("access_token").isEmpty())throw new BackupError("Não foi possível concluir a conexão. Volte ao app para tentar verificar novamente.",502);
             if(!java.util.Arrays.asList(d.optString("scope").split("[ ,]+" )).contains("repo")){
