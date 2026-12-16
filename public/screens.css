@@ -376,3 +376,9 @@ footer{gap:var(--eq-space-2);margin-top:var(--eq-space-6);padding:var(--eq-space
 .progress-track,.learning-track{background:var(--eq-color-border)}
 .lesson-empty-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--eq-space-2) var(--eq-space-4);margin-top:var(--eq-space-2)}
 .lesson-empty-actions .button{min-height:var(--eq-size-touch)}
+/* Abrir módulo: o conteúdo desdobra de cima para baixo e a seta gira */
+@keyframes eq-unfold{from{opacity:0;transform:translateY(calc(var(--eq-space-2) * -1));clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@media (prefers-reduced-motion:no-preference){
+ .journey-path-module[open]>.journey-path-module-body{animation:eq-unfold var(--eq-duration-slow) ease-out both}
+ .journey-chevron{transition:transform var(--eq-duration-normal) ease-out}
+}
