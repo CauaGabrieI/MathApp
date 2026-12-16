@@ -1492,18 +1492,71 @@ export const ADVANCED_GUIDES = {
     }
   },
   "math.m25.t07": {
-    "summary": "Conjuntos organizam elementos; união corresponde a pertencer a pelo menos um conjunto e interseção a pertencer a ambos. Diagramas e condições lógicas ajudam a traduzir afirmações e contar sem repetir.",
+    "summary": "Uma proposição é uma frase que pode ser verdadeira ou falsa; conectivos como “e”, “ou”, “se… então” e a negação formam proposições compostas, cujo valor se descobre com a tabela-verdade.",
     "steps": [
-      "Traduza a frase para união, interseção, complemento ou implicação.",
-      "Liste elementos ou use tabela-verdade e verifique cada condição antes da conclusão."
+      "Identifique as proposições simples e dê nomes a elas (p, q).",
+      "Monte a tabela-verdade: “p e q” só é verdadeira quando as duas são; “p ou q” só é falsa quando as duas são.",
+      "“Se p, então q” só é falsa quando p é verdadeira e q é falsa."
     ],
-    "pitfall": "O 'ou' matemático costuma ser inclusivo; um elemento nos dois conjuntos também pertence à união.",
+    "pitfall": "A negação de “todos os alunos passaram” é “algum aluno não passou”, e não “nenhum aluno passou”.",
     "example": {
-      "question": "A={1,2},B={2,3}; A∩B?",
+      "question": "p: 2 > 1 (V); q: 3 é par (F). Qual o valor de “p ou q”?",
       "steps": [
-        "Elementos comuns."
+        "Basta uma das proposições ser verdadeira no “ou”.",
+        "p é verdadeira."
       ],
-      "answer": "{2}"
+      "answer": "Verdadeira"
+    }
+  },
+  "math.m14.t09": {
+    "summary": "Simetria, rotação e translação são transformações que movem uma figura sem mudar sua forma nem seu tamanho: a reflexão espelha em relação a um eixo, a rotação gira em torno de um ponto e a translação desliza em uma direção.",
+    "steps": [
+      "Reflexão: cada ponto vai para o outro lado do eixo, à mesma distância.",
+      "Rotação: escolha o centro, o ângulo e o sentido (horário ou anti-horário).",
+      "Translação: todos os pontos andam o mesmo vetor, por exemplo (x, y) → (x + 3, y − 2)."
+    ],
+    "pitfall": "Na rotação de 90°, a figura gira em torno do centro indicado, e não necessariamente em torno do próprio centro da figura.",
+    "example": {
+      "question": "Reflita o ponto (3, 2) em relação ao eixo y.",
+      "steps": [
+        "A reflexão no eixo y troca o sinal da abscissa.",
+        "(3, 2) → (−3, 2)."
+      ],
+      "answer": "(−3, 2)"
+    }
+  },
+  "math.m16.t09": {
+    "summary": "As vistas ortogonais (frontal, superior e lateral) mostram como um sólido aparece olhando de frente, de cima e de lado, com raios de projeção perpendiculares ao plano do desenho.",
+    "steps": [
+      "Imagine-se olhando o objeto exatamente de frente, sem perspectiva.",
+      "Desenhe apenas o contorno visível e as arestas que aparecem nessa direção.",
+      "Confira se as vistas são coerentes entre si: a largura da frontal é a mesma da superior."
+    ],
+    "pitfall": "A vista superior de um cilindro em pé é um círculo, e não um retângulo: depende da direção de onde se olha.",
+    "example": {
+      "question": "Qual é a vista frontal de um cone apoiado pela base?",
+      "steps": [
+        "De frente, vemos a geratriz dos dois lados e a base como segmento.",
+        "O contorno é um triângulo isósceles."
+      ],
+      "answer": "Um triângulo"
+    }
+  },
+  "math.m19.t09": {
+    "summary": "O fatorial de n (n!) é o produto de todos os inteiros positivos de 1 até n e conta de quantas maneiras se pode ordenar n objetos distintos; por definição, 0! = 1.",
+    "steps": [
+      "Escreva n! = n·(n − 1)·(n − 2)·…·1.",
+      "Em frações de fatoriais, expanda o maior até chegar ao menor e simplifique: 7!/5! = 7·6.",
+      "Use n! = n·(n − 1)! para calcular em sequência."
+    ],
+    "pitfall": "(2 + 3)! = 5! = 120 é diferente de 2! + 3! = 8: o fatorial não se distribui na soma.",
+    "example": {
+      "question": "Calcule 8!/6!.",
+      "steps": [
+        "8! = 8·7·6!.",
+        "8!/6! = 8·7 = 56."
+      ],
+      "answer": "56"
     }
   }
 };

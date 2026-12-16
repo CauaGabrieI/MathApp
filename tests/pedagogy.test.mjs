@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {MODULE01_LESSONS} from '../content/review/module01.mjs';
+import {LESSON_CONTENT} from '../content/lessons/index.mjs';
 import {validateLessonCandidate} from '../content/lesson-schema.mjs';
 import {approvedExercises} from '../content/pedagogy-exercises.mjs';
 import {createLearningPath} from '../content/learning-path.mjs';
@@ -10,19 +11,20 @@ import {orderedLessons,validateRoadmap,nextLesson,journeyProgress,examResult,exa
 import {parseMathMarkdown,buildCurriculum} from '../scripts/import-curriculum.mjs';
 const read = file => JSON.parse(fs.readFileSync(file,'utf8'));
 const curriculum=read('public/curriculum.json'),legacy=createRoadmap().roadmap,index=read('public/curriculum-index.json');
-const generate=options=>createLearningPath(curriculum,legacy,index,{theoryCandidates:MODULE01_LESSONS,...options}).path;
+const generate=options=>createLearningPath(curriculum,legacy,index,{theoryCandidates:LESSON_CONTENT,...options}).path;
 
-test('o novo conteúdo é completo estruturalmente, variado e permanece fora da produção sem revisão humana',()=>{
- const ids=new Set(curriculum.modules.flatMap(m=>m.topics.map(t=>t.id))),all=Object.values(MODULE01_LESSONS);
- assert.equal(all.length,10);assert.equal(all.flatMap(l=>l.exercises).length,40);
+test('o conteúdo autoral é completo, variado e publicado direto, com a teoria fora dos exercícios',()=>{
+ const ids=new Set(curriculum.modules.flatMap(m=>m.topics.map(t=>t.id))),all=Object.values(LESSON_CONTENT);
+ assert.equal(Object.keys(MODULE01_LESSONS).length,10);
  for(const l of all)assert.equal(validateLessonCandidate(l,ids),true);
- const prod=generate(),preview=generate({preview:true});
- assert.equal(prod.modules.flatMap(m=>m.lessons).filter(l=>l.theory).length,0);
- assert.equal(preview.modules.flatMap(m=>m.lessons).filter(l=>l.theory).length,10);
- assert.ok(preview.modules[0].lessons.every(l=>!l.theory.exercises));
- assert.ok(all.every(l=>l.reviewStatus==='editorial_review_pending_human'&&l.exercises.every(e=>e.reviewStatus==='pending_human')));
- const published=read('public/study-bank.json');
- assert.ok(all.flatMap(l=>l.exercises).every(q=>!published.some(p=>p.id===q.id)));
+ const prod=generate(),withTheory=prod.modules.flatMap(m=>m.lessons).filter(l=>l.theory);
+ assert.equal(withTheory.length,all.length);
+ assert.ok(withTheory.every(l=>!l.theory.exercises));
+ assert.ok(all.every(l=>l.reviewStatus==='published'&&l.exercises.every(e=>e.reviewStatus==='published')));
+ const published=read('public/study-bank.json'),bankIds=new Set(published.map(p=>p.id));
+ assert.ok(all.flatMap(l=>l.exercises).every(q=>bankIds.has(q.id)));
+ const draft=structuredClone(LESSON_CONTENT['math.m01.t11']);draft.reviewStatus='draft';
+ assert.equal(approvedExercises({[draft.id]:draft},curriculum).length,0,'rascunhos não entram no banco');
  const invalid=structuredClone(all[0]);invalid.exercises[0].choices[1]=invalid.exercises[0].choices[0];
  assert.throws(()=>validateLessonCandidate(invalid,ids),/alternativas/);
  const equivalent=structuredClone(MODULE01_LESSONS['math.m01.t03']);
@@ -36,7 +38,7 @@ test('o novo conteúdo é completo estruturalmente, variado e permanece fora da 
 test('ordem editorial muda sem perder IDs, ordem do Markdown nem conclusão; frações vêm após a aritmética',()=>{
  const path=generate(),m=path.modules[0],m7=path.modules[6];
  assert.deepEqual(m.lessons.map(l=>l.id),curriculum.modules[0].topics.map(t=>t.id));
- assert.deepEqual(orderedLessons(m).map(l=>l.order),[1,5,2,6,7,8,9,10,3,4]);
+ assert.deepEqual(orderedLessons(m).map(l=>l.order),[1,5,6,2,11,7,8,9,10,3,12,4,13,14,15]);
  assert.deepEqual(orderedLessons(m7).map(l=>l.order),[1,4,2,3,6,5,7,8]);
  assert.equal(nextLesson(path,[{id:'math.m01.t01',studied:true}]).id,'math.m01.t05');
  assert.equal(validateRoadmap(path),true);
@@ -49,7 +51,7 @@ test('ordem editorial muda sem perder IDs, ordem do Markdown nem conclusão; fra
 test('associação indevida é removida da aula e conservada somente para tentativas antigas',()=>{
  const path=generate(),m=path.modules[0];
  for(const l of m.lessons.slice(0,2)){
-  assert.equal(l.resources.length,0);assert.equal(l.questionIds.length,0);
+  assert.equal(l.resources.length,0);assert.ok(l.questionIds.every(id=>id.startsWith(`equacao:${l.id}:`)));
   assert.doesNotMatch(JSON.stringify(l),/irracional|dízima|√2/);
  }
  assert.equal(m.historicalQuestionIds.length,4);
@@ -79,17 +81,18 @@ test('resultado e revisão de prova usam snapshot mesmo após mudar o banco',()=
  assert.equal(examResult({...exam,questionSnapshots:undefined},[]).unavailable,1);
 });
 
-test('somente a combinação de aula e item aprovados é adaptada ao motor atual',()=>{
- assert.equal(approvedExercises(MODULE01_LESSONS,curriculum).length,0);
- // Test-only approval fixture; it never changes the candidate content or build.
+test('somente aula e item publicados são adaptados ao motor atual',()=>{
  const lesson=structuredClone(MODULE01_LESSONS['math.m01.t01']);
- lesson.reviewStatus='approved';
+ lesson.reviewStatus='editorial_review_pending_human';
  assert.equal(approvedExercises({[lesson.id]:lesson},curriculum).length,0);
- const fixtureApproval={reviewStatus:'approved',reviewedBy:'fixture-only',reviewedAt:'2026-01-01T00:00:00Z'};
- Object.assign(lesson,fixtureApproval);Object.assign(lesson.exercises[0],fixtureApproval);
+ lesson.reviewStatus='published';lesson.exercises.slice(1).forEach(e=>{e.reviewStatus='draft';});
  const bank=approvedExercises({[lesson.id]:lesson},curriculum);
  assert.equal(bank.length,1);assert.equal(bank[0].id,lesson.exercises[0].id);
  assert.equal(bank[0].alternatives.find(a=>a.letter===bank[0].answer).text,lesson.exercises[0].correctAnswer);
  assert.equal(bank[0].learning.lessonId,lesson.id);
  assert.ok(bank[0].explanation.includes(lesson.exercises[0].solutionSteps[0]));
+ // Content approved by a person before v3 still counts as published.
+ const legacy=structuredClone(MODULE01_LESSONS['math.m01.t01']),approval={reviewStatus:'approved',reviewedBy:'fixture-only',reviewedAt:'2026-01-01T00:00:00Z'};
+ Object.assign(legacy,approval);legacy.exercises.forEach(e=>Object.assign(e,approval));
+ assert.equal(approvedExercises({[legacy.id]:legacy},curriculum).length,legacy.exercises.length);
 });

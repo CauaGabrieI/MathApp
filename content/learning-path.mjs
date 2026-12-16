@@ -1,7 +1,7 @@
 // Curriculum identities, order and titles come exclusively from the imported Markdown.
 // These associations add existing support material; they never replace a curriculum lesson.
 import {guideForLesson} from './lesson-guides.mjs';
-import {lessonPrerequisites, lessonDisplayOrder, PEDAGOGY_VERSION, approvedTheory} from './pedagogy-policy.mjs';
+import {lessonPrerequisites, lessonDisplayOrder, moduleDisplayOrder, PEDAGOGY_VERSION, isPublished} from './pedagogy-policy.mjs';
 const rid = (module, lesson) => `roadmap.m${String(module).padStart(2, '0')}.l${String(lesson).padStart(2, '0')}`;
 const tid = (module, lesson) => `math.m${String(module).padStart(2, '0')}.t${String(lesson).padStart(2, '0')}`;
 const ASSOCIATIONS = {
@@ -95,14 +95,14 @@ export function createLearningPath(curriculum, legacyRoadmap, legacyIndex, {theo
         return tags?.moduleIds?.length === 1 && tags.moduleIds[0] === module.id;
       });
       const questionIds = unique([...resources.flatMap(resource => resource.questionIds), ...exclusiveQuestions,
-        ...(approvedTheory(theoryCandidates[topic.id]) ? (theoryCandidates[topic.id].exercises??[]).filter(approvedTheory).map(q=>q.id) : [])]);
+        ...(isPublished(theoryCandidates[topic.id]) ? (theoryCandidates[topic.id].exercises??[]).filter(isPublished).map(q=>q.id) : [])]);
       // Keep old association IDs available ONLY for restoring historical exams.
       if (module.order === 1 && [1,2].includes(topic.order)) historicalQuestionIds.push(...oldLessons.get(rid(2,3)).questionIds);
       lessonQuestions[topic.id] = questionIds;
       const legacyIds = (DIRECT_EQUIVALENTS[key] ?? []).map(([m,l]) => rid(m,l));
       const guide = guideForLesson(topic,module);
       const candidate = theoryCandidates[topic.id];
-      const theory = approvedTheory(candidate) || (preview && candidate) ? structuredClone(candidate) : null;
+      const theory = isPublished(candidate) || (preview && candidate) ? structuredClone(candidate) : null;
       if (theory) delete theory.exercises;
       const card = module.order === 1 && [1,2].includes(topic.order)
         ? {id:topic.id, question:guide.example.question, answer:guide.example.answer}
@@ -122,15 +122,15 @@ export function createLearningPath(curriculum, legacyRoadmap, legacyIndex, {theo
       };
     });
     moduleQuestions[module.id] = unique(lessons.flatMap(lesson => lesson.questionIds));
-    return {...module,displayOrder:module.order,description:DESCRIPTIONS[module.order-1],historicalQuestionIds:unique(historicalQuestionIds),lessons};
+    return {...module,displayOrder:moduleDisplayOrder(module),description:DESCRIPTIONS[module.order-1],historicalQuestionIds:unique(historicalQuestionIds),lessons};
   });
   // The curriculum levels remain on each module as difficulty metadata. The
   // learner-facing path is a single subject, so modules are never split into
   // separate stages by level.
   const stages = [{
-    id:'stage.math', title:'Matemática',
+    id:'stage.math', subjectId:'math', title:'Matemática',
     description:'Estude os 25 módulos no seu ritmo, com recomendações de base entre os assuntos.',
-    order:1, moduleIds:modules.map(module=>module.id),
+    order:1, moduleIds:[...modules].sort((a,b)=>a.displayOrder-b.displayOrder).map(module=>module.id),
   }];
   const requiredModules = Object.fromEntries(Object.entries(legacyIndex.questionTags).filter(([,tags])=>tags.moduleIds?.length).map(([id,tags])=>[id,[...tags.moduleIds]]));
   const path = {schemaVersion:2,pedagogyVersion:PEDAGOGY_VERSION,editorialPreview:preview,title:'Seu caminho de aprendizagem',source:curriculum.source,prerequisitePolicy:'recommended',

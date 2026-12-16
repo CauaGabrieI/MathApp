@@ -32,7 +32,9 @@ public class MainActivity extends androidx.activity.ComponentActivity {
         root=new FrameLayout(this);root.setBackgroundColor(background);setContentView(root);
         if(Build.VERSION.SDK_INT>=30){
             getWindow().setDecorFitsSystemWindows(false);
-            root.setOnApplyWindowInsetsListener((view,insets)->{android.graphics.Insets bars=insets.getInsets(WindowInsets.Type.systemBars()|WindowInsets.Type.displayCutout());view.setPadding(bars.left,bars.top,bars.right,bars.bottom);return insets;});
+            // Edge-to-edge disables adjustResize: reserve the keyboard (IME) height
+            // too, so search fields and answers are not hidden behind it.
+            root.setOnApplyWindowInsetsListener((view,insets)->{android.graphics.Insets bars=insets.getInsets(WindowInsets.Type.systemBars()|WindowInsets.Type.displayCutout());android.graphics.Insets ime=insets.getInsets(WindowInsets.Type.ime());view.setPadding(bars.left,bars.top,bars.right,Math.max(bars.bottom,ime.bottom));return insets;});
         } else {root.setFitsSystemWindows(true);getWindow().setStatusBarColor(background);getWindow().setNavigationBarColor(background);}
         http=new NativeHttp(this);
         updates=new GitHubUpdates(this);

@@ -11,7 +11,7 @@ const call=path=>worker.fetch(new Request('https://test.local'+path),{},{});
 
 test('todos os módulos e aulas math possuem resolução e termos de vídeo',()=>{
   assert.equal(moduleIds.length,25);
-  assert.equal(lessonIds.length,199);
+  assert.equal(lessonIds.length,207);
   for(const id of [...moduleIds,...lessonIds]){
     const lesson=learningLesson(curriculum,id);
     assert.equal(lesson?.id,id);

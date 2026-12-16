@@ -1,6 +1,22 @@
-# Evolução pedagógica — lote inicial e limites
+# Evolução pedagógica
 
-## Entrega real
+## Caminho v3 — sequência revisada e publicação direta
+
+O caminho de Matemática foi revisado para que cada módulo e cada aula usem apenas o que veio antes:
+
+- **Ordem dos módulos** (`MODULE_SEQUENCE` em `content/pedagogy-policy.mjs`): 01 Números → 04 Potências → 02 Razões → 03 Porcentagem → 05 Medidas → 06 Álgebra → 08 Funções → 09 Afim → 07 Equações de 2º grau → 10 Quadrática → 12 Progressões → 11 Exponencial e logaritmos → 13 a 16 Geometria e trigonometria → 18 Estatística → 19 Combinatória → 20 Probabilidade → 17 Geometria analítica → 21 Financeira → 22 Modelagem → 23 Inferência → 25 Complementares → 24 Problemas integrados. Os IDs (`math.mNN`) não mudam; só `displayOrder` e a ordem de `stage.moduleIds`.
+- **Ordem das aulas** (`LESSON_SEQUENCE`) e **pré-requisitos por aula** (`LESSON_BASES`) cobrem todos os módulos. Continuam sendo recomendações, sem bloqueio. `tests/learning-sequence.test.mjs` garante que nenhuma aula recomende algo que só aparece depois.
+- **Aulas novas**, com IDs novos no fim de cada módulo: m01.t11 Regra de sinais, m01.t12 Operações com frações, m01.t13 Operações com decimais, m01.t14 Conjuntos numéricos, m01.t15 Noções de conjuntos, m14.t09 Simetria e transformações, m16.t09 Vistas ortogonais e m19.t09 Fatorial. m25.t07 passou a tratar de lógica (proposições e conectivos). Total: 207 aulas.
+- **Publicação direta**: não há mais trava de aprovação humana. `isPublished` aceita `reviewStatus: 'published'` (e o antigo `approved` com revisor e data). A integridade é obrigatória em todo build: `validateLessonCandidate` recusa aula incompleta, alternativas repetidas ou numericamente equivalentes e distratores sem explicação; os testes conferem banco, gabaritos e sequência.
+- **Conteúdo autoral**: `content/lessons/index.mjs` reúne todas as aulas publicadas. As novas usam o formato compacto de `content/lessons/authoring.mjs`, em que as respostas numéricas são calculadas pelo próprio código e a letra do gabarito varia de forma determinística. Cada aula publicada tem objetivo, diagnóstico, intuição, conceitos, passos com o porquê, dois exemplos, erros comuns, resumo, checagens, conexões e pelo menos seis exercícios (fácil, médio e difícil) com resolução e explicação de cada alternativa errada.
+
+- **Cobertura**: as 207 aulas estão publicadas, em seis etapas (estrutura e módulo 01; básico; álgebra e funções; geometria e trigonometria; dados e chance; avançado). São 415 exemplos resolvidos e 1 242 exercícios autorais. Nas aulas, os exercícios autorais aparecem primeiro, do fácil ao difícil (`lessonExerciseOrder` em `public/app.js`), e as questões antigas e do ENEM vêm depois.
+- **Auditoria**: `node scripts/pedagogy-status.mjs` regenera `docs/content-audit-current.{json,md}` e `docs/pedagogy-review-status.md` a partir do caminho publicado.
+- **Limite**: as respostas foram conferidas durante a escrita, e as numéricas delicadas recalculadas por código; uma revisão por professor ainda é recomendada antes de uso escolar formal.
+
+O texto abaixo registra o lote inicial (v2) e fica como histórico.
+
+## Entrega real (lote inicial)
 
 Os 25 módulos e as 199 aulas foram inventariados antes das alterações. O baseline imutável está em `content-audit-baseline.json` e `.md`; o estado posterior por ID está em `content-audit-current.json` e `.md`. Nenhum ID de módulo, aula, questão existente ou equivalência de migração foi removido.
 
@@ -58,3 +74,14 @@ O catálogo anterior registra 646 vídeos únicos e correspondências por títul
 - Revisão humana de gabaritos, linguagem e adequação didática das dez candidatas continua necessária antes de produção. As 189 aulas restantes exigem revisão integral, uma a uma, começando pelas dependências do módulo 01 e pelas lacunas de exercícios registradas no inventário. Não há afirmação de domínio do aluno por marcar uma aula como estudada.
 
 Este lote constitui as fases A/B e uma versão candidata de C, com correções de infraestrutura em E/F. A fase D não foi apresentada como concluída.
+
+## Layout da aula e guia de linguagem
+
+A aula não tem abas. A tela mostra só três coisas, nesta ordem: a **explicação** (campo `introduction`, renderizado por `public/lesson-theory.js`), a **videoaula** da aula e o botão **"Ir para os exercícios da aula"**. O botão troca para o painel de exercícios na mesma tela e já abre a primeira questão; "← Voltar para a explicação" retorna. Os demais campos de conteúdo (conceitos, passos, exemplos, erros comuns, resumo, verificações) continuam nos dados e são validados, mas não são exibidos.
+
+Guia de linguagem para o texto das aulas:
+- Frases curtas, em segunda pessoa ("você"), voz ativa.
+- Todo termo técnico é explicado em palavras simples na primeira vez, com um exemplo numérico ou do dia a dia.
+- Passos no imperativo e concretos; o "por quê" cabe em uma frase.
+- Erros comuns descritos como o estudante os comete (com um exemplo), seguidos da forma certa.
+- Resumo com 3 a 5 "regras de bolso".

@@ -485,6 +485,8 @@ dialog{max-height:90dvh;overflow-y:auto}
 .video-play svg{width:43px;height:43px;border-radius:12px;padding:8px;background:var(--eq-color-media);color:var(--eq-color-on-media)}
 .video-information{display:flex;flex-direction:column;gap:8px;padding:18px}
 .video-channel{font-size:var(--eq-font-size-caption);color:var(--eq-color-text-secondary)}
+.video-role{font-weight:600;color:var(--eq-color-primary)}
+.video-role-aprofundamento{color:var(--eq-color-warning)}
 .video-information strong{font:650 var(--eq-font-size-label)/1.7 var(--heading);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .video-watch{font-size:var(--eq-font-size-caption);color:var(--eq-color-text-secondary);display:flex;align-items:center;gap:8px;margin-top:6px}
 .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
@@ -924,3 +926,86 @@ select option{background:var(--eq-color-surface);color:var(--eq-color-text)}
 
 /* Structured teaching content uses the existing lesson surface and type scale. */
 .lesson-guide dl{margin:0}.lesson-guide dt{font-weight:700;margin-top:1rem}.lesson-guide dd{margin:.4rem 0 1rem;line-height:1.8}.lesson-guide details summary{cursor:pointer;white-space:normal;overflow-wrap:anywhere}.lesson-guide .lesson-answer{margin-top:1rem}.lesson-guide li,.lesson-guide p{overflow-wrap:anywhere}.lesson-guide .text-button span{display:block;white-space:normal;text-align:start}
+/* Explicação da aula (aba Teoria) */
+.lesson-explicacao{gap:22px}.lesson-explicacao .lesson-lead{margin:0;font-size:1rem;line-height:1.85;color:var(--ink)}.lesson-go-exercises{justify-self:start;min-height:46px}
+@media(max-width:650px){.lesson-go-exercises{justify-self:stretch;justify-content:center}}
+.lesson-tab-panels>.lesson-tab-panel{padding-top:18px}.lesson-video-inline{margin:0}.lesson-back-theory{margin-bottom:12px}
+/* Aula em tela cheia no celular: mais largura para o texto */
+@media(max-width:650px){#learning-dialog.lesson-view{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;padding:max(14px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom))}#learning-dialog.lesson-view .lesson-tab-panel{padding-inline:0}#learning-dialog.lesson-view .lesson-explicacao .lesson-lead{font-size:1.05rem;line-height:1.7}#learning-dialog.lesson-view .journey-lesson-heading{margin-top:4px}}
+/* Celular: mais largura útil (menos margens e sem a coluna da linha do tempo) */
+@media(max-width:650px){
+ main#main{padding-inline:12px}
+ .topbar{padding-inline:12px}
+ .journey-stage-body{padding-left:0}
+ .journey-path-module:before,.journey-path-module:after{display:none}
+ .journey-path-module-summary{grid-template-columns:34px minmax(0,1fr) 14px;gap:6px 10px;padding:14px 12px}
+ .journey-path-module-summary>.journey-module-node{position:static;grid-column:1;grid-row:1;width:34px;height:34px;box-shadow:none;font-size:.7rem}
+ .journey-path-module-summary>.journey-path-module-title{grid-column:2;grid-row:1}
+ .journey-path-module-summary>.journey-chevron{grid-column:3;grid-row:1}
+ .journey-path-module-summary>.journey-module-progress{grid-column:1/-1;grid-row:2}
+ .exercise-top,.exercise-bottom{padding-inline:12px}
+}
+#lesson-panel-exercises .journey-lesson-exercises{border-top:0;margin-top:4px;padding-top:0}#lesson-panel-exercises .lesson-back-theory{margin-bottom:8px}
+/* Animações (desligadas quando o sistema pede menos movimento) */
+@keyframes eq-rise{0%{opacity:0;transform:translateY(26px) scale(.95)}60%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes eq-fade{from{opacity:0}to{opacity:1}}
+@keyframes eq-sheet{0%{opacity:0;transform:translateY(70px) scale(.97)}100%{opacity:1;transform:none}}
+@keyframes eq-pop{0%{transform:scale(1)}35%{transform:scale(1.07)}65%{transform:scale(.98)}100%{transform:scale(1)}}
+@keyframes eq-glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--eq-color-success) 55%,transparent)}100%{box-shadow:0 0 0 16px transparent}}
+@keyframes eq-shake{0%,100%{transform:none}15%{transform:translateX(-11px) rotate(-1deg)}30%{transform:translateX(10px) rotate(1deg)}45%{transform:translateX(-8px)}60%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+@keyframes eq-attention{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--primary) 50%,transparent)}50%{box-shadow:0 0 0 10px transparent}}
+@keyframes eq-ring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--primary) 60%,transparent)}70%,100%{box-shadow:0 0 0 11px transparent}}
+@keyframes eq-bounce{0%{transform:scale(1)}30%{transform:scale(1.25) translateY(-3px)}60%{transform:scale(.92)}100%{transform:scale(1)}}
+@keyframes eq-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:no-preference){
+ :root{--eq-spring:cubic-bezier(.34,1.56,.64,1);--eq-out:cubic-bezier(.16,1,.3,1)}
+ .page:not([hidden]){animation:eq-rise .55s var(--eq-out) both}
+ #learning-dialog[open]{animation:eq-sheet .5s var(--eq-spring) both}
+ #learning-dialog[open]::backdrop{animation:eq-fade .3s ease both}
+ .lesson-tab-panel:not([hidden]){animation:eq-rise .45s var(--eq-spring) both}
+ .lesson-explicacao>*{animation:eq-rise .6s var(--eq-spring) both}
+ .lesson-explicacao>:nth-child(2){animation-delay:.12s}.lesson-explicacao>:nth-child(3){animation-delay:.24s}.lesson-explicacao>:nth-child(4){animation-delay:.34s}
+ .lesson-go-exercises{animation:eq-rise .6s .24s var(--eq-spring) both,eq-attention 1.6s 1s ease-out 2!important}
+ .journey-path-module,.journey-subject-card,.journey-lesson{animation:eq-rise .55s var(--eq-spring) both}
+ .journey-path-module:nth-child(2),.journey-lesson:nth-child(2){animation-delay:.06s}
+ .journey-path-module:nth-child(3),.journey-lesson:nth-child(3){animation-delay:.12s}
+ .journey-path-module:nth-child(4),.journey-lesson:nth-child(4){animation-delay:.18s}
+ .journey-path-module:nth-child(5),.journey-lesson:nth-child(5){animation-delay:.24s}
+ .journey-path-module:nth-child(6),.journey-lesson:nth-child(6){animation-delay:.3s}
+ .journey-path-module:nth-child(n+7),.journey-lesson:nth-child(n+7){animation-delay:.36s}
+ .journey-path-module.is-next .journey-module-node{animation:eq-ring 1.8s ease-out infinite}
+ .exercise-card,.lesson-exercise-intro{animation:eq-rise .5s var(--eq-spring) both}
+ .answer-option{transition:transform .18s var(--eq-spring),background-color .25s ease,border-color .25s ease}
+ .answer-option:not(:disabled):active{transform:scale(.95)}
+ .answer-option.selected{animation:eq-pop .35s var(--eq-spring)}
+ .answer-option.correct{animation:eq-pop .6s var(--eq-spring) both,eq-glow .9s .1s ease-out 2}
+ .answer-option.incorrect{animation:eq-shake .55s ease both}
+ .answer-feedback{animation:eq-rise .55s .2s var(--eq-spring) both}
+ .answer-feedback>svg{animation:eq-bounce .6s .45s var(--eq-spring) both}
+ .button{transition:transform .18s var(--eq-spring),filter .2s ease,background-color .2s ease,box-shadow .2s ease}
+ .button:not(:disabled):active{transform:scale(.93)}
+ .journey-lesson,.journey-path-module-summary{transition:transform .18s var(--eq-spring)}
+ .journey-lesson:active,.journey-path-module-summary:active{transform:scale(.97)}
+ .progress-track>*{transition:width .9s var(--eq-spring)}
+ .progress-track>*{transform-origin:left;animation:eq-fill .9s .2s var(--eq-out) both}
+ .nav-item.active svg{animation:eq-bounce .5s var(--eq-spring)}
+}
+@media (prefers-reduced-motion:no-preference) and (hover:hover){.answer-option:not(:disabled):hover{transform:translateX(3px)}.button:not(:disabled):hover{transform:translateY(-2px)}}
+@media(max-width:650px){#learning-dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;padding:max(14px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom))}}
+/* Busca: uma borda só, que acende ao focar */
+.search-box input:focus,.search-box input:focus-visible{outline:none;box-shadow:none}
+.search-box{transition:border-color .2s ease,box-shadow .2s ease}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px color-mix(in srgb,var(--primary) 28%,transparent)}
+@keyframes eq-zoom{0%{opacity:0;transform:translateY(24px) scale(.9)}100%{opacity:1;transform:none}}
+@keyframes eq-unfold{0%{opacity:0;transform:translateY(-10px);clip-path:inset(0 0 100% 0)}100%{opacity:1;transform:none;clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:no-preference){
+ #dialog[open]{animation:eq-zoom .45s var(--eq-spring) both}
+ #dialog[open]::backdrop{animation:eq-fade .3s ease both}
+ #dialog[open] .settings-row,#dialog[open] .dialog-copy{animation:eq-rise .5s var(--eq-spring) both}
+ #dialog[open] .settings-row:nth-of-type(2){animation-delay:.06s}#dialog[open] .settings-row:nth-of-type(3){animation-delay:.12s}#dialog[open] .settings-row:nth-of-type(n+4),#dialog[open] .dialog-copy{animation-delay:.18s}
+ .journey-path-module[open]>.journey-path-module-body{animation:eq-unfold .45s var(--eq-out) both}
+ .journey-path-module[open]>.journey-path-module-body .journey-lesson{animation:eq-rise .5s var(--eq-spring) both}
+ .journey-path-module>.journey-path-module-summary>.journey-chevron{transition:transform .35s var(--eq-spring)}
+ .search-box:focus-within{animation:eq-pop .35s var(--eq-spring)}
+}
+.journey-search+.journey-subject-overview{margin-top:-13px}

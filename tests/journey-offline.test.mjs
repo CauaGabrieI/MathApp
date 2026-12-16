@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import worker from '../dist/server/index.js';
+import { STUDY_BANK_SIZE } from './study-bank-size.mjs';
 
 test('instalação serve a trilha completa, os índices e o acervo anterior com a rede desligada', async () => {
   const listeners = {}, storage = new Map();
@@ -39,12 +40,12 @@ test('instalação serve a trilha completa, os índices e o acervo anterior com 
   }
   assert.equal(assets['/learning-path.json'].schemaVersion, 2);
   assert.equal(assets['/learning-path.json'].modules.length, 25);
-  assert.equal(assets['/learning-path.json'].modules.flatMap(module => module.lessons).length, 199);
+  assert.equal(assets['/learning-path.json'].modules.flatMap(module => module.lessons).length, 207);
   assert.equal(assets['/learning-path.json'].stages.length, 1);
   assert.equal(assets['/learning-path.json'].stages[0].title, 'Matemática');
   const helperPath=fs.readFileSync('public/sw.js','utf8').match(/'([^']*answer-shuffle\.js[^']*)'/)[1];
   let helper;listeners.fetch({request:new Request('https://app.test'+helperPath),respondWith:value=>helper=value});
   const helperResponse=await helper;assert.equal(helperResponse.status,200);assert.ok((await helperResponse.text()).includes('function fisherYates'));
   assert.equal(assets['/roadmap.json'].modules.flatMap(module => module.lessons).length, 98);
-  assert.equal(assets['/study-bank.json'].length, 392);
+  assert.equal(assets['/study-bank.json'].length, STUDY_BANK_SIZE);
 });

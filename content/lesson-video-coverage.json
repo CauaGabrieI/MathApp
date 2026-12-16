@@ -1,33 +1,34 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "checkedAt": "2026-10-19T15:17:17.026Z",
+  "curatedWith": "content/video-curation.mjs",
   "source": "public/learning-path.json",
-  "method": "youtube_oembed_and_editorial_lesson_concepts",
+  "method": "youtube_oembed_and_editorial_lesson_concepts+offline_title_curation",
+  "limits": {
+    "principal": 1,
+    "complementar": 3,
+    "aprofundamento": 2
+  },
   "modules": 25,
-  "total": 199,
-  "covered": 173,
+  "total": 207,
+  "covered": 174,
   "lessons": [
     {
       "id": "math.m01.t01",
       "title": "Naturais e sistema decimal",
       "status": "verified",
       "videoIds": [
-        "GLYEff_w-dE",
-        "3Y0u8kPYvko",
-        "k0B31bgBq1o",
         "cTfRpRD5xUg",
-        "zpaDtpNmqVk",
-        "iFmFfFRnea0",
-        "PAwrTlW_cTw",
-        "hrmDJxcthPk",
-        "tfL0zxt1tgc",
-        "LN7AKwg-_qc",
-        "IpBzPnM74PI",
+        "3Y0u8kPYvko",
         "Jf0sA3wBqXE",
-        "C812J7_hqTg",
-        "Y_mYgLkuEl4",
-        "Z3rDxJAZW9o"
-      ]
+        "iFmFfFRnea0"
+      ],
+      "roles": {
+        "cTfRpRD5xUg": "principal",
+        "3Y0u8kPYvko": "complementar",
+        "Jf0sA3wBqXE": "complementar",
+        "iFmFfFRnea0": "complementar"
+      }
     },
     {
       "id": "math.m01.t02",
@@ -35,45 +36,46 @@
       "status": "verified",
       "videoIds": [
         "TToR1RqcgrU",
-        "ReojSacVKWs",
-        "Lh_oYa3qIkA",
-        "74jrzl0yPlI"
-      ]
+        "ReojSacVKWs"
+      ],
+      "roles": {
+        "TToR1RqcgrU": "principal",
+        "ReojSacVKWs": "complementar"
+      }
     },
     {
       "id": "math.m01.t03",
       "title": "Frações próprias e impróprias",
       "status": "verified",
       "videoIds": [
-        "30WizpTJjKc",
-        "esFA9XaM08g",
-        "hyCBlWFfQso",
         "BWFnqKYxgMo",
-        "6z1p6MybQMQ",
-        "j80Sn3_zWVQ",
-        "_J0vXN9zfNE",
         "PV7ghabdSlg",
-        "1o_FhTSPesU"
-      ]
+        "hyCBlWFfQso",
+        "6z1p6MybQMQ"
+      ],
+      "roles": {
+        "BWFnqKYxgMo": "principal",
+        "PV7ghabdSlg": "complementar",
+        "hyCBlWFfQso": "complementar",
+        "6z1p6MybQMQ": "complementar"
+      }
     },
     {
       "id": "math.m01.t04",
       "title": "Decimais e conversões",
       "status": "verified",
       "videoIds": [
-        "hyCBlWFfQso",
-        "gQz4gxQAZ9M",
-        "19ksgzttJ_4",
-        "Ij8Wa5WbhG4",
-        "_IYxfahKDZE",
         "PV7ghabdSlg",
-        "3Y0u8kPYvko",
-        "cTfRpRD5xUg",
-        "iFmFfFRnea0",
-        "Jf0sA3wBqXE",
-        "C812J7_hqTg",
-        "XDVjoRGAr14"
-      ]
+        "XDVjoRGAr14",
+        "hyCBlWFfQso",
+        "Ij8Wa5WbhG4"
+      ],
+      "roles": {
+        "PV7ghabdSlg": "principal",
+        "XDVjoRGAr14": "complementar",
+        "hyCBlWFfQso": "complementar",
+        "Ij8Wa5WbhG4": "complementar"
+      }
     },
     {
       "id": "math.m01.t05",
@@ -81,129 +83,203 @@
       "status": "verified",
       "videoIds": [
         "AfeaRSZ8Ks8",
-        "gQz4gxQAZ9M",
-        "Ij8Wa5WbhG4",
-        "_IYxfahKDZE",
         "GIKC5breQKo",
         "Bei45OrIDns",
-        "bDKTIFxZHN4"
-      ]
+        "gQz4gxQAZ9M"
+      ],
+      "roles": {
+        "AfeaRSZ8Ks8": "principal",
+        "GIKC5breQKo": "complementar",
+        "Bei45OrIDns": "complementar",
+        "gQz4gxQAZ9M": "complementar"
+      }
     },
     {
       "id": "math.m01.t06",
       "title": "Ordem das operações e parênteses",
       "status": "verified",
       "videoIds": [
-        "fG3tzCME95Y",
         "LwOvCw6dfiI",
-        "TToR1RqcgrU",
-        "Gb0z_lNVbTk"
-      ]
+        "fG3tzCME95Y",
+        "Gb0z_lNVbTk",
+        "TToR1RqcgrU"
+      ],
+      "roles": {
+        "LwOvCw6dfiI": "principal",
+        "fG3tzCME95Y": "complementar",
+        "Gb0z_lNVbTk": "complementar",
+        "TToR1RqcgrU": "complementar"
+      }
     },
     {
       "id": "math.m01.t07",
       "title": "Múltiplos e divisores",
       "status": "verified",
       "videoIds": [
+        "0QZVJFOE4cE",
         "OSAxbWy94Fs",
-        "_hG29vH0IN4",
-        "0QZVJFOE4cE"
-      ]
+        "_hG29vH0IN4"
+      ],
+      "roles": {
+        "0QZVJFOE4cE": "principal",
+        "OSAxbWy94Fs": "complementar",
+        "_hG29vH0IN4": "aprofundamento"
+      }
     },
     {
       "id": "math.m01.t08",
       "title": "Critérios de divisibilidade",
       "status": "verified",
       "videoIds": [
-        "RAXp2qjhA1M",
-        "SmjkZeLo0UQ",
         "QPhp7NDwzNs",
-        "g-2p87-lVtk"
-      ]
+        "RAXp2qjhA1M",
+        "g-2p87-lVtk",
+        "SmjkZeLo0UQ"
+      ],
+      "roles": {
+        "QPhp7NDwzNs": "principal",
+        "RAXp2qjhA1M": "complementar",
+        "g-2p87-lVtk": "complementar",
+        "SmjkZeLo0UQ": "aprofundamento"
+      }
     },
     {
       "id": "math.m01.t09",
       "title": "Números primos e fatoração",
       "status": "verified",
       "videoIds": [
-        "PAwrTlW_cTw",
-        "LN7AKwg-_qc",
         "IpBzPnM74PI",
-        "Lh_oYa3qIkA",
-        "74jrzl0yPlI",
-        "tuvjLzgXhcE",
         "ZNeknBtu9PE",
-        "86eZGMGGM0M",
-        "RCH48p2S0Ww",
-        "vP0SquC1gSU",
-        "VjQ8QsREmR8",
         "MrHhUUnOtPc",
-        "qYww45PyTEs",
         "4bGVTH5b0fY",
-        "i1MZMbQYKDg"
-      ]
+        "VjQ8QsREmR8"
+      ],
+      "roles": {
+        "IpBzPnM74PI": "principal",
+        "ZNeknBtu9PE": "complementar",
+        "MrHhUUnOtPc": "complementar",
+        "4bGVTH5b0fY": "complementar",
+        "VjQ8QsREmR8": "aprofundamento"
+      }
     },
     {
       "id": "math.m01.t10",
       "title": "MMC e MDC",
       "status": "verified",
       "videoIds": [
-        "03lHucDFh10",
-        "_hG29vH0IN4",
-        "E6ivTfJGjhs",
         "yqKOhCuo3hA",
+        "YgkK4NpnBi8",
         "ve4mzqNJark",
         "pCw8KYfypzo",
-        "YgkK4NpnBi8"
-      ]
+        "_hG29vH0IN4"
+      ],
+      "roles": {
+        "yqKOhCuo3hA": "principal",
+        "YgkK4NpnBi8": "complementar",
+        "ve4mzqNJark": "complementar",
+        "pCw8KYfypzo": "complementar",
+        "_hG29vH0IN4": "aprofundamento"
+      }
+    },
+    {
+      "id": "math.m01.t11",
+      "title": "Regra de sinais e operações com inteiros",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m01.t12",
+      "title": "Operações com frações",
+      "status": "verified",
+      "videoIds": [
+        "esFA9XaM08g",
+        "30WizpTJjKc"
+      ],
+      "roles": {
+        "esFA9XaM08g": "principal",
+        "30WizpTJjKc": "complementar"
+      }
+    },
+    {
+      "id": "math.m01.t13",
+      "title": "Operações com decimais",
+      "status": "verified",
+      "videoIds": [
+        "Ij8Wa5WbhG4",
+        "19ksgzttJ_4",
+        "_IYxfahKDZE",
+        "gQz4gxQAZ9M"
+      ],
+      "roles": {
+        "Ij8Wa5WbhG4": "principal",
+        "19ksgzttJ_4": "complementar",
+        "_IYxfahKDZE": "complementar",
+        "gQz4gxQAZ9M": "complementar"
+      }
+    },
+    {
+      "id": "math.m01.t14",
+      "title": "Conjuntos numéricos e reta numérica",
+      "status": "verified",
+      "videoIds": [
+        "Y_mYgLkuEl4",
+        "zpaDtpNmqVk",
+        "s5Xv1SIQnQE",
+        "rDEJDS5zJ3U",
+        "YQLuG1EkjLw"
+      ],
+      "roles": {
+        "Y_mYgLkuEl4": "principal",
+        "zpaDtpNmqVk": "complementar",
+        "s5Xv1SIQnQE": "complementar",
+        "rDEJDS5zJ3U": "complementar",
+        "YQLuG1EkjLw": "aprofundamento"
+      }
+    },
+    {
+      "id": "math.m01.t15",
+      "title": "Noções de conjuntos (união, interseção, Venn)",
+      "status": "verified",
+      "videoIds": [
+        "qEDnZzzks7Q"
+      ],
+      "roles": {
+        "qEDnZzzks7Q": "principal"
+      }
     },
     {
       "id": "math.m02.t01",
       "title": "Razão e taxa",
       "status": "verified",
       "videoIds": [
-        "Kf_YzZ0CnIs",
-        "C_j6K8-zZGM",
-        "dqROevsk4q8",
-        "evXrGaI6SVc",
-        "sEDRPZChK5M",
-        "lYEJ19G9fck",
-        "GJrQsNJsVzo",
-        "SLEFCrrVujk",
-        "LOnH2gYclsI",
-        "638-Cyo-xcU",
-        "RSnWH-hQWbA",
-        "waIXJzREyw8",
-        "1o_FhTSPesU",
         "6Dsta1eZ1BA",
-        "HJg2hadgbHw",
-        "24S0-Q9DYtg",
-        "j0gBi-_zorg",
-        "G3SwMkcghSM",
-        "TeKvhnJgNYU"
-      ]
+        "Kf_YzZ0CnIs",
+        "evXrGaI6SVc",
+        "C_j6K8-zZGM"
+      ],
+      "roles": {
+        "6Dsta1eZ1BA": "principal",
+        "Kf_YzZ0CnIs": "complementar",
+        "evXrGaI6SVc": "complementar",
+        "C_j6K8-zZGM": "complementar"
+      }
     },
     {
       "id": "math.m02.t02",
       "title": "Proporcionalidade direta e inversa",
       "status": "verified",
       "videoIds": [
-        "H5It7WL5WMA",
         "XVPo3mD3LIU",
-        "2b7_28xHCf0",
-        "7Y1_rX4hoUI",
-        "8sWp-SRz2p0",
         "JhhHa2lF9ws",
-        "JVe1T1KlMPs",
-        "6Dsta1eZ1BA",
-        "HJg2hadgbHw",
-        "gt02M8zIlh8",
-        "04EB9dZoBqw",
-        "0MQqsHzy_e4",
-        "L_u_bOLd5Tc",
-        "alLifth7gxE",
-        "foMiU5Fz04c"
-      ]
+        "foMiU5Fz04c",
+        "alLifth7gxE"
+      ],
+      "roles": {
+        "XVPo3mD3LIU": "principal",
+        "JhhHa2lF9ws": "complementar",
+        "foMiU5Fz04c": "complementar",
+        "alLifth7gxE": "complementar"
+      }
     },
     {
       "id": "math.m02.t03",
@@ -212,20 +288,28 @@
       "videoIds": [
         "mnle8NcUYkQ",
         "q846Qdi-od8",
-        "CQFFaa9fmS0",
-        "H5It7WL5WMA",
-        "xuQgQTiD3mw",
-        "alLifth7gxE"
-      ]
+        "alLifth7gxE",
+        "H5It7WL5WMA"
+      ],
+      "roles": {
+        "mnle8NcUYkQ": "principal",
+        "q846Qdi-od8": "complementar",
+        "alLifth7gxE": "complementar",
+        "H5It7WL5WMA": "complementar"
+      }
     },
     {
       "id": "math.m02.t04",
       "title": "Regra de três composta",
       "status": "verified",
       "videoIds": [
-        "5QVTHHAvBFI",
-        "vKU-85u6yJw"
-      ]
+        "vKU-85u6yJw",
+        "5QVTHHAvBFI"
+      ],
+      "roles": {
+        "vKU-85u6yJw": "principal",
+        "5QVTHHAvBFI": "complementar"
+      }
     },
     {
       "id": "math.m02.t05",
@@ -233,38 +317,46 @@
       "status": "verified",
       "videoIds": [
         "2b7_28xHCf0",
-        "7Y1_rX4hoUI",
+        "JVe1T1KlMPs",
         "8sWp-SRz2p0",
-        "JVe1T1KlMPs"
-      ]
+        "7Y1_rX4hoUI"
+      ],
+      "roles": {
+        "2b7_28xHCf0": "principal",
+        "JVe1T1KlMPs": "complementar",
+        "8sWp-SRz2p0": "complementar",
+        "7Y1_rX4hoUI": "complementar"
+      }
     },
     {
       "id": "math.m02.t06",
       "title": "Escalas",
       "status": "verified",
       "videoIds": [
-        "cBYDah2TJNs",
         "xcgHnXkiA9k",
-        "sEDRPZChK5M",
-        "zj8spmMm6No",
-        "g6TwtoDysMM"
-      ]
+        "sEDRPZChK5M"
+      ],
+      "roles": {
+        "xcgHnXkiA9k": "principal",
+        "sEDRPZChK5M": "complementar"
+      }
     },
     {
       "id": "math.m02.t07",
       "title": "Velocidade média como razão",
       "status": "verified",
       "videoIds": [
-        "j0gBi-_zorg",
-        "5xouvPAD8bQ",
-        "0RyV6qUoG3g",
         "zKIYw6glm0g",
-        "yJL7tU1ljpg",
-        "C93tQjswQgU",
         "Bd_hE33tENI",
-        "8BcjJhWtfh8",
+        "5xouvPAD8bQ",
         "CahYTjpLpSw"
-      ]
+      ],
+      "roles": {
+        "zKIYw6glm0g": "principal",
+        "Bd_hE33tENI": "complementar",
+        "5xouvPAD8bQ": "complementar",
+        "CahYTjpLpSw": "complementar"
+      }
     },
     {
       "id": "math.m02.t08",
@@ -273,74 +365,73 @@
       "videoIds": [
         "24S0-Q9DYtg",
         "G3SwMkcghSM"
-      ]
+      ],
+      "roles": {
+        "24S0-Q9DYtg": "principal",
+        "G3SwMkcghSM": "complementar"
+      }
     },
     {
       "id": "math.m03.t01",
       "title": "Conversão fração-decimal-percentual",
       "status": "verified",
       "videoIds": [
-        "hyCBlWFfQso",
         "PV7ghabdSlg",
-        "1o_FhTSPesU"
-      ]
+        "hyCBlWFfQso"
+      ],
+      "roles": {
+        "PV7ghabdSlg": "principal",
+        "hyCBlWFfQso": "complementar"
+      }
     },
     {
       "id": "math.m03.t02",
       "title": "Cálculo percentual",
       "status": "verified",
       "videoIds": [
-        "_kYc4oJAp8Y",
-        "4qsGdvf2TyE",
         "HQQIFrGEGb8",
-        "cKjisDmnM4Q",
+        "_kYc4oJAp8Y",
         "nCOTy0dwI40",
-        "1o_FhTSPesU",
-        "BouPbLsBys4",
-        "3EefFSEF8Ds",
-        "6ZqN3bcblyI",
-        "H_A4vIul5pw",
-        "Ed8fS4TGee0",
-        "s0j-YMlMwJU",
-        "Sa-zVXh97i0",
-        "S_Q6ktMElMQ",
-        "-ALmTFWM0Fk",
-        "1mmJUhH9sAA",
-        "Y4afHqr9zxA"
-      ]
+        "BouPbLsBys4"
+      ],
+      "roles": {
+        "HQQIFrGEGb8": "principal",
+        "_kYc4oJAp8Y": "complementar",
+        "nCOTy0dwI40": "complementar",
+        "BouPbLsBys4": "complementar"
+      }
     },
     {
       "id": "math.m03.t03",
       "title": "Acréscimos e descontos",
       "status": "verified",
       "videoIds": [
-        "3EefFSEF8Ds",
-        "6ZqN3bcblyI",
-        "H_A4vIul5pw",
-        "Ed8fS4TGee0",
-        "s0j-YMlMwJU",
-        "Sa-zVXh97i0",
-        "S_Q6ktMElMQ",
-        "-ALmTFWM0Fk",
-        "1mmJUhH9sAA",
-        "Y4afHqr9zxA",
-        "ssxo-ziRNpI",
-        "r9RFtuB_VQ0",
-        "HTQGiDwO68I",
         "utuW8qvdoPg",
-        "WjgTI4a7vGc",
-        "NWXIZ9fmRMs"
-      ]
+        "NWXIZ9fmRMs",
+        "3EefFSEF8Ds",
+        "r9RFtuB_VQ0"
+      ],
+      "roles": {
+        "utuW8qvdoPg": "principal",
+        "NWXIZ9fmRMs": "complementar",
+        "3EefFSEF8Ds": "complementar",
+        "r9RFtuB_VQ0": "complementar"
+      }
     },
     {
       "id": "math.m03.t04",
       "title": "Variações sucessivas",
       "status": "verified",
       "videoIds": [
-        "HTQGiDwO68I",
+        "rEN-c1LQufc",
         "utuW8qvdoPg",
-        "rEN-c1LQufc"
-      ]
+        "HTQGiDwO68I"
+      ],
+      "roles": {
+        "rEN-c1LQufc": "principal",
+        "utuW8qvdoPg": "complementar",
+        "HTQGiDwO68I": "complementar"
+      }
     },
     {
       "id": "math.m03.t05",
@@ -355,35 +446,41 @@
       "videoIds": [
         "c9e1VLyIPwU",
         "aGrppKtELx4"
-      ]
+      ],
+      "roles": {
+        "c9e1VLyIPwU": "principal",
+        "aGrppKtELx4": "complementar"
+      }
     },
     {
       "id": "math.m03.t07",
       "title": "Juros simples",
       "status": "verified",
       "videoIds": [
-        "o8uvnk7Flt8",
-        "rvy_6JExnrw"
-      ]
+        "rvy_6JExnrw",
+        "o8uvnk7Flt8"
+      ],
+      "roles": {
+        "rvy_6JExnrw": "principal",
+        "o8uvnk7Flt8": "complementar"
+      }
     },
     {
       "id": "math.m03.t08",
       "title": "Juros compostos",
       "status": "verified",
       "videoIds": [
-        "hddweu-qSBM",
         "ZMsieXqXwMg",
-        "X652ApXFTJA",
-        "KHaqyh6xQUk",
-        "j1oQE1514q8",
-        "PjjNnIZgLOY",
-        "Riz-ii6WZKE",
-        "FUsi1-hwK60",
         "790S9GR5bWU",
-        "ZxhZpTcNgX8",
-        "U6lGwYyzsAs",
-        "bqBte86helo"
-      ]
+        "KHaqyh6xQUk",
+        "hddweu-qSBM"
+      ],
+      "roles": {
+        "ZMsieXqXwMg": "principal",
+        "790S9GR5bWU": "complementar",
+        "KHaqyh6xQUk": "complementar",
+        "hddweu-qSBM": "complementar"
+      }
     },
     {
       "id": "math.m03.t09",
@@ -391,31 +488,44 @@
       "status": "verified",
       "videoIds": [
         "5UGpU0lxBY0"
-      ]
+      ],
+      "roles": {
+        "5UGpU0lxBY0": "principal"
+      }
     },
     {
       "id": "math.m04.t01",
       "title": "Potenciação e propriedades",
       "status": "verified",
       "videoIds": [
-        "sdTniGNq19M",
-        "FzkAWvOAEUI",
         "cWL3FjqLhOM",
         "RD9CDbbjT4U",
-        "y_XUVMQdJMI"
-      ]
+        "FzkAWvOAEUI",
+        "sdTniGNq19M"
+      ],
+      "roles": {
+        "cWL3FjqLhOM": "principal",
+        "RD9CDbbjT4U": "complementar",
+        "FzkAWvOAEUI": "complementar",
+        "sdTniGNq19M": "complementar"
+      }
     },
     {
       "id": "math.m04.t02",
       "title": "Potências de dez",
       "status": "verified",
       "videoIds": [
+        "GPTxrh_mhow",
         "tMOqp1Rqr0E",
         "-e2ExUbZ-8M",
-        "DDUhzvzXCHA",
-        "LtW3WdA4Iqk",
-        "GPTxrh_mhow"
-      ]
+        "DDUhzvzXCHA"
+      ],
+      "roles": {
+        "GPTxrh_mhow": "principal",
+        "tMOqp1Rqr0E": "complementar",
+        "-e2ExUbZ-8M": "complementar",
+        "DDUhzvzXCHA": "complementar"
+      }
     },
     {
       "id": "math.m04.t03",
@@ -424,70 +534,96 @@
       "videoIds": [
         "tMOqp1Rqr0E",
         "-e2ExUbZ-8M",
-        "DDUhzvzXCHA",
-        "LtW3WdA4Iqk",
-        "GPTxrh_mhow"
-      ]
+        "GPTxrh_mhow",
+        "DDUhzvzXCHA"
+      ],
+      "roles": {
+        "tMOqp1Rqr0E": "principal",
+        "-e2ExUbZ-8M": "complementar",
+        "GPTxrh_mhow": "complementar",
+        "DDUhzvzXCHA": "complementar"
+      }
     },
     {
       "id": "math.m04.t04",
       "title": "Ordem de grandeza",
       "status": "verified",
       "videoIds": [
-        "GPTxrh_mhow",
         "uLYFPKeSUeg",
+        "GPTxrh_mhow",
         "IPepFx9euZE"
-      ]
+      ],
+      "roles": {
+        "uLYFPKeSUeg": "principal",
+        "GPTxrh_mhow": "complementar",
+        "IPepFx9euZE": "complementar"
+      }
     },
     {
       "id": "math.m04.t05",
       "title": "Raiz quadrada e cúbica",
       "status": "verified",
       "videoIds": [
-        "sdTniGNq19M",
         "RD9CDbbjT4U",
         "494171csjuw",
         "oJx5IbJYYfQ",
-        "5ulxKU0It6w",
-        "es505ntn0gg"
-      ]
+        "sdTniGNq19M"
+      ],
+      "roles": {
+        "RD9CDbbjT4U": "principal",
+        "494171csjuw": "complementar",
+        "oJx5IbJYYfQ": "complementar",
+        "sdTniGNq19M": "complementar"
+      }
     },
     {
       "id": "math.m04.t06",
       "title": "Simplificação de radicais",
       "status": "verified",
       "videoIds": [
-        "5ulxKU0It6w",
         "es505ntn0gg",
-        "-pNhbWcIZvo",
-        "drNJonpNcTM",
-        "04nnroZrmgg"
-      ]
+        "04nnroZrmgg",
+        "5ulxKU0It6w",
+        "-pNhbWcIZvo"
+      ],
+      "roles": {
+        "es505ntn0gg": "principal",
+        "04nnroZrmgg": "complementar",
+        "5ulxKU0It6w": "complementar",
+        "-pNhbWcIZvo": "complementar"
+      }
     },
     {
       "id": "math.m04.t07",
       "title": "Racionalização simples",
       "status": "verified",
       "videoIds": [
-        "04nnroZrmgg",
         "aymBSA-yHHs",
-        "4D0Lound2-A",
-        "m3xaxmRsmYI",
-        "wrI5Sm0DWGU",
         "xHQ7cUZnM9g",
-        "IYtwaKRD74Y"
-      ]
+        "4D0Lound2-A",
+        "m3xaxmRsmYI"
+      ],
+      "roles": {
+        "aymBSA-yHHs": "principal",
+        "xHQ7cUZnM9g": "complementar",
+        "4D0Lound2-A": "complementar",
+        "m3xaxmRsmYI": "complementar"
+      }
     },
     {
       "id": "math.m04.t08",
       "title": "Expoentes fracionários",
       "status": "verified",
       "videoIds": [
-        "y_XUVMQdJMI",
         "9l6Rbr42KuM",
-        "-_G9OvgMATc",
+        "y_XUVMQdJMI",
         "43547oG7pGQ"
-      ]
+      ],
+      "roles": {
+        "9l6Rbr42KuM": "principal",
+        "y_XUVMQdJMI": "complementar",
+        "43547oG7pGQ": "complementar"
+      }
     },
     {
       "id": "math.m05.t01",
@@ -500,10 +636,15 @@
       "title": "Conversões de comprimento, massa, volume, área e tempo",
       "status": "verified",
       "videoIds": [
-        "HobKaKHvCtY",
+        "Le8ZEFngkRo",
         "Ppd8AKqqMFU",
-        "Le8ZEFngkRo"
-      ]
+        "HobKaKHvCtY"
+      ],
+      "roles": {
+        "Le8ZEFngkRo": "principal",
+        "Ppd8AKqqMFU": "complementar",
+        "HobKaKHvCtY": "complementar"
+      }
     },
     {
       "id": "math.m05.t03",
@@ -511,18 +652,27 @@
       "status": "verified",
       "videoIds": [
         "Le8ZEFngkRo"
-      ]
+      ],
+      "roles": {
+        "Le8ZEFngkRo": "principal"
+      }
     },
     {
       "id": "math.m05.t04",
       "title": "Medidas angulares",
       "status": "verified",
       "videoIds": [
-        "XwetBqzFBGk",
-        "73v-k7HTAXY",
+        "ChrWd9fNtnI",
         "1_HQNgyrVco",
-        "ChrWd9fNtnI"
-      ]
+        "XwetBqzFBGk",
+        "73v-k7HTAXY"
+      ],
+      "roles": {
+        "ChrWd9fNtnI": "principal",
+        "1_HQNgyrVco": "complementar",
+        "XwetBqzFBGk": "complementar",
+        "73v-k7HTAXY": "complementar"
+      }
     },
     {
       "id": "math.m05.t05",
@@ -541,27 +691,30 @@
       "title": "Arredondamento e erro de medida",
       "status": "verified",
       "videoIds": [
-        "tfL0zxt1tgc",
-        "XDVjoRGAr14"
-      ]
+        "XDVjoRGAr14",
+        "tfL0zxt1tgc"
+      ],
+      "roles": {
+        "XDVjoRGAr14": "principal",
+        "tfL0zxt1tgc": "complementar"
+      }
     },
     {
       "id": "math.m06.t01",
       "title": "Variáveis e expressões",
       "status": "verified",
       "videoIds": [
-        "8NNA-8rimNs",
-        "hPrWWSLdaCM",
-        "TyUVBbsG8ag",
         "i7MZpiRht2E",
-        "W0p1xGxSds8",
-        "4-P_0p17sGM",
-        "uLkqsDEc41w",
-        "rJtuB-VsmKI",
+        "8NNA-8rimNs",
         "gpLUtjncoSo",
-        "3amBZupsIdc",
-        "8qma3ZWd2kM"
-      ]
+        "TyUVBbsG8ag"
+      ],
+      "roles": {
+        "i7MZpiRht2E": "principal",
+        "8NNA-8rimNs": "complementar",
+        "gpLUtjncoSo": "complementar",
+        "TyUVBbsG8ag": "complementar"
+      }
     },
     {
       "id": "math.m06.t02",
@@ -570,169 +723,196 @@
       "videoIds": [
         "GIKC5breQKo",
         "Bei45OrIDns",
-        "bDKTIFxZHN4",
-        "xOyC50CMdi8",
-        "-ZZPaS1zOwc"
-      ]
+        "-ZZPaS1zOwc",
+        "xOyC50CMdi8"
+      ],
+      "roles": {
+        "GIKC5breQKo": "principal",
+        "Bei45OrIDns": "complementar",
+        "-ZZPaS1zOwc": "complementar",
+        "xOyC50CMdi8": "complementar"
+      }
     },
     {
       "id": "math.m06.t03",
       "title": "Produtos notáveis",
       "status": "verified",
       "videoIds": [
-        "iZY4rXly1_Y",
         "C_dLST3fa6s",
+        "VXZvnDrbBOI",
         "UECy1XbL6w8",
-        "RwIf6cUFt88",
-        "zq-2XpGdn1w",
-        "VXZvnDrbBOI"
-      ]
+        "RwIf6cUFt88"
+      ],
+      "roles": {
+        "C_dLST3fa6s": "principal",
+        "VXZvnDrbBOI": "complementar",
+        "UECy1XbL6w8": "complementar",
+        "RwIf6cUFt88": "complementar"
+      }
     },
     {
       "id": "math.m06.t04",
       "title": "Fatoração algébrica",
       "status": "verified",
       "videoIds": [
-        "iZY4rXly1_Y",
-        "Sshc6CWYTkM",
-        "hgr3iNJdLzE",
         "BoJaNfpV4Tk",
-        "c4Y2noAk2Eg",
-        "YgkK4NpnBi8",
-        "4D2XIMDg7cQ",
         "gpLUtjncoSo",
-        "3amBZupsIdc"
-      ]
+        "4D2XIMDg7cQ",
+        "c4Y2noAk2Eg",
+        "Sshc6CWYTkM"
+      ],
+      "roles": {
+        "BoJaNfpV4Tk": "principal",
+        "gpLUtjncoSo": "complementar",
+        "4D2XIMDg7cQ": "complementar",
+        "c4Y2noAk2Eg": "complementar",
+        "Sshc6CWYTkM": "aprofundamento"
+      }
     },
     {
       "id": "math.m06.t05",
       "title": "Frações algébricas",
       "status": "verified",
       "videoIds": [
-        "rJtuB-VsmKI",
-        "d57PWD9wlMg",
-        "5IUJCJ2HDqc",
-        "1X3d957nuXw",
-        "M3ladGxsgc4",
+        "klOecOyECNs",
         "_iRc9eMvg_U",
-        "klOecOyECNs"
-      ]
+        "d57PWD9wlMg",
+        "5IUJCJ2HDqc"
+      ],
+      "roles": {
+        "klOecOyECNs": "principal",
+        "_iRc9eMvg_U": "complementar",
+        "d57PWD9wlMg": "complementar",
+        "5IUJCJ2HDqc": "complementar"
+      }
     },
     {
       "id": "math.m06.t06",
       "title": "Equação do primeiro grau",
       "status": "verified",
       "videoIds": [
-        "bWJrg5DyuMY",
-        "TLkqE_CWY2E",
         "uqO6lx95m00",
-        "6z1p6MybQMQ",
-        "tBU853Fh4e8",
-        "xOyC50CMdi8",
-        "-ZZPaS1zOwc",
-        "iUrjKc8VDlw",
-        "DINAMFileSE"
-      ]
+        "TLkqE_CWY2E",
+        "bWJrg5DyuMY",
+        "-ZZPaS1zOwc"
+      ],
+      "roles": {
+        "uqO6lx95m00": "principal",
+        "TLkqE_CWY2E": "complementar",
+        "bWJrg5DyuMY": "complementar",
+        "-ZZPaS1zOwc": "complementar"
+      }
     },
     {
       "id": "math.m06.t07",
       "title": "Inequações de primeiro grau",
       "status": "verified",
       "videoIds": [
-        "-LT4pGt2acE",
-        "2D6uhOJtN44",
-        "pecamqaz9f4",
-        "6noPKowL3J0",
-        "i-aoZXeBizU",
-        "q1dYyoDKVs4",
         "LsX-0I5w9UE",
-        "0SiUrWOSL1U",
-        "pxkS0gN0gN0",
-        "HBkSpbVoYW4"
-      ]
+        "pecamqaz9f4",
+        "q1dYyoDKVs4",
+        "-LT4pGt2acE"
+      ],
+      "roles": {
+        "LsX-0I5w9UE": "principal",
+        "pecamqaz9f4": "complementar",
+        "q1dYyoDKVs4": "complementar",
+        "-LT4pGt2acE": "complementar"
+      }
     },
     {
       "id": "math.m06.t08",
       "title": "Sistemas lineares 2x2",
       "status": "verified",
       "videoIds": [
-        "DFSovLu1BAs",
+        "eprw_SsxGcg",
         "tBU853Fh4e8",
-        "gz3XparlR8Q",
-        "NYbHyW9qeAQ",
         "-LT4pGt2acE",
-        "tYj2DoLWV-Y",
-        "eprw_SsxGcg"
-      ]
+        "gz3XparlR8Q",
+        "DFSovLu1BAs"
+      ],
+      "roles": {
+        "eprw_SsxGcg": "principal",
+        "tBU853Fh4e8": "complementar",
+        "-LT4pGt2acE": "complementar",
+        "gz3XparlR8Q": "aprofundamento",
+        "DFSovLu1BAs": "aprofundamento"
+      }
     },
     {
       "id": "math.m06.t09",
       "title": "Problemas com incógnitas",
       "status": "verified",
       "videoIds": [
-        "iUrjKc8VDlw",
         "DINAMFileSE",
+        "iUrjKc8VDlw",
         "g3JclM7UKK8"
-      ]
+      ],
+      "roles": {
+        "DINAMFileSE": "principal",
+        "iUrjKc8VDlw": "complementar",
+        "g3JclM7UKK8": "complementar"
+      }
     },
     {
       "id": "math.m07.t01",
       "title": "Equação de segundo grau",
       "status": "verified",
       "videoIds": [
-        "NYbHyW9qeAQ",
         "HCslGzCAA9E",
-        "uBuFIYwnZnQ",
         "4D2XIMDg7cQ",
-        "LNLvMo1PWok",
-        "ZZ9gGsqwrpo",
-        "KarCkEGZqXA",
-        "M6x1eydsMCs",
         "toAaUBwitFE",
-        "qYQllsg8ka8",
-        "R83NXczgvcA",
-        "bDzwyFUqPHw",
-        "DGZn7ZefNzM"
-      ]
+        "ZZ9gGsqwrpo",
+        "uBuFIYwnZnQ"
+      ],
+      "roles": {
+        "HCslGzCAA9E": "principal",
+        "4D2XIMDg7cQ": "complementar",
+        "toAaUBwitFE": "complementar",
+        "ZZ9gGsqwrpo": "complementar",
+        "uBuFIYwnZnQ": "aprofundamento"
+      }
     },
     {
       "id": "math.m07.t02",
       "title": "Fórmula de Bhaskara",
       "status": "verified",
       "videoIds": [
-        "LNLvMo1PWok",
-        "ZZ9gGsqwrpo",
-        "KarCkEGZqXA",
-        "M6x1eydsMCs",
-        "toAaUBwitFE",
-        "qYQllsg8ka8",
-        "6LlSNGgxDlM",
-        "CBNtKwbZuj0",
-        "D7OzGB0wQyo",
-        "jX36W3t1lWk",
-        "y1Prj2xf9gY",
         "a8DnGCCf1uw",
-        "CNqeTO2tCuI"
-      ]
+        "ZZ9gGsqwrpo",
+        "M6x1eydsMCs",
+        "6LlSNGgxDlM"
+      ],
+      "roles": {
+        "a8DnGCCf1uw": "principal",
+        "ZZ9gGsqwrpo": "complementar",
+        "M6x1eydsMCs": "complementar",
+        "6LlSNGgxDlM": "complementar"
+      }
     },
     {
       "id": "math.m07.t03",
       "title": "Soma e produto das raízes",
       "status": "verified",
       "videoIds": [
-        "_n269r_SR_A",
-        "90pseAnmGq4",
-        "a6sLaYN3IxM"
-      ]
+        "_n269r_SR_A"
+      ],
+      "roles": {
+        "_n269r_SR_A": "principal"
+      }
     },
     {
       "id": "math.m07.t04",
       "title": "Discriminante",
       "status": "verified",
       "videoIds": [
-        "R83NXczgvcA",
-        "bDzwyFUqPHw"
-      ]
+        "bDzwyFUqPHw",
+        "R83NXczgvcA"
+      ],
+      "roles": {
+        "bDzwyFUqPHw": "principal",
+        "R83NXczgvcA": "complementar"
+      }
     },
     {
       "id": "math.m07.t05",
@@ -741,82 +921,89 @@
       "videoIds": [
         "NYbHyW9qeAQ",
         "tYj2DoLWV-Y"
-      ]
+      ],
+      "roles": {
+        "NYbHyW9qeAQ": "principal",
+        "tYj2DoLWV-Y": "complementar"
+      }
     },
     {
       "id": "math.m07.t06",
       "title": "Polinômios e operações",
       "status": "verified",
       "videoIds": [
-        "90pseAnmGq4",
-        "N_oFTs1-mMg",
-        "821c9l1SeaE",
-        "kRxZKOxZ_aU",
-        "LWBKJLipWBM",
         "UBUOTEaGH3g",
-        "O-KSxzwsXQg",
-        "iI-RS_YavGE",
-        "4mYe8Y5iPYA",
-        "1JF2DIJwhN8",
-        "JKazOagV5rk",
-        "SnH2DxPSItc",
+        "N_oFTs1-mMg",
+        "90pseAnmGq4",
+        "kRxZKOxZ_aU",
         "_bklrLDbAEg",
         "UEzGhV5PTI8"
-      ]
+      ],
+      "roles": {
+        "UBUOTEaGH3g": "principal",
+        "N_oFTs1-mMg": "complementar",
+        "90pseAnmGq4": "complementar",
+        "kRxZKOxZ_aU": "complementar",
+        "_bklrLDbAEg": "aprofundamento",
+        "UEzGhV5PTI8": "aprofundamento"
+      }
     },
     {
       "id": "math.m07.t07",
       "title": "Equações biquadradas (aprofundamento)",
       "status": "verified",
       "videoIds": [
-        "DGZn7ZefNzM",
-        "pV_TmL_DkgQ",
-        "tl9ENE3pfEQ",
-        "Ny9WMo7f1vI",
         "YEaQDJeADTg",
+        "tl9ENE3pfEQ",
+        "DGZn7ZefNzM",
         "ayC0m_6-SHQ"
-      ]
+      ],
+      "roles": {
+        "YEaQDJeADTg": "principal",
+        "tl9ENE3pfEQ": "complementar",
+        "DGZn7ZefNzM": "complementar",
+        "ayC0m_6-SHQ": "complementar"
+      }
     },
     {
       "id": "math.m07.t08",
       "title": "Inequações quadráticas",
       "status": "verified",
       "videoIds": [
-        "tYj2DoLWV-Y",
-        "I4H1WNuBJSI",
-        "50YYFWPec0Y",
         "UKgRWYwrzd0",
-        "8ZFSKCUngyw",
-        "jy2hQSveWc8",
-        "C50Um6OjmTg",
-        "u1zvLoATa-8",
-        "Rh99ZjA2NuU"
-      ]
+        "50YYFWPec0Y",
+        "tYj2DoLWV-Y",
+        "C50Um6OjmTg"
+      ],
+      "roles": {
+        "UKgRWYwrzd0": "principal",
+        "50YYFWPec0Y": "complementar",
+        "tYj2DoLWV-Y": "complementar",
+        "C50Um6OjmTg": "complementar"
+      }
     },
     {
       "id": "math.m08.t01",
       "title": "Conceito de função",
-      "status": "verified",
-      "videoIds": [
-        "hdMFlAv5GkU"
-      ]
+      "status": "curated_out",
+      "videoIds": []
     },
     {
       "id": "math.m08.t02",
       "title": "Domínio, contradomínio e imagem",
       "status": "verified",
       "videoIds": [
-        "AkC2YWGldWg",
         "GkuG8xZrYbs",
-        "wPesFG0cG7g",
-        "w9teZOdAQJ0",
-        "wxRotEr1Klk",
         "JBs07Iik6DQ",
-        "lrpNTBD1_jE",
         "G3zjNRYbDv8",
-        "w13aeOGO3ZI",
-        "Y1urlgE0lBU"
-      ]
+        "AkC2YWGldWg"
+      ],
+      "roles": {
+        "GkuG8xZrYbs": "principal",
+        "JBs07Iik6DQ": "complementar",
+        "G3zjNRYbDv8": "complementar",
+        "AkC2YWGldWg": "complementar"
+      }
     },
     {
       "id": "math.m08.t03",
@@ -824,52 +1011,44 @@
       "status": "verified",
       "videoIds": [
         "Vg8yTl0WvKc"
-      ]
+      ],
+      "roles": {
+        "Vg8yTl0WvKc": "principal"
+      }
     },
     {
       "id": "math.m08.t04",
       "title": "Plano cartesiano",
       "status": "verified",
       "videoIds": [
-        "C2vQ9pMkvpU",
-        "Vg8yTl0WvKc",
-        "kJI5RfwNlCE",
-        "XRJvcU4TfDM",
-        "Kpn82kN5zHE",
-        "iC4q1AGeN5A",
         "EAeTBeEHSD4",
-        "PUP6wMu78x8"
-      ]
+        "XRJvcU4TfDM",
+        "iC4q1AGeN5A",
+        "Kpn82kN5zHE"
+      ],
+      "roles": {
+        "EAeTBeEHSD4": "principal",
+        "XRJvcU4TfDM": "complementar",
+        "iC4q1AGeN5A": "complementar",
+        "Kpn82kN5zHE": "complementar"
+      }
     },
     {
       "id": "math.m08.t05",
       "title": "Gráfico e tabela",
       "status": "verified",
       "videoIds": [
-        "CqCexURvZaU",
-        "XWVcoUa8hRI",
-        "mR9IlYbzeGw",
-        "AkC2YWGldWg",
+        "9U3rkjaVp7I",
         "fhg7IP_bIJI",
         "RXOe_wIFf0c",
-        "Emj0qSG8Q54",
-        "w13aeOGO3ZI",
-        "JgGseIonmYI",
-        "Wb0ceNgBM00",
-        "9U3rkjaVp7I",
-        "2yqqNtunyxI",
-        "6CtKXNmIScI",
-        "I2XlqtBS5uY",
-        "2KWDWpmDZwQ",
-        "aIOKZ0rFzS4",
-        "ZnxMdyN4Xp8",
-        "SggGwu1VV3s",
-        "-0-MS7MzvBU",
-        "7r7DDHnQpqc",
-        "U9I1LFFcUkw",
-        "-iMToBhO2i8",
-        "yihH524OkeA"
-      ]
+        "2KWDWpmDZwQ"
+      ],
+      "roles": {
+        "9U3rkjaVp7I": "principal",
+        "fhg7IP_bIJI": "complementar",
+        "RXOe_wIFf0c": "complementar",
+        "2KWDWpmDZwQ": "complementar"
+      }
     },
     {
       "id": "math.m08.t06",
@@ -877,99 +1056,123 @@
       "status": "verified",
       "videoIds": [
         "RJcmnD0ZZ1Y"
-      ]
+      ],
+      "roles": {
+        "RJcmnD0ZZ1Y": "principal"
+      }
     },
     {
       "id": "math.m08.t07",
       "title": "Taxa de variação",
       "status": "verified",
       "videoIds": [
-        "pSMOBkNO_ew",
+        "xDTd2a4NJ40",
         "7EEl-dBc8II",
-        "xDTd2a4NJ40"
-      ]
+        "pSMOBkNO_ew"
+      ],
+      "roles": {
+        "xDTd2a4NJ40": "principal",
+        "7EEl-dBc8II": "complementar",
+        "pSMOBkNO_ew": "complementar"
+      }
     },
     {
       "id": "math.m08.t08",
       "title": "Zeros e interceptos",
       "status": "verified",
       "videoIds": [
-        "CNqeTO2tCuI",
-        "JgGseIonmYI",
-        "3jE9VAIyI30",
-        "a0ndXBGjqCU",
-        "u-pg5Pz_YUw",
-        "PgOLmJ00KPQ",
         "PNRniV3gtmk",
-        "4d48gLFe3F0"
-      ]
+        "3jE9VAIyI30",
+        "PgOLmJ00KPQ",
+        "CNqeTO2tCuI"
+      ],
+      "roles": {
+        "PNRniV3gtmk": "principal",
+        "3jE9VAIyI30": "complementar",
+        "PgOLmJ00KPQ": "complementar",
+        "CNqeTO2tCuI": "complementar"
+      }
     },
     {
       "id": "math.m08.t09",
       "title": "Composição e função inversa (quando pertinente)",
       "status": "verified",
       "videoIds": [
-        "qUn9SpP-8Vk",
-        "aSXWoSvmvNA",
         "OqNcQoJEWNU",
-        "kROKvsKLxKk"
-      ]
+        "kROKvsKLxKk",
+        "qUn9SpP-8Vk"
+      ],
+      "roles": {
+        "OqNcQoJEWNU": "principal",
+        "kROKvsKLxKk": "complementar",
+        "qUn9SpP-8Vk": "complementar"
+      }
     },
     {
       "id": "math.m09.t01",
       "title": "Coeficientes angular e linear",
       "status": "verified",
       "videoIds": [
-        "pSMOBkNO_ew",
+        "xDTd2a4NJ40",
         "7EEl-dBc8II",
-        "xDTd2a4NJ40"
-      ]
+        "pSMOBkNO_ew"
+      ],
+      "roles": {
+        "xDTd2a4NJ40": "principal",
+        "7EEl-dBc8II": "complementar",
+        "pSMOBkNO_ew": "complementar"
+      }
     },
     {
       "id": "math.m09.t02",
       "title": "Equação da reta",
       "status": "verified",
       "videoIds": [
-        "eTf2g3Sx8cE",
-        "qze1Bws5RaE",
-        "nysu0K-VXR8",
-        "5WeIHwhyDJA",
-        "xDQM9GDsDZc",
+        "hdMFlAv5GkU",
         "j0dU93bKML8",
         "_WAQOcSU2Co",
-        "hdMFlAv5GkU",
-        "6CtKXNmIScI",
-        "2KWDWpmDZwQ",
-        "xDTd2a4NJ40",
-        "u-pg5Pz_YUw",
-        "PgOLmJ00KPQ",
-        "PNRniV3gtmk",
-        "5FpSn7-k2sk"
-      ]
+        "qze1Bws5RaE"
+      ],
+      "roles": {
+        "hdMFlAv5GkU": "principal",
+        "j0dU93bKML8": "complementar",
+        "_WAQOcSU2Co": "complementar",
+        "qze1Bws5RaE": "complementar"
+      }
     },
     {
       "id": "math.m09.t03",
       "title": "Interpretação gráfica",
       "status": "verified",
       "videoIds": [
-        "Wb0ceNgBM00",
-        "9U3rkjaVp7I",
-        "2yqqNtunyxI",
+        "2KWDWpmDZwQ",
         "6CtKXNmIScI",
-        "I2XlqtBS5uY",
-        "2KWDWpmDZwQ"
-      ]
+        "9U3rkjaVp7I",
+        "2yqqNtunyxI"
+      ],
+      "roles": {
+        "2KWDWpmDZwQ": "principal",
+        "6CtKXNmIScI": "complementar",
+        "9U3rkjaVp7I": "complementar",
+        "2yqqNtunyxI": "complementar"
+      }
     },
     {
       "id": "math.m09.t04",
       "title": "Zero da função",
       "status": "verified",
       "videoIds": [
+        "PNRniV3gtmk",
         "3jE9VAIyI30",
-        "u-pg5Pz_YUw",
         "PgOLmJ00KPQ",
-        "PNRniV3gtmk"
-      ]
+        "u-pg5Pz_YUw"
+      ],
+      "roles": {
+        "PNRniV3gtmk": "principal",
+        "3jE9VAIyI30": "complementar",
+        "PgOLmJ00KPQ": "complementar",
+        "u-pg5Pz_YUw": "complementar"
+      }
     },
     {
       "id": "math.m09.t05",
@@ -977,17 +1180,25 @@
       "status": "verified",
       "videoIds": [
         "5FpSn7-k2sk"
-      ]
+      ],
+      "roles": {
+        "5FpSn7-k2sk": "principal"
+      }
     },
     {
       "id": "math.m09.t06",
       "title": "Taxa constante",
       "status": "verified",
       "videoIds": [
-        "pSMOBkNO_ew",
         "7EEl-dBc8II",
+        "pSMOBkNO_ew",
         "xDTd2a4NJ40"
-      ]
+      ],
+      "roles": {
+        "7EEl-dBc8II": "principal",
+        "pSMOBkNO_ew": "complementar",
+        "xDTd2a4NJ40": "complementar"
+      }
     },
     {
       "id": "math.m09.t07",
@@ -995,7 +1206,10 @@
       "status": "verified",
       "videoIds": [
         "eprw_SsxGcg"
-      ]
+      ],
+      "roles": {
+        "eprw_SsxGcg": "principal"
+      }
     },
     {
       "id": "math.m09.t08",
@@ -1008,31 +1222,34 @@
       "title": "Parábola e concavidade",
       "status": "verified",
       "videoIds": [
-        "aIOKZ0rFzS4",
-        "ZnxMdyN4Xp8",
-        "SggGwu1VV3s",
-        "-0-MS7MzvBU",
-        "U9I1LFFcUkw",
-        "vD7f5wUh0yA",
-        "AUyrnvKidFk",
         "rHal93QAGyo",
+        "AUyrnvKidFk",
         "DCT9jRSAwfs",
-        "S8gSYVhY_To",
-        "mEHX_5kXatI",
-        "FQDp9Cmys3c"
-      ]
+        "SggGwu1VV3s"
+      ],
+      "roles": {
+        "rHal93QAGyo": "principal",
+        "AUyrnvKidFk": "complementar",
+        "DCT9jRSAwfs": "complementar",
+        "SggGwu1VV3s": "complementar"
+      }
     },
     {
       "id": "math.m10.t02",
       "title": "Zeros e vértice",
       "status": "verified",
       "videoIds": [
-        "CNqeTO2tCuI",
-        "4d48gLFe3F0",
-        "vD7f5wUh0yA",
         "DCT9jRSAwfs",
-        "9Ovd2Pvx42I"
-      ]
+        "CNqeTO2tCuI",
+        "9Ovd2Pvx42I",
+        "4d48gLFe3F0"
+      ],
+      "roles": {
+        "DCT9jRSAwfs": "principal",
+        "CNqeTO2tCuI": "complementar",
+        "9Ovd2Pvx42I": "complementar",
+        "4d48gLFe3F0": "complementar"
+      }
     },
     {
       "id": "math.m10.t03",
@@ -1040,7 +1257,10 @@
       "status": "verified",
       "videoIds": [
         "9Ovd2Pvx42I"
-      ]
+      ],
+      "roles": {
+        "9Ovd2Pvx42I": "principal"
+      }
     },
     {
       "id": "math.m10.t04",
@@ -1048,32 +1268,38 @@
       "status": "verified",
       "videoIds": [
         "SggGwu1VV3s"
-      ]
+      ],
+      "roles": {
+        "SggGwu1VV3s": "principal"
+      }
     },
     {
       "id": "math.m10.t05",
       "title": "Gráfico e deslocamentos",
       "status": "verified",
       "videoIds": [
-        "aIOKZ0rFzS4",
-        "ZnxMdyN4Xp8",
-        "SggGwu1VV3s",
-        "-0-MS7MzvBU",
         "7r7DDHnQpqc",
-        "U9I1LFFcUkw",
-        "-iMToBhO2i8",
-        "yihH524OkeA"
-      ]
+        "ZnxMdyN4Xp8",
+        "aIOKZ0rFzS4",
+        "-0-MS7MzvBU"
+      ],
+      "roles": {
+        "7r7DDHnQpqc": "principal",
+        "ZnxMdyN4Xp8": "complementar",
+        "aIOKZ0rFzS4": "complementar",
+        "-0-MS7MzvBU": "complementar"
+      }
     },
     {
       "id": "math.m10.t06",
       "title": "Problemas de área/otimização",
       "status": "verified",
       "videoIds": [
-        "S8gSYVhY_To",
-        "FQDp9Cmys3c",
         "9Ovd2Pvx42I"
-      ]
+      ],
+      "roles": {
+        "9Ovd2Pvx42I": "principal"
+      }
     },
     {
       "id": "math.m10.t07",
@@ -1082,44 +1308,62 @@
       "videoIds": [
         "mEHX_5kXatI",
         "14TVfC2kxJo"
-      ]
+      ],
+      "roles": {
+        "mEHX_5kXatI": "principal",
+        "14TVfC2kxJo": "aprofundamento"
+      }
     },
     {
       "id": "math.m11.t01",
       "title": "Crescimento e decaimento exponencial",
       "status": "verified",
       "videoIds": [
-        "zU2nPaGyauc",
-        "uHnfaNWJdjw",
-        "gMGz-dB9few",
+        "oCmqMy6q8UM",
         "fhg7IP_bIJI",
-        "9FGtZt84w6U",
-        "oCmqMy6q8UM"
-      ]
+        "gMGz-dB9few",
+        "9FGtZt84w6U"
+      ],
+      "roles": {
+        "oCmqMy6q8UM": "principal",
+        "fhg7IP_bIJI": "complementar",
+        "gMGz-dB9few": "complementar",
+        "9FGtZt84w6U": "complementar"
+      }
     },
     {
       "id": "math.m11.t02",
       "title": "Função exponencial",
       "status": "verified",
       "videoIds": [
-        "zU2nPaGyauc",
-        "uHnfaNWJdjw",
-        "gMGz-dB9few",
+        "oCmqMy6q8UM",
         "fhg7IP_bIJI",
-        "9FGtZt84w6U",
-        "oCmqMy6q8UM"
-      ]
+        "gMGz-dB9few",
+        "9FGtZt84w6U"
+      ],
+      "roles": {
+        "oCmqMy6q8UM": "principal",
+        "fhg7IP_bIJI": "complementar",
+        "gMGz-dB9few": "complementar",
+        "9FGtZt84w6U": "complementar"
+      }
     },
     {
       "id": "math.m11.t03",
       "title": "Equações exponenciais",
       "status": "verified",
       "videoIds": [
+        "cvvbRKHW868",
         "aWLNbY_8ViE",
         "rzW-DifPXYY",
-        "cvvbRKHW868",
         "9uffeDBaiV0"
-      ]
+      ],
+      "roles": {
+        "cvvbRKHW868": "principal",
+        "aWLNbY_8ViE": "complementar",
+        "rzW-DifPXYY": "complementar",
+        "9uffeDBaiV0": "aprofundamento"
+      }
     },
     {
       "id": "math.m11.t04",
@@ -1127,21 +1371,29 @@
       "status": "verified",
       "videoIds": [
         "BcbKbQFeHyE",
-        "3-99EzHQ-yI",
         "esdFuyG7zGs",
         "2xuw8aSRVoM",
-        "cjXN-cs5deo",
-        "BzbzlRyaj2U"
-      ]
+        "cjXN-cs5deo"
+      ],
+      "roles": {
+        "BcbKbQFeHyE": "principal",
+        "esdFuyG7zGs": "complementar",
+        "2xuw8aSRVoM": "complementar",
+        "cjXN-cs5deo": "complementar"
+      }
     },
     {
       "id": "math.m11.t05",
       "title": "Propriedades de logaritmos",
       "status": "verified",
       "videoIds": [
-        "vOTCXduYpQ8",
-        "MFZ2yYg5JXI"
-      ]
+        "MFZ2yYg5JXI",
+        "vOTCXduYpQ8"
+      ],
+      "roles": {
+        "MFZ2yYg5JXI": "principal",
+        "vOTCXduYpQ8": "complementar"
+      }
     },
     {
       "id": "math.m11.t06",
@@ -1151,7 +1403,12 @@
         "yzMJbhVbQcA",
         "oza6zrCMOPM",
         "MVZKF_W2Hd0"
-      ]
+      ],
+      "roles": {
+        "yzMJbhVbQcA": "principal",
+        "oza6zrCMOPM": "complementar",
+        "MVZKF_W2Hd0": "complementar"
+      }
     },
     {
       "id": "math.m11.t07",
@@ -1164,19 +1421,17 @@
       "title": "Aplicações a juros e populações",
       "status": "verified",
       "videoIds": [
-        "hddweu-qSBM",
         "ZMsieXqXwMg",
-        "X652ApXFTJA",
-        "KHaqyh6xQUk",
-        "j1oQE1514q8",
-        "PjjNnIZgLOY",
-        "Riz-ii6WZKE",
-        "FUsi1-hwK60",
         "790S9GR5bWU",
-        "ZxhZpTcNgX8",
-        "U6lGwYyzsAs",
-        "bqBte86helo"
-      ]
+        "KHaqyh6xQUk",
+        "hddweu-qSBM"
+      ],
+      "roles": {
+        "ZMsieXqXwMg": "principal",
+        "790S9GR5bWU": "complementar",
+        "KHaqyh6xQUk": "complementar",
+        "hddweu-qSBM": "complementar"
+      }
     },
     {
       "id": "math.m12.t01",
@@ -1185,23 +1440,30 @@
       "videoIds": [
         "mE6_YVkTDr0",
         "rIDYwb5mAC4"
-      ]
+      ],
+      "roles": {
+        "mE6_YVkTDr0": "principal",
+        "rIDYwb5mAC4": "complementar"
+      }
     },
     {
       "id": "math.m12.t02",
       "title": "PA e termo geral",
       "status": "verified",
       "videoIds": [
-        "Efr5jMPR8CI",
-        "BWwQa8c22Pw",
         "waIXJzREyw8",
-        "uFqfvnTlYLM",
-        "TMbTqx8lM4c",
+        "BWwQa8c22Pw",
         "WKVNCM-Tod8",
-        "XROiXtPB_g4",
-        "vyJGTm6WvdU",
-        "miu-gy0Modk"
-      ]
+        "Efr5jMPR8CI",
+        "uFqfvnTlYLM"
+      ],
+      "roles": {
+        "waIXJzREyw8": "principal",
+        "BWwQa8c22Pw": "complementar",
+        "WKVNCM-Tod8": "complementar",
+        "Efr5jMPR8CI": "aprofundamento",
+        "uFqfvnTlYLM": "aprofundamento"
+      }
     },
     {
       "id": "math.m12.t03",
@@ -1211,34 +1473,46 @@
         "WKVNCM-Tod8",
         "XROiXtPB_g4",
         "vyJGTm6WvdU",
-        "eVTyKfxv60g",
         "vThb5sB6OIY",
         "0Sz6-nc_tUM"
-      ]
+      ],
+      "roles": {
+        "WKVNCM-Tod8": "principal",
+        "XROiXtPB_g4": "complementar",
+        "vyJGTm6WvdU": "complementar",
+        "vThb5sB6OIY": "complementar",
+        "0Sz6-nc_tUM": "aprofundamento"
+      }
     },
     {
       "id": "math.m12.t04",
       "title": "PG e termo geral",
       "status": "verified",
       "videoIds": [
-        "7TTwjASqCjA",
-        "WAW5CBvYIPE",
         "haKrC4quHj8",
-        "iC5gz2U_6Tw",
-        "CDZYMkxv2JA"
-      ]
+        "WAW5CBvYIPE"
+      ],
+      "roles": {
+        "haKrC4quHj8": "principal",
+        "WAW5CBvYIPE": "aprofundamento"
+      }
     },
     {
       "id": "math.m12.t05",
       "title": "Soma da PG finita",
       "status": "verified",
       "videoIds": [
-        "haKrC4quHj8",
-        "iC5gz2U_6Tw",
-        "CDZYMkxv2JA",
         "KYKWqlEprl0",
-        "Y6N4s4Jf5cg"
-      ]
+        "CDZYMkxv2JA",
+        "iC5gz2U_6Tw",
+        "haKrC4quHj8"
+      ],
+      "roles": {
+        "KYKWqlEprl0": "principal",
+        "CDZYMkxv2JA": "complementar",
+        "iC5gz2U_6Tw": "complementar",
+        "haKrC4quHj8": "complementar"
+      }
     },
     {
       "id": "math.m12.t06",
@@ -1246,20 +1520,31 @@
       "status": "verified",
       "videoIds": [
         "7TTwjASqCjA",
-        "WAW5CBvYIPE",
         "haKrC4quHj8",
+        "CDZYMkxv2JA",
         "iC5gz2U_6Tw",
-        "CDZYMkxv2JA"
-      ]
+        "WAW5CBvYIPE"
+      ],
+      "roles": {
+        "7TTwjASqCjA": "principal",
+        "haKrC4quHj8": "complementar",
+        "CDZYMkxv2JA": "complementar",
+        "iC5gz2U_6Tw": "complementar",
+        "WAW5CBvYIPE": "aprofundamento"
+      }
     },
     {
       "id": "math.m12.t07",
       "title": "Sequências recorrentes simples",
       "status": "verified",
       "videoIds": [
-        "mE6_YVkTDr0",
-        "wjcBsEd-ogE"
-      ]
+        "wjcBsEd-ogE",
+        "mE6_YVkTDr0"
+      ],
+      "roles": {
+        "wjcBsEd-ogE": "principal",
+        "mE6_YVkTDr0": "complementar"
+      }
     },
     {
       "id": "math.m12.t08",
@@ -1267,52 +1552,68 @@
       "status": "verified",
       "videoIds": [
         "4CqC8IjtL4M"
-      ]
+      ],
+      "roles": {
+        "4CqC8IjtL4M": "complementar"
+      }
     },
     {
       "id": "math.m13.t01",
       "title": "Ponto, reta, segmento e ângulo",
       "status": "verified",
       "videoIds": [
-        "nAvqZSglTmA",
         "Xe3ijQG5mtQ",
-        "FG0lcfR6-Cg",
-        "2w6ZxGqqVI0"
-      ]
+        "FG0lcfR6-Cg"
+      ],
+      "roles": {
+        "Xe3ijQG5mtQ": "principal",
+        "FG0lcfR6-Cg": "complementar"
+      }
     },
     {
       "id": "math.m13.t02",
       "title": "Retas paralelas e transversais",
       "status": "verified",
       "videoIds": [
-        "8xOm-HKgljQ",
         "Ldr_uuJo4Uk",
-        "byrefiSZw0k"
-      ]
+        "byrefiSZw0k",
+        "8xOm-HKgljQ"
+      ],
+      "roles": {
+        "Ldr_uuJo4Uk": "principal",
+        "byrefiSZw0k": "complementar",
+        "8xOm-HKgljQ": "complementar"
+      }
     },
     {
       "id": "math.m13.t03",
       "title": "Triângulos e classificação",
       "status": "verified",
       "videoIds": [
-        "3x920GHyF4g",
-        "Ka3GluTldeY"
-      ]
+        "Ka3GluTldeY",
+        "3x920GHyF4g"
+      ],
+      "roles": {
+        "Ka3GluTldeY": "principal",
+        "3x920GHyF4g": "complementar"
+      }
     },
     {
       "id": "math.m13.t04",
       "title": "Soma dos ângulos",
       "status": "verified",
       "videoIds": [
+        "4ZD2_JuSbRc",
         "-6MYOpNQdGQ",
-        "3ihvVifG258",
-        "mKalmiok3xs",
         "KzzrV8zVShA",
-        "3ynYNP4PQzk",
-        "IU01Qcv_-Zg",
-        "7pADvVbNcsg",
-        "4ZD2_JuSbRc"
-      ]
+        "mKalmiok3xs"
+      ],
+      "roles": {
+        "4ZD2_JuSbRc": "principal",
+        "-6MYOpNQdGQ": "complementar",
+        "KzzrV8zVShA": "complementar",
+        "mKalmiok3xs": "complementar"
+      }
     },
     {
       "id": "math.m13.t05",
@@ -1320,13 +1621,18 @@
       "status": "verified",
       "videoIds": [
         "C0BAP_2eeaA",
+        "enKCHremHN8",
         "G_9XuPrIo_M",
         "JBP0ryUtJmg",
-        "lYEJ19G9fck",
-        "enKCHremHN8",
-        "JaxzXZJ8tzo",
-        "TeKvhnJgNYU"
-      ]
+        "JaxzXZJ8tzo"
+      ],
+      "roles": {
+        "C0BAP_2eeaA": "principal",
+        "enKCHremHN8": "complementar",
+        "G_9XuPrIo_M": "complementar",
+        "JBP0ryUtJmg": "complementar",
+        "JaxzXZJ8tzo": "aprofundamento"
+      }
     },
     {
       "id": "math.m13.t06",
@@ -1334,34 +1640,33 @@
       "status": "verified",
       "videoIds": [
         "TeKvhnJgNYU",
-        "byrefiSZw0k",
+        "MQw2524ZZcU",
         "RKegZ1TiO28",
-        "MQw2524ZZcU"
-      ]
+        "byrefiSZw0k"
+      ],
+      "roles": {
+        "TeKvhnJgNYU": "principal",
+        "MQw2524ZZcU": "complementar",
+        "RKegZ1TiO28": "complementar",
+        "byrefiSZw0k": "complementar"
+      }
     },
     {
       "id": "math.m13.t07",
       "title": "Teorema de Pitágoras",
       "status": "verified",
       "videoIds": [
-        "2DZ6xMVC60I",
-        "iOi8FQIObQw",
-        "-MZ5At-p_jA",
-        "mplTXZD_pBo",
         "vmpT7AXwwy4",
-        "yhfhKD0Vejg",
-        "7YeYeL2MjB4",
-        "DD06fT-xdtI",
+        "2DZ6xMVC60I",
         "Tq3XOB7Amcc",
-        "nqXfCLe58CA",
-        "AZSs7hMMllw",
-        "RxfPjqXx-g0",
-        "tJwdgWdFvGg",
-        "3aP6hDvcsJI",
-        "YBkhviGTcnM",
-        "sNkhMMoKDUE",
-        "j4fjn5FFlDc"
-      ]
+        "RxfPjqXx-g0"
+      ],
+      "roles": {
+        "vmpT7AXwwy4": "principal",
+        "2DZ6xMVC60I": "complementar",
+        "Tq3XOB7Amcc": "complementar",
+        "RxfPjqXx-g0": "complementar"
+      }
     },
     {
       "id": "math.m13.t08",
@@ -1369,44 +1674,50 @@
       "status": "verified",
       "videoIds": [
         "mFszQZAke7o",
-        "TTfajm-aQ1s",
         "nR12SF_erRQ",
-        "2DZ6xMVC60I"
-      ]
+        "2DZ6xMVC60I",
+        "TTfajm-aQ1s"
+      ],
+      "roles": {
+        "mFszQZAke7o": "principal",
+        "nR12SF_erRQ": "complementar",
+        "2DZ6xMVC60I": "complementar",
+        "TTfajm-aQ1s": "complementar"
+      }
     },
     {
       "id": "math.m14.t01",
       "title": "Quadriláteros e polígonos",
       "status": "verified",
       "videoIds": [
-        "m2owI8HeAjY",
-        "T7aMJJ-YDvw",
-        "HQqjQhtrZNY",
-        "NhP5eneMmLA",
-        "zObNn4vFy14",
         "Kgh93SCaJPw",
+        "m2owI8HeAjY",
+        "zObNn4vFy14",
         "a0sl1_eF7Xk",
-        "LI8rDyEMQ74",
-        "vMmwoV7XJFA",
-        "jTlJViKihsU",
-        "lNbNjWpXtJM",
-        "dLrMSsi55rQ",
-        "8iHaegUgUK8",
-        "IU01Qcv_-Zg",
-        "7pADvVbNcsg",
-        "4ZD2_JuSbRc",
-        "RTECtV8mULg"
-      ]
+        "T7aMJJ-YDvw"
+      ],
+      "roles": {
+        "Kgh93SCaJPw": "principal",
+        "m2owI8HeAjY": "complementar",
+        "zObNn4vFy14": "complementar",
+        "a0sl1_eF7Xk": "complementar",
+        "T7aMJJ-YDvw": "aprofundamento"
+      }
     },
     {
       "id": "math.m14.t02",
       "title": "Polígonos regulares",
       "status": "verified",
       "videoIds": [
+        "RTECtV8mULg",
         "jTlJViKihsU",
-        "lNbNjWpXtJM",
-        "RTECtV8mULg"
-      ]
+        "lNbNjWpXtJM"
+      ],
+      "roles": {
+        "RTECtV8mULg": "principal",
+        "jTlJViKihsU": "complementar",
+        "lNbNjWpXtJM": "complementar"
+      }
     },
     {
       "id": "math.m14.t03",
@@ -1414,39 +1725,46 @@
       "status": "verified",
       "videoIds": [
         "B8AlGge2ZRc",
-        "Hz5n9tcXmg0",
+        "9h6c6RoI73E",
         "_70-D5JsxRM",
-        "9h6c6RoI73E"
-      ]
+        "Hz5n9tcXmg0"
+      ],
+      "roles": {
+        "B8AlGge2ZRc": "principal",
+        "9h6c6RoI73E": "complementar",
+        "_70-D5JsxRM": "complementar",
+        "Hz5n9tcXmg0": "aprofundamento"
+      }
     },
     {
       "id": "math.m14.t04",
       "title": "Triângulo e fórmula de Heron (aprofundamento)",
       "status": "verified",
       "videoIds": [
-        "_70-D5JsxRM",
-        "9h6c6RoI73E"
-      ]
+        "9h6c6RoI73E",
+        "_70-D5JsxRM"
+      ],
+      "roles": {
+        "9h6c6RoI73E": "principal",
+        "_70-D5JsxRM": "complementar"
+      }
     },
     {
       "id": "math.m14.t05",
       "title": "Circunferência e círculo",
       "status": "verified",
       "videoIds": [
-        "zObNn4vFy14",
-        "mVhzUA4yqww",
         "ZJvkD2zEFVQ",
         "kf2lvyoQ9oc",
-        "TxKZjxDo6RA",
-        "cWfijhjOjxI",
-        "lNbNjWpXtJM",
-        "XwetBqzFBGk",
-        "h1H1yjMRazg",
-        "R-sjOtYdmHs",
-        "oaN_ui6K2w4",
-        "IvX45J9akj0",
-        "H06B-VG2i3g"
-      ]
+        "zObNn4vFy14",
+        "oaN_ui6K2w4"
+      ],
+      "roles": {
+        "ZJvkD2zEFVQ": "principal",
+        "kf2lvyoQ9oc": "complementar",
+        "zObNn4vFy14": "complementar",
+        "oaN_ui6K2w4": "complementar"
+      }
     },
     {
       "id": "math.m14.t06",
@@ -1454,50 +1772,69 @@
       "status": "verified",
       "videoIds": [
         "h1H1yjMRazg",
-        "R-sjOtYdmHs",
-        "oaN_ui6K2w4",
-        "bl4G29ePCIs",
         "E8KPG5eiWE4",
-        "FgYtH2i-ZwE",
-        "MNxLUQQDr18",
-        "uYjhozCzGbI"
-      ]
+        "uYjhozCzGbI",
+        "bl4G29ePCIs"
+      ],
+      "roles": {
+        "h1H1yjMRazg": "principal",
+        "E8KPG5eiWE4": "complementar",
+        "uYjhozCzGbI": "complementar",
+        "bl4G29ePCIs": "complementar"
+      }
     },
     {
       "id": "math.m14.t07",
       "title": "Ângulo inscrito e central",
       "status": "verified",
       "videoIds": [
-        "RTECtV8mULg",
-        "IvX45J9akj0",
+        "0mg1ghtyneo",
         "H06B-VG2i3g",
-        "2iEjtAtcjJg",
-        "0mg1ghtyneo"
-      ]
+        "IvX45J9akj0",
+        "2iEjtAtcjJg"
+      ],
+      "roles": {
+        "0mg1ghtyneo": "principal",
+        "H06B-VG2i3g": "complementar",
+        "IvX45J9akj0": "complementar",
+        "2iEjtAtcjJg": "complementar"
+      }
     },
     {
       "id": "math.m14.t08",
       "title": "Tangência e relações geométricas",
       "status": "verified",
       "videoIds": [
-        "b1tzERE3owg",
-        "cWfijhjOjxI"
-      ]
+        "cWfijhjOjxI",
+        "b1tzERE3owg"
+      ],
+      "roles": {
+        "cWfijhjOjxI": "principal",
+        "b1tzERE3owg": "complementar"
+      }
+    },
+    {
+      "id": "math.m14.t09",
+      "title": "Simetria, rotação e translação",
+      "status": "no_match_confirmed",
+      "videoIds": []
     },
     {
       "id": "math.m15.t01",
       "title": "Seno, cosseno e tangente no triângulo retângulo",
       "status": "verified",
       "videoIds": [
-        "i6vUaVTPnSs",
         "4dqxauw3ZRo",
-        "LOnH2gYclsI",
         "D-E_A04ReTE",
-        "C7NrVLmEYcs",
-        "IwDSokY2FvQ",
-        "638-Cyo-xcU",
-        "RSnWH-hQWbA"
-      ]
+        "LOnH2gYclsI",
+        "638-Cyo-xcU"
+      ],
+      "roles": {
+        "4dqxauw3ZRo": "principal",
+        "D-E_A04ReTE": "complementar",
+        "LOnH2gYclsI": "complementar",
+        "638-Cyo-xcU": "complementar"
+      }
     },
     {
       "id": "math.m15.t02",
@@ -1505,41 +1842,52 @@
       "status": "verified",
       "videoIds": [
         "B6xUqq3BO0I",
-        "PbTFufj_pdI",
-        "DE4jfG2_zfs",
         "3sJwHnMuPr0",
-        "QE3dVyWSzMM"
-      ]
+        "DE4jfG2_zfs"
+      ],
+      "roles": {
+        "B6xUqq3BO0I": "principal",
+        "3sJwHnMuPr0": "complementar",
+        "DE4jfG2_zfs": "complementar"
+      }
     },
     {
       "id": "math.m15.t03",
       "title": "Lei dos senos",
       "status": "verified",
       "videoIds": [
-        "-aqfFvg49zs",
         "9ngYXYmcZw8",
-        "0FhllteBZ10",
         "Vp3gI7r1pUQ",
-        "dLrMSsi55rQ",
-        "sQW4z9ppfuc",
-        "CtOonrVQqbQ",
-        "TUBEkA-lGPU",
-        "qabYtowO30c",
+        "-aqfFvg49zs",
+        "0FhllteBZ10",
         "_8_V_H8MtPY"
-      ]
+      ],
+      "roles": {
+        "9ngYXYmcZw8": "principal",
+        "Vp3gI7r1pUQ": "complementar",
+        "-aqfFvg49zs": "complementar",
+        "0FhllteBZ10": "complementar",
+        "_8_V_H8MtPY": "aprofundamento"
+      }
     },
     {
       "id": "math.m15.t04",
       "title": "Lei dos cossenos",
       "status": "verified",
       "videoIds": [
-        "dLrMSsi55rQ",
-        "sQW4z9ppfuc",
         "CtOonrVQqbQ",
         "TUBEkA-lGPU",
         "qabYtowO30c",
+        "sQW4z9ppfuc",
         "_8_V_H8MtPY"
-      ]
+      ],
+      "roles": {
+        "CtOonrVQqbQ": "principal",
+        "TUBEkA-lGPU": "complementar",
+        "qabYtowO30c": "complementar",
+        "sQW4z9ppfuc": "complementar",
+        "_8_V_H8MtPY": "aprofundamento"
+      }
     },
     {
       "id": "math.m15.t05",
@@ -1547,22 +1895,29 @@
       "status": "verified",
       "videoIds": [
         "GlgXTWP1HoM",
-        "MmhMAqsi40Y",
-        "d3jHc2FgKno",
         "7Yu5XmLNV_U"
-      ]
+      ],
+      "roles": {
+        "GlgXTWP1HoM": "principal",
+        "7Yu5XmLNV_U": "complementar"
+      }
     },
     {
       "id": "math.m15.t06",
       "title": "Funções seno e cosseno",
       "status": "verified",
       "videoIds": [
-        "RXOe_wIFf0c",
-        "FwTbL4hewlY",
-        "Emj0qSG8Q54",
         "OZb2bXxlJFY",
+        "FwTbL4hewlY",
+        "RXOe_wIFf0c",
         "SEMobWoJz0Q"
-      ]
+      ],
+      "roles": {
+        "OZb2bXxlJFY": "principal",
+        "FwTbL4hewlY": "complementar",
+        "RXOe_wIFf0c": "complementar",
+        "SEMobWoJz0Q": "complementar"
+      }
     },
     {
       "id": "math.m15.t07",
@@ -1571,111 +1926,126 @@
       "videoIds": [
         "ria4I6pTlEI",
         "xaMu-IHHTDw"
-      ]
+      ],
+      "roles": {
+        "ria4I6pTlEI": "principal",
+        "xaMu-IHHTDw": "complementar"
+      }
     },
     {
       "id": "math.m15.t08",
       "title": "Interpretação de fenômenos periódicos",
       "status": "verified",
       "videoIds": [
-        "OZb2bXxlJFY",
-        "SEMobWoJz0Q"
-      ]
+        "SEMobWoJz0Q",
+        "OZb2bXxlJFY"
+      ],
+      "roles": {
+        "SEMobWoJz0Q": "principal",
+        "OZb2bXxlJFY": "complementar"
+      }
     },
     {
       "id": "math.m16.t01",
       "title": "Prismas e pirâmides",
       "status": "verified",
       "videoIds": [
-        "fHbd8C69-xg",
-        "Jlr7qPlZRFI",
-        "uV51d1MBKP8",
-        "Bz1lw74k4XI",
         "8agtneVekfs",
-        "EiEJTTmIRmo",
-        "dVPVKrk94yw",
+        "uV51d1MBKP8",
         "tiTR_joANO4",
+        "Jlr7qPlZRFI",
         "2ydlEpqePn0",
-        "Gvcru8fqqcA",
-        "gqwQaoN6w48",
-        "RGlCdaZJrI4",
-        "eMOjYGz10UU"
-      ]
+        "EiEJTTmIRmo"
+      ],
+      "roles": {
+        "8agtneVekfs": "principal",
+        "uV51d1MBKP8": "complementar",
+        "tiTR_joANO4": "complementar",
+        "Jlr7qPlZRFI": "complementar",
+        "2ydlEpqePn0": "aprofundamento",
+        "EiEJTTmIRmo": "aprofundamento"
+      }
     },
     {
       "id": "math.m16.t02",
       "title": "Cubo e paralelepípedo",
       "status": "verified",
       "videoIds": [
-        "fHbd8C69-xg",
-        "RGlCdaZJrI4",
         "ZFsMQu4dyWo",
-        "BCCdM7Rv_oQ",
-        "dXlTcrL1ZI0",
+        "y2a_W22VzjY",
         "HVaP8akjnaU",
-        "N79LaXVAxPI",
-        "IKBk-Js_R6s",
-        "JVGuGoKipTI",
-        "mAbNOaLkSnY",
-        "y2a_W22VzjY"
-      ]
+        "IKBk-Js_R6s"
+      ],
+      "roles": {
+        "ZFsMQu4dyWo": "principal",
+        "y2a_W22VzjY": "complementar",
+        "HVaP8akjnaU": "complementar",
+        "IKBk-Js_R6s": "complementar"
+      }
     },
     {
       "id": "math.m16.t03",
       "title": "Cilindros, cones e esferas",
       "status": "verified",
       "videoIds": [
-        "uV51d1MBKP8",
-        "Pk-IOSEQ8sQ",
         "yAk1rfh6YaI",
-        "MdiTUsPg_zc",
+        "uV51d1MBKP8",
         "U2IglC56Ac0",
-        "RGlCdaZJrI4",
-        "Bu0X1_P_O5k",
-        "dQLa9Qya2OU"
-      ]
+        "Pk-IOSEQ8sQ"
+      ],
+      "roles": {
+        "yAk1rfh6YaI": "principal",
+        "uV51d1MBKP8": "complementar",
+        "U2IglC56Ac0": "complementar",
+        "Pk-IOSEQ8sQ": "complementar"
+      }
     },
     {
       "id": "math.m16.t04",
       "title": "Planificações",
       "status": "verified",
       "videoIds": [
-        "HVaP8akjnaU",
-        "b31jJ7BKjAE"
-      ]
+        "b31jJ7BKjAE",
+        "HVaP8akjnaU"
+      ],
+      "roles": {
+        "b31jJ7BKjAE": "principal",
+        "HVaP8akjnaU": "complementar"
+      }
     },
     {
       "id": "math.m16.t05",
       "title": "Área lateral e total",
       "status": "verified",
       "videoIds": [
-        "Gvcru8fqqcA",
-        "gqwQaoN6w48",
-        "eMOjYGz10UU",
         "Bu0X1_P_O5k",
-        "dQLa9Qya2OU"
-      ]
+        "dQLa9Qya2OU",
+        "eMOjYGz10UU"
+      ],
+      "roles": {
+        "Bu0X1_P_O5k": "principal",
+        "dQLa9Qya2OU": "complementar",
+        "eMOjYGz10UU": "complementar"
+      }
     },
     {
       "id": "math.m16.t06",
       "title": "Volume",
       "status": "verified",
       "videoIds": [
-        "Bz1lw74k4XI",
-        "EiEJTTmIRmo",
-        "MdiTUsPg_zc",
-        "U2IglC56Ac0",
-        "Gvcru8fqqcA",
-        "gqwQaoN6w48",
-        "RGlCdaZJrI4",
-        "ZFsMQu4dyWo",
-        "BCCdM7Rv_oQ",
-        "dXlTcrL1ZI0",
         "N79LaXVAxPI",
+        "dXlTcrL1ZI0",
+        "U2IglC56Ac0",
         "IKBk-Js_R6s",
-        "JVGuGoKipTI",
-        "mAbNOaLkSnY"
-      ]
+        "EiEJTTmIRmo"
+      ],
+      "roles": {
+        "N79LaXVAxPI": "principal",
+        "dXlTcrL1ZI0": "complementar",
+        "U2IglC56Ac0": "complementar",
+        "IKBk-Js_R6s": "complementar",
+        "EiEJTTmIRmo": "aprofundamento"
+      }
     },
     {
       "id": "math.m16.t07",
@@ -1690,14 +2060,25 @@
       "videoIds": []
     },
     {
+      "id": "math.m16.t09",
+      "title": "Vistas e projeções ortogonais",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
       "id": "math.m17.t01",
       "title": "Distância entre pontos",
       "status": "verified",
       "videoIds": [
-        "Qpl3NXubU9E",
+        "XRJvcU4TfDM",
         "C2vQ9pMkvpU",
-        "XRJvcU4TfDM"
-      ]
+        "Qpl3NXubU9E"
+      ],
+      "roles": {
+        "XRJvcU4TfDM": "principal",
+        "C2vQ9pMkvpU": "complementar",
+        "Qpl3NXubU9E": "complementar"
+      }
     },
     {
       "id": "math.m17.t02",
@@ -1705,37 +2086,51 @@
       "status": "verified",
       "videoIds": [
         "IOAknHCCaE0"
-      ]
+      ],
+      "roles": {
+        "IOAknHCCaE0": "principal"
+      }
     },
     {
       "id": "math.m17.t03",
       "title": "Coeficiente angular",
       "status": "verified",
       "videoIds": [
-        "pSMOBkNO_ew",
         "7EEl-dBc8II",
-        "xDTd2a4NJ40"
-      ]
+        "xDTd2a4NJ40",
+        "pSMOBkNO_ew"
+      ],
+      "roles": {
+        "7EEl-dBc8II": "principal",
+        "xDTd2a4NJ40": "complementar",
+        "pSMOBkNO_ew": "complementar"
+      }
     },
     {
       "id": "math.m17.t04",
       "title": "Retas e equações",
       "status": "verified",
       "videoIds": [
-        "5WeIHwhyDJA",
-        "xDQM9GDsDZc",
+        "_WAQOcSU2Co",
         "j0dU93bKML8",
-        "_WAQOcSU2Co"
-      ]
+        "5WeIHwhyDJA"
+      ],
+      "roles": {
+        "_WAQOcSU2Co": "principal",
+        "j0dU93bKML8": "complementar",
+        "5WeIHwhyDJA": "complementar"
+      }
     },
     {
       "id": "math.m17.t05",
       "title": "Paralelismo e perpendicularismo",
       "status": "verified",
       "videoIds": [
-        "Nyj3bQZ6-Y4",
         "mP_FYcXKu0U"
-      ]
+      ],
+      "roles": {
+        "mP_FYcXKu0U": "complementar"
+      }
     },
     {
       "id": "math.m17.t06",
@@ -1743,19 +2138,27 @@
       "status": "verified",
       "videoIds": [
         "eprw_SsxGcg"
-      ]
+      ],
+      "roles": {
+        "eprw_SsxGcg": "principal"
+      }
     },
     {
       "id": "math.m17.t07",
       "title": "Circunferência no plano",
       "status": "verified",
       "videoIds": [
-        "b1tzERE3owg",
-        "3Gl5RAmQuHE",
         "ItWiSvXxsww",
+        "b1tzERE3owg",
         "M2jJzIaPb3c",
         "c-FZLWvPepg"
-      ]
+      ],
+      "roles": {
+        "ItWiSvXxsww": "principal",
+        "b1tzERE3owg": "complementar",
+        "M2jJzIaPb3c": "complementar",
+        "c-FZLWvPepg": "complementar"
+      }
     },
     {
       "id": "math.m17.t08",
@@ -1763,7 +2166,10 @@
       "status": "verified",
       "videoIds": [
         "eXQc-t6_TZs"
-      ]
+      ],
+      "roles": {
+        "eXQc-t6_TZs": "principal"
+      }
     },
     {
       "id": "math.m18.t01",
@@ -1771,7 +2177,10 @@
       "status": "verified",
       "videoIds": [
         "8D1lcpo8TMQ"
-      ]
+      ],
+      "roles": {
+        "8D1lcpo8TMQ": "principal"
+      }
     },
     {
       "id": "math.m18.t02",
@@ -1779,7 +2188,10 @@
       "status": "verified",
       "videoIds": [
         "GDEkkbwvhNg"
-      ]
+      ],
+      "roles": {
+        "GDEkkbwvhNg": "principal"
+      }
     },
     {
       "id": "math.m18.t03",
@@ -1787,34 +2199,33 @@
       "status": "verified",
       "videoIds": [
         "nRxl0WUplf4",
-        "c95D-gZqAuE",
         "A4oDR7sER_g",
-        "Ht5UfNBTxLg",
-        "xfFUdCf70Ls",
-        "lNj4fz2O8VE",
-        "-YdS6miUAfM",
-        "JQ91E7UeQ3g",
-        "wMjNqebDLu4",
-        "vARZQP9Va6Q",
-        "p0pBKkMuOdk",
-        "pbNmpKerRIg",
-        "o8fEcLAar0w",
         "2sRWaVJh7_o",
-        "AfsfZ9jOK0E"
-      ]
+        "pbNmpKerRIg"
+      ],
+      "roles": {
+        "nRxl0WUplf4": "principal",
+        "A4oDR7sER_g": "complementar",
+        "2sRWaVJh7_o": "complementar",
+        "pbNmpKerRIg": "complementar"
+      }
     },
     {
       "id": "math.m18.t04",
       "title": "Mediana e moda",
       "status": "verified",
       "videoIds": [
-        "X5BUC6Lc8gw",
-        "Z_SzS1E73uY",
-        "FzDoonoRjuw",
-        "IgoKxQK5hGQ",
         "wMjNqebDLu4",
-        "mSk2vjGXA90"
-      ]
+        "mSk2vjGXA90",
+        "FzDoonoRjuw",
+        "X5BUC6Lc8gw"
+      ],
+      "roles": {
+        "wMjNqebDLu4": "principal",
+        "mSk2vjGXA90": "complementar",
+        "FzDoonoRjuw": "complementar",
+        "X5BUC6Lc8gw": "complementar"
+      }
     },
     {
       "id": "math.m18.t05",
@@ -1822,7 +2233,10 @@
       "status": "verified",
       "videoIds": [
         "mV_d_KejL8s"
-      ]
+      ],
+      "roles": {
+        "mV_d_KejL8s": "principal"
+      }
     },
     {
       "id": "math.m18.t06",
@@ -1835,9 +2249,13 @@
       "title": "Variância e desvio padrão",
       "status": "verified",
       "videoIds": [
-        "mSk2vjGXA90",
-        "JEwd0Vlqapo"
-      ]
+        "JEwd0Vlqapo",
+        "mSk2vjGXA90"
+      ],
+      "roles": {
+        "JEwd0Vlqapo": "principal",
+        "mSk2vjGXA90": "complementar"
+      }
     },
     {
       "id": "math.m18.t08",
@@ -1845,7 +2263,10 @@
       "status": "verified",
       "videoIds": [
         "_NcEIiX4Sqc"
-      ]
+      ],
+      "roles": {
+        "_NcEIiX4Sqc": "principal"
+      }
     },
     {
       "id": "math.m19.t01",
@@ -1855,9 +2276,14 @@
         "6QsrR9QFLro",
         "6pquf3Bl5q8",
         "xC9RNdce-mg",
-        "4cNV62z08Kc",
-        "E_N2b59AolE"
-      ]
+        "4cNV62z08Kc"
+      ],
+      "roles": {
+        "6QsrR9QFLro": "principal",
+        "6pquf3Bl5q8": "complementar",
+        "xC9RNdce-mg": "complementar",
+        "4cNV62z08Kc": "complementar"
+      }
     },
     {
       "id": "math.m19.t02",
@@ -1870,68 +2296,108 @@
       "title": "Permutação simples",
       "status": "verified",
       "videoIds": [
-        "PRQpUleWr-4",
-        "DZFDUsWTfck",
         "jhy6QfHKiXI",
+        "DZFDUsWTfck",
+        "PRQpUleWr-4",
         "HF2qXFs0sKQ"
-      ]
+      ],
+      "roles": {
+        "jhy6QfHKiXI": "principal",
+        "DZFDUsWTfck": "complementar",
+        "PRQpUleWr-4": "aprofundamento",
+        "HF2qXFs0sKQ": "aprofundamento"
+      }
     },
     {
       "id": "math.m19.t04",
       "title": "Permutação com repetição",
       "status": "verified",
       "videoIds": [
+        "5NUiH1m5mk8",
         "c-gxFCn6bJk",
         "LMlm2OvPqr8",
-        "lqpLVhakThg",
-        "5NUiH1m5mk8"
-      ]
+        "lqpLVhakThg"
+      ],
+      "roles": {
+        "5NUiH1m5mk8": "principal",
+        "c-gxFCn6bJk": "complementar",
+        "LMlm2OvPqr8": "complementar",
+        "lqpLVhakThg": "aprofundamento"
+      }
     },
     {
       "id": "math.m19.t05",
       "title": "Arranjo",
       "status": "verified",
       "videoIds": [
-        "9IlqcvomScM",
-        "kQtdQ8iKuvg",
-        "_8mZOSXCRp8",
         "EHxu9xWctJc",
+        "_8mZOSXCRp8",
+        "kQtdQ8iKuvg",
+        "9IlqcvomScM",
         "Drj2Y5_ix1Y"
-      ]
+      ],
+      "roles": {
+        "EHxu9xWctJc": "principal",
+        "_8mZOSXCRp8": "complementar",
+        "kQtdQ8iKuvg": "complementar",
+        "9IlqcvomScM": "complementar",
+        "Drj2Y5_ix1Y": "aprofundamento"
+      }
     },
     {
       "id": "math.m19.t06",
       "title": "Combinação",
       "status": "verified",
       "videoIds": [
-        "0USK4yzPQ_M",
+        "EHxu9xWctJc",
         "RJHLburK0zo",
-        "kQtdQ8iKuvg",
         "_8mZOSXCRp8",
-        "EHxu9xWctJc"
-      ]
+        "kQtdQ8iKuvg"
+      ],
+      "roles": {
+        "EHxu9xWctJc": "principal",
+        "RJHLburK0zo": "complementar",
+        "_8mZOSXCRp8": "complementar",
+        "kQtdQ8iKuvg": "complementar"
+      }
     },
     {
       "id": "math.m19.t07",
       "title": "Contagem com restrições",
       "status": "verified",
       "videoIds": [
-        "-TQ-WhFVxoM",
         "3aa8vML42YE",
+        "-TQ-WhFVxoM",
         "tN3RN5IthCQ"
-      ]
+      ],
+      "roles": {
+        "3aa8vML42YE": "principal",
+        "-TQ-WhFVxoM": "aprofundamento",
+        "tN3RN5IthCQ": "aprofundamento"
+      }
     },
     {
       "id": "math.m19.t08",
       "title": "Princípio aditivo e multiplicativo",
       "status": "verified",
       "videoIds": [
-        "6QsrR9QFLro",
-        "6pquf3Bl5q8",
-        "xC9RNdce-mg",
         "4cNV62z08Kc",
-        "E_N2b59AolE"
-      ]
+        "E_N2b59AolE",
+        "6QsrR9QFLro",
+        "6pquf3Bl5q8"
+      ],
+      "roles": {
+        "4cNV62z08Kc": "principal",
+        "E_N2b59AolE": "complementar",
+        "6QsrR9QFLro": "complementar",
+        "6pquf3Bl5q8": "complementar"
+      }
+    },
+    {
+      "id": "math.m19.t09",
+      "title": "Fatorial",
+      "status": "curated_out",
+      "videoIds": []
     },
     {
       "id": "math.m20.t01",
@@ -1940,7 +2406,11 @@
       "videoIds": [
         "GpManOlb3dA",
         "Vk2onHoRxD8"
-      ]
+      ],
+      "roles": {
+        "GpManOlb3dA": "principal",
+        "Vk2onHoRxD8": "complementar"
+      }
     },
     {
       "id": "math.m20.t02",
@@ -1954,7 +2424,10 @@
       "status": "verified",
       "videoIds": [
         "Vk2onHoRxD8"
-      ]
+      ],
+      "roles": {
+        "Vk2onHoRxD8": "principal"
+      }
     },
     {
       "id": "math.m20.t04",
@@ -1968,18 +2441,27 @@
       "status": "verified",
       "videoIds": [
         "4NNF6koi5BY"
-      ]
+      ],
+      "roles": {
+        "4NNF6koi5BY": "principal"
+      }
     },
     {
       "id": "math.m20.t06",
       "title": "Probabilidade condicional",
       "status": "verified",
       "videoIds": [
-        "YKjlusDJRpE",
         "WlUgwydaLcw",
+        "trqIPvmAkKM",
         "DXV3NX6vR38",
-        "trqIPvmAkKM"
-      ]
+        "YKjlusDJRpE"
+      ],
+      "roles": {
+        "WlUgwydaLcw": "principal",
+        "trqIPvmAkKM": "complementar",
+        "DXV3NX6vR38": "complementar",
+        "YKjlusDJRpE": "aprofundamento"
+      }
     },
     {
       "id": "math.m20.t07",
@@ -1987,12 +2469,16 @@
       "status": "verified",
       "videoIds": [
         "ebPR-0u5-Zk",
-        "YKjlusDJRpE",
-        "fvS5Je30_bg",
+        "NsGpDI53HqA",
         "bb-x3iuGl1c",
-        "GDf8TkPh59k",
-        "NsGpDI53HqA"
-      ]
+        "fvS5Je30_bg"
+      ],
+      "roles": {
+        "ebPR-0u5-Zk": "principal",
+        "NsGpDI53HqA": "complementar",
+        "bb-x3iuGl1c": "aprofundamento",
+        "fvS5Je30_bg": "aprofundamento"
+      }
     },
     {
       "id": "math.m20.t08",
@@ -2001,26 +2487,28 @@
       "videoIds": [
         "4cNV62z08Kc",
         "E_N2b59AolE"
-      ]
+      ],
+      "roles": {
+        "4cNV62z08Kc": "principal",
+        "E_N2b59AolE": "complementar"
+      }
     },
     {
       "id": "math.m21.t01",
       "title": "Capitalização composta",
       "status": "verified",
       "videoIds": [
-        "hddweu-qSBM",
         "ZMsieXqXwMg",
-        "X652ApXFTJA",
-        "KHaqyh6xQUk",
-        "j1oQE1514q8",
-        "PjjNnIZgLOY",
-        "Riz-ii6WZKE",
-        "FUsi1-hwK60",
         "790S9GR5bWU",
-        "ZxhZpTcNgX8",
-        "U6lGwYyzsAs",
-        "bqBte86helo"
-      ]
+        "KHaqyh6xQUk",
+        "hddweu-qSBM"
+      ],
+      "roles": {
+        "ZMsieXqXwMg": "principal",
+        "790S9GR5bWU": "complementar",
+        "KHaqyh6xQUk": "complementar",
+        "hddweu-qSBM": "complementar"
+      }
     },
     {
       "id": "math.m21.t02",
@@ -2052,7 +2540,10 @@
       "status": "verified",
       "videoIds": [
         "rEN-c1LQufc"
-      ]
+      ],
+      "roles": {
+        "rEN-c1LQufc": "principal"
+      }
     },
     {
       "id": "math.m21.t07",
@@ -2072,14 +2563,18 @@
       "status": "verified",
       "videoIds": [
         "gQmFpa7OAJo",
-        "ReojSacVKWs",
-        "HH7FHiIBVpo",
-        "l4cezu2Z35U",
         "Kvh1tmDJA34",
-        "AkC2YWGldWg",
         "PdKDZC7mBYc",
-        "gACm0IMhdpo"
-      ]
+        "l4cezu2Z35U",
+        "HH7FHiIBVpo"
+      ],
+      "roles": {
+        "gQmFpa7OAJo": "principal",
+        "Kvh1tmDJA34": "complementar",
+        "PdKDZC7mBYc": "complementar",
+        "l4cezu2Z35U": "complementar",
+        "HH7FHiIBVpo": "aprofundamento"
+      }
     },
     {
       "id": "math.m22.t03",
@@ -2087,7 +2582,10 @@
       "status": "verified",
       "videoIds": [
         "5WeIHwhyDJA"
-      ]
+      ],
+      "roles": {
+        "5WeIHwhyDJA": "principal"
+      }
     },
     {
       "id": "math.m22.t04",
@@ -2095,16 +2593,23 @@
       "status": "verified",
       "videoIds": [
         "TLh9zNdxpbs"
-      ]
+      ],
+      "roles": {
+        "TLh9zNdxpbs": "principal"
+      }
     },
     {
       "id": "math.m22.t05",
       "title": "Composição de modelos",
       "status": "verified",
       "videoIds": [
-        "qUn9SpP-8Vk",
-        "OqNcQoJEWNU"
-      ]
+        "OqNcQoJEWNU",
+        "qUn9SpP-8Vk"
+      ],
+      "roles": {
+        "OqNcQoJEWNU": "principal",
+        "qUn9SpP-8Vk": "complementar"
+      }
     },
     {
       "id": "math.m22.t06",
@@ -2112,31 +2617,27 @@
       "status": "verified",
       "videoIds": [
         "uHnfaNWJdjw"
-      ]
+      ],
+      "roles": {
+        "uHnfaNWJdjw": "principal"
+      }
     },
     {
       "id": "math.m22.t07",
       "title": "Comparação de crescimento linear e exponencial",
       "status": "verified",
       "videoIds": [
-        "eTf2g3Sx8cE",
-        "qze1Bws5RaE",
-        "nysu0K-VXR8",
-        "zU2nPaGyauc",
-        "uHnfaNWJdjw",
-        "gMGz-dB9few",
+        "oCmqMy6q8UM",
         "fhg7IP_bIJI",
-        "hdMFlAv5GkU",
-        "6CtKXNmIScI",
-        "2KWDWpmDZwQ",
-        "xDTd2a4NJ40",
-        "u-pg5Pz_YUw",
-        "PgOLmJ00KPQ",
-        "PNRniV3gtmk",
-        "5FpSn7-k2sk",
-        "9FGtZt84w6U",
-        "oCmqMy6q8UM"
-      ]
+        "gMGz-dB9few",
+        "qze1Bws5RaE"
+      ],
+      "roles": {
+        "oCmqMy6q8UM": "principal",
+        "fhg7IP_bIJI": "complementar",
+        "gMGz-dB9few": "complementar",
+        "qze1Bws5RaE": "complementar"
+      }
     },
     {
       "id": "math.m23.t01",
@@ -2144,7 +2645,10 @@
       "status": "verified",
       "videoIds": [
         "7FeRixdf02I"
-      ]
+      ],
+      "roles": {
+        "7FeRixdf02I": "principal"
+      }
     },
     {
       "id": "math.m23.t02",
@@ -2161,10 +2665,8 @@
     {
       "id": "math.m23.t04",
       "title": "Interpolação e extrapolação",
-      "status": "verified",
-      "videoIds": [
-        "miu-gy0Modk"
-      ]
+      "status": "curated_out",
+      "videoIds": []
     },
     {
       "id": "math.m23.t05",
@@ -2191,35 +2693,47 @@
       "videoIds": [
         "mSk2vjGXA90",
         "JEwd0Vlqapo"
-      ]
+      ],
+      "roles": {
+        "mSk2vjGXA90": "principal",
+        "JEwd0Vlqapo": "complementar"
+      }
     },
     {
       "id": "math.m24.t01",
       "title": "Proporção + geometria",
       "status": "verified",
       "videoIds": [
-        "JBP0ryUtJmg",
-        "lYEJ19G9fck",
-        "enKCHremHN8",
-        "JaxzXZJ8tzo",
         "TeKvhnJgNYU",
-        "byrefiSZw0k",
+        "MQw2524ZZcU",
+        "enKCHremHN8",
         "RKegZ1TiO28",
-        "MQw2524ZZcU"
-      ]
+        "JaxzXZJ8tzo"
+      ],
+      "roles": {
+        "TeKvhnJgNYU": "principal",
+        "MQw2524ZZcU": "complementar",
+        "enKCHremHN8": "complementar",
+        "RKegZ1TiO28": "complementar",
+        "JaxzXZJ8tzo": "aprofundamento"
+      }
     },
     {
       "id": "math.m24.t02",
       "title": "Probabilidade + combinatória",
       "status": "verified",
       "videoIds": [
+        "NsGpDI53HqA",
         "ebPR-0u5-Zk",
-        "YKjlusDJRpE",
         "fvS5Je30_bg",
-        "bb-x3iuGl1c",
-        "GDf8TkPh59k",
-        "NsGpDI53HqA"
-      ]
+        "YKjlusDJRpE"
+      ],
+      "roles": {
+        "NsGpDI53HqA": "principal",
+        "ebPR-0u5-Zk": "complementar",
+        "fvS5Je30_bg": "aprofundamento",
+        "YKjlusDJRpE": "aprofundamento"
+      }
     },
     {
       "id": "math.m24.t03",
@@ -2233,7 +2747,10 @@
       "status": "verified",
       "videoIds": [
         "Le8ZEFngkRo"
-      ]
+      ],
+      "roles": {
+        "Le8ZEFngkRo": "principal"
+      }
     },
     {
       "id": "math.m24.t05",
@@ -2246,10 +2763,15 @@
       "title": "Estatística + interpretação",
       "status": "verified",
       "videoIds": [
-        "NsGpDI53HqA",
+        "loKgDVm7xGc",
         "GDEkkbwvhNg",
-        "loKgDVm7xGc"
-      ]
+        "NsGpDI53HqA"
+      ],
+      "roles": {
+        "loKgDVm7xGc": "principal",
+        "GDEkkbwvhNg": "complementar",
+        "NsGpDI53HqA": "complementar"
+      }
     },
     {
       "id": "math.m24.t07",
@@ -2257,20 +2779,29 @@
       "status": "verified",
       "videoIds": [
         "Zk4ddu2vFJU"
-      ]
+      ],
+      "roles": {
+        "Zk4ddu2vFJU": "aprofundamento"
+      }
     },
     {
       "id": "math.m25.t01",
       "title": "Matrizes e determinantes básicos",
       "status": "verified",
       "videoIds": [
-        "kDr1CdPuVXo",
-        "nHHaWOk9KRQ",
         "HNpSOOhtqkA",
-        "tltAjKa_TVU",
+        "kDr1CdPuVXo",
         "S2klz6X8e30",
-        "vdRZrrRDCp8"
-      ]
+        "tltAjKa_TVU",
+        "nHHaWOk9KRQ"
+      ],
+      "roles": {
+        "HNpSOOhtqkA": "principal",
+        "kDr1CdPuVXo": "complementar",
+        "S2klz6X8e30": "complementar",
+        "tltAjKa_TVU": "complementar",
+        "nHHaWOk9KRQ": "aprofundamento"
+      }
     },
     {
       "id": "math.m25.t02",
@@ -2283,65 +2814,68 @@
       "title": "Números complexos noções",
       "status": "verified",
       "videoIds": [
-        "gACm0IMhdpo",
         "ti5izVRoJnk",
+        "gACm0IMhdpo",
         "AAXPJpfRwxw",
-        "6nQpBAE4bww",
-        "4VsK52AxpuI",
-        "aWsKb4qRYnI"
-      ]
+        "4VsK52AxpuI"
+      ],
+      "roles": {
+        "ti5izVRoJnk": "principal",
+        "gACm0IMhdpo": "complementar",
+        "AAXPJpfRwxw": "complementar",
+        "4VsK52AxpuI": "complementar"
+      }
     },
     {
       "id": "math.m25.t04",
       "title": "Identidades trigonométricas básicas",
       "status": "verified",
       "videoIds": [
-        "gdRDhev7Uyo",
-        "APjCLnLhurA",
-        "Q4BMv_vaKuk",
-        "ZeatJ7MHPGQ",
-        "t7uMFA0DxrA",
-        "DLAI0CAJn6E",
+        "bC-ZSXs8hCQ",
         "lHuB0CBNNm0",
-        "IgUVktoGF9w",
-        "bC-ZSXs8hCQ"
-      ]
+        "gdRDhev7Uyo",
+        "DLAI0CAJn6E"
+      ],
+      "roles": {
+        "bC-ZSXs8hCQ": "principal",
+        "lHuB0CBNNm0": "complementar",
+        "gdRDhev7Uyo": "complementar",
+        "DLAI0CAJn6E": "complementar"
+      }
     },
     {
       "id": "math.m25.t05",
       "title": "Equações modulares",
       "status": "verified",
       "videoIds": [
+        "UZZu5IteNm8",
         "RmciQNnYxLY",
-        "PdKDZC7mBYc",
-        "UZZu5IteNm8"
-      ]
+        "PdKDZC7mBYc"
+      ],
+      "roles": {
+        "UZZu5IteNm8": "principal",
+        "RmciQNnYxLY": "complementar",
+        "PdKDZC7mBYc": "complementar"
+      }
     },
     {
       "id": "math.m25.t06",
       "title": "Cônicas em nível interpretativo",
       "status": "verified",
       "videoIds": [
-        "fqoUna8aQXg",
-        "3GD0zn8r7qk"
-      ]
+        "3GD0zn8r7qk",
+        "fqoUna8aQXg"
+      ],
+      "roles": {
+        "3GD0zn8r7qk": "principal",
+        "fqoUna8aQXg": "complementar"
+      }
     },
     {
       "id": "math.m25.t07",
-      "title": "Raciocínio lógico e conjuntos",
-      "status": "verified",
-      "videoIds": [
-        "h9lCtsIYB-8",
-        "rDEJDS5zJ3U",
-        "qEDnZzzks7Q",
-        "7E-rh5heeP8",
-        "YQLuG1EkjLw",
-        "Ymu1L35AQPs",
-        "s5Xv1SIQnQE",
-        "GLYEff_w-dE",
-        "Y_mYgLkuEl4",
-        "UEzGhV5PTI8"
-      ]
+      "title": "Raciocínio lógico (proposições e conectivos)",
+      "status": "curated_out",
+      "videoIds": []
     }
   ]
 }

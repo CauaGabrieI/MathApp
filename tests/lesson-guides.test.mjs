@@ -7,8 +7,8 @@ const curriculum=JSON.parse(fs.readFileSync('public/curriculum.json','utf8'));
 
 test('cada aula curricular recebe um guia didático válido e resumo próprio',()=>{
   const lessons=curriculum.modules.flatMap(module=>module.topics.map(topic=>({module,topic,guide:guideForLesson(topic,module)})));
-  assert.equal(lessons.length,199);
-  assert.equal(new Set(lessons.map(({guide})=>guide.summary)).size,199);
+  assert.equal(lessons.length,207);
+  assert.equal(new Set(lessons.map(({guide})=>guide.summary)).size,207);
   for(const {topic,guide} of lessons){
     assert.ok(guide.summary.length>=70,topic.title);
     assert.ok(guide.steps.length>=2&&guide.steps.length<=4,topic.title);
