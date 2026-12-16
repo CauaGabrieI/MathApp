@@ -79,6 +79,22 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 - Conteúdo de leitura limitado a `--eq-size-measure`; listas e painéis limitados a `--eq-size-content`.
 - Alinhamento à esquerda por padrão. Centralizar só elementos curtos e isolados (ex.: número grande de um indicador).
 
+## Ícones
+
+- Uma única família: **Phosphor Icons**, peso *regular*. O preenchido (*fill*) só marca o item ativo da navegação.
+- Tamanhos: `--eq-size-icon-sm` 16px junto a texto, `--eq-size-icon` 24px em botões e menus, `--eq-size-icon-lg` 32px em destaques.
+- Cor herdada do texto (`currentColor`); nada de cor própria no ícone.
+- Botão só com ícone sempre tem `aria-label`. Ícone decorativo ao lado de texto leva `aria-hidden="true"`.
+- Setas, check, fechar e lupa também são ícones Phosphor, nunca caracteres de texto ou emoji.
+- Os SVGs ficam em `public/icons.js`, copiados de `@phosphor-icons/core` (licença MIT).
+
+## Ilustrações e ícone do app
+
+- SVG, formas simples, só com cores dos tokens. Estilo "caderno": contorno de tinta de 2px (`text`) e até duas manchas chapadas claras (`primary-container`, `accent-container`).
+- Sem texto dentro das imagens, sem gradiente, sem sombra.
+- Capa: mesa com livro, caderno e luminária. Telas vazias: ilustração pequena (até 120px de altura), à esquerda do texto ou acima dele, sempre com `alt=""`/`aria-hidden` quando decorativa.
+- Ícone do app: símbolo de estudo sem texto, legível em 48px, fundo `primary` e desenho em `on-primary`.
+
 ## Onde o CSS vive
 
 Ordem de carga em `public/index.html`: `design-tokens.css` (gerado de `design/tokens.json`) → `style.css` (base antiga, em redução) → `components.css` → `screens.css`.

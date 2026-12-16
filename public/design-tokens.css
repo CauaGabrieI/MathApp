@@ -30,7 +30,9 @@
   --eq-duration-normal: 200ms;
   --eq-duration-slow: 250ms;
   --eq-size-touch: 44px;
+  --eq-size-icon-sm: 16px;
   --eq-size-icon: 24px;
+  --eq-size-icon-lg: 32px;
   --eq-size-control: 48px;
   --eq-size-content: 1200px;
   --eq-size-measure: 65ch;
