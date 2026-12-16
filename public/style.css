@@ -946,3 +946,34 @@ select option{background:var(--eq-color-surface);color:var(--eq-color-text)}
  .exercise-top,.exercise-bottom{padding-inline:12px}
 }
 #lesson-panel-exercises .journey-lesson-exercises{border-top:0;margin-top:4px;padding-top:0}#lesson-panel-exercises .lesson-back-theory{margin-bottom:8px}
+/* Animações (desligadas quando o sistema pede menos movimento) */
+@keyframes eq-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes eq-fade{from{opacity:0}to{opacity:1}}
+@keyframes eq-sheet{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes eq-pop{0%{transform:scale(1)}40%{transform:scale(1.035)}100%{transform:scale(1)}}
+@keyframes eq-shake{0%,100%{transform:none}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:no-preference){
+ .page:not([hidden]){animation:eq-rise .32s cubic-bezier(.2,.7,.2,1) both}
+ #learning-dialog[open]{animation:eq-sheet .34s cubic-bezier(.2,.8,.2,1) both}
+ #learning-dialog[open]::backdrop{animation:eq-fade .25s ease both}
+ .lesson-tab-panel:not([hidden]){animation:eq-rise .28s cubic-bezier(.2,.7,.2,1) both}
+ .lesson-explicacao>*{animation:eq-rise .4s cubic-bezier(.2,.7,.2,1) both}
+ .lesson-explicacao>:nth-child(2){animation-delay:.07s}.lesson-explicacao>:nth-child(3){animation-delay:.14s}.lesson-explicacao>:nth-child(4){animation-delay:.2s}
+ .journey-path-module,.journey-subject-card,.journey-lesson{animation:eq-rise .36s cubic-bezier(.2,.7,.2,1) both}
+ .journey-path-module:nth-child(2),.journey-lesson:nth-child(2){animation-delay:.04s}
+ .journey-path-module:nth-child(3),.journey-lesson:nth-child(3){animation-delay:.08s}
+ .journey-path-module:nth-child(4),.journey-lesson:nth-child(4){animation-delay:.12s}
+ .journey-path-module:nth-child(5),.journey-lesson:nth-child(5){animation-delay:.16s}
+ .journey-path-module:nth-child(n+6),.journey-lesson:nth-child(n+6){animation-delay:.2s}
+ .exercise-card,.lesson-exercise-intro{animation:eq-rise .32s cubic-bezier(.2,.7,.2,1) both}
+ .answer-option{transition:transform .12s ease,background-color .2s ease,border-color .2s ease}
+ .answer-option:not(:disabled):active{transform:scale(.98)}
+ .answer-option.correct{animation:eq-pop .45s ease both}
+ .answer-option.incorrect{animation:eq-shake .4s ease both}
+ .answer-feedback{animation:eq-rise .35s .1s cubic-bezier(.2,.7,.2,1) both}
+ .button{transition:transform .12s ease,filter .2s ease,background-color .2s ease}
+ .button:not(:disabled):active{transform:scale(.97)}
+ .journey-lesson:active,.journey-path-module-summary:active{transform:scale(.99)}
+ .progress-track>*{transition:width .6s cubic-bezier(.2,.7,.2,1)}
+}
+@media(max-width:650px){#learning-dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;padding:max(14px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom))}}
