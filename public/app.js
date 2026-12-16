@@ -1,4 +1,4 @@
-import {initGitHub,disableAutoBackup} from './github-ui.js?v=math30';
+import {initGitHub,disableAutoBackup} from './github-ui.js?v=math45';
 import {openDB,snapshot,reserveQuestion,submitAnswer,clearHistory,setActive,saveLearningTopic,saveCardReview,beginModuleExam,saveExamAnswer,touchExamQuestion,migrateRoadmap,saveLearningFilters} from './db.js?v=math31';
 import {statementHTML,inlineHTML,richOptionHTML,imageURL,initQuestionMedia} from './render.js?v=math27';
 import {SOURCES,completedRecords,localDay,stats} from './core.js?v=math27';

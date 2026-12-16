@@ -7,6 +7,7 @@ let catalogPromise;
 const examCatalog=()=>catalogPromise??=fetch('/learning-path.json?v=math27').then(r=>{if(!r.ok)throw new Error('Catálogo de avaliações indisponível.');return r.json();}).then(path=>Object.fromEntries(path.modules.map(m=>[m.id,[...new Set([...m.lessons.flatMap(l=>l.questionIds),...(m.historicalQuestionIds??[])])]]))).catch(error=>{catalogPromise=null;throw error;});
 function request(action,input={}){const next=queue.catch(()=>{}).then(async()=>{if(window.EquacaoAndroid?.githubRequest)return window.EquacaoAndroid.githubRequest(action,input);const r=await fetch('/api/github/'+action,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(input),signal:AbortSignal.timeout(90000)});const data=await r.json();if(!r.ok)throw Object.assign(new Error(data.error??'Não foi possível conectar ao GitHub.'),{status:r.status});return data;});queue=next;return next;}
 const fingerprint=async value=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(value))))).map(b=>b.toString(16).padStart(2,'0')).join('');
+const clock=()=>new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
 const labelDate=value=>value?new Date(value).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):'Nenhum backup neste aparelho';
 function content(){
   if(flow&&flow.phase!=='finishing')return `<p class="dialog-copy">Abra o GitHub, entre na sua conta e digite este código. Confira se a autorização é para o <strong>Equação</strong>.</p><div class="github-code" aria-label="Código de autorização">${escape(flow.userCode)}</div><a class="button primary github-authorize" href="https://github.com/login/device" target="_blank" rel="noopener noreferrer">Autorizar no GitHub ↗</a><p class="dialog-copy" role="status">Aguardando sua autorização… O código expira às ${escape(new Date(flow.expiresAt).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}))}.</p><p class="dialog-copy">Depois de autorizar, volte ao app para concluir a conexão.</p><button class="button primary" data-github="resume">Já autorizei — verificar conexão</button><button class="button secondary" data-github="cancel" ${busy?'disabled':''}>Cancelar conexão</button>`;
@@ -61,12 +62,12 @@ async function poll(token){
  try{
   const result=await request('poll');if(token!==epoch)return;
   if(result.user){clearFlow();user=result.user;settings={...settings,auto:false};const appliedEpoch=epoch;await backupSettings(settings);if(appliedEpoch!==epoch)return;notice='Conta conectada. Escolha salvar ou restaurar seu progresso.';options.toast(notice);paint();return;}
-  if(result.pending){flow={...flow,interval:Math.max(5,Number(result.interval)||flow.interval||5),nextPollAt:Date.now()+Math.max(5,Number(result.interval)||flow.interval||5)*1000};schedulePoll();return;}
+  if(result.pending){flow={...flow,interval:Math.max(5,Number(result.interval)||flow.interval||5),nextPollAt:Date.now()+Math.max(5,Number(result.interval)||flow.interval||5)*1000};notice=`Verificado às ${clock()}: o GitHub ainda não confirmou. Depois de digitar o código, toque em Authorize na página do GitHub.`;paint();schedulePoll();return;}
   if(result.phase==='finishing'){flow={...flow,phase:'finishing'};schedulePoll();paint();return;}
   throw new Error('Não foi possível confirmar a conexão.');
  }catch(error){
   if(token!==epoch)return;
-  if(transient(error)&&Date.now()<flow.expiresAt){flow={...flow,nextPollAt:Date.now()+Math.max(10000,(Number(flow.interval)||5)*1000)};notice='A conexão foi interrompida. Seu código foi mantido; vamos verificar novamente.';paint();schedulePoll();return;}
+  if(transient(error)&&Date.now()<flow.expiresAt){flow={...flow,nextPollAt:Date.now()+Math.max(10000,(Number(flow.interval)||5)*1000)};notice=`Verificado às ${clock()}: ${error?.message??'a conexão foi interrompida.'} Seu código foi mantido; vamos verificar novamente.`;paint();schedulePoll();return;}
   clearFlow(error.status===401?'A autorização foi negada. Inicie a conexão novamente.':'A conexão expirou. Inicie novamente.');await failed(error);
  }finally{pollInFlight=false;}
 }
