@@ -1,10 +1,9 @@
-// Pure renderer for the structured theory of a lesson. It deliberately does
-// not render exercises: the exercise tab owns attempts and answer submission.
+// Pure renderer for the theory of a lesson. It deliberately does not render
+// exercises: the exercise tab owns attempts and answer submission.
 //
-// Layout ("roteiro da aula"): a header card with the goal and a clickable
-// roadmap, then numbered parts in a fixed order, so every lesson reads the
-// same way: aquecimento → ideia → palavras-chave → passo a passo → exemplos
-// → cuidados → resumo → teste rápido → para ir além.
+// Layout: a short explanatory summary (goal, idea and key points)
+// and one worked example; the rest of the lesson stays collapsed under
+// "Quer se aprofundar?".
 
 const asArray = value => Array.isArray(value) ? value : [];
 const text = value => typeof value === 'string' ? value : value == null ? '' : String(value);
@@ -42,10 +41,6 @@ function lessonLink(id, label, lessonById, reason = '') {
 
 const KIND_LABEL = {direct: 'direto', interpretation: 'interpretação', context: 'no dia a dia', 'multi-step': 'em etapas', concept: 'conceito'};
 
-function part(key, number, title, hint, body) {
-  const id = `lesson-part-${key}`;
-  return `<section class="lesson-part lesson-part-${key}" id="${id}" aria-labelledby="${id}-title"><header class="lesson-part-header"><span class="lesson-part-number" aria-hidden="true">${number}</span><div><h4 id="${id}-title">${escapeHTML(title)}</h4>${hint ? `<p>${escapeHTML(hint)}</p>` : ''}</div></header>${body}</section>`;
-}
 
 function answerBox(answer, explanation = '') {
   return `<div class="lesson-answer"><p class="lesson-answer-value"><strong>Resposta:</strong> ${escapeHTML(answer || 'Resposta ainda não cadastrada.')}</p>${explanation ? `<p>${escapeHTML(explanation)}</p>` : ''}</div>`;
@@ -56,11 +51,6 @@ function renderDiagnostic(diagnostic) {
   return `<details class="lesson-example lesson-diagnostic"><summary><span class="lesson-tag">AQUECIMENTO</span>${escapeHTML(diagnostic.question)}<small>Pense um pouco e toque para ver a resposta.</small></summary>${answerBox(diagnostic.answer, diagnostic.explanation)}</details>`;
 }
 
-function renderConcepts(concepts) {
-  const rows = asArray(concepts).filter(concept => concept && (filled(concept.title) || filled(concept.text)));
-  if (!rows.length) return null;
-  return `<dl class="lesson-terms">${rows.map(concept => `<div><dt>${escapeHTML(concept.title)}</dt><dd>${escapeHTML(concept.text)}</dd></div>`).join('')}</dl>`;
-}
 
 function renderProcedure(steps) {
   const rows = asArray(steps).filter(step => step && (filled(step.step) || filled(step.why)));
@@ -68,14 +58,14 @@ function renderProcedure(steps) {
   return `<ol class="lesson-steps">${rows.map(step => `<li><strong>${escapeHTML(step.step)}</strong>${step.why ? `<p><span class="lesson-why">Por quê?</span> ${escapeHTML(step.why)}</p>` : ''}</li>`).join('')}</ol>`;
 }
 
-function renderExamples(examples) {
+function renderExamples(examples, {offset = 0, label = 'EXEMPLO'} = {}) {
   const rows = asArray(examples).filter(example => example && (filled(example.title) || filled(example.statement)));
   if (!rows.length) return null;
   return rows.map((example, index) => {
     const title = text(example.title).trim() || `Exemplo ${index + 1}`;
     const kind = KIND_LABEL[example.kind];
     const steps = asArray(example.solutionSteps).filter(filled);
-    return `<details class="lesson-example"${index === 0 ? ' open' : ''}><summary><span class="lesson-tag">EXEMPLO ${index + 1}${kind ? ` · ${escapeHTML(kind.toUpperCase())}` : ''}</span>${escapeHTML(title)}</summary><div class="lesson-example-body">${example.statement ? `<p class="lesson-statement">${escapeHTML(example.statement)}</p>` : ''}${steps.length ? `<ol class="lesson-solution">${steps.map(step => `<li>${escapeHTML(step)}</li>`).join('')}</ol>` : ''}${answerBox(example.answer)}</div></details>`;
+    return `<details class="lesson-example"><summary><span class="lesson-tag">${label}${label === 'EXEMPLO' ? ` ${index + offset + 1}` : ''}${kind ? ` · ${escapeHTML(kind.toUpperCase())}` : ''}</span>${escapeHTML(title)}</summary><div class="lesson-example-body">${example.statement ? `<p class="lesson-statement">${escapeHTML(example.statement)}</p>` : ''}${steps.length ? `<ol class="lesson-solution">${steps.map(step => `<li>${escapeHTML(step)}</li>`).join('')}</ol>` : ''}${answerBox(example.answer)}</div></details>`;
   }).join('');
 }
 
@@ -125,32 +115,51 @@ function reviewNotice(status) {
   return `<aside class="lesson-rule lesson-review-status" role="note"><span>RASCUNHO</span><p>Este conteúdo ainda é um rascunho e não aparece para os estudantes.</p></aside>`;
 }
 
+function renderKeyPoints(concepts) {
+  const rows = asArray(concepts).filter(concept => concept && (filled(concept.title) || filled(concept.text)));
+  if (!rows.length) return '';
+  return `<ul class="lesson-keypoints">${rows.map(concept => `<li><strong>${escapeHTML(concept.title)}</strong> ${escapeHTML(concept.text)}</li>`).join('')}</ul>`;
+}
+
+function deepSection(title, body) {
+  return body ? `<section class="lesson-deep-part"><h5>${escapeHTML(title)}</h5>${body}</section>` : '';
+}
+
+// Theory tab = a short explanatory summary. Everything else stays one tap
+// away inside "Quer se aprofundar?", collapsed by default.
 export function renderLessonTheory(lesson, {lessonById} = {}) {
   if (!lesson || typeof lesson !== 'object') return '<div class="lesson-empty"><strong>Teoria indisponível.</strong></div>';
   const objective = text(lesson.objective).trim();
   const introduction = text(lesson.introduction).trim();
   const prerequisiteIds = asArray(lesson.prerequisiteIds).filter(filled);
+  const examples = asArray(lesson.examples).filter(example => example && (filled(example.title) || filled(example.statement)));
+  const summary = renderSummary(lesson.summary);
 
-  const candidates = [
-    ['ideia', 'A ideia em palavras simples', 'Comece por aqui: o que é e para que serve.', introduction ? `<p class="lesson-lead">${escapeHTML(introduction)}</p>` : null],
-    ['termos', 'Palavras-chave', 'Os nomes que vão aparecer na aula e o que cada um quer dizer.', renderConcepts(lesson.concepts)],
-    ['passos', 'Passo a passo', 'Uma receita para resolver qualquer exercício deste tipo.', renderProcedure(lesson.procedureSteps)],
-    ['exemplos', 'Exemplos resolvidos', 'Leia com calma. Tente prever o próximo passo antes de ler.', renderExamples(lesson.examples)],
-    ['cuidados', 'Cuidado com estes erros', 'Os tropeços mais comuns, e como evitar cada um.', renderMistakes(lesson.mistakes)],
-    ['resumo', 'Para lembrar', 'O essencial da aula em poucas linhas.', renderSummary(lesson.summary)],
-    ['teste', 'Teste rápido', 'Responda de cabeça e toque para conferir. Depois, vá para os exercícios.', renderChecks(lesson.checks)],
-  ].filter(([, , , body]) => body);
-  const parts = candidates.map(([key, title, hint, body], index) => part(key, index + 1, title, hint, body));
-  const roadmap = candidates.length > 1 ? `<nav class="lesson-roadmap" aria-label="Roteiro da aula"><span class="eyebrow">ROTEIRO DA AULA</span><ol>${candidates.map(([key, title], index) => `<li><button type="button" data-theory-jump="lesson-part-${key}"><b>${index + 1}</b>${escapeHTML(title)}</button></li>`).join('')}</ol></nav>` : '';
+  const resumo = [
+    objective ? `<p class="lesson-objective"><span class="eyebrow">NESTA AULA VOCÊ VAI</span>${escapeHTML(objective)}</p>` : '',
+    introduction ? `<p class="lesson-lead">${escapeHTML(introduction)}</p>` : '',
+    renderKeyPoints(lesson.concepts),
+  ].filter(Boolean).join('');
+  const example = examples.length ? renderExamples(examples.slice(0, 1), {label: 'VEJA UM EXEMPLO'}) : '';
 
-  const prerequisites = prerequisiteIds.length ? `<aside class="journey-prerequisites" aria-labelledby="lesson-prerequisites-title"><strong id="lesson-prerequisites-title">Ajuda ter visto antes</strong><p>Não é obrigatório: se sentir dificuldade, dê uma olhada nestas aulas.</p><ul>${prerequisiteIds.map(id => lessonLink(id, '', lessonById)).join('')}</ul></aside>` : '';
-  const header = objective || roadmap ? `<div class="lesson-intro-card">${objective ? `<p class="lesson-objective"><span class="eyebrow">NESTA AULA VOCÊ VAI</span>${escapeHTML(objective)}</p>` : ''}${roadmap}</div>` : '';
-  const extras = [renderConnections(lesson.connections, lessonById), renderEnem(lesson.enemAlignment), renderReferences(lesson.references)].filter(Boolean).join('');
-  const more = extras ? `<details class="lesson-more"><summary>Para ir além: aulas ligadas, provas e referências</summary>${extras}</details>` : '';
+  const prerequisites = prerequisiteIds.length ? `<aside class="journey-prerequisites" aria-labelledby="lesson-prerequisites-title"><strong id="lesson-prerequisites-title">Ajuda ter visto antes</strong><ul>${prerequisiteIds.map(id => lessonLink(id, '', lessonById)).join('')}</ul></aside>` : '';
+  const deep = [
+    deepSection('Para lembrar', summary),
+    prerequisites,
+    renderDiagnostic(lesson.diagnostic),
+    deepSection('Passo a passo', renderProcedure(lesson.procedureSteps)),
+    deepSection('Mais exemplos resolvidos', examples.length > 1 ? renderExamples(examples.slice(1), {offset: 1}) : null),
+    deepSection('Cuidado com estes erros', renderMistakes(lesson.mistakes)),
+    deepSection('Teste rápido', renderChecks(lesson.checks)),
+    renderConnections(lesson.connections, lessonById),
+    renderEnem(lesson.enemAlignment),
+    renderReferences(lesson.references),
+  ].filter(Boolean).join('');
+  const more = deep ? `<details class="lesson-more"><summary>Quer se aprofundar? Resumo em tópicos, passo a passo, mais exemplos, erros comuns e teste rápido</summary>${deep}</details>` : '';
 
-  const content = [header, prerequisites, renderDiagnostic(lesson.diagnostic), ...parts, more].filter(Boolean).join('');
+  const content = resumo ? `<div class="lesson-summary-card">${resumo}</div>${example}${more}` : (example + more);
   const fallback = content || '<p class="lesson-note">Conteúdo de teoria ainda não cadastrado para esta aula.</p>';
-  return `<section class="lesson-guide lesson-roteiro" aria-labelledby="lesson-theory-title"><h3 id="lesson-theory-title">Entenda a ideia</h3>${fallback}${reviewNotice(lesson.reviewStatus)}</section>`;
+  return `<section class="lesson-guide lesson-resumo" aria-labelledby="lesson-theory-title"><h3 id="lesson-theory-title">Resumo da aula</h3>${fallback}${reviewNotice(lesson.reviewStatus)}</section>`;
 }
 
 export {escapeHTML};

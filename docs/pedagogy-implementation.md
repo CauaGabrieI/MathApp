@@ -77,7 +77,7 @@ Este lote constitui as fases A/B e uma versão candidata de C, com correções d
 
 ## Layout da aba Teoria e guia de linguagem
 
-A aba Teoria (`public/lesson-theory.js`) segue sempre o mesmo **roteiro da aula**: cartão "Nesta aula você vai" com o roteiro clicável → aquecimento → 1 A ideia em palavras simples → 2 Palavras-chave → 3 Passo a passo (com "Por quê?") → 4 Exemplos resolvidos (o primeiro já aberto) → 5 Cuidado com estes erros (✗ erro comum / ✓ como acertar) → 6 Para lembrar → 7 Teste rápido → "Para ir além" (aulas ligadas, ENEM, referências), recolhido.
+A aba Teoria (`public/lesson-theory.js`) mostra só um **resumo explicativo**: "Nesta aula você vai", a ideia em palavras simples, os pontos essenciais (palavras-chave) e um exemplo resolvido (fechado). Todo o resto da aula — resumo em tópicos, aquecimento, passo a passo, mais exemplos, erros comuns, teste rápido, aulas ligadas, ENEM e referências — fica recolhido em "Quer se aprofundar?".
 
 Guia de linguagem para o texto das aulas:
 - Frases curtas, em segunda pessoa ("você"), voz ativa.
