@@ -411,3 +411,63 @@ svg{stroke-width:0}
 .eq-illustration .f2{fill:var(--eq-color-accent-container)}
 .eq-illustration-empty{width:var(--eq-space-24);height:auto;margin-bottom:var(--eq-space-2)}
 .eq-illustration-desk{width:100%;max-width:320px;height:auto}
+
+/* Fase 4 · Aprender: painel de progresso com a ação principal */
+.journey-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.journey-layout>.journey-heading{margin-bottom:var(--eq-space-6)}
+.journey-continue{display:grid;gap:var(--eq-space-4);align-content:start;margin:0 0 var(--eq-space-12);padding:var(--eq-space-4);background:var(--eq-color-surface);border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-md);box-shadow:var(--eq-shadow-card)}
+html[data-theme="dark"] .journey-continue{box-shadow:none}
+.journey-continue .journey-subject-overview{margin:0;padding:0;background:none;border:0;border-radius:0;box-shadow:none}
+.journey-continue-art{display:none}
+.journey-continue-action{display:flex;align-items:center;justify-content:space-between;gap:var(--eq-space-4);width:100%;min-height:var(--eq-space-16);padding:var(--eq-space-4);border:0;border-radius:var(--eq-radius-sm);background:var(--eq-color-accent);color:var(--eq-color-on-accent);font:inherit;text-align:left;cursor:pointer;transition:background-color var(--eq-duration-fast) ease-out,transform var(--eq-duration-fast) ease-out}
+.journey-continue-action:hover{background:var(--eq-color-accent-hover)}
+.journey-continue-action:active{transform:scale(.99)}
+.journey-continue-action:focus-visible{outline:2px solid var(--eq-color-text);outline-offset:2px}
+.journey-continue-action .i{width:var(--eq-size-icon);height:var(--eq-size-icon)}
+.journey-continue-text{display:grid;gap:var(--eq-space-1);min-width:0}
+.journey-continue-text small{font-size:var(--eq-font-size-label);font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.9}
+.journey-continue-text strong{font:600 var(--eq-font-size-title)/var(--eq-line-height-heading) var(--eq-font-heading)}
+.journey-continue-text>span{font-size:var(--eq-font-size-label)}
+.journey-modules .journey-search{margin-bottom:var(--eq-space-4)}
+@media(min-width:600px){
+ .journey-continue{grid-template-columns:minmax(0,1fr) 160px;grid-template-areas:"overview art" "action art";padding:var(--eq-space-6);column-gap:var(--eq-space-6)}
+ .journey-continue .journey-subject-overview{grid-area:overview;align-self:end}
+ .journey-continue-action{grid-area:action;align-self:start}
+ .journey-continue-art{display:block;grid-area:art;align-self:center}
+}
+@media(min-width:1200px){
+ #learning-root:has(.journey-layout){max-width:var(--eq-size-content)}
+ .journey-layout{grid-template-columns:minmax(0,var(--eq-size-column)) minmax(0,1fr);grid-template-areas:"heading heading" "modules aside";column-gap:var(--eq-space-8)}
+ .journey-layout>.journey-heading{grid-area:heading}
+ .journey-layout>.journey-modules{grid-area:modules}
+ .journey-continue{grid-area:aside;position:sticky;top:var(--eq-space-24);grid-template-columns:minmax(0,1fr);grid-template-areas:"art" "overview" "action"}
+ .journey-continue-art{justify-self:center;width:100%;max-width:280px}
+}
+@media(prefers-reduced-motion:reduce){.journey-continue-action{transition:none}.journey-continue-action:active{transform:none}}
+
+/* Fase 4 · demais telas */
+/* Botão secundário: contorno, para não competir com a ação principal */
+:is(.button.secondary,.learning-button.secondary,.eq-button.secondary){background:transparent;color:var(--eq-color-primary);border:1px solid var(--eq-color-border-strong);box-shadow:none;transition:background-color var(--eq-duration-fast) ease-out,border-color var(--eq-duration-fast) ease-out}
+:is(.button.secondary,.learning-button.secondary,.eq-button.secondary):hover:not(:disabled){background:var(--eq-color-primary-container);border-color:var(--eq-color-primary)}
+:is(.button,.eq-button,.learning-button):focus-visible{outline:2px solid var(--eq-color-text);outline-offset:2px}
+:is(.button,.eq-button,.learning-button):disabled{cursor:not-allowed}
+/* Informações que não são botões: texto, sem contorno */
+.date-chip,.verified-chip{min-height:0;padding:0;border:0;border-radius:0;background:none;font-size:var(--eq-font-size-label);color:var(--eq-color-text-secondary)}
+.flashcards-counts{gap:var(--eq-space-4)}
+.flashcards-counts>span{min-height:0;padding:0;border:0;border-radius:0;background:none;color:var(--eq-color-text-secondary)}
+/* Progresso: números lado a lado também no celular */
+.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats-grid>:first-child{grid-column:1/-1}
+@media(min-width:760px){.stats-grid>:first-child{grid-column:auto}}
+/* Exercício da aula: o assunto já é o título da página */
+.lesson-exercise-card .problem-topic{display:none}
+/* Títulos de estado vazio no tamanho de título, não de página */
+:is(.video-empty,.flashcard-empty,.subject-placeholder) h2{font:600 var(--eq-font-size-title)/var(--eq-line-height-heading) var(--eq-font-heading)}
+.video-empty{display:grid;gap:var(--eq-space-2);justify-items:start;padding:var(--eq-space-6) var(--eq-space-4);text-align:left}
+.video-empty h2,.video-empty p{margin:0}
+.video-empty p{max-width:var(--eq-size-measure);color:var(--eq-color-text-secondary)}
+/* Módulo x aula: o número do módulo é um bloco, o da aula é um círculo */
+.journey-module-node{border-radius:var(--eq-radius-sm)}
+.journey-path-module-title .journey-level{padding:0;background:none;border:0;border-radius:0;color:inherit}
+@media(prefers-reduced-motion:reduce){:is(.button,.eq-button,.learning-button){transition:none}}
+.journey-path-module-title>span>span:not(.journey-next-label)+span:not(.journey-next-label)::before{content:"·";margin-right:var(--eq-space-2);color:var(--eq-color-text-tertiary)}

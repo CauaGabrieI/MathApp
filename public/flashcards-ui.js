@@ -1,4 +1,4 @@
-import {illustration} from './illustrations.js?v=ic2';
+import {illustration} from './illustrations.js?v=ic3';
 const esc=value=>String(value??'').replace(/[&<>'"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
 
 const GRADES=[

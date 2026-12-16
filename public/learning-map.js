@@ -1,5 +1,5 @@
 import {practiceSelection} from './learning-flow.js?v=math27';
-import {loadContentVideo} from './videos.js?v=ic2';
+import {loadContentVideo} from './videos.js?v=ic3';
 import {validateLearningCurriculum,computeLearningProgress,filterLearningModules,continueLearningTopic,normalizeLearning,matchesLearning,getTopicQuestionIds} from './learning-model.js?v=math27';
 const $=s=>document.querySelector(s);
 const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
