@@ -99,7 +99,7 @@ const ROWS = [
   [26, 'math.m34', 'avancado', 'Limites e continuidade',
     'A ideia de aproximação que fundamenta o cálculo: limites, continuidade e assíntotas.', [15, 16, 17], [...L(34, 1, 2, 3, 4, 5)]],
   [27, 'math.m35', 'avancado', 'Derivadas e aplicações',
-    'Taxas de variação instantânea, regras de derivação, máximos e mínimos.', [26], []],
+    'Taxas de variação instantânea, regras de derivação, máximos e mínimos.', [26], [...L(35, 1, 2, 3, 4, 5)]],
   [28, 'math.m36', 'avancado', 'Integrais, técnicas e aplicações',
     'Áreas, acumulação, teorema fundamental do cálculo e técnicas de integração.', [27], []],
   [29, 'math.m37', 'avancado', 'Sequências e séries infinitas',

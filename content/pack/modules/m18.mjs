@@ -141,7 +141,7 @@ Ex.: 1 + 1/2 + 1/4 + … = 1/(1 − 1/2) = 2.
 | Confundir PA e PG | 2, 6, 18 é PA de razão 4 | É PG de razão 3 |
 | Esquecer de dividir por 2 na soma da PA | S = (15 + 53) · 20 | S = (15 + 53) · 20/2 |
 | Contar errado o número do termo no tempo | Após 6 h → a₆ | Começando em t = 0, após 6 h → a₇ |
-| Usar a soma infinita com |q| ≥ 1 | 1 + 2 + 4 + … = 1/(1 − 2) = −1 | Só converge se |q| < 1 |
+| Usar a soma infinita com q ≥ 1 ou q ≤ −1 | 1 + 2 + 4 + … = 1/(1 − 2) = −1 | Só converge se −1 < q < 1 |
 | Razão da PA decrescente positiva | 20, 17, 14: r = 3 | r = −3 |
 | Achar o número de termos errado | De 5 a 50 de 5 em 5: 9 termos | (50 − 5)/5 + 1 = 10 termos |
 `,

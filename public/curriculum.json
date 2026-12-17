@@ -1583,6 +1583,46 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m35",
+      "title": "Derivadas e aplicações",
+      "level": "Avançado",
+      "order": 35,
+      "sourceNumber": 35,
+      "branchId": "functions",
+      "prerequisiteIds": [
+        "math.m34"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Limites e continuidade",
+      "topics": [
+        {
+          "id": "math.m35.t01",
+          "title": "Taxa de variação e definição de derivada",
+          "order": 1
+        },
+        {
+          "id": "math.m35.t02",
+          "title": "Regras de derivação",
+          "order": 2
+        },
+        {
+          "id": "math.m35.t03",
+          "title": "Regra da cadeia",
+          "order": 3
+        },
+        {
+          "id": "math.m35.t04",
+          "title": "Derivada e gráfico: crescimento, máximos e mínimos",
+          "order": 4
+        },
+        {
+          "id": "math.m35.t05",
+          "title": "Otimização e taxas relacionadas",
+          "order": 5
+        }
+      ]
     }
   ]
 }

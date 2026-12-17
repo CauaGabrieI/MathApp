@@ -143,7 +143,7 @@ const t04 = lesson(34, 4, {
   ],
   summary: ['Contínua em a: f(a) = lim (x→a) f(x).', 'Descontinuidades: removível, salto ou infinita.', 'Sinais opostos + continuidade → existe raiz no meio.'],
   checks: [['Onde f(x) = 1/(x − 3) é descontínua?', 'x = 3']],
-  links: [[3, 'Limites laterais.'], ['m10.t02', 'Zeros de funções.'], [5, 'Assíntotas e limites fundamentais.']],
+  links: [[3, 'Limites laterais.'], ['m10.t02', 'Zeros de funções.'], [5, 'Assíntotas e limites fundamentais.'], ['m35.t01', 'Derivadas.']],
   exercises: [
     mc('EASY', 'concept', 'definicao', 'Uma função é contínua em x = a quando:', 'f(a) existe e é igual ao limite de f(x) quando x → a', [['f(a) existe', 'Também é preciso que o limite exista e seja igual.'], ['o limite em a existe', 'O limite também precisa ser igual a f(a).'], ['f(a) = 0', 'O valor pode ser qualquer um.']], ['As três condições: f(a), limite, igualdade.']),
     mc('EASY', 'direct', 'ponto-descontinuidade', 'Em qual ponto f(x) = (x + 1)/(x − 4) é descontínua?', 'x = 4', [['x = −1', 'Em −1 o numerador zera; a função existe e vale 0.'], ['x = 0', 'Em 0 a função vale −1/4.'], ['Em nenhum', 'Em 4 o denominador zera.']], ['Denominador zero em x = 4.']),

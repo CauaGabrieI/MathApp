@@ -10,8 +10,8 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 212,
-  "covered": 176,
+  "total": 217,
+  "covered": 178,
   "lessons": [
     {
       "id": "math.m01.t01",
@@ -2932,6 +2932,46 @@
       "title": "Assíntotas e limites fundamentais",
       "status": "no_match_confirmed",
       "videoIds": []
+    },
+    {
+      "id": "math.m35.t01",
+      "title": "Taxa de variação e definição de derivada",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m35.t02",
+      "title": "Regras de derivação",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m35.t03",
+      "title": "Regra da cadeia",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m35.t04",
+      "title": "Derivada e gráfico: crescimento, máximos e mínimos",
+      "status": "verified",
+      "videoIds": [
+        "a6sLaYN3IxM"
+      ],
+      "roles": {
+        "a6sLaYN3IxM": "principal"
+      }
+    },
+    {
+      "id": "math.m35.t05",
+      "title": "Otimização e taxas relacionadas",
+      "status": "verified",
+      "videoIds": [
+        "TLh9zNdxpbs"
+      ],
+      "roles": {
+        "TLh9zNdxpbs": "principal"
+      }
     }
   ]
 }

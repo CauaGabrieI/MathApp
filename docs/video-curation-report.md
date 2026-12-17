@@ -2,7 +2,7 @@
 
 Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-roadmap.json` e `content/video-curation.mjs`. É uma curadoria **pelo título**: ninguém assistiu aos vídeos inteiros. A disponibilidade e o canal continuam sendo conferidos no YouTube quando o app mostra o vídeo.
 
-- Aulas com vídeo: **176 de 212**.
+- Aulas com vídeo: **178 de 217**.
 - Por aula: até 1 principal ("Comece por este"), 3 complementares e 2 de aprofundamento (vestibulares militares, olimpíadas, desafios).
 - Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (302 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (309). Os que excedem o limite ficam no catálogo, sem aparecer (377).
 - Nenhum ID foi apagado do catálogo.
@@ -607,6 +607,11 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m34.t03 Limites laterais e no infinito | — | _sem vídeo confirmado_ | |
 | math.m34.t04 Continuidade | — | _sem vídeo confirmado_ | |
 | math.m34.t05 Assíntotas e limites fundamentais | — | _sem vídeo confirmado_ | |
+| math.m35.t01 Taxa de variação e definição de derivada | — | _sem vídeo confirmado_ | |
+| math.m35.t02 Regras de derivação | — | _sem vídeo confirmado_ | |
+| math.m35.t03 Regra da cadeia | — | _sem vídeo confirmado_ | |
+| math.m35.t04 Derivada e gráfico: crescimento, máximos e mínimos | principal | Relações de Girard para cálculo de máximo e mínimo. (`a6sLaYN3IxM`) | UniversoMilitares |
+| math.m35.t05 Otimização e taxas relacionadas | principal | FERMAT e o problema de OTIMIZAÇÃO \| Matemática - funções, geometria espacial e máximos (`TLh9zNdxpbs`) | UniversoNarrado |
 
 ## Removidos ou realocados
 

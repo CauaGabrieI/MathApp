@@ -295,3 +295,11 @@ Currículo geral de Matemática, do básico ao avançado, para estudar no seu ri
 - [ ] Limites laterais e no infinito
 - [ ] Continuidade
 - [ ] Assíntotas e limites fundamentais
+
+### [Avançado] 35. Derivadas e aplicações
+**Estudar depois de:** Limites e continuidade
+- [ ] Taxa de variação e definição de derivada
+- [ ] Regras de derivação
+- [ ] Regra da cadeia
+- [ ] Derivada e gráfico: crescimento, máximos e mínimos
+- [ ] Otimização e taxas relacionadas

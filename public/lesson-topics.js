@@ -247,7 +247,12 @@ raciocinio logico proposicoes conectivos~tabela verdade logica;raciocinio logico
 limites indeterminacao fatoracao~calculo de limites;\blimites?\b|indetermina
 limites laterais~limites no infinito;limites? laterais?|limites? (?:no|ao) infinito|\blimites?\b
 continuidade de funcoes~funcao continua calculo;continuidade|funcao continua|\bcontinu
-assintotas limites fundamentais~limite fundamental trigonometrico;assintotas?|limites? fundamenta|\blimites?\b`
+assintotas limites fundamentais~limite fundamental trigonometrico;assintotas?|limites? fundamenta|\blimites?\b`,
+ 35:String.raw`derivada definicao taxa de variacao~reta tangente derivada;derivad|reta tangente|taxa de variacao instantanea
+regras de derivacao~derivada produto quociente;derivad|regras? de derivacao
+regra da cadeia derivada~derivada funcao composta;regra da cadeia|derivad.*compost|derivad
+maximos e minimos derivada~crescimento decrescimento derivada;derivad|maximos? e minimos?|pontos? criticos?|inflexao
+otimizacao derivada~taxas relacionadas;otimizacao|taxas? relacionadas?|derivad`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');

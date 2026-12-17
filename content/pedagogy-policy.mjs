@@ -5,7 +5,7 @@ export const PEDAGOGY_VERSION = 3;
 // Study order of the modules: each one only uses what came before it.
 export const MODULE_SEQUENCE = [1, 4, 2, 3, 5, 6, 8, 9, 7, 10, 12, 11, 13, 14, 15, 16, 18, 19, 20, 17, 21, 22, 23, 25, 24, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43];
 // Source module numbers in the curriculum Markdown (34 and up are the advanced pack modules).
-export const ADVANCED_SOURCE_MODULES = 1;
+export const ADVANCED_SOURCE_MODULES = 2;
 export const SOURCE_NUMBERS = [...Array.from({length: 25}, (_, i) => i + 1), ...Array.from({length: ADVANCED_SOURCE_MODULES}, (_, i) => i + 34)];
 
 // Study order of the lessons inside a module (values are source topic numbers).
@@ -63,6 +63,7 @@ const LESSON_BASES = {
   23: {1: ['m18.t03'], 2: [1], 3: ['m18.t02'], 4: [3, 'm09.t02'], 5: [4], 6: ['m18.t06'], 7: ['m18.t07'], 8: [6, 7]},
   25: {1: ['m06.t08'], 2: [1], 4: ['m15.t06'], 5: ['m22.t02'], 3: ['m07.t02'], 6: ['m17.t07'], 7: ['m01.t15']},
   34: {1: ['m08.t05', 'm12.t01'], 2: [1, 'm06.t04'], 3: [2, 'm22.t01'], 4: [3], 5: [3, 'm15.t07']},
+  35: {1: ['m34.t02', 'm08.t07'], 2: [1], 3: [2, 'm08.t09'], 4: [3, 'm10.t03'], 5: [4]},
   24: {1: ['m13.t05', 'm02.t03'], 2: ['m20.t07'], 3: ['m21.t03', 'm22.t07'], 4: ['m16.t06', 'm05.t03'], 5: ['m15.t03', 'm15.t04'], 6: ['m23.t08'], 7: ['m05.t05']},
 };
 const pad = n => String(n).padStart(2, '0');

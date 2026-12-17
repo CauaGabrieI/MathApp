@@ -147,7 +147,7 @@ Ex.: alturas com média 170 cm e desvio 8 cm → cerca de 95% entre 154 e 186 cm
 | Achar que a moeda "compensa" | Depois de 5 caras, coroa é mais provável | Lançamentos independentes: 1/2 sempre |
 | Somar probabilidades de eventos que se sobrepõem | P(par ou > 3) = 1/2 + 1/2 = 1 | Tire a interseção {4, 6}: 2/3 |
 | Multiplicar eventos dependentes como independentes | Sem reposição: 3/5 · 3/5 | Ajuste o 2º: 3/5 · 2/4 |
-| Confundir P(A | B) com P(B | A) | P(menina | óculos) = P(óculos | menina) | 30/50 ≠ 30/120 |
+| Confundir P(A dado B) com P(B dado A) | P(menina dado óculos) = P(óculos dado menina) | 30/50 ≠ 30/120 |
 | Contar (1,6) e (6,1) como um só | Soma 7 com 2 dados: 3/36 | São 6 pares ordenados |
 | Concluir causalidade a partir de correlação | Sorvete causa afogamento | Há uma terceira variável (calor) |
 | Confiar numa amostra enviesada | Enquete on-line representa todos | Só responde quem quer: viés |
