@@ -484,3 +484,9 @@ html[data-theme="dark"] .journey-continue{box-shadow:none}
 :is(.button,.eq-button,.learning-button):disabled,.button.primary:disabled{opacity:1;background:var(--eq-color-surface-subtle);border-color:var(--eq-color-border);color:var(--eq-color-text-tertiary);box-shadow:none}
 [tabindex="-1"]:focus:not(:focus-visible){outline:none}
 .breadcrumb{font-size:var(--eq-font-size-label)}
+
+/* Janela do módulo: a aula destacada ganha respiro, sem a barra encostar no número */
+#learning-dialog .journey-lesson-list{margin-inline:calc(var(--eq-space-4) * -1)}
+#learning-dialog .journey-lesson{padding-inline:var(--eq-space-4)}
+/* Aula concluída continua com o círculo preenchido mesmo quando é a do Continuar */
+.journey-lesson.is-resume.lesson-state-completed .journey-lesson-number{background:var(--eq-color-surface);border-color:transparent;color:var(--eq-color-primary)}
