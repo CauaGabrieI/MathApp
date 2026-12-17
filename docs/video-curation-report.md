@@ -15,16 +15,6 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | complementar | SISTEMA DE NUMERAÇÃO DECIMAL \| CLASSES e ORDENS  (`3Y0u8kPYvko`) | sandrocuriodicasdemat |
 |  | complementar | SISTEMA DE NUMERAÇÃO DECIMAL: Classes e Ordens \| Matemática Básica - Aula 11 (`Jf0sA3wBqXE`) | professorferretto |
 |  | complementar | SISTEMA DE NUMERAÇÃO DECIMAL \| INDO-ARÁBICO \| (`iFmFfFRnea0`) | Giscomgiz |
-| math.m01.t02 Inteiros e números negativos | principal | EXPRESSÕES NUMÉRICAS COM NÚMEROS INTEIROS - POSITIVOS E NEGATIVOS  7 ano \Prof. Gis/ (`TToR1RqcgrU`) | Giscomgiz |
-|  | complementar | Módulo ou Valor Absoluto: Exercícios Resolvidos Passo a Passo \| Números Inteiros (`ReojSacVKWs`) | Giscomgiz |
-| math.m01.t03 Frações próprias e impróprias | principal | FRAÇÃO \| APRENDA FRAÇÕES EM 11 MINUTOS (`BWFnqKYxgMo`) | sandrocuriodicasdemat |
-|  | complementar | INTRODUÇÃO ÀS FRAÇÕES E AOS NÚMEROS DECIMAIS - Matemática Básica MESTRES DO ENEM (`PV7ghabdSlg`) | umbertomann |
-|  | complementar | Como converter DECIMAIS em FRAÇÕES (`hyCBlWFfQso`) | UniversoNarrado |
-|  | complementar | EQUAÇÃO DO PRIMEIRO 1º GRAU COM FRAÇÃO  -  EXERCÍCIOS (`6z1p6MybQMQ`) | Giscomgiz |
-| math.m01.t04 Decimais e conversões | principal | INTRODUÇÃO ÀS FRAÇÕES E AOS NÚMEROS DECIMAIS - Matemática Básica MESTRES DO ENEM (`PV7ghabdSlg`) | umbertomann |
-|  | complementar | ARREDONDAMENTO DE NÚMEROS DECIMAIS \Prof. Gis/ MATEMÁTICA BÁSICA (`XDVjoRGAr14`) | Giscomgiz |
-|  | complementar | Como converter DECIMAIS em FRAÇÕES (`hyCBlWFfQso`) | UniversoNarrado |
-|  | complementar | DIVISÃO DE  NÚMEROS DECIMAIS EM 18 MINUTOS  (`Ij8Wa5WbhG4`) | sandrocuriodicasdemat |
 | math.m01.t05 Adição, subtração, multiplicação e divisão | principal | MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  \| Matemática Básica - Aula 2 (`0UGJRHq2PS4`) | professorferretto |
 |  | complementar | NÚMEROS POSITIVOS E NEGATIVOS \| OPERAÇÕES COM NÚMEROS INTEIROS 7º ANO \| MULTIPLICAÇÃO, ADIÇÃO (`8NcJEIsc8sQ`) | Giscomgiz |
 |  | complementar | FÁCIL e RÁPIDO \| NOMENCLATURARA DAS OPERAÇÕES BÁSICAS (`AfeaRSZ8Ks8`) | sandrocuriodicasdemat |
@@ -52,22 +42,61 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | complementar | MMC e MDC (`ve4mzqNJark`) | sandrocuriodicasdemat |
 |  | complementar | MMC, MDC - Resolução da Lista 02! (`pCw8KYfypzo`) | UniversoMilitares |
 |  | aprofundamento | Divisores e MDC \| Aula de Teoria dos Números p/ IME/ITA (`_hG29vH0IN4`) | UniversoMilitares |
-| math.m01.t11 Regra de sinais e operações com inteiros | principal | Fácil e Rápido \| REGRA DOS SINAIS em 4 minutos (`RrjtgevcYjw`) | sandrocuriodicasdemat |
-|  | complementar | OPERAÇÕES COM NÚMEROS INTEIROS \| NÚMEROS NEGATIVOS \| (`FeEE5sJaUdM`) | Giscomgiz |
-|  | complementar | MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  \| Matemática Básica - Aula 2 (`0UGJRHq2PS4`) | professorferretto |
-|  | complementar | OPERAÇÕES COM NÚMEROS INTEIROS \| RÁPIDO E FÁCIL (`IOyR59NRb7M`) | sandrocuriodicasdemat |
+| math.m01.t03 Frações próprias e impróprias | principal | FRAÇÃO \| APRENDA FRAÇÕES EM 11 MINUTOS (`BWFnqKYxgMo`) | sandrocuriodicasdemat |
+|  | complementar | INTRODUÇÃO ÀS FRAÇÕES E AOS NÚMEROS DECIMAIS - Matemática Básica MESTRES DO ENEM (`PV7ghabdSlg`) | umbertomann |
+|  | complementar | Como converter DECIMAIS em FRAÇÕES (`hyCBlWFfQso`) | UniversoNarrado |
+|  | complementar | EQUAÇÃO DO PRIMEIRO 1º GRAU COM FRAÇÃO  -  EXERCÍCIOS (`6z1p6MybQMQ`) | Giscomgiz |
 | math.m01.t12 Operações com frações | principal | OPERAÇÕES COM FRAÇÕES \| - VOCÊ SABE?  \Prof.Gis/ (`esFA9XaM08g`) | Giscomgiz |
 |  | complementar | Descomplicando Frações: Surpreendente expansão de uma fração em uma soma (`30WizpTJjKc`) | UniversoMilitares |
+| math.m01.t04 Decimais e conversões | principal | INTRODUÇÃO ÀS FRAÇÕES E AOS NÚMEROS DECIMAIS - Matemática Básica MESTRES DO ENEM (`PV7ghabdSlg`) | umbertomann |
+|  | complementar | ARREDONDAMENTO DE NÚMEROS DECIMAIS \Prof. Gis/ MATEMÁTICA BÁSICA (`XDVjoRGAr14`) | Giscomgiz |
+|  | complementar | Como converter DECIMAIS em FRAÇÕES (`hyCBlWFfQso`) | UniversoNarrado |
+|  | complementar | DIVISÃO DE  NÚMEROS DECIMAIS EM 18 MINUTOS  (`Ij8Wa5WbhG4`) | sandrocuriodicasdemat |
 | math.m01.t13 Operações com decimais | principal | MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  \| Matemática Básica - Aula 2 (`0UGJRHq2PS4`) | professorferretto |
 |  | complementar | DIVISÃO DE  NÚMEROS DECIMAIS EM 18 MINUTOS  (`Ij8Wa5WbhG4`) | sandrocuriodicasdemat |
 |  | complementar | REVISE AS 6 OPERAÇÕES ESSENCIAIS COM NÚMEROS DECIMAIS (`19ksgzttJ_4`) | Giscomgiz |
 |  | complementar | MULTIPLICAÇÃO COM NÚMEROS DECIMAIS \| FÁCIL E RÁPIDO (`_IYxfahKDZE`) | sandrocuriodicasdemat |
+| math.m01.t02 Inteiros e números negativos | principal | EXPRESSÕES NUMÉRICAS COM NÚMEROS INTEIROS - POSITIVOS E NEGATIVOS  7 ano \Prof. Gis/ (`TToR1RqcgrU`) | Giscomgiz |
+|  | complementar | Módulo ou Valor Absoluto: Exercícios Resolvidos Passo a Passo \| Números Inteiros (`ReojSacVKWs`) | Giscomgiz |
+| math.m01.t11 Regra de sinais e operações com inteiros | principal | Fácil e Rápido \| REGRA DOS SINAIS em 4 minutos (`RrjtgevcYjw`) | sandrocuriodicasdemat |
+|  | complementar | OPERAÇÕES COM NÚMEROS INTEIROS \| NÚMEROS NEGATIVOS \| (`FeEE5sJaUdM`) | Giscomgiz |
+|  | complementar | MULTIPLICAÇÃO E DIVISÃO: Operações com Números Inteiros e Decimais  \| Matemática Básica - Aula 2 (`0UGJRHq2PS4`) | professorferretto |
+|  | complementar | OPERAÇÕES COM NÚMEROS INTEIROS \| RÁPIDO E FÁCIL (`IOyR59NRb7M`) | sandrocuriodicasdemat |
 | math.m01.t14 Conjuntos numéricos e reta numérica | principal | Conjuntos Numéricos: Números Naturais e Inteiros (Aula 1 de 4) (`Y_mYgLkuEl4`) | professorferretto |
 |  | complementar | NÚMEROS NATURAIS COMPARAÇÃO DE NÚMEROS NATURAIS \| O QUE É NÚMERO NATURAL? \| RETA NUMÉRICA (`zpaDtpNmqVk`) | Giscomgiz |
 |  | complementar | CONJUNTOS NUMÉRICOS \| RÁPIDO e FÁCIL  (`s5Xv1SIQnQE`) | sandrocuriodicasdemat |
 |  | complementar | CONJUNTOS NUMÉRICOS \Prof. Gis/ #01 (`rDEJDS5zJ3U`) | Giscomgiz |
 |  | aprofundamento | Uma análise difícil de ser feita! Conjuntos Numéricos no ITA! (`YQLuG1EkjLw`) | UniversoMilitares |
-| math.m01.t15 Noções de conjuntos (união, interseção, Venn) | principal | CONJUNTOS \| DIAGRAMA DE VENN \| RÁPIDO E FÁCIL  (`qEDnZzzks7Q`) | sandrocuriodicasdemat |
+| math.m04.t01 Potenciação e propriedades | principal | POTÊNCIA - Dica RÁPIDA\| COMO CALCULAR POTÊNCIA \| \| POTENCIAÇÃO 6 ANO \| Matemática Básica \Prof. Gis/ (`cWL3FjqLhOM`) | Giscomgiz |
+|  | complementar | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) | UniversoNarrado |
+|  | complementar | POTENCIAÇÃO EM 10 MINUTOS (`FzkAWvOAEUI`) | sandrocuriodicasdemat |
+|  | complementar | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) | UniversoNarrado |
+| math.m04.t02 Potências de dez | principal | POTÊNCIA DE DEZ E NOTAÇÃO CIENTÍFICA: Operações e Ordem de Grandeza \| Matemática Básica - Aula 12 (`GPTxrh_mhow`) | professorferretto |
+|  | complementar | NOTAÇÃO CIENTÍFICA (`tMOqp1Rqr0E`) | Giscomgiz |
+|  | complementar | Notação Científica \| Matemática \| Física (`-e2ExUbZ-8M`) | sandrocuriodicasdemat |
+|  | complementar | NOTAÇÃO CIENTÍFICA \| OPERAÇÕES COM NÚMEROS EM NOTAÇÃO CIENTÍFICA (`DDUhzvzXCHA`) | Giscomgiz |
+| math.m04.t03 Notação científica | principal | NOTAÇÃO CIENTÍFICA (`tMOqp1Rqr0E`) | Giscomgiz |
+|  | complementar | Notação Científica \| Matemática \| Física (`-e2ExUbZ-8M`) | sandrocuriodicasdemat |
+|  | complementar | POTÊNCIA DE DEZ E NOTAÇÃO CIENTÍFICA: Operações e Ordem de Grandeza \| Matemática Básica - Aula 12 (`GPTxrh_mhow`) | professorferretto |
+|  | complementar | NOTAÇÃO CIENTÍFICA \| OPERAÇÕES COM NÚMEROS EM NOTAÇÃO CIENTÍFICA (`DDUhzvzXCHA`) | Giscomgiz |
+| math.m04.t04 Ordem de grandeza | principal | ORDEM DE GRANDEZA (`uLYFPKeSUeg`) | Giscomgiz |
+|  | complementar | POTÊNCIA DE DEZ E NOTAÇÃO CIENTÍFICA: Operações e Ordem de Grandeza \| Matemática Básica - Aula 12 (`GPTxrh_mhow`) | professorferretto |
+|  | complementar | ORDEM DE GRANDEZA \Prof. Gis/ MATEMÁTICA (`IPepFx9euZE`) | Giscomgiz |
+| math.m04.t05 Raiz quadrada e cúbica | principal | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) | UniversoNarrado |
+|  | complementar | PROPRIEDADES DOS RADICAIS \| RADICIAÇÃO \| \Prof. Gis/ (`494171csjuw`) | Giscomgiz |
+|  | complementar | RADICIAÇÃO EM 8 MINUTOS \| FÁCIL e RÁPIDO  (`oJx5IbJYYfQ`) | sandrocuriodicasdemat |
+|  | complementar | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) | UniversoNarrado |
+| math.m04.t06 Simplificação de radicais | principal | SIMPLIFICAÇÃO DE RADICAIS \| EXTRAÇÃO E INTRODUÇÃO DE FATORES NO RADICANDO \| \|RADICIAÇÃO \| (`es505ntn0gg`) | Giscomgiz |
+|  | complementar | RACIONALIZAÇÃO DE DENOMINADORES: Simplificação de Radical \| Matemática Básica - Aula 8 (`04nnroZrmgg`) | professorferretto |
+|  | complementar | SIMPLIFICAÇÃO DE RADICAIS \| SIMPLIFICAÇÃO DE RAIZ \| \|RADICIAÇÃO \| \Prof. Gis/ (`5ulxKU0It6w`) | Giscomgiz |
+|  | complementar | SIMPLIFICAÇÃO DE RADICAIS \| SIMPLIFICAÇÃO DE RAIZ COM  MULTIPLICAÇÃO E DIVISÃO (`-pNhbWcIZvo`) | Giscomgiz |
+| math.m04.t07 Racionalização simples | principal | RACIONALIZAÇÃO de DENOMINADORES    - Aula 1 (`aymBSA-yHHs`) | Giscomgiz |
+|  | complementar | Matemática Básica - Aula 23 - Racionalização de denominadores (`xHQ7cUZnM9g`) | professorferretto |
+|  | complementar | RACIONALIZAÇÃO DE DENOMINADORES (`4D0Lound2-A`) | Giscomgiz |
+|  | complementar | RACIONALIZAÇÃO DE DENOMINADORES (`m3xaxmRsmYI`) | Giscomgiz |
+| math.m04.t08 Expoentes fracionários | principal | POTÊNCIA COM EXPOENTE FRACIONÁRIO \Prof. Gis/ (`9l6Rbr42KuM`) | Giscomgiz |
+|  | complementar | POTENCIAÇÃO COM EXPOENTE FRACIONÁRIO \| RÁPIDO e FÁCIL (`y_XUVMQdJMI`) | sandrocuriodicasdemat |
+|  | complementar | EXPOENTE FRACIONÁRIO (`43547oG7pGQ`) | Giscomgiz |
 | math.m02.t01 Razão e taxa | principal | RAZÃO E PROPORÇÃO (Parte 2): Divisões Proporcionais \| Matemática Básica - Aula 25 (`6Dsta1eZ1BA`) | professorferretto |
 |  | complementar | RAZÃO E PROPORÇÃO \Prof. Gis/ #01 (`Kf_YzZ0CnIs`) | Giscomgiz |
 |  | complementar | RAZÃO E PROPORÇÃO \| FÁCIL e RÁPIDO (`evXrGaI6SVc`) | sandrocuriodicasdemat |
@@ -110,43 +139,6 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m03.t05 Porcentagem reversa | — | _sem vídeo confirmado_ | |
 | math.m03.t06 Lucro e prejuízo | principal | LUCRO E PREJUÍZO \| RÁPIDO E FÁCIL \| MATEMÁTICA FINANCEIRA (`c9e1VLyIPwU`) | sandrocuriodicasdemat |
 |  | complementar | Questão 14: Problema de Lucro e Despesa (`aGrppKtELx4`) | professorferretto |
-| math.m03.t07 Juros simples | principal | JUROS SIMPLES E COMPOSTOS (MATEMÁTICA FINANCEIRA) \| Mestres do ENEM (`rvy_6JExnrw`) | umbertomann |
-|  | complementar | JUROS SIMPLES E COMPOSTOS: A DIFERENÇA QUE VOCÊ PRECISA SABER 🚀 (`o8uvnk7Flt8`) | Giscomgiz |
-| math.m03.t08 Juros compostos | principal | APRENDA JUROS COMPOSTOS EM 8 MINUTOS (`ZMsieXqXwMg`) | sandrocuriodicasdemat |
-|  | complementar | JUROS COMPOSTOS: Definição, Aplicação e Propriedades \| Matemática Básica - Aula 31 (`790S9GR5bWU`) | professorferretto |
-|  | complementar | JUROS COMPOSTOS \| MATEMATICA FINANCEIRA (`KHaqyh6xQUk`) | Giscomgiz |
-|  | complementar | Resolução do ENEM 2017 (Matemática) - Empréstimo a Juros Compostos \| Questão 1/45 (`hddweu-qSBM`) | umbertomann |
-| math.m03.t09 Taxa de juros e inflação | principal | Matemática Financeira 💰 Como calcular taxa de juros? (`5UGpU0lxBY0`) | professorferretto |
-| math.m04.t01 Potenciação e propriedades | principal | POTÊNCIA - Dica RÁPIDA\| COMO CALCULAR POTÊNCIA \| \| POTENCIAÇÃO 6 ANO \| Matemática Básica \Prof. Gis/ (`cWL3FjqLhOM`) | Giscomgiz |
-|  | complementar | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) | UniversoNarrado |
-|  | complementar | POTENCIAÇÃO EM 10 MINUTOS (`FzkAWvOAEUI`) | sandrocuriodicasdemat |
-|  | complementar | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) | UniversoNarrado |
-| math.m04.t02 Potências de dez | principal | POTÊNCIA DE DEZ E NOTAÇÃO CIENTÍFICA: Operações e Ordem de Grandeza \| Matemática Básica - Aula 12 (`GPTxrh_mhow`) | professorferretto |
-|  | complementar | NOTAÇÃO CIENTÍFICA (`tMOqp1Rqr0E`) | Giscomgiz |
-|  | complementar | Notação Científica \| Matemática \| Física (`-e2ExUbZ-8M`) | sandrocuriodicasdemat |
-|  | complementar | NOTAÇÃO CIENTÍFICA \| OPERAÇÕES COM NÚMEROS EM NOTAÇÃO CIENTÍFICA (`DDUhzvzXCHA`) | Giscomgiz |
-| math.m04.t03 Notação científica | principal | NOTAÇÃO CIENTÍFICA (`tMOqp1Rqr0E`) | Giscomgiz |
-|  | complementar | Notação Científica \| Matemática \| Física (`-e2ExUbZ-8M`) | sandrocuriodicasdemat |
-|  | complementar | POTÊNCIA DE DEZ E NOTAÇÃO CIENTÍFICA: Operações e Ordem de Grandeza \| Matemática Básica - Aula 12 (`GPTxrh_mhow`) | professorferretto |
-|  | complementar | NOTAÇÃO CIENTÍFICA \| OPERAÇÕES COM NÚMEROS EM NOTAÇÃO CIENTÍFICA (`DDUhzvzXCHA`) | Giscomgiz |
-| math.m04.t04 Ordem de grandeza | principal | ORDEM DE GRANDEZA (`uLYFPKeSUeg`) | Giscomgiz |
-|  | complementar | POTÊNCIA DE DEZ E NOTAÇÃO CIENTÍFICA: Operações e Ordem de Grandeza \| Matemática Básica - Aula 12 (`GPTxrh_mhow`) | professorferretto |
-|  | complementar | ORDEM DE GRANDEZA \Prof. Gis/ MATEMÁTICA (`IPepFx9euZE`) | Giscomgiz |
-| math.m04.t05 Raiz quadrada e cúbica | principal | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) | UniversoNarrado |
-|  | complementar | PROPRIEDADES DOS RADICAIS \| RADICIAÇÃO \| \Prof. Gis/ (`494171csjuw`) | Giscomgiz |
-|  | complementar | RADICIAÇÃO EM 8 MINUTOS \| FÁCIL e RÁPIDO  (`oJx5IbJYYfQ`) | sandrocuriodicasdemat |
-|  | complementar | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) | UniversoNarrado |
-| math.m04.t06 Simplificação de radicais | principal | SIMPLIFICAÇÃO DE RADICAIS \| EXTRAÇÃO E INTRODUÇÃO DE FATORES NO RADICANDO \| \|RADICIAÇÃO \| (`es505ntn0gg`) | Giscomgiz |
-|  | complementar | RACIONALIZAÇÃO DE DENOMINADORES: Simplificação de Radical \| Matemática Básica - Aula 8 (`04nnroZrmgg`) | professorferretto |
-|  | complementar | SIMPLIFICAÇÃO DE RADICAIS \| SIMPLIFICAÇÃO DE RAIZ \| \|RADICIAÇÃO \| \Prof. Gis/ (`5ulxKU0It6w`) | Giscomgiz |
-|  | complementar | SIMPLIFICAÇÃO DE RADICAIS \| SIMPLIFICAÇÃO DE RAIZ COM  MULTIPLICAÇÃO E DIVISÃO (`-pNhbWcIZvo`) | Giscomgiz |
-| math.m04.t07 Racionalização simples | principal | RACIONALIZAÇÃO de DENOMINADORES    - Aula 1 (`aymBSA-yHHs`) | Giscomgiz |
-|  | complementar | Matemática Básica - Aula 23 - Racionalização de denominadores (`xHQ7cUZnM9g`) | professorferretto |
-|  | complementar | RACIONALIZAÇÃO DE DENOMINADORES (`4D0Lound2-A`) | Giscomgiz |
-|  | complementar | RACIONALIZAÇÃO DE DENOMINADORES (`m3xaxmRsmYI`) | Giscomgiz |
-| math.m04.t08 Expoentes fracionários | principal | POTÊNCIA COM EXPOENTE FRACIONÁRIO \Prof. Gis/ (`9l6Rbr42KuM`) | Giscomgiz |
-|  | complementar | POTENCIAÇÃO COM EXPOENTE FRACIONÁRIO \| RÁPIDO e FÁCIL (`y_XUVMQdJMI`) | sandrocuriodicasdemat |
-|  | complementar | EXPOENTE FRACIONÁRIO (`43547oG7pGQ`) | Giscomgiz |
 | math.m05.t01 SI e prefixos | — | _sem vídeo confirmado_ | |
 | math.m05.t02 Conversões de comprimento, massa, volume, área e tempo | principal | MEDIDAS DE VOLUME - CONVERSÃO DE UNIDADES DE MEDIDA #03 (`Le8ZEFngkRo`) | Giscomgiz |
 |  | complementar | CONVERSÃO DE UNIDADES DE MEDIDA: Método Fácil + Passo a Passo (`Ppd8AKqqMFU`) | umbertomann |
@@ -160,6 +152,7 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m05.t06 Algarismos significativos | — | _sem vídeo confirmado_ | |
 | math.m05.t07 Arredondamento e erro de medida | principal | ARREDONDAMENTO DE NÚMEROS DECIMAIS \Prof. Gis/ MATEMÁTICA BÁSICA (`XDVjoRGAr14`) | Giscomgiz |
 |  | complementar | ARREDONDAMENTO NÚMEROS NATURAIS \Prof. Gis/ (`tfL0zxt1tgc`) | Giscomgiz |
+| math.m24.t07 Estimativa e análise dimensional | aprofundamento | Análise Dimensional para IME/ITA 🔥 (`Zk4ddu2vFJU`) | UniversoMilitares |
 | math.m06.t01 Variáveis e expressões | principal | EXPRESSÕES ALGÉBRICAS - Aula 1 - Definição de expressões algébricas (`i7MZpiRht2E`) | Giscomgiz |
 |  | complementar | EXPRESSÕES ALGÉBRICAS \| RÁPIDO e FÁCIL (`8NNA-8rimNs`) | sandrocuriodicasdemat |
 |  | complementar | Matemática Básica - Aula 21 - Fatoração de expressões algébricas (parte 1) (`gpLUtjncoSo`) | professorferretto |
@@ -185,6 +178,9 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | complementar | EQUAÇÃO DO PRIMEIRO 1º GRAU (`TLkqE_CWY2E`) | Giscomgiz |
 |  | complementar | EQUAÇÃO DO 1º GRAU #01 (`bWJrg5DyuMY`) | Giscomgiz |
 |  | complementar | EQUAÇÃO DO 1º GRAU COM DISTRIBUTIVA (`-ZZPaS1zOwc`) | Giscomgiz |
+| math.m06.t09 Problemas com incógnitas | principal | EQUAÇÃO 1º GRAU COM PROBLEMAS #06 \| RESOLUÇÃO DE PROBLEMAS Matemática Básica \| (`DINAMFileSE`) | Giscomgiz |
+|  | complementar | EQUAÇÃO DO 1º GRAU COM PROBLEMAS (`iUrjKc8VDlw`) | sandrocuriodicasdemat |
+|  | complementar | COMO A MATEMÁTICA FUNCIONA (DICA PARA RESOLVER PROBLEMAS DE EQUAÇÕES!) (`g3JclM7UKK8`) | UniversoNarrado |
 | math.m06.t07 Inequações de primeiro grau | principal | Inequação do Primeiro Grau: Conceitos Iniciais (Aula 1 de 4) (`LsX-0I5w9UE`) | professorferretto |
 |  | complementar | INEQUAÇÃO DO 1º GRAU \| MATEMÁTICA  \Prof. Gis/ - AULA 1 (`pecamqaz9f4`) | Giscomgiz |
 |  | complementar | Inequação do Primeiro Grau: Inequações Simultâneas (Aula 2 de 4) (`q1dYyoDKVs4`) | professorferretto |
@@ -194,62 +190,125 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | complementar | INEQUAÇÃO DO 1° GRAU \| SISTEMA DE INEQUAÇÕES DO 1º GRAU  7° ano  \Prof. Gis/ AULA 4 (`-LT4pGt2acE`) | Giscomgiz |
 |  | aprofundamento | Desafio “FAZÍVEL” de Harvard? Bora lá! Sistema de Equações! (`gz3XparlR8Q`) | UniversoMilitares |
 |  | aprofundamento | Sistemas de Equações: Resolução de Exercícios Matemática para provas MILITARES (`DFSovLu1BAs`) | UniversoMilitares |
-| math.m06.t09 Problemas com incógnitas | principal | EQUAÇÃO 1º GRAU COM PROBLEMAS #06 \| RESOLUÇÃO DE PROBLEMAS Matemática Básica \| (`DINAMFileSE`) | Giscomgiz |
-|  | complementar | EQUAÇÃO DO 1º GRAU COM PROBLEMAS (`iUrjKc8VDlw`) | sandrocuriodicasdemat |
-|  | complementar | COMO A MATEMÁTICA FUNCIONA (DICA PARA RESOLVER PROBLEMAS DE EQUAÇÕES!) (`g3JclM7UKK8`) | UniversoNarrado |
 | math.m07.t01 Equação de segundo grau | principal | EQUAÇÃO DO SEGUNDO 2º GRAU COMPLETA E INCOMPLETA #02 (`HCslGzCAA9E`) | Giscomgiz |
 |  | complementar | Equação do 2º grau SEM USAR BHASKARA \| Método da SOMA E PRODUTO + Método da FATORAÇÃO (`4D2XIMDg7cQ`) | umbertomann |
 |  | complementar | EQUAÇÃO DO 2º GRAU (Parte 1): Bhaskara e Soma e Produto \| Matemática Básica - Aula 16 (`toAaUBwitFE`) | professorferretto |
 |  | complementar | EQUAÇÃO DO 2º GRAU \| FÓRMULA DE BHASKARA \| FICOU FÁCIL (`ZZ9gGsqwrpo`) | sandrocuriodicasdemat |
 |  | aprofundamento | Equação do Segundo Grau no IME 2025? (`uBuFIYwnZnQ`) | UniversoMilitares |
+| math.m07.t04 Discriminante | principal | EQUAÇÃO DO 2 GRAU \|  ANÁLISE DO DISCRIMINANTE \| \Prof. Gis/ AULA 5 (`bDzwyFUqPHw`) | Giscomgiz |
+|  | complementar | EQUAÇÃO DO 2 GRAU QUANDO DELTA NÃO TEM RAIZ EXATA (`R83NXczgvcA`) | Giscomgiz |
 | math.m07.t02 Fórmula de Bhaskara | principal | Segura essa demonstração da fórmula de Bhaskara! Não decore, aprenda (`a8DnGCCf1uw`) | UniversoMilitares |
 |  | complementar | EQUAÇÃO DO 2º GRAU \| FÓRMULA DE BHASKARA \| FICOU FÁCIL (`ZZ9gGsqwrpo`) | sandrocuriodicasdemat |
 |  | complementar | EQUAÇÃO DO 2º GRAU INCOMPLETA SEM FÓRMULA \| EQUAÇÃO SEM A  FÓRMULA DE BHÁSKARA (`M6x1eydsMCs`) | Giscomgiz |
 |  | complementar | Se você não fosse brasileiro NÃO ESTUDARIA a FÓRMULA DE BHASKARA? (`6LlSNGgxDlM`) | UniversoNarrado |
 | math.m07.t03 Soma e produto das raízes | principal | RELAÇÕES DE GIRARD \| FÁCIL e RÁPIDO (`_n269r_SR_A`) | sandrocuriodicasdemat |
-| math.m07.t04 Discriminante | principal | EQUAÇÃO DO 2 GRAU \|  ANÁLISE DO DISCRIMINANTE \| \Prof. Gis/ AULA 5 (`bDzwyFUqPHw`) | Giscomgiz |
-|  | complementar | EQUAÇÃO DO 2 GRAU QUANDO DELTA NÃO TEM RAIZ EXATA (`R83NXczgvcA`) | Giscomgiz |
 | math.m07.t05 Sistemas com equação quadrática | principal | RÁPIDO E FÁCIL \| SISTEMAS DE EQUAÇÕES DO 2º GRAU (`NYbHyW9qeAQ`) | sandrocuriodicasdemat |
 |  | complementar | SISTEMA DE INEQUAÇÕES DO 2º GRAU - AULA COMPLETA. (`tYj2DoLWV-Y`) | Giscomgiz |
-| math.m07.t06 Polinômios e operações | principal | POLINÔMIOS #01 \| DEFINIÇÃO FORMA REDUZIDA E GRAU DE UM POLINÔMIO \| \Prof. Gis/ (`UBUOTEaGH3g`) | Giscomgiz |
-|  | complementar | ADIÇÃO, SUBTRAÇÃO E MULTIPLICAÇÃO DE POLINÔMIOS \| RÁPIDO e FÁCIL  (`N_oFTs1-mMg`) | sandrocuriodicasdemat |
-|  | complementar | Relações de Girard e Determinação de Raízes de Polinômios (`90pseAnmGq4`) | UniversoMilitares |
-|  | complementar | DIVISÃO DE POLINÔMIOS \| Fácil e Rápido  (`kRxZKOxZ_aU`) | sandrocuriodicasdemat |
-|  | aprofundamento | Polinômios no ITA (`_bklrLDbAEg`) | UniversoMilitares |
-|  | aprofundamento | Conjuntos e Polinômios em uma mesma questão. Essa o IME pegou pesado! (`UEzGhV5PTI8`) | UniversoMilitares |
 | math.m07.t07 Equações biquadradas (aprofundamento) | principal | EQUAÇÕES BIQUADRADAS: Definição e Método de Resolução \| Matemática Básica - Aula 18 (`YEaQDJeADTg`) | professorferretto |
 |  | complementar | Aprenda em 2 minutos \| Equação Biquadrada (`tl9ENE3pfEQ`) | sandrocuriodicasdemat |
 |  | complementar | EQUAÇÃO BIQUADRADA \| EQUAÇÕES DO 2º GRAU \| \Prof. Gis/ (`DGZn7ZefNzM`) | Giscomgiz |
 |  | complementar | Matemática Básica - Aula 38 - Equações Biquadradas (Última aula de MTM Básica) (`ayC0m_6-SHQ`) | professorferretto |
-| math.m07.t08 Inequações quadráticas | principal | Inequação do Segundo Grau: Conceitos Iniciais (Aula 1 de 4) (`UKgRWYwrzd0`) | professorferretto |
-|  | complementar | FÁCIL e RÁPIDO \| APRENDA INEQUAÇÃO DO 2º GRAU (`50YYFWPec0Y`) | sandrocuriodicasdemat |
-|  | complementar | SISTEMA DE INEQUAÇÕES DO 2º GRAU - AULA COMPLETA. (`tYj2DoLWV-Y`) | Giscomgiz |
-|  | complementar | Inequação do Segundo Grau: Inequações Simultâneas (Aula 2 de 4) (`C50Um6OjmTg`) | professorferretto |
-| math.m08.t01 Conceito de função | — | _sem vídeo confirmado_ | |
-| math.m08.t02 Domínio, contradomínio e imagem | principal | DOMÍNIO, CONTRADOMÍNIO e IMAGEM DA FUNÇÃO \| RÁPIDO e FÁCIL (`GkuG8xZrYbs`) | sandrocuriodicasdemat |
-|  | complementar | DOMÍNIO, CONTRADOMÍNIO e IMAGEM DA FUNÇÃO \Prof. Gis/ - AULA 8 (`JBs07Iik6DQ`) | Giscomgiz |
-|  | complementar | Funções: Domínio, Contradomínio e Conjunto Imagem (Aula 2 de 15) (`G3zjNRYbDv8`) | professorferretto |
-|  | complementar | FUNÇÃO MODULAR: DOMÍNIO, IMAGEM E GRÁFICOS (`AkC2YWGldWg`) | Giscomgiz |
+| math.m13.t01 Ponto, reta, segmento e ângulo | principal | PONTO, RETA E PLANO \| ELEMENTOS PRIMITIVOS DA GEOMETRIA \| \Prof. Gis/ (`Xe3ijQG5mtQ`) | Giscomgiz |
+|  | complementar | RETA, SEMIRRETA E SEGMENTO DE RETA \Prof. Gis/ (`FG0lcfR6-Cg`) | Giscomgiz |
+| math.m13.t02 Retas paralelas e transversais | principal | Retas paralelas cortadas por transversais (`Ldr_uuJo4Uk`) | sandrocuriodicasdemat |
+|  | complementar | TEOREMA DE TALES EXERCÍCIOS  \| RETAS PARALELAS CORTADAS POR TRANSVERSAIS. \Prof. Gis/ (`byrefiSZw0k`) | Giscomgiz |
+|  | complementar | RETAS PARALELAS CORTADAS POR TRANSVERSAIS \| RÁPIDO e FÁCIL  (`8xOm-HKgljQ`) | sandrocuriodicasdemat |
+| math.m13.t03 Triângulos e classificação | principal | CLASSIFICAÇÃO dos TRIÂNGULOS quanto às medidas dos LADOS e ÂNGULOS \| Matemática Básica \| #04 (`Ka3GluTldeY`) | Giscomgiz |
+|  | complementar | Geometria Plana: Classificação dos Triângulos (Aula 6) (`3x920GHyF4g`) | professorferretto |
+| math.m13.t04 Soma dos ângulos | principal | ÂNGULOS NO POLÍGONOS \| SOMA DOS ÂNGULOS INTERNOS DE UM POLÍGONO CONVEXO \| #06 (`4ZD2_JuSbRc`) | Giscomgiz |
+|  | complementar | ÂNGULOS NO TRIÂNGULO - SOMA DOS ÂNGULOS INTERNOS DE UM TRIÂNGULO (`-6MYOpNQdGQ`) | Giscomgiz |
+|  | complementar | ÂNGULOS NO TRIÂNGULO - SOMA DOS ÂNGULOS INTERNOS DE UM TRIÂNGULO  \Prof. Gis/ (`KzzrV8zVShA`) | Giscomgiz |
+|  | complementar | ÂNGULOS NO TRIÂNGULO - SOMA DOS ÂNGULOS INTERNOS DE UM TRIÂNGULO \| ÂNGULOS INTERNOS \| #05 (`mKalmiok3xs`) | Giscomgiz |
+| math.m13.t06 Teorema de Tales | principal | SEMELHANÇA DE TRIÂNGULOS \| RAZÃO DE SEMELHANÇA \| TEOREMA DE TALES  \| 9º ano - \Pof. Gis/ (`TeKvhnJgNYU`) | Giscomgiz |
+|  | complementar | Geometria Plana: Teorema de Tales (Aula 13) (`MQw2524ZZcU`) | professorferretto |
+|  | complementar | TEOREMA DE TALES (`RKegZ1TiO28`) | Giscomgiz |
+|  | complementar | TEOREMA DE TALES EXERCÍCIOS  \| RETAS PARALELAS CORTADAS POR TRANSVERSAIS. \Prof. Gis/ (`byrefiSZw0k`) | Giscomgiz |
+| math.m13.t05 Congruência e semelhança | principal | CASOS DE CONGRUÊNCIA DE TRIÂNGULOS (`C0BAP_2eeaA`) | Giscomgiz |
+|  | complementar | COMO FAZER SEMELHANÇA DE TRIÂNGULOS (`enKCHremHN8`) | sandrocuriodicasdemat |
+|  | complementar | CONGRUÊNCIA DE TRIÂNGULOS \| RÁPIDO e FÁCIL  (`G_9XuPrIo_M`) | sandrocuriodicasdemat |
+|  | complementar | SEMELHANÇA DE TRIÂNGULOS \| FÁCIL E RÁPIDO  (`JBP0ryUtJmg`) | sandrocuriodicasdemat |
+|  | aprofundamento | Pura SEMELHANÇA DE TRIÂNGULOS! Lindo Desafio! (`JaxzXZJ8tzo`) | UniversoMilitares |
+| math.m13.t07 Teorema de Pitágoras | principal | O Felipe Neto fez um tweet sobre nunca ter usado o Teorema de Pitágoras pra nada! (`vmpT7AXwwy4`) | UniversoNarrado |
+|  | complementar | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| Teorema de Pitágoras e Fórmulas (`2DZ6xMVC60I`) | umbertomann |
+|  | complementar | Teorema de Pitágoras (`Tq3XOB7Amcc`) | sandrocuriodicasdemat |
+|  | complementar | TEOREMA DE PITÁGORAS \| FÓrmula teorema de Pitágoras   \Prof. Gis/ MATEMÁTICA (`RxfPjqXx-g0`) | Giscomgiz |
+| math.m13.t08 Relações métricas do triângulo retângulo | principal | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`mFszQZAke7o`) | Giscomgiz |
+|  | complementar | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| RÁPIDO E FÁCIL (`nR12SF_erRQ`) | sandrocuriodicasdemat |
+|  | complementar | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| Teorema de Pitágoras e Fórmulas (`2DZ6xMVC60I`) | umbertomann |
+|  | complementar | Relações Métricas no Triângulo Retângulo I Geometria (`TTfajm-aQ1s`) | sandrocuriodicasdemat |
+| math.m14.t01 Quadriláteros e polígonos | principal | POLÍGONOS - APRENDA RÁPIDO (`Kgh93SCaJPw`) | Giscomgiz |
+|  | complementar | QUADRILÁTEROS \| APRENDA EM 9 MINUTOS  (`m2owI8HeAjY`) | sandrocuriodicasdemat |
+|  | complementar | Calculando área de círculo com polígonos inscritos e circunscritos (`zObNn4vFy14`) | UniversoNarrado |
+|  | complementar | Geometria na OBM! Ângulos de um POLÍGONO! (`a0sl1_eF7Xk`) | UniversoMilitares |
+|  | aprofundamento | Quadrilátero - Desafio de Geometria (`T7aMJJ-YDvw`) | UniversoMilitares |
+| math.m14.t02 Polígonos regulares | principal | ÂNGULO CENTRAL NOS POLÍGONOS REGULARES (`RTECtV8mULg`) | Giscomgiz |
+|  | complementar | POLÍGONOS REGULARES CIRCUNSCRITO \| FÁCIL e RÁPIDO  (`jTlJViKihsU`) | sandrocuriodicasdemat |
+|  | complementar | POLÍGONOS REGULARES INSCRITOS NA CIRCUNFERÊNCIA \| RÁPIDO e FÁCIL  (`lNbNjWpXtJM`) | sandrocuriodicasdemat |
+| math.m14.t03 Perímetro e áreas | principal | Ce manja o MOTIVO da área do triângulo ser BASExALTURA/2, ou só decorou…? (`B8AlGge2ZRc`) | UniversoNarrado |
+|  | complementar | FÓRMULA DE HERON \| CALCULAR ÁREA DE TRIÂNGULO FÓRMULA DE HERON \| (`9h6c6RoI73E`) | Giscomgiz |
+|  | complementar | FÓRMULA DE HERON \| RADICAL DE HERON \| ÁREA DO TRIÂNGULO  (`_70-D5JsxRM`) | sandrocuriodicasdemat |
+|  | aprofundamento | Como calcular a área de triângulo - Do Nível ENEM ao MILITAR (`Hz5n9tcXmg0`) | UniversoMilitares |
+| math.m14.t04 Triângulo e fórmula de Heron (aprofundamento) | principal | FÓRMULA DE HERON \| CALCULAR ÁREA DE TRIÂNGULO FÓRMULA DE HERON \| (`9h6c6RoI73E`) | Giscomgiz |
+|  | complementar | FÓRMULA DE HERON \| RADICAL DE HERON \| ÁREA DO TRIÂNGULO  (`_70-D5JsxRM`) | sandrocuriodicasdemat |
+| math.m14.t05 Circunferência e círculo | principal | CIRCUNFERÊNCIA E CÍRCULO \| RÁPIDO e FÁCIL  (`ZJvkD2zEFVQ`) | sandrocuriodicasdemat |
+|  | complementar | CÍRCULO E CIRCUNFERÊNCIA (`kf2lvyoQ9oc`) | Giscomgiz |
+|  | complementar | Calculando área de círculo com polígonos inscritos e circunscritos (`zObNn4vFy14`) | UniversoNarrado |
+|  | complementar | Geometria Plana: Área do Círculo e Setor Circular (Aula 26) (`oaN_ui6K2w4`) | professorferretto |
+| math.m14.t07 Ângulo inscrito e central | principal | ÂNGULO CENTRAL E ÂNGULO INSCRITO 8º ANO (`0mg1ghtyneo`) | Giscomgiz |
+|  | complementar | ÂNGULO CENTRAL E INSCRITO \| ÂNGULOS NA CIRCUNFERÊNCIA \| (`H06B-VG2i3g`) | Giscomgiz |
+|  | complementar | ÂNGULO CENTRAL E INSCRITO \| ÂNGULOS NA CIRCUNFERÊNCIA \| (`IvX45J9akj0`) | Giscomgiz |
+|  | complementar | ÂNGULO CENTRAL E ÂNGULO INSCRITO EXERCÍCIOS PARA PRATICAR 🚀 (`2iEjtAtcjJg`) | Giscomgiz |
+| math.m14.t06 Arcos, setores e coroas | principal | ÁREA DO CÍRCULO \| COROA CIRCULAR \| SETOR E SEGMENTO (`h1H1yjMRazg`) | sandrocuriodicasdemat |
+|  | complementar | ÁREA DA COROA CIRCULAR (`E8KPG5eiWE4`) | Giscomgiz |
+|  | complementar | Coroa Circular - Geometria Plana (`uYjhozCzGbI`) | professorferretto |
+|  | complementar | Área da Coroa Circular (`bl4G29ePCIs`) | sandrocuriodicasdemat |
+| math.m14.t08 Tangência e relações geométricas | principal | RELAÇÕES MÉTRICAS NA CIRCUNFERÊNCIA \| FÁCIL e RÁPIDO  (`cWfijhjOjxI`) | sandrocuriodicasdemat |
+|  | complementar | Relações métricas na circunferência \| Geometria analítica (`b1tzERE3owg`) | Giscomgiz |
+| math.m14.t09 Simetria, rotação e translação | — | _sem vídeo confirmado_ | |
+| math.m24.t01 Proporção + geometria | principal | SEMELHANÇA DE TRIÂNGULOS \| RAZÃO DE SEMELHANÇA \| TEOREMA DE TALES  \| 9º ano - \Pof. Gis/ (`TeKvhnJgNYU`) | Giscomgiz |
+|  | complementar | Geometria Plana: Teorema de Tales (Aula 13) (`MQw2524ZZcU`) | professorferretto |
+|  | complementar | COMO FAZER SEMELHANÇA DE TRIÂNGULOS (`enKCHremHN8`) | sandrocuriodicasdemat |
+|  | complementar | TEOREMA DE TALES (`RKegZ1TiO28`) | Giscomgiz |
+|  | aprofundamento | Pura SEMELHANÇA DE TRIÂNGULOS! Lindo Desafio! (`JaxzXZJ8tzo`) | UniversoMilitares |
+| math.m18.t02 Tabelas e gráficos | principal | GRÁFICOS ESTATÍSTICOS \| ESTATÍSTICA (`GDEkkbwvhNg`) | sandrocuriodicasdemat |
+| math.m18.t01 Leitura de distribuição de frequência | principal | FREQUÊNCIA ABSOLUTA E  FREQUÊNCIA RELATIVA (`8D1lcpo8TMQ`) | Giscomgiz |
+| math.m18.t03 Média simples e ponderada | principal | MÉDIA ARITMÉTICA e MÉDIA PONDERADA \| EM 3 MINUTOS (`nRxl0WUplf4`) | sandrocuriodicasdemat |
+|  | complementar | Como o governo te rouba (a prova matemática por meio de médias geométricas e aritméticas) (`A4oDR7sER_g`) | UniversoNarrado |
+|  | complementar | Matemática Básica - Aula 31 - Média Aritmética (`2sRWaVJh7_o`) | professorferretto |
+|  | complementar | MÉDIA ARITMÉTICA (`pbNmpKerRIg`) | Giscomgiz |
+| math.m18.t04 Mediana e moda | principal | MÉDIA ARITMÉTICA SIMPLES \| MEDIANA E MODA \|  \Prof. Gis/ (`wMjNqebDLu4`) | Giscomgiz |
+|  | complementar | ESTATÍSTICA  \| Média \| Moda \| Mediana I Desvio Padrão (`mSk2vjGXA90`) | sandrocuriodicasdemat |
+|  | complementar | Média, moda e mediana no ENEM! (`FzDoonoRjuw`) | MétodoQuestiona |
+|  | complementar | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) | sandrocuriodicasdemat |
+| math.m18.t05 Amplitude | principal | AMPLITUDE ESTATÍSTICA \| MEDIDA DE DISPERSÃO \| (`mV_d_KejL8s`) | Giscomgiz |
+| math.m18.t06 Quartis e interpretação | — | _sem vídeo confirmado_ | |
+| math.m18.t07 Variância e desvio padrão | principal | VARIÂNCIA e DESVIO PADRÃO \| FÁCIL e RÁPIDO  (`JEwd0Vlqapo`) | sandrocuriodicasdemat |
+|  | complementar | ESTATÍSTICA  \| Média \| Moda \| Mediana I Desvio Padrão (`mSk2vjGXA90`) | sandrocuriodicasdemat |
+| math.m18.t08 Identificação de gráficos enganosos | principal | COMO IDENTIFICAR ERROS E MANIPULAÇÕES NOS GRÁFICOS? 9º ANO (`_NcEIiX4Sqc`) | Giscomgiz |
+| math.m01.t15 Noções de conjuntos (união, interseção, Venn) | principal | CONJUNTOS \| DIAGRAMA DE VENN \| RÁPIDO E FÁCIL  (`qEDnZzzks7Q`) | sandrocuriodicasdemat |
+| math.m25.t07 Raciocínio lógico (proposições e conectivos) | — | _sem vídeo confirmado_ | |
 | math.m08.t03 Pares ordenados | principal | PLANO CARTESIANO \| PRODUTO CARTESIANO \| RÁPIDO e FÁCIL \|  (`Vg8yTl0WvKc`) | sandrocuriodicasdemat |
 | math.m08.t04 Plano cartesiano | principal | PLANO CARTESIANO  \| Aprenda de uma forma diferente \Prof. Gis/ (`EAeTBeEHSD4`) | Giscomgiz |
 |  | complementar | DISTÂNCIA ENTRE DOIS PONTOS \| Plano Cartesiano \| Geometria Analítica (`XRJvcU4TfDM`) | sandrocuriodicasdemat |
 |  | complementar | Funções: Noções Básicas de Plano Cartesiano (Aula 4 de 15) (`iC4q1AGeN5A`) | professorferretto |
 |  | complementar | PLANO CARTESIANO - APRENDA COM EXERCÍCIOS \Prof. Gis/ (`Kpn82kN5zHE`) | Giscomgiz |
+| math.m08.t01 Conceito de função | — | _sem vídeo confirmado_ | |
+| math.m08.t02 Domínio, contradomínio e imagem | principal | DOMÍNIO, CONTRADOMÍNIO e IMAGEM DA FUNÇÃO \| RÁPIDO e FÁCIL (`GkuG8xZrYbs`) | sandrocuriodicasdemat |
+|  | complementar | DOMÍNIO, CONTRADOMÍNIO e IMAGEM DA FUNÇÃO \Prof. Gis/ - AULA 8 (`JBs07Iik6DQ`) | Giscomgiz |
+|  | complementar | Funções: Domínio, Contradomínio e Conjunto Imagem (Aula 2 de 15) (`G3zjNRYbDv8`) | professorferretto |
+|  | complementar | FUNÇÃO MODULAR: DOMÍNIO, IMAGEM E GRÁFICOS (`AkC2YWGldWg`) | Giscomgiz |
 | math.m08.t05 Gráfico e tabela | principal | Como construir o gráfico da função de 1º grau 🤯 (`9U3rkjaVp7I`) | sandrocuriodicasdemat |
 |  | complementar | FUNÇÃO EXPONENCIAL - GRÁFICO (`fhg7IP_bIJI`) | Giscomgiz |
 |  | complementar | Você sabe como funciona o gráfico da função Seno? (`RXOe_wIFf0c`) | UniversoNarrado |
 |  | complementar | Função do Primeiro Grau (Função Afim): Gráfico (Aula 4 de 9) (`2KWDWpmDZwQ`) | professorferretto |
-| math.m08.t06 Crescimento e decrescimento | principal | FUNÇÃO CRESCENTE, DECRESCENTE E CONSTANTE \Prof. Gis/ - AULA 9 (`RJcmnD0ZZ1Y`) | Giscomgiz |
-| math.m08.t07 Taxa de variação | principal | Função do Primeiro Grau (Função Afim): Coeficiente Angular e Coeficiente Linear (Aula 5 de 9) (`xDTd2a4NJ40`) | professorferretto |
-|  | complementar | COEFICIENTE ANGULAR DA RETA - GEOMETRIA ANALÍTICA (`7EEl-dBc8II`) | Giscomgiz |
-|  | complementar | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) | umbertomann |
 | math.m08.t08 Zeros e interceptos | principal | RAIZ OU ZERO DA FUNÇÃO AFIM \| PRIMEIRO 1º GRAU \| RESUMÃO (`PNRniV3gtmk`) | Giscomgiz |
 |  | complementar | ZERO DA FUNÇÃO \| RAIZ DA FUNÇÃO \| AFIM ou 1º GRAU (`3jE9VAIyI30`) | sandrocuriodicasdemat |
 |  | complementar | Função do Primeiro Grau (Função Afim): Zero ou Raiz da Função (Aula 8 de 9) (`PgOLmJ00KPQ`) | professorferretto |
 |  | complementar | Função do Segundo Grau (Função Quadrática): Zeros, Raízes e Fórmula de Bhaskara (Aula 2 de 9) (`CNqeTO2tCuI`) | professorferretto |
-| math.m08.t09 Composição e função inversa (quando pertinente) | principal | FUNÇÃO COMPOSTA (`OqNcQoJEWNU`) | Giscomgiz |
-|  | complementar | FUNÇÃO INVERSA \| RÁPIDO E FÁCIL (`kROKvsKLxKk`) | sandrocuriodicasdemat |
-|  | complementar | Produto de funções VS composição de funções (`qUn9SpP-8Vk`) | UniversoNarrado |
+| math.m08.t06 Crescimento e decrescimento | principal | FUNÇÃO CRESCENTE, DECRESCENTE E CONSTANTE \Prof. Gis/ - AULA 9 (`RJcmnD0ZZ1Y`) | Giscomgiz |
+| math.m08.t07 Taxa de variação | principal | Função do Primeiro Grau (Função Afim): Coeficiente Angular e Coeficiente Linear (Aula 5 de 9) (`xDTd2a4NJ40`) | professorferretto |
+|  | complementar | COEFICIENTE ANGULAR DA RETA - GEOMETRIA ANALÍTICA (`7EEl-dBc8II`) | Giscomgiz |
+|  | complementar | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) | umbertomann |
 | math.m09.t01 Coeficientes angular e linear | principal | Função do Primeiro Grau (Função Afim): Coeficiente Angular e Coeficiente Linear (Aula 5 de 9) (`xDTd2a4NJ40`) | professorferretto |
 |  | complementar | COEFICIENTE ANGULAR DA RETA - GEOMETRIA ANALÍTICA (`7EEl-dBc8II`) | Giscomgiz |
 |  | complementar | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) | umbertomann |
@@ -288,6 +347,24 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m10.t06 Problemas de área/otimização | principal | Função do Segundo Grau (Função Quadrática) - Coordenadas do Vértice - Valor Máximo (`9Ovd2Pvx42I`) | sandrocuriodicasdemat |
 | math.m10.t07 Modelagem de trajetórias | principal | Distância percorrida no lançamento oblíquo (comprimento da parábola) (`mEHX_5kXatI`) | UniversoMilitares |
 |  | aprofundamento | LANÇAMENTO OBLÍQUO E CONSERVAÇÃO DA QUANTIDADE DE MOVIMENTO \| FÍSICA MILITARES (`14TVfC2kxJo`) | UniversoNarrado |
+| math.m07.t08 Inequações quadráticas | principal | Inequação do Segundo Grau: Conceitos Iniciais (Aula 1 de 4) (`UKgRWYwrzd0`) | professorferretto |
+|  | complementar | FÁCIL e RÁPIDO \| APRENDA INEQUAÇÃO DO 2º GRAU (`50YYFWPec0Y`) | sandrocuriodicasdemat |
+|  | complementar | SISTEMA DE INEQUAÇÕES DO 2º GRAU - AULA COMPLETA. (`tYj2DoLWV-Y`) | Giscomgiz |
+|  | complementar | Inequação do Segundo Grau: Inequações Simultâneas (Aula 2 de 4) (`C50Um6OjmTg`) | professorferretto |
+| math.m22.t02 Valor absoluto e módulo | principal | MÓDULO OU VALOR ABSOLUTO  \Prof. Gis/ (`gQmFpa7OAJo`) | Giscomgiz |
+|  | complementar | EP.03 \| Função Pares, Ímpares e Função Modular (`Kvh1tmDJA34`) | UniversoNarrado |
+|  | complementar | EQUAÇÃO MODULAR \| FUNÇÃO MODULAR \| RÁPIDO e FÁCIL  (`PdKDZC7mBYc`) | sandrocuriodicasdemat |
+|  | complementar | FUNÇÃO MODULAR \| RÁPIDO e FÁCIL  (`l4cezu2Z35U`) | sandrocuriodicasdemat |
+|  | aprofundamento | A questão mais ENJOADA da AFA 2025/2026 - Função Modular (`HH7FHiIBVpo`) | UniversoMilitares |
+| math.m22.t01 Funções definidas por partes | — | _sem vídeo confirmado_ | |
+| math.m25.t05 Equações modulares | principal | APRENDA EQUAÇÃO MODULAR \| FÁCIL E RÁPIDO  (`UZZu5IteNm8`) | sandrocuriodicasdemat |
+|  | complementar | EQUAÇÃO MODULAR (`RmciQNnYxLY`) | Giscomgiz |
+|  | complementar | EQUAÇÃO MODULAR \| FUNÇÃO MODULAR \| RÁPIDO e FÁCIL  (`PdKDZC7mBYc`) | sandrocuriodicasdemat |
+| math.m22.t03 Relação entre gráficos e fórmulas | principal | Equação Geral da Reta: Fórmula, Gráfico e Exercícios Resolvidos \| Geometria Analítica (`5WeIHwhyDJA`) | Giscomgiz |
+| math.m22.t04 Otimização contextualizada | principal | FERMAT e o problema de OTIMIZAÇÃO \| Matemática - funções, geometria espacial e máximos (`TLh9zNdxpbs`) | UniversoNarrado |
+| math.m08.t09 Composição e função inversa (quando pertinente) | principal | FUNÇÃO COMPOSTA (`OqNcQoJEWNU`) | Giscomgiz |
+|  | complementar | FUNÇÃO INVERSA \| RÁPIDO E FÁCIL (`kROKvsKLxKk`) | sandrocuriodicasdemat |
+|  | complementar | Produto de funções VS composição de funções (`qUn9SpP-8Vk`) | UniversoNarrado |
 | math.m11.t01 Crescimento e decaimento exponencial | principal | Definição da Função Exponencial (`oCmqMy6q8UM`) | professorferretto |
 |  | complementar | FUNÇÃO EXPONENCIAL - GRÁFICO (`fhg7IP_bIJI`) | Giscomgiz |
 |  | complementar | FUNÇÃO EXPONENCIAL \| FÁCIL e RÁPIDO  (`gMGz-dB9few`) | sandrocuriodicasdemat |
@@ -314,6 +391,45 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | complementar | JUROS COMPOSTOS: Definição, Aplicação e Propriedades \| Matemática Básica - Aula 31 (`790S9GR5bWU`) | professorferretto |
 |  | complementar | JUROS COMPOSTOS \| MATEMATICA FINANCEIRA (`KHaqyh6xQUk`) | Giscomgiz |
 |  | complementar | Resolução do ENEM 2017 (Matemática) - Empréstimo a Juros Compostos \| Questão 1/45 (`hddweu-qSBM`) | umbertomann |
+| math.m22.t07 Comparação de crescimento linear e exponencial | principal | Definição da Função Exponencial (`oCmqMy6q8UM`) | professorferretto |
+|  | complementar | FUNÇÃO EXPONENCIAL - GRÁFICO (`fhg7IP_bIJI`) | Giscomgiz |
+|  | complementar | FUNÇÃO EXPONENCIAL \| FÁCIL e RÁPIDO  (`gMGz-dB9few`) | sandrocuriodicasdemat |
+|  | complementar | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) | UniversoMilitares |
+| math.m22.t06 Modelos não lineares | principal | FUNÇÃO EXPONENCIAL - EXERCÍCIOS CONTEXTUALIZADOS (`uHnfaNWJdjw`) | Giscomgiz |
+| math.m22.t05 Composição de modelos | principal | FUNÇÃO COMPOSTA (`OqNcQoJEWNU`) | Giscomgiz |
+|  | complementar | Produto de funções VS composição de funções (`qUn9SpP-8Vk`) | UniversoNarrado |
+| math.m15.t01 Seno, cosseno e tangente no triângulo retângulo | principal | SENO, COSSENO e TANGENTE NO TRIÂNGULO RETÂNGULO (`4dqxauw3ZRo`) | sandrocuriodicasdemat |
+|  | complementar | SENO, COSSENO E TANGENTE - TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`D-E_A04ReTE`) | Giscomgiz |
+|  | complementar | Razões Trigonométricas no Triângulo Retângulo \| Trigonometria (`LOnH2gYclsI`) | UniversoNarrado |
+|  | complementar | Razões Trigonométricas em Função da Tangente do Arco Metade \| Trigonometria (`638-Cyo-xcU`) | UniversoMilitares |
+| math.m15.t02 Ângulos notáveis | principal | Ângulos Notáveis \| Trigonometria (`B6xUqq3BO0I`) | UniversoNarrado |
+|  | complementar | TABELA TRIGONOMÉTRICA - ÂNGULOS NOTÁVEIS  SENO, COSSENO E TANGENTE EXERCÍCIOS\|  \Prof. Gis/ (`3sJwHnMuPr0`) | Giscomgiz |
+|  | complementar | Ângulos notáveis sem depender de musiquinha (`DE4jfG2_zfs`) | UniversoNarrado |
+| math.m15.t03 Lei dos senos | principal | LEI DOS SENOS \| TEOREMA DOS SENOS (`9ngYXYmcZw8`) | Giscomgiz |
+|  | complementar | APRENDA COM 1 EXERCÍCIO \| LEI DOS SENOS (`Vp3gI7r1pUQ`) | sandrocuriodicasdemat |
+|  | complementar | Lei dos SENOS (Aula de MATEMÁTICA) \| Demonstração, Explicação e Exercícios (`-aqfFvg49zs`) | UniversoNarrado |
+|  | complementar | Lei dos Senos e Regra de Chió numa questão só (`0FhllteBZ10`) | UniversoMilitares |
+|  | aprofundamento | Desafio GEOM. PLANA! - Relação Métrica + Lei dos Cossenos (`_8_V_H8MtPY`) | UniversoMilitares |
+| math.m15.t04 Lei dos cossenos | principal | A LEI DOS COSSENOS! (AULA COMPLETA) (`CtOonrVQqbQ`) | UniversoNarrado |
+|  | complementar | LEI DOS COSSENOS \| Fórmula e resolução de exercícios (`TUBEkA-lGPU`) | Giscomgiz |
+|  | complementar | Você tem brio para entender essa demonstração da lei dos Cossenos que o Engenheirão preparou? (`qabYtowO30c`) | UniversoMilitares |
+|  | complementar | Você sabe qual o significado geométrico por trás da Lei dos Cossenos? (`sQW4z9ppfuc`) | UniversoNarrado |
+|  | aprofundamento | Desafio GEOM. PLANA! - Relação Métrica + Lei dos Cossenos (`_8_V_H8MtPY`) | UniversoMilitares |
+| math.m15.t07 Graus e radianos | principal | Conversão de Unidades: Graus e Radianos \| Trigonometria (`ria4I6pTlEI`) | UniversoNarrado |
+|  | complementar | Conversão de Unidades: Graus e Radianos: Exemplo 01 \| Trigonometria (`xaMu-IHHTDw`) | UniversoNarrado |
+| math.m15.t05 Ciclo trigonométrico (noções) | principal | Introdução ao Ciclo Trigonométrico \| Trigonometria (`GlgXTWP1HoM`) | UniversoNarrado |
+|  | complementar | O CICLO TRIGONOMÉTRICO (2/5) - Arcos negativos e côngruos \| EXATAS EXATAS (Aula 2) (`7Yu5XmLNV_U`) | umbertomann |
+| math.m15.t06 Funções seno e cosseno | principal | FUNÇÕES PERIÓDICAS (SENO) - Trigonometria \| Exatas Exatas (`OZb2bXxlJFY`) | umbertomann |
+|  | complementar | FUNÇÃO SENO \| RÁPIDO E FÁCIL (`FwTbL4hewlY`) | sandrocuriodicasdemat |
+|  | complementar | Você sabe como funciona o gráfico da função Seno? (`RXOe_wIFf0c`) | UniversoNarrado |
+|  | complementar | Funções Trigonométricas ➡️ Como encontrar o valor máximo, mínimo e período (`SEMobWoJz0Q`) | professorferretto |
+| math.m15.t08 Interpretação de fenômenos periódicos | principal | Funções Trigonométricas ➡️ Como encontrar o valor máximo, mínimo e período (`SEMobWoJz0Q`) | professorferretto |
+|  | complementar | FUNÇÕES PERIÓDICAS (SENO) - Trigonometria \| Exatas Exatas (`OZb2bXxlJFY`) | umbertomann |
+| math.m25.t04 Identidades trigonométricas básicas | principal | Foi aqui que pediram pra ver de onde vem a Relação Fundamental da Trigonometria…? 🪖 (`bC-ZSXs8hCQ`) | UniversoNarrado |
+|  | complementar | Relação Fundamental da Trigonometria \| Trigonometria: Aula 03 (`lHuB0CBNNm0`) | professorferretto |
+|  | complementar | IDENTIDADES TRIGONOMÉTRICAS (SENO, COSSENO E TANGENTE) \| Exatas Exatas (`gdRDhev7Uyo`) | umbertomann |
+|  | complementar | RELAÇÃO FUNDAMENTAL DA TRIGONOMETRIA - DEMONSTRAÇÃO E EXERCÍCIOS (`DLAI0CAJn6E`) | Giscomgiz |
+| math.m24.t05 Trigonometria + topografia | — | _sem vídeo confirmado_ | |
 | math.m12.t01 Padrões e sequências | principal | SEQUÊNCIAS NUMÉRICAS - SEQUÊNCIA RECURSIVA E NÃO RECURSIVA \| MATEMÁTICA BÁSICA (`mE6_YVkTDr0`) | Giscomgiz |
 |  | complementar | SEQUÊNCIA NUMÉRICA #matematica (`rIDYwb5mAC4`) | Giscomgiz |
 | math.m12.t02 PA e termo geral | principal | P.A - PROGRESSÃO ARITMÉTICA AULA 01 \Prof. Gis/ Termos e Razão de uma PA (`waIXJzREyw8`) | Giscomgiz |
@@ -339,155 +455,44 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | aprofundamento | Progressão Geométrica: Só exercícios MILITARES (`WAW5CBvYIPE`) | UniversoMilitares |
 | math.m12.t07 Sequências recorrentes simples | principal | Sequência Fibonacci aparece DO NADA! (`wjcBsEd-ogE`) | UniversoNarrado |
 |  | complementar | SEQUÊNCIAS NUMÉRICAS - SEQUÊNCIA RECURSIVA E NÃO RECURSIVA \| MATEMÁTICA BÁSICA (`mE6_YVkTDr0`) | Giscomgiz |
+| math.m03.t07 Juros simples | principal | JUROS SIMPLES E COMPOSTOS (MATEMÁTICA FINANCEIRA) \| Mestres do ENEM (`rvy_6JExnrw`) | umbertomann |
+|  | complementar | JUROS SIMPLES E COMPOSTOS: A DIFERENÇA QUE VOCÊ PRECISA SABER 🚀 (`o8uvnk7Flt8`) | Giscomgiz |
+| math.m03.t08 Juros compostos | principal | APRENDA JUROS COMPOSTOS EM 8 MINUTOS (`ZMsieXqXwMg`) | sandrocuriodicasdemat |
+|  | complementar | JUROS COMPOSTOS: Definição, Aplicação e Propriedades \| Matemática Básica - Aula 31 (`790S9GR5bWU`) | professorferretto |
+|  | complementar | JUROS COMPOSTOS \| MATEMATICA FINANCEIRA (`KHaqyh6xQUk`) | Giscomgiz |
+|  | complementar | Resolução do ENEM 2017 (Matemática) - Empréstimo a Juros Compostos \| Questão 1/45 (`hddweu-qSBM`) | umbertomann |
+| math.m03.t09 Taxa de juros e inflação | principal | Matemática Financeira 💰 Como calcular taxa de juros? (`5UGpU0lxBY0`) | professorferretto |
 | math.m12.t08 Modelos financeiros | complementar | 😵‍💫 REGRA DE 3 COMPOSTA, FUNÇÕES, LOGARITMO, PA, PG, JUROS!! E GEOMETRIA ANALÍTICA - Mestres do ENEM (`4CqC8IjtL4M`) | umbertomann |
-| math.m13.t01 Ponto, reta, segmento e ângulo | principal | PONTO, RETA E PLANO \| ELEMENTOS PRIMITIVOS DA GEOMETRIA \| \Prof. Gis/ (`Xe3ijQG5mtQ`) | Giscomgiz |
-|  | complementar | RETA, SEMIRRETA E SEGMENTO DE RETA \Prof. Gis/ (`FG0lcfR6-Cg`) | Giscomgiz |
-| math.m13.t02 Retas paralelas e transversais | principal | Retas paralelas cortadas por transversais (`Ldr_uuJo4Uk`) | sandrocuriodicasdemat |
-|  | complementar | TEOREMA DE TALES EXERCÍCIOS  \| RETAS PARALELAS CORTADAS POR TRANSVERSAIS. \Prof. Gis/ (`byrefiSZw0k`) | Giscomgiz |
-|  | complementar | RETAS PARALELAS CORTADAS POR TRANSVERSAIS \| RÁPIDO e FÁCIL  (`8xOm-HKgljQ`) | sandrocuriodicasdemat |
-| math.m13.t03 Triângulos e classificação | principal | CLASSIFICAÇÃO dos TRIÂNGULOS quanto às medidas dos LADOS e ÂNGULOS \| Matemática Básica \| #04 (`Ka3GluTldeY`) | Giscomgiz |
-|  | complementar | Geometria Plana: Classificação dos Triângulos (Aula 6) (`3x920GHyF4g`) | professorferretto |
-| math.m13.t04 Soma dos ângulos | principal | ÂNGULOS NO POLÍGONOS \| SOMA DOS ÂNGULOS INTERNOS DE UM POLÍGONO CONVEXO \| #06 (`4ZD2_JuSbRc`) | Giscomgiz |
-|  | complementar | ÂNGULOS NO TRIÂNGULO - SOMA DOS ÂNGULOS INTERNOS DE UM TRIÂNGULO (`-6MYOpNQdGQ`) | Giscomgiz |
-|  | complementar | ÂNGULOS NO TRIÂNGULO - SOMA DOS ÂNGULOS INTERNOS DE UM TRIÂNGULO  \Prof. Gis/ (`KzzrV8zVShA`) | Giscomgiz |
-|  | complementar | ÂNGULOS NO TRIÂNGULO - SOMA DOS ÂNGULOS INTERNOS DE UM TRIÂNGULO \| ÂNGULOS INTERNOS \| #05 (`mKalmiok3xs`) | Giscomgiz |
-| math.m13.t05 Congruência e semelhança | principal | CASOS DE CONGRUÊNCIA DE TRIÂNGULOS (`C0BAP_2eeaA`) | Giscomgiz |
-|  | complementar | COMO FAZER SEMELHANÇA DE TRIÂNGULOS (`enKCHremHN8`) | sandrocuriodicasdemat |
-|  | complementar | CONGRUÊNCIA DE TRIÂNGULOS \| RÁPIDO e FÁCIL  (`G_9XuPrIo_M`) | sandrocuriodicasdemat |
-|  | complementar | SEMELHANÇA DE TRIÂNGULOS \| FÁCIL E RÁPIDO  (`JBP0ryUtJmg`) | sandrocuriodicasdemat |
-|  | aprofundamento | Pura SEMELHANÇA DE TRIÂNGULOS! Lindo Desafio! (`JaxzXZJ8tzo`) | UniversoMilitares |
-| math.m13.t06 Teorema de Tales | principal | SEMELHANÇA DE TRIÂNGULOS \| RAZÃO DE SEMELHANÇA \| TEOREMA DE TALES  \| 9º ano - \Pof. Gis/ (`TeKvhnJgNYU`) | Giscomgiz |
-|  | complementar | Geometria Plana: Teorema de Tales (Aula 13) (`MQw2524ZZcU`) | professorferretto |
-|  | complementar | TEOREMA DE TALES (`RKegZ1TiO28`) | Giscomgiz |
-|  | complementar | TEOREMA DE TALES EXERCÍCIOS  \| RETAS PARALELAS CORTADAS POR TRANSVERSAIS. \Prof. Gis/ (`byrefiSZw0k`) | Giscomgiz |
-| math.m13.t07 Teorema de Pitágoras | principal | O Felipe Neto fez um tweet sobre nunca ter usado o Teorema de Pitágoras pra nada! (`vmpT7AXwwy4`) | UniversoNarrado |
-|  | complementar | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| Teorema de Pitágoras e Fórmulas (`2DZ6xMVC60I`) | umbertomann |
-|  | complementar | Teorema de Pitágoras (`Tq3XOB7Amcc`) | sandrocuriodicasdemat |
-|  | complementar | TEOREMA DE PITÁGORAS \| FÓrmula teorema de Pitágoras   \Prof. Gis/ MATEMÁTICA (`RxfPjqXx-g0`) | Giscomgiz |
-| math.m13.t08 Relações métricas do triângulo retângulo | principal | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`mFszQZAke7o`) | Giscomgiz |
-|  | complementar | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| RÁPIDO E FÁCIL (`nR12SF_erRQ`) | sandrocuriodicasdemat |
-|  | complementar | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| Teorema de Pitágoras e Fórmulas (`2DZ6xMVC60I`) | umbertomann |
-|  | complementar | Relações Métricas no Triângulo Retângulo I Geometria (`TTfajm-aQ1s`) | sandrocuriodicasdemat |
-| math.m14.t01 Quadriláteros e polígonos | principal | POLÍGONOS - APRENDA RÁPIDO (`Kgh93SCaJPw`) | Giscomgiz |
-|  | complementar | QUADRILÁTEROS \| APRENDA EM 9 MINUTOS  (`m2owI8HeAjY`) | sandrocuriodicasdemat |
-|  | complementar | Calculando área de círculo com polígonos inscritos e circunscritos (`zObNn4vFy14`) | UniversoNarrado |
-|  | complementar | Geometria na OBM! Ângulos de um POLÍGONO! (`a0sl1_eF7Xk`) | UniversoMilitares |
-|  | aprofundamento | Quadrilátero - Desafio de Geometria (`T7aMJJ-YDvw`) | UniversoMilitares |
-| math.m14.t02 Polígonos regulares | principal | ÂNGULO CENTRAL NOS POLÍGONOS REGULARES (`RTECtV8mULg`) | Giscomgiz |
-|  | complementar | POLÍGONOS REGULARES CIRCUNSCRITO \| FÁCIL e RÁPIDO  (`jTlJViKihsU`) | sandrocuriodicasdemat |
-|  | complementar | POLÍGONOS REGULARES INSCRITOS NA CIRCUNFERÊNCIA \| RÁPIDO e FÁCIL  (`lNbNjWpXtJM`) | sandrocuriodicasdemat |
-| math.m14.t03 Perímetro e áreas | principal | Ce manja o MOTIVO da área do triângulo ser BASExALTURA/2, ou só decorou…? (`B8AlGge2ZRc`) | UniversoNarrado |
-|  | complementar | FÓRMULA DE HERON \| CALCULAR ÁREA DE TRIÂNGULO FÓRMULA DE HERON \| (`9h6c6RoI73E`) | Giscomgiz |
-|  | complementar | FÓRMULA DE HERON \| RADICAL DE HERON \| ÁREA DO TRIÂNGULO  (`_70-D5JsxRM`) | sandrocuriodicasdemat |
-|  | aprofundamento | Como calcular a área de triângulo - Do Nível ENEM ao MILITAR (`Hz5n9tcXmg0`) | UniversoMilitares |
-| math.m14.t04 Triângulo e fórmula de Heron (aprofundamento) | principal | FÓRMULA DE HERON \| CALCULAR ÁREA DE TRIÂNGULO FÓRMULA DE HERON \| (`9h6c6RoI73E`) | Giscomgiz |
-|  | complementar | FÓRMULA DE HERON \| RADICAL DE HERON \| ÁREA DO TRIÂNGULO  (`_70-D5JsxRM`) | sandrocuriodicasdemat |
-| math.m14.t05 Circunferência e círculo | principal | CIRCUNFERÊNCIA E CÍRCULO \| RÁPIDO e FÁCIL  (`ZJvkD2zEFVQ`) | sandrocuriodicasdemat |
-|  | complementar | CÍRCULO E CIRCUNFERÊNCIA (`kf2lvyoQ9oc`) | Giscomgiz |
-|  | complementar | Calculando área de círculo com polígonos inscritos e circunscritos (`zObNn4vFy14`) | UniversoNarrado |
-|  | complementar | Geometria Plana: Área do Círculo e Setor Circular (Aula 26) (`oaN_ui6K2w4`) | professorferretto |
-| math.m14.t06 Arcos, setores e coroas | principal | ÁREA DO CÍRCULO \| COROA CIRCULAR \| SETOR E SEGMENTO (`h1H1yjMRazg`) | sandrocuriodicasdemat |
-|  | complementar | ÁREA DA COROA CIRCULAR (`E8KPG5eiWE4`) | Giscomgiz |
-|  | complementar | Coroa Circular - Geometria Plana (`uYjhozCzGbI`) | professorferretto |
-|  | complementar | Área da Coroa Circular (`bl4G29ePCIs`) | sandrocuriodicasdemat |
-| math.m14.t07 Ângulo inscrito e central | principal | ÂNGULO CENTRAL E ÂNGULO INSCRITO 8º ANO (`0mg1ghtyneo`) | Giscomgiz |
-|  | complementar | ÂNGULO CENTRAL E INSCRITO \| ÂNGULOS NA CIRCUNFERÊNCIA \| (`H06B-VG2i3g`) | Giscomgiz |
-|  | complementar | ÂNGULO CENTRAL E INSCRITO \| ÂNGULOS NA CIRCUNFERÊNCIA \| (`IvX45J9akj0`) | Giscomgiz |
-|  | complementar | ÂNGULO CENTRAL E ÂNGULO INSCRITO EXERCÍCIOS PARA PRATICAR 🚀 (`2iEjtAtcjJg`) | Giscomgiz |
-| math.m14.t08 Tangência e relações geométricas | principal | RELAÇÕES MÉTRICAS NA CIRCUNFERÊNCIA \| FÁCIL e RÁPIDO  (`cWfijhjOjxI`) | sandrocuriodicasdemat |
-|  | complementar | Relações métricas na circunferência \| Geometria analítica (`b1tzERE3owg`) | Giscomgiz |
-| math.m14.t09 Simetria, rotação e translação | — | _sem vídeo confirmado_ | |
-| math.m15.t01 Seno, cosseno e tangente no triângulo retângulo | principal | SENO, COSSENO e TANGENTE NO TRIÂNGULO RETÂNGULO (`4dqxauw3ZRo`) | sandrocuriodicasdemat |
-|  | complementar | SENO, COSSENO E TANGENTE - TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`D-E_A04ReTE`) | Giscomgiz |
-|  | complementar | Razões Trigonométricas no Triângulo Retângulo \| Trigonometria (`LOnH2gYclsI`) | UniversoNarrado |
-|  | complementar | Razões Trigonométricas em Função da Tangente do Arco Metade \| Trigonometria (`638-Cyo-xcU`) | UniversoMilitares |
-| math.m15.t02 Ângulos notáveis | principal | Ângulos Notáveis \| Trigonometria (`B6xUqq3BO0I`) | UniversoNarrado |
-|  | complementar | TABELA TRIGONOMÉTRICA - ÂNGULOS NOTÁVEIS  SENO, COSSENO E TANGENTE EXERCÍCIOS\|  \Prof. Gis/ (`3sJwHnMuPr0`) | Giscomgiz |
-|  | complementar | Ângulos notáveis sem depender de musiquinha (`DE4jfG2_zfs`) | UniversoNarrado |
-| math.m15.t03 Lei dos senos | principal | LEI DOS SENOS \| TEOREMA DOS SENOS (`9ngYXYmcZw8`) | Giscomgiz |
-|  | complementar | APRENDA COM 1 EXERCÍCIO \| LEI DOS SENOS (`Vp3gI7r1pUQ`) | sandrocuriodicasdemat |
-|  | complementar | Lei dos SENOS (Aula de MATEMÁTICA) \| Demonstração, Explicação e Exercícios (`-aqfFvg49zs`) | UniversoNarrado |
-|  | complementar | Lei dos Senos e Regra de Chió numa questão só (`0FhllteBZ10`) | UniversoMilitares |
-|  | aprofundamento | Desafio GEOM. PLANA! - Relação Métrica + Lei dos Cossenos (`_8_V_H8MtPY`) | UniversoMilitares |
-| math.m15.t04 Lei dos cossenos | principal | A LEI DOS COSSENOS! (AULA COMPLETA) (`CtOonrVQqbQ`) | UniversoNarrado |
-|  | complementar | LEI DOS COSSENOS \| Fórmula e resolução de exercícios (`TUBEkA-lGPU`) | Giscomgiz |
-|  | complementar | Você tem brio para entender essa demonstração da lei dos Cossenos que o Engenheirão preparou? (`qabYtowO30c`) | UniversoMilitares |
-|  | complementar | Você sabe qual o significado geométrico por trás da Lei dos Cossenos? (`sQW4z9ppfuc`) | UniversoNarrado |
-|  | aprofundamento | Desafio GEOM. PLANA! - Relação Métrica + Lei dos Cossenos (`_8_V_H8MtPY`) | UniversoMilitares |
-| math.m15.t05 Ciclo trigonométrico (noções) | principal | Introdução ao Ciclo Trigonométrico \| Trigonometria (`GlgXTWP1HoM`) | UniversoNarrado |
-|  | complementar | O CICLO TRIGONOMÉTRICO (2/5) - Arcos negativos e côngruos \| EXATAS EXATAS (Aula 2) (`7Yu5XmLNV_U`) | umbertomann |
-| math.m15.t06 Funções seno e cosseno | principal | FUNÇÕES PERIÓDICAS (SENO) - Trigonometria \| Exatas Exatas (`OZb2bXxlJFY`) | umbertomann |
-|  | complementar | FUNÇÃO SENO \| RÁPIDO E FÁCIL (`FwTbL4hewlY`) | sandrocuriodicasdemat |
-|  | complementar | Você sabe como funciona o gráfico da função Seno? (`RXOe_wIFf0c`) | UniversoNarrado |
-|  | complementar | Funções Trigonométricas ➡️ Como encontrar o valor máximo, mínimo e período (`SEMobWoJz0Q`) | professorferretto |
-| math.m15.t07 Graus e radianos | principal | Conversão de Unidades: Graus e Radianos \| Trigonometria (`ria4I6pTlEI`) | UniversoNarrado |
-|  | complementar | Conversão de Unidades: Graus e Radianos: Exemplo 01 \| Trigonometria (`xaMu-IHHTDw`) | UniversoNarrado |
-| math.m15.t08 Interpretação de fenômenos periódicos | principal | Funções Trigonométricas ➡️ Como encontrar o valor máximo, mínimo e período (`SEMobWoJz0Q`) | professorferretto |
-|  | complementar | FUNÇÕES PERIÓDICAS (SENO) - Trigonometria \| Exatas Exatas (`OZb2bXxlJFY`) | umbertomann |
-| math.m16.t01 Prismas e pirâmides | principal | PRISMA E PIRÂMIDES - QUAIS SÃO AS DIFERENÇAS? (`8agtneVekfs`) | Giscomgiz |
-|  | complementar | Prismas e Cilindros - Aula ao Vivo de Matemática 026 (`uV51d1MBKP8`) | UniversoNarrado |
-|  | complementar | PIRÂMIDE REGULAR l FÁCIL e RÁPIDO  (`tiTR_joANO4`) | sandrocuriodicasdemat |
-|  | complementar | Questão ANIMAL envolvendo PRISMAS!! (`Jlr7qPlZRFI`) | UniversoMilitares |
-|  | aprofundamento | ITA também traz Geometria Espacial! Desafio da Pirâmide!!! (`2ydlEpqePn0`) | UniversoMilitares |
-|  | aprofundamento | Volume de Pirâmide - Desafio da FUVEST (`EiEJTTmIRmo`) | UniversoMilitares |
-| math.m16.t02 Cubo e paralelepípedo | principal | CUBO e PARALELEPÍPEDO \| ÁREA, VOLUME e DIAGONAL (`ZFsMQu4dyWo`) | sandrocuriodicasdemat |
-|  | complementar | Cubo e Paralelepípedo \| Geometria Espacial (`y2a_W22VzjY`) | professorferretto |
-|  | complementar | COMO CALCULAR A ÁREA DA SUPERFÍCIE DE UM CUBO \| GEOMETRIA ESPACIAL \| PLANIFICAÇÃO . (`HVaP8akjnaU`) | Giscomgiz |
-|  | complementar | 🟩 Área e Volume de um Cubo: Tudo em 1 Vídeo! (`IKBk-Js_R6s`) | Giscomgiz |
-| math.m16.t03 Cilindros, cones e esferas | principal | Geometria espacial \| Cone \| Cilindro \| Esfera (`yAk1rfh6YaI`) | sandrocuriodicasdemat |
-|  | complementar | Prismas e Cilindros - Aula ao Vivo de Matemática 026 (`uV51d1MBKP8`) | UniversoNarrado |
-|  | complementar | ESFERA - VOLUME DA ESFERA E SUPERFÍCIE DA ESFERA  \| Definição, formulas e exercícios (`U2IglC56Ac0`) | Giscomgiz |
-|  | complementar | ESFERA \| GEOMETRIA ESPACIAL \| FÁCIL e RÁPIDO \|  (`Pk-IOSEQ8sQ`) | sandrocuriodicasdemat |
-| math.m16.t04 Planificações | principal | PLANIFICAÇÃO DE SÓLIDOS GEOMÉTRICOS \Prof. Gis/ (`b31jJ7BKjAE`) | Giscomgiz |
-|  | complementar | COMO CALCULAR A ÁREA DA SUPERFÍCIE DE UM CUBO \| GEOMETRIA ESPACIAL \| PLANIFICAÇÃO . (`HVaP8akjnaU`) | Giscomgiz |
-| math.m16.t05 Área lateral e total | principal | ÁREA DO CILINDRO - ÁREA DA BASE, ÁREA LATERAL e ÁREA TOTAL   \Prof. Gis/ (`Bu0X1_P_O5k`) | Giscomgiz |
-|  | complementar | Cone: Como Calcular Área da Base, Lateral e Total (Resumão) (`dQLa9Qya2OU`) | Giscomgiz |
-|  | complementar | ÁREA TOTAL DA PIRÂMIDE #maths (`eMOjYGz10UU`) | Giscomgiz |
-| math.m16.t06 Volume | principal | VOLUME DO PARALELEPÍPEDO \| GEOMETRIA ESPACIAL (`N79LaXVAxPI`) | Giscomgiz |
-|  | complementar | CUBO: ÁREA E VOLUME (`dXlTcrL1ZI0`) | sandrocuriodicasdemat |
-|  | complementar | ESFERA - VOLUME DA ESFERA E SUPERFÍCIE DA ESFERA  \| Definição, formulas e exercícios (`U2IglC56Ac0`) | Giscomgiz |
-|  | complementar | 🟩 Área e Volume de um Cubo: Tudo em 1 Vídeo! (`IKBk-Js_R6s`) | Giscomgiz |
-|  | aprofundamento | Volume de Pirâmide - Desafio da FUVEST (`EiEJTTmIRmo`) | UniversoMilitares |
-| math.m16.t07 Seções e relações de escala | — | _sem vídeo confirmado_ | |
-| math.m16.t08 Troncos de cone e pirâmide | — | _sem vídeo confirmado_ | |
-| math.m16.t09 Vistas e projeções ortogonais | — | _sem vídeo confirmado_ | |
-| math.m17.t01 Distância entre pontos | principal | DISTÂNCIA ENTRE DOIS PONTOS \| Plano Cartesiano \| Geometria Analítica (`XRJvcU4TfDM`) | sandrocuriodicasdemat |
-|  | complementar | DISTÂNCIA ENTRE DOIS PONTOS \| PLANO CARTESIANO \| GEOMETRIA ANALÍTICA (`C2vQ9pMkvpU`) | Giscomgiz |
-|  | complementar | DISTÂNCIA ENTRE DOIS PONTOS: GEOMETRIA ANALÍTICA (`Qpl3NXubU9E`) | UniversoNarrado |
-| math.m17.t02 Ponto médio | principal | PONTO MÉDIO DE UM SEGMENTO  \| Geometria analítica \|  FÓRMULA E EXERCÍCIOS (`IOAknHCCaE0`) | Giscomgiz |
-| math.m17.t03 Coeficiente angular | principal | COEFICIENTE ANGULAR DA RETA - GEOMETRIA ANALÍTICA (`7EEl-dBc8II`) | Giscomgiz |
-|  | complementar | Função do Primeiro Grau (Função Afim): Coeficiente Angular e Coeficiente Linear (Aula 5 de 9) (`xDTd2a4NJ40`) | professorferretto |
-|  | complementar | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) | umbertomann |
-| math.m17.t04 Retas e equações | principal | EQUAÇÃO REDUZIDA DA RETA - GEOMETRIA ANALÍTICA (`_WAQOcSU2Co`) | Giscomgiz |
-|  | complementar | EQUAÇÃO GERAL DA RETA \| FÁCIL e RÁPIDO  (`j0dU93bKML8`) | sandrocuriodicasdemat |
-|  | complementar | Equação Geral da Reta: Fórmula, Gráfico e Exercícios Resolvidos \| Geometria Analítica (`5WeIHwhyDJA`) | Giscomgiz |
-| math.m17.t05 Paralelismo e perpendicularismo | complementar | RETAS PARALELAS, CONCORRENTES, PERPENDICULARES E COINCIDENTES \Prof. Gis/ (`mP_FYcXKu0U`) | Giscomgiz |
-| math.m17.t06 Interseção de retas | principal | SISTEMA DE EQUAÇÕES - REPRESENTAÇÃO GRÁFICA E CLASSIFICAÇÃO (`eprw_SsxGcg`) | Giscomgiz |
-| math.m17.t07 Circunferência no plano | principal | Equação Geral da Circunferência \| Geometria Analítica (`ItWiSvXxsww`) | sandrocuriodicasdemat |
-|  | complementar | Relações métricas na circunferência \| Geometria analítica (`b1tzERE3owg`) | Giscomgiz |
-|  | complementar | Equação da circunferência 😎 Conseguiu visualizar? (`M2jJzIaPb3c`) | UniversoNarrado |
-|  | complementar | Rápido e Fácil \| EQUAÇÃO REDUZIDA DA CIRCUNFERÊNCIA (`c-FZLWvPepg`) | sandrocuriodicasdemat |
-| math.m17.t08 Área por coordenadas | principal | Áreas e alinhamento de pontos \| Geometria Analítica: Aula 3 (`eXQc-t6_TZs`) | professorferretto |
-| math.m18.t01 Leitura de distribuição de frequência | principal | FREQUÊNCIA ABSOLUTA E  FREQUÊNCIA RELATIVA (`8D1lcpo8TMQ`) | Giscomgiz |
-| math.m18.t02 Tabelas e gráficos | principal | GRÁFICOS ESTATÍSTICOS \| ESTATÍSTICA (`GDEkkbwvhNg`) | sandrocuriodicasdemat |
-| math.m18.t03 Média simples e ponderada | principal | MÉDIA ARITMÉTICA e MÉDIA PONDERADA \| EM 3 MINUTOS (`nRxl0WUplf4`) | sandrocuriodicasdemat |
-|  | complementar | Como o governo te rouba (a prova matemática por meio de médias geométricas e aritméticas) (`A4oDR7sER_g`) | UniversoNarrado |
-|  | complementar | Matemática Básica - Aula 31 - Média Aritmética (`2sRWaVJh7_o`) | professorferretto |
-|  | complementar | MÉDIA ARITMÉTICA (`pbNmpKerRIg`) | Giscomgiz |
-| math.m18.t04 Mediana e moda | principal | MÉDIA ARITMÉTICA SIMPLES \| MEDIANA E MODA \|  \Prof. Gis/ (`wMjNqebDLu4`) | Giscomgiz |
-|  | complementar | ESTATÍSTICA  \| Média \| Moda \| Mediana I Desvio Padrão (`mSk2vjGXA90`) | sandrocuriodicasdemat |
-|  | complementar | Média, moda e mediana no ENEM! (`FzDoonoRjuw`) | MétodoQuestiona |
-|  | complementar | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) | sandrocuriodicasdemat |
-| math.m18.t05 Amplitude | principal | AMPLITUDE ESTATÍSTICA \| MEDIDA DE DISPERSÃO \| (`mV_d_KejL8s`) | Giscomgiz |
-| math.m18.t06 Quartis e interpretação | — | _sem vídeo confirmado_ | |
-| math.m18.t07 Variância e desvio padrão | principal | VARIÂNCIA e DESVIO PADRÃO \| FÁCIL e RÁPIDO  (`JEwd0Vlqapo`) | sandrocuriodicasdemat |
-|  | complementar | ESTATÍSTICA  \| Média \| Moda \| Mediana I Desvio Padrão (`mSk2vjGXA90`) | sandrocuriodicasdemat |
-| math.m18.t08 Identificação de gráficos enganosos | principal | COMO IDENTIFICAR ERROS E MANIPULAÇÕES NOS GRÁFICOS? 9º ANO (`_NcEIiX4Sqc`) | Giscomgiz |
+| math.m21.t01 Capitalização composta | principal | APRENDA JUROS COMPOSTOS EM 8 MINUTOS (`ZMsieXqXwMg`) | sandrocuriodicasdemat |
+|  | complementar | JUROS COMPOSTOS: Definição, Aplicação e Propriedades \| Matemática Básica - Aula 31 (`790S9GR5bWU`) | professorferretto |
+|  | complementar | JUROS COMPOSTOS \| MATEMATICA FINANCEIRA (`KHaqyh6xQUk`) | Giscomgiz |
+|  | complementar | Resolução do ENEM 2017 (Matemática) - Empréstimo a Juros Compostos \| Questão 1/45 (`hddweu-qSBM`) | umbertomann |
+| math.m21.t02 Taxas equivalentes | — | _sem vídeo confirmado_ | |
+| math.m21.t03 Valor presente e futuro | — | _sem vídeo confirmado_ | |
+| math.m21.t04 Parcelamentos e prestações | — | _sem vídeo confirmado_ | |
+| math.m21.t06 Inflação acumulada | principal | Aumentos sucessivos (`rEN-c1LQufc`) | sandrocuriodicasdemat |
+| math.m21.t07 Análise crítica de juros nominais e reais | — | _sem vídeo confirmado_ | |
+| math.m21.t05 Comparação de investimentos | — | _sem vídeo confirmado_ | |
+| math.m24.t03 Função + finanças | — | _sem vídeo confirmado_ | |
+| math.m25.t01 Matrizes e determinantes básicos | principal | MATRIZES \| DESTRAVE EM 10 MINUTOS (`HNpSOOhtqkA`) | sandrocuriodicasdemat |
+|  | complementar | MATRIZES MATEMÁTICA #01 (`kDr1CdPuVXo`) | Giscomgiz |
+|  | complementar | OPERAÇÕES COM MATRIZES (Adição, Subtração e Multiplicação) \| Exatas Exatas (`S2klz6X8e30`) | umbertomann |
+|  | complementar | MULTIPLICAÇÃO DE MATRIZES (`tltAjKa_TVU`) | Giscomgiz |
+|  | aprofundamento | Revisão COMPLETA para a EsPCEx - Funções, Equações e Matrizes - Parte 1/3 (`nHHaWOk9KRQ`) | UniversoMilitares |
+| math.m25.t02 Sistemas lineares por matrizes | — | _sem vídeo confirmado_ | |
 | math.m19.t01 Princípio fundamental da contagem | principal | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) | UniversoNarrado |
 |  | complementar | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) | sandrocuriodicasdemat |
 |  | complementar | PRINCÍPIO FUNDAMENTAL DA CONTAGEM PFC \| ANÁLISE COMBINATÓRIA \| (`xC9RNdce-mg`) | Giscomgiz |
 |  | complementar | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) | Giscomgiz |
+| math.m19.t08 Princípio aditivo e multiplicativo | principal | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) | Giscomgiz |
+|  | complementar | PROBABILIDADE COM PRINCÍPIO MULTIPLICATIVO  (`E_N2b59AolE`) | sandrocuriodicasdemat |
+|  | complementar | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) | UniversoNarrado |
+|  | complementar | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) | sandrocuriodicasdemat |
 | math.m19.t02 Diagramas de árvore | — | _sem vídeo confirmado_ | |
+| math.m19.t09 Fatorial | principal | ❗️❗️FATORIAL ❗️❗️\Prof. Gis/ (`oa03xtQsgU4`) | Giscomgiz |
+|  | complementar | FATORIAL DE UM NÚMERO NATURAL \| FÁCIL e RÁPIDO  (`NZT-EXV21OI`) | sandrocuriodicasdemat |
+|  | complementar | Zero Fatorial é igual a... (`lXc6hH-9Hjw`) | UniversoNarrado |
+|  | aprofundamento | Fatorial - Definição e Simplificações \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`yqAyt1pxDQc`) | UniversoMilitares |
 | math.m19.t03 Permutação simples | principal | APRENDA RÁPIDO \| PERMUTAÇÃO SIMPLES (`jhy6QfHKiXI`) | sandrocuriodicasdemat |
 |  | complementar | PERMUTAÇÃO SIMPLES \| ANÁLISE COMBINATÓRIA \| \Prof. Gis/ (`DZFDUsWTfck`) | Giscomgiz |
 |  | aprofundamento | Permutação Simples \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`PRQpUleWr-4`) | UniversoMilitares |
@@ -508,14 +513,6 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m19.t07 Contagem com restrições | principal | PERMUTAÇÃO CIRCULAR l FÁCIL e RÁPIDO  (`3aa8vML42YE`) | sandrocuriodicasdemat |
 |  | aprofundamento | Permutação Circular \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`-TQ-WhFVxoM`) | UniversoMilitares |
 |  | aprofundamento | Permutação Circular Exercício 01 - ITA \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`tN3RN5IthCQ`) | UniversoMilitares |
-| math.m19.t08 Princípio aditivo e multiplicativo | principal | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) | Giscomgiz |
-|  | complementar | PROBABILIDADE COM PRINCÍPIO MULTIPLICATIVO  (`E_N2b59AolE`) | sandrocuriodicasdemat |
-|  | complementar | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) | UniversoNarrado |
-|  | complementar | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) | sandrocuriodicasdemat |
-| math.m19.t09 Fatorial | principal | ❗️❗️FATORIAL ❗️❗️\Prof. Gis/ (`oa03xtQsgU4`) | Giscomgiz |
-|  | complementar | FATORIAL DE UM NÚMERO NATURAL \| FÁCIL e RÁPIDO  (`NZT-EXV21OI`) | sandrocuriodicasdemat |
-|  | complementar | Zero Fatorial é igual a... (`lXc6hH-9Hjw`) | UniversoNarrado |
-|  | aprofundamento | Fatorial - Definição e Simplificações \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`yqAyt1pxDQc`) | UniversoMilitares |
 | math.m20.t01 Espaço amostral e eventos | principal | Qual a probabilidade do Engenheirão passar um café nesse espaço amostral? (`GpManOlb3dA`) | UniversoMilitares |
 |  | complementar | Eventos Complementares - Dica infalível de Probabilidade (`Vk2onHoRxD8`) | professorferretto |
 | math.m20.t02 Eventos equiprováveis | — | _sem vídeo confirmado_ | |
@@ -532,31 +529,10 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 |  | aprofundamento | Probabilidade - Conceitos Inicial \| Aula de Matemática   Análise Combinatória p: IME:ITA (`fvS5Je30_bg`) | UniversoMilitares |
 | math.m20.t08 Probabilidade de múltiplas etapas | principal | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) | Giscomgiz |
 |  | complementar | PROBABILIDADE COM PRINCÍPIO MULTIPLICATIVO  (`E_N2b59AolE`) | sandrocuriodicasdemat |
-| math.m21.t01 Capitalização composta | principal | APRENDA JUROS COMPOSTOS EM 8 MINUTOS (`ZMsieXqXwMg`) | sandrocuriodicasdemat |
-|  | complementar | JUROS COMPOSTOS: Definição, Aplicação e Propriedades \| Matemática Básica - Aula 31 (`790S9GR5bWU`) | professorferretto |
-|  | complementar | JUROS COMPOSTOS \| MATEMATICA FINANCEIRA (`KHaqyh6xQUk`) | Giscomgiz |
-|  | complementar | Resolução do ENEM 2017 (Matemática) - Empréstimo a Juros Compostos \| Questão 1/45 (`hddweu-qSBM`) | umbertomann |
-| math.m21.t02 Taxas equivalentes | — | _sem vídeo confirmado_ | |
-| math.m21.t03 Valor presente e futuro | — | _sem vídeo confirmado_ | |
-| math.m21.t04 Parcelamentos e prestações | — | _sem vídeo confirmado_ | |
-| math.m21.t05 Comparação de investimentos | — | _sem vídeo confirmado_ | |
-| math.m21.t06 Inflação acumulada | principal | Aumentos sucessivos (`rEN-c1LQufc`) | sandrocuriodicasdemat |
-| math.m21.t07 Análise crítica de juros nominais e reais | — | _sem vídeo confirmado_ | |
-| math.m22.t01 Funções definidas por partes | — | _sem vídeo confirmado_ | |
-| math.m22.t02 Valor absoluto e módulo | principal | MÓDULO OU VALOR ABSOLUTO  \Prof. Gis/ (`gQmFpa7OAJo`) | Giscomgiz |
-|  | complementar | EP.03 \| Função Pares, Ímpares e Função Modular (`Kvh1tmDJA34`) | UniversoNarrado |
-|  | complementar | EQUAÇÃO MODULAR \| FUNÇÃO MODULAR \| RÁPIDO e FÁCIL  (`PdKDZC7mBYc`) | sandrocuriodicasdemat |
-|  | complementar | FUNÇÃO MODULAR \| RÁPIDO e FÁCIL  (`l4cezu2Z35U`) | sandrocuriodicasdemat |
-|  | aprofundamento | A questão mais ENJOADA da AFA 2025/2026 - Função Modular (`HH7FHiIBVpo`) | UniversoMilitares |
-| math.m22.t03 Relação entre gráficos e fórmulas | principal | Equação Geral da Reta: Fórmula, Gráfico e Exercícios Resolvidos \| Geometria Analítica (`5WeIHwhyDJA`) | Giscomgiz |
-| math.m22.t04 Otimização contextualizada | principal | FERMAT e o problema de OTIMIZAÇÃO \| Matemática - funções, geometria espacial e máximos (`TLh9zNdxpbs`) | UniversoNarrado |
-| math.m22.t05 Composição de modelos | principal | FUNÇÃO COMPOSTA (`OqNcQoJEWNU`) | Giscomgiz |
-|  | complementar | Produto de funções VS composição de funções (`qUn9SpP-8Vk`) | UniversoNarrado |
-| math.m22.t06 Modelos não lineares | principal | FUNÇÃO EXPONENCIAL - EXERCÍCIOS CONTEXTUALIZADOS (`uHnfaNWJdjw`) | Giscomgiz |
-| math.m22.t07 Comparação de crescimento linear e exponencial | principal | Definição da Função Exponencial (`oCmqMy6q8UM`) | professorferretto |
-|  | complementar | FUNÇÃO EXPONENCIAL - GRÁFICO (`fhg7IP_bIJI`) | Giscomgiz |
-|  | complementar | FUNÇÃO EXPONENCIAL \| FÁCIL e RÁPIDO  (`gMGz-dB9few`) | sandrocuriodicasdemat |
-|  | complementar | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) | UniversoMilitares |
+| math.m24.t02 Probabilidade + combinatória | principal | REVISÃO DE MATEMÁTICA ENEM: Probabilidade + Análise Combinatória + Estatística (`NsGpDI53HqA`) | umbertomann |
+|  | complementar | Análise Combinatória e Probabilidades: Aula Completa (`ebPR-0u5-Zk`) | UniversoNarrado |
+|  | aprofundamento | Probabilidade - Conceitos Inicial \| Aula de Matemática   Análise Combinatória p: IME:ITA (`fvS5Je30_bg`) | UniversoMilitares |
+|  | aprofundamento | Probabilidade Condicional \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`YKjlusDJRpE`) | UniversoMilitares |
 | math.m23.t01 Amostragem e representatividade | principal | 📊 POPULAÇÃO E AMOSTRA NA ESTATÍSTICA: APRENDA DE VEZ! 📈 (`7FeRixdf02I`) | Giscomgiz |
 | math.m23.t02 Viés amostral | — | _sem vídeo confirmado_ | |
 | math.m23.t03 Correlação e causalidade | — | _sem vídeo confirmado_ | |
@@ -566,42 +542,66 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m23.t07 Distribuição normal (intuição) | — | _sem vídeo confirmado_ | |
 | math.m23.t08 Variabilidade e tomada de decisões | principal | ESTATÍSTICA  \| Média \| Moda \| Mediana I Desvio Padrão (`mSk2vjGXA90`) | sandrocuriodicasdemat |
 |  | complementar | VARIÂNCIA e DESVIO PADRÃO \| FÁCIL e RÁPIDO  (`JEwd0Vlqapo`) | sandrocuriodicasdemat |
-| math.m24.t01 Proporção + geometria | principal | SEMELHANÇA DE TRIÂNGULOS \| RAZÃO DE SEMELHANÇA \| TEOREMA DE TALES  \| 9º ano - \Pof. Gis/ (`TeKvhnJgNYU`) | Giscomgiz |
-|  | complementar | Geometria Plana: Teorema de Tales (Aula 13) (`MQw2524ZZcU`) | professorferretto |
-|  | complementar | COMO FAZER SEMELHANÇA DE TRIÂNGULOS (`enKCHremHN8`) | sandrocuriodicasdemat |
-|  | complementar | TEOREMA DE TALES (`RKegZ1TiO28`) | Giscomgiz |
-|  | aprofundamento | Pura SEMELHANÇA DE TRIÂNGULOS! Lindo Desafio! (`JaxzXZJ8tzo`) | UniversoMilitares |
-| math.m24.t02 Probabilidade + combinatória | principal | REVISÃO DE MATEMÁTICA ENEM: Probabilidade + Análise Combinatória + Estatística (`NsGpDI53HqA`) | umbertomann |
-|  | complementar | Análise Combinatória e Probabilidades: Aula Completa (`ebPR-0u5-Zk`) | UniversoNarrado |
-|  | aprofundamento | Probabilidade - Conceitos Inicial \| Aula de Matemática   Análise Combinatória p: IME:ITA (`fvS5Je30_bg`) | UniversoMilitares |
-|  | aprofundamento | Probabilidade Condicional \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`YKjlusDJRpE`) | UniversoMilitares |
-| math.m24.t03 Função + finanças | — | _sem vídeo confirmado_ | |
-| math.m24.t04 Geometria espacial + conversões | principal | MEDIDAS DE VOLUME - CONVERSÃO DE UNIDADES DE MEDIDA #03 (`Le8ZEFngkRo`) | Giscomgiz |
-| math.m24.t05 Trigonometria + topografia | — | _sem vídeo confirmado_ | |
 | math.m24.t06 Estatística + interpretação | principal | GRÁFICO DE SETORES  \| GRÁFICO DE PIZZA \| ESTATÍSTICA (`loKgDVm7xGc`) | Giscomgiz |
 |  | complementar | GRÁFICOS ESTATÍSTICOS \| ESTATÍSTICA (`GDEkkbwvhNg`) | sandrocuriodicasdemat |
 |  | complementar | REVISÃO DE MATEMÁTICA ENEM: Probabilidade + Análise Combinatória + Estatística (`NsGpDI53HqA`) | umbertomann |
-| math.m24.t07 Estimativa e análise dimensional | aprofundamento | Análise Dimensional para IME/ITA 🔥 (`Zk4ddu2vFJU`) | UniversoMilitares |
-| math.m25.t01 Matrizes e determinantes básicos | principal | MATRIZES \| DESTRAVE EM 10 MINUTOS (`HNpSOOhtqkA`) | sandrocuriodicasdemat |
-|  | complementar | MATRIZES MATEMÁTICA #01 (`kDr1CdPuVXo`) | Giscomgiz |
-|  | complementar | OPERAÇÕES COM MATRIZES (Adição, Subtração e Multiplicação) \| Exatas Exatas (`S2klz6X8e30`) | umbertomann |
-|  | complementar | MULTIPLICAÇÃO DE MATRIZES (`tltAjKa_TVU`) | Giscomgiz |
-|  | aprofundamento | Revisão COMPLETA para a EsPCEx - Funções, Equações e Matrizes - Parte 1/3 (`nHHaWOk9KRQ`) | UniversoMilitares |
-| math.m25.t02 Sistemas lineares por matrizes | — | _sem vídeo confirmado_ | |
+| math.m16.t02 Cubo e paralelepípedo | principal | CUBO e PARALELEPÍPEDO \| ÁREA, VOLUME e DIAGONAL (`ZFsMQu4dyWo`) | sandrocuriodicasdemat |
+|  | complementar | Cubo e Paralelepípedo \| Geometria Espacial (`y2a_W22VzjY`) | professorferretto |
+|  | complementar | COMO CALCULAR A ÁREA DA SUPERFÍCIE DE UM CUBO \| GEOMETRIA ESPACIAL \| PLANIFICAÇÃO . (`HVaP8akjnaU`) | Giscomgiz |
+|  | complementar | 🟩 Área e Volume de um Cubo: Tudo em 1 Vídeo! (`IKBk-Js_R6s`) | Giscomgiz |
+| math.m16.t01 Prismas e pirâmides | principal | PRISMA E PIRÂMIDES - QUAIS SÃO AS DIFERENÇAS? (`8agtneVekfs`) | Giscomgiz |
+|  | complementar | Prismas e Cilindros - Aula ao Vivo de Matemática 026 (`uV51d1MBKP8`) | UniversoNarrado |
+|  | complementar | PIRÂMIDE REGULAR l FÁCIL e RÁPIDO  (`tiTR_joANO4`) | sandrocuriodicasdemat |
+|  | complementar | Questão ANIMAL envolvendo PRISMAS!! (`Jlr7qPlZRFI`) | UniversoMilitares |
+|  | aprofundamento | ITA também traz Geometria Espacial! Desafio da Pirâmide!!! (`2ydlEpqePn0`) | UniversoMilitares |
+|  | aprofundamento | Volume de Pirâmide - Desafio da FUVEST (`EiEJTTmIRmo`) | UniversoMilitares |
+| math.m16.t03 Cilindros, cones e esferas | principal | Geometria espacial \| Cone \| Cilindro \| Esfera (`yAk1rfh6YaI`) | sandrocuriodicasdemat |
+|  | complementar | Prismas e Cilindros - Aula ao Vivo de Matemática 026 (`uV51d1MBKP8`) | UniversoNarrado |
+|  | complementar | ESFERA - VOLUME DA ESFERA E SUPERFÍCIE DA ESFERA  \| Definição, formulas e exercícios (`U2IglC56Ac0`) | Giscomgiz |
+|  | complementar | ESFERA \| GEOMETRIA ESPACIAL \| FÁCIL e RÁPIDO \|  (`Pk-IOSEQ8sQ`) | sandrocuriodicasdemat |
+| math.m16.t04 Planificações | principal | PLANIFICAÇÃO DE SÓLIDOS GEOMÉTRICOS \Prof. Gis/ (`b31jJ7BKjAE`) | Giscomgiz |
+|  | complementar | COMO CALCULAR A ÁREA DA SUPERFÍCIE DE UM CUBO \| GEOMETRIA ESPACIAL \| PLANIFICAÇÃO . (`HVaP8akjnaU`) | Giscomgiz |
+| math.m16.t09 Vistas e projeções ortogonais | — | _sem vídeo confirmado_ | |
+| math.m16.t05 Área lateral e total | principal | ÁREA DO CILINDRO - ÁREA DA BASE, ÁREA LATERAL e ÁREA TOTAL   \Prof. Gis/ (`Bu0X1_P_O5k`) | Giscomgiz |
+|  | complementar | Cone: Como Calcular Área da Base, Lateral e Total (Resumão) (`dQLa9Qya2OU`) | Giscomgiz |
+|  | complementar | ÁREA TOTAL DA PIRÂMIDE #maths (`eMOjYGz10UU`) | Giscomgiz |
+| math.m16.t06 Volume | principal | VOLUME DO PARALELEPÍPEDO \| GEOMETRIA ESPACIAL (`N79LaXVAxPI`) | Giscomgiz |
+|  | complementar | CUBO: ÁREA E VOLUME (`dXlTcrL1ZI0`) | sandrocuriodicasdemat |
+|  | complementar | ESFERA - VOLUME DA ESFERA E SUPERFÍCIE DA ESFERA  \| Definição, formulas e exercícios (`U2IglC56Ac0`) | Giscomgiz |
+|  | complementar | 🟩 Área e Volume de um Cubo: Tudo em 1 Vídeo! (`IKBk-Js_R6s`) | Giscomgiz |
+|  | aprofundamento | Volume de Pirâmide - Desafio da FUVEST (`EiEJTTmIRmo`) | UniversoMilitares |
+| math.m16.t07 Seções e relações de escala | — | _sem vídeo confirmado_ | |
+| math.m16.t08 Troncos de cone e pirâmide | — | _sem vídeo confirmado_ | |
+| math.m24.t04 Geometria espacial + conversões | principal | MEDIDAS DE VOLUME - CONVERSÃO DE UNIDADES DE MEDIDA #03 (`Le8ZEFngkRo`) | Giscomgiz |
+| math.m17.t01 Distância entre pontos | principal | DISTÂNCIA ENTRE DOIS PONTOS \| Plano Cartesiano \| Geometria Analítica (`XRJvcU4TfDM`) | sandrocuriodicasdemat |
+|  | complementar | DISTÂNCIA ENTRE DOIS PONTOS \| PLANO CARTESIANO \| GEOMETRIA ANALÍTICA (`C2vQ9pMkvpU`) | Giscomgiz |
+|  | complementar | DISTÂNCIA ENTRE DOIS PONTOS: GEOMETRIA ANALÍTICA (`Qpl3NXubU9E`) | UniversoNarrado |
+| math.m17.t02 Ponto médio | principal | PONTO MÉDIO DE UM SEGMENTO  \| Geometria analítica \|  FÓRMULA E EXERCÍCIOS (`IOAknHCCaE0`) | Giscomgiz |
+| math.m17.t03 Coeficiente angular | principal | COEFICIENTE ANGULAR DA RETA - GEOMETRIA ANALÍTICA (`7EEl-dBc8II`) | Giscomgiz |
+|  | complementar | Função do Primeiro Grau (Função Afim): Coeficiente Angular e Coeficiente Linear (Aula 5 de 9) (`xDTd2a4NJ40`) | professorferretto |
+|  | complementar | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) | umbertomann |
+| math.m17.t04 Retas e equações | principal | EQUAÇÃO REDUZIDA DA RETA - GEOMETRIA ANALÍTICA (`_WAQOcSU2Co`) | Giscomgiz |
+|  | complementar | EQUAÇÃO GERAL DA RETA \| FÁCIL e RÁPIDO  (`j0dU93bKML8`) | sandrocuriodicasdemat |
+|  | complementar | Equação Geral da Reta: Fórmula, Gráfico e Exercícios Resolvidos \| Geometria Analítica (`5WeIHwhyDJA`) | Giscomgiz |
+| math.m17.t05 Paralelismo e perpendicularismo | complementar | RETAS PARALELAS, CONCORRENTES, PERPENDICULARES E COINCIDENTES \Prof. Gis/ (`mP_FYcXKu0U`) | Giscomgiz |
+| math.m17.t06 Interseção de retas | principal | SISTEMA DE EQUAÇÕES - REPRESENTAÇÃO GRÁFICA E CLASSIFICAÇÃO (`eprw_SsxGcg`) | Giscomgiz |
+| math.m17.t07 Circunferência no plano | principal | Equação Geral da Circunferência \| Geometria Analítica (`ItWiSvXxsww`) | sandrocuriodicasdemat |
+|  | complementar | Relações métricas na circunferência \| Geometria analítica (`b1tzERE3owg`) | Giscomgiz |
+|  | complementar | Equação da circunferência 😎 Conseguiu visualizar? (`M2jJzIaPb3c`) | UniversoNarrado |
+|  | complementar | Rápido e Fácil \| EQUAÇÃO REDUZIDA DA CIRCUNFERÊNCIA (`c-FZLWvPepg`) | sandrocuriodicasdemat |
+| math.m17.t08 Área por coordenadas | principal | Áreas e alinhamento de pontos \| Geometria Analítica: Aula 3 (`eXQc-t6_TZs`) | professorferretto |
+| math.m25.t06 Cônicas em nível interpretativo | principal | ELIPSE \| CÔNICAS \| GEOMETRIA ANALÍTICA (`3GD0zn8r7qk`) | sandrocuriodicasdemat |
+|  | complementar | Elipse Rotacionada: Cônicas \| Matemática: Geometria Analítica (`fqoUna8aQXg`) | UniversoNarrado |
 | math.m25.t03 Números complexos noções | principal | NÚMEROS COMPLEXOS - UNIDADE IMAGINÁRIA I (definição, conjunto e exemplos) (`ti5izVRoJnk`) | Giscomgiz |
 |  | complementar | Como calcular MÓDULO de um número complexo? (`gACm0IMhdpo`) | UniversoNarrado |
 |  | complementar | NÚMEROS COMPLEXOS \| FÁCIL e RÁPIDO  (`AAXPJpfRwxw`) | sandrocuriodicasdemat |
 |  | complementar | NÚMEROS COMPLEXOS: FORMA ALGÉBRICA \| Exatas Exatas (`4VsK52AxpuI`) | umbertomann |
-| math.m25.t04 Identidades trigonométricas básicas | principal | Foi aqui que pediram pra ver de onde vem a Relação Fundamental da Trigonometria…? 🪖 (`bC-ZSXs8hCQ`) | UniversoNarrado |
-|  | complementar | Relação Fundamental da Trigonometria \| Trigonometria: Aula 03 (`lHuB0CBNNm0`) | professorferretto |
-|  | complementar | IDENTIDADES TRIGONOMÉTRICAS (SENO, COSSENO E TANGENTE) \| Exatas Exatas (`gdRDhev7Uyo`) | umbertomann |
-|  | complementar | RELAÇÃO FUNDAMENTAL DA TRIGONOMETRIA - DEMONSTRAÇÃO E EXERCÍCIOS (`DLAI0CAJn6E`) | Giscomgiz |
-| math.m25.t05 Equações modulares | principal | APRENDA EQUAÇÃO MODULAR \| FÁCIL E RÁPIDO  (`UZZu5IteNm8`) | sandrocuriodicasdemat |
-|  | complementar | EQUAÇÃO MODULAR (`RmciQNnYxLY`) | Giscomgiz |
-|  | complementar | EQUAÇÃO MODULAR \| FUNÇÃO MODULAR \| RÁPIDO e FÁCIL  (`PdKDZC7mBYc`) | sandrocuriodicasdemat |
-| math.m25.t06 Cônicas em nível interpretativo | principal | ELIPSE \| CÔNICAS \| GEOMETRIA ANALÍTICA (`3GD0zn8r7qk`) | sandrocuriodicasdemat |
-|  | complementar | Elipse Rotacionada: Cônicas \| Matemática: Geometria Analítica (`fqoUna8aQXg`) | UniversoNarrado |
-| math.m25.t07 Raciocínio lógico (proposições e conectivos) | — | _sem vídeo confirmado_ | |
+| math.m07.t06 Polinômios e operações | principal | POLINÔMIOS #01 \| DEFINIÇÃO FORMA REDUZIDA E GRAU DE UM POLINÔMIO \| \Prof. Gis/ (`UBUOTEaGH3g`) | Giscomgiz |
+|  | complementar | ADIÇÃO, SUBTRAÇÃO E MULTIPLICAÇÃO DE POLINÔMIOS \| RÁPIDO e FÁCIL  (`N_oFTs1-mMg`) | sandrocuriodicasdemat |
+|  | complementar | Relações de Girard e Determinação de Raízes de Polinômios (`90pseAnmGq4`) | UniversoMilitares |
+|  | complementar | DIVISÃO DE POLINÔMIOS \| Fácil e Rápido  (`kRxZKOxZ_aU`) | sandrocuriodicasdemat |
+|  | aprofundamento | Polinômios no ITA (`_bklrLDbAEg`) | UniversoMilitares |
+|  | aprofundamento | Conjuntos e Polinômios em uma mesma questão. Essa o IME pegou pesado! (`UEzGhV5PTI8`) | UniversoMilitares |
 
 ## Removidos ou realocados
 
@@ -655,12 +655,12 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m06.t09 | shared | combina mais com math.m06.t08 | SISTEMA DE EQUAÇÕES DO 1º GRAU \| MÉTODO DA ADIÇÃO (`tBU853Fh4e8`) |
 | math.m06.t08 | shared | combina mais com math.m06.t07 | INEQUAÇÃO DO 1° GRAU \| SISTEMA DE INEQUAÇÕES DO 1º GRAU  7° ano  \Prof. Gis/ AULA 4 (`-LT4pGt2acE`) |
 | math.m20.t04 | shared | combina mais com math.m20.t08 | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) |
-| math.m08.t01 | shared | combina mais com math.m08.t05 | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
-| math.m08.t02 | shared | combina mais com math.m08.t05 | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
 | math.m08.t03 | shared | combina mais com math.m08.t05 | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
 | math.m08.t03 | shared | combina mais com math.m08.t05 | Gráfico das funções (`XWVcoUa8hRI`) |
 | math.m08.t03 | shared | combina mais com math.m08.t05 | GRÁFICO DAS FUNÇÕES 🚀 DICA🔥 (`mR9IlYbzeGw`) |
 | math.m08.t03 | shared | combina mais com math.m08.t04 | PLANO CARTESIANO \| PRODUTO CARTESIANO \| RÁPIDO e FÁCIL \|  (`Vg8yTl0WvKc`) |
+| math.m08.t01 | shared | combina mais com math.m08.t05 | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
+| math.m08.t02 | shared | combina mais com math.m08.t05 | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
 | math.m09.t03 | shared | combina mais com math.m09.t02 | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
 | math.m09.t03 | shared | combina mais com math.m09.t02 | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
 | math.m09.t03 | shared | combina mais com math.m09.t02 | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
@@ -674,8 +674,8 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m09.t02 | shared | combina mais com math.m09.t04 | Função do Primeiro Grau (Função Afim): Zero ou Raiz da Função (Aula 8 de 9) (`PgOLmJ00KPQ`) |
 | math.m09.t02 | shared | combina mais com math.m09.t05 | Função do Primeiro Grau (Função Afim): Estudo do Sinal (Aula 9 de 9) (`5FpSn7-k2sk`) |
 | math.m22.t07 | shared | combina mais com math.m22.t06 | FUNÇÃO EXPONENCIAL - EXERCÍCIOS CONTEXTUALIZADOS (`uHnfaNWJdjw`) |
-| math.m08.t06 | shared | combina mais com math.m08.t07 | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) |
 | math.m08.t08 | shared | combina mais com math.m08.t07 | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) |
+| math.m08.t06 | shared | combina mais com math.m08.t07 | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) |
 | math.m09.t01 | shared | combina mais com math.m09.t02 | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
 | math.m09.t01 | shared | combina mais com math.m09.t02 | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
 | math.m09.t01 | shared | combina mais com math.m09.t02 | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
@@ -845,8 +845,8 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m19.t03 | shared | combina mais com math.m19.t09 | FATORIAL DE UM NÚMERO NATURAL \| FÁCIL e RÁPIDO  (`NZT-EXV21OI`) |
 | math.m20.t07 | shared | combina mais com math.m20.t06 | Probabilidade Condicional \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`YKjlusDJRpE`) |
 | math.m20.t05 | shared | combina mais com math.m20.t08 | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) |
-| math.m18.t01 | shared | combina mais com math.m18.t04 | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
 | math.m18.t02 | shared | combina mais com math.m18.t04 | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
+| math.m18.t01 | shared | combina mais com math.m18.t04 | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
 | math.m18.t03 | shared | combina mais com math.m18.t04 | MÉDIA ARITMÉTICA SIMPLES \| MEDIANA E MODA \|  \Prof. Gis/ (`wMjNqebDLu4`) |
 | math.m17.t03 | shared | combina mais com math.m17.t04 | Equação Geral da Reta: Fórmula, Gráfico e Exercícios Resolvidos \| Geometria Analítica (`5WeIHwhyDJA`) |
 | math.m17.t03 | shared | combina mais com math.m17.t04 | EQUAÇÃO GERAL DA RETA \| FÁCIL e RÁPIDO  (`j0dU93bKML8`) |
@@ -921,12 +921,25 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m01.t01 | removed | não corresponde à aula | DECOMPOSIÇÃO DE NÚMEROS EM FATORES PRIMOS \| Exercícios sobre  decomposição de números. (`LN7AKwg-_qc`) |
 | math.m01.t01 | removed | não corresponde à aula | DECOMPOSIÇÃO DE NÚMEROS EM FATORES PRIMOS - Método CONVENCIONAL e processo PRÁTICO \Prof. Gis/ (`IpBzPnM74PI`) |
 | math.m01.t01 | removed | não corresponde à aula | Conjuntos Numéricos: Números Naturais e Inteiros (Aula 1 de 4) (`Y_mYgLkuEl4`) |
-| math.m01.t02 | removed | não corresponde à aula | FATORAÇÃO DE NÚMEROS INTEIROS \| FÁCIL e RÁPIDO  (`Lh_oYa3qIkA`) |
-| math.m01.t02 | removed | não corresponde à aula | Matemática Básica - Aula 8 - Fatoração de números inteiros (`74jrzl0yPlI`) |
 | math.m01.t07 | removed | não corresponde à aula | Mínimo Múltiplo Comum \| MMC I Matemática (`03lHucDFh10`) |
 | math.m01.t09 | removed | short (vídeo curto) | Você já viu os Primos Gêmeos? #shorts (`i1MZMbQYKDg`) |
+| math.m01.t02 | removed | não corresponde à aula | FATORAÇÃO DE NÚMEROS INTEIROS \| FÁCIL e RÁPIDO  (`Lh_oYa3qIkA`) |
+| math.m01.t02 | removed | não corresponde à aula | Matemática Básica - Aula 8 - Fatoração de números inteiros (`74jrzl0yPlI`) |
 | math.m01.t11 | removed | não corresponde à aula | FATORAÇÃO E DIVISORES DE UM NÚMERO: Números Inteiros \| Matemática Básica - Aula 21 (`kjg8a41wwjQ`) |
 | math.m01.t11 | removed | não corresponde à aula | CRITÉRIOS DE DIVISIBILIDADE: Números Inteiros \| Matemática Básica - Aula 19 (`6YnChMLDcos`) |
+| math.m04.t02 | removed | não corresponde à aula | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) |
+| math.m04.t02 | removed | não corresponde à aula | POTENCIAÇÃO EM 10 MINUTOS (`FzkAWvOAEUI`) |
+| math.m04.t02 | removed | não corresponde à aula | POTÊNCIA - Dica RÁPIDA\| COMO CALCULAR POTÊNCIA \| \| POTENCIAÇÃO 6 ANO \| Matemática Básica \Prof. Gis/ (`cWL3FjqLhOM`) |
+| math.m04.t02 | removed | não corresponde à aula | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) |
+| math.m04.t06 | removed | não corresponde à aula | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) |
+| math.m04.t06 | removed | não corresponde à aula | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) |
+| math.m04.t06 | removed | não corresponde à aula | PROPRIEDADES DOS RADICAIS \| RADICIAÇÃO \| \Prof. Gis/ (`494171csjuw`) |
+| math.m04.t06 | removed | não corresponde à aula | RADICIAÇÃO EM 8 MINUTOS \| FÁCIL e RÁPIDO  (`oJx5IbJYYfQ`) |
+| math.m04.t08 | removed | não corresponde à aula | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) |
+| math.m04.t08 | removed | não corresponde à aula | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) |
+| math.m04.t08 | removed | não corresponde à aula | PROPRIEDADES DOS RADICAIS \| RADICIAÇÃO \| \Prof. Gis/ (`494171csjuw`) |
+| math.m04.t08 | removed | não corresponde à aula | RADICIAÇÃO EM 8 MINUTOS \| FÁCIL e RÁPIDO  (`oJx5IbJYYfQ`) |
+| math.m04.t08 | removed | short (vídeo curto) | 💥POTÊNCIA COM EXPOENTE FRACIONÁRIO #shorts (`-_G9OvgMATc`) |
 | math.m02.t01 | removed | não corresponde à aula | Aparece Razão/Proporção/Semelhança no ITA? MUITO! (`dqROevsk4q8`) |
 | math.m02.t01 | removed | não corresponde à aula | ESCALA CARTOGRÁFICA \| RAZÃO e PROPORÇÃO ENEM (`sEDRPZChK5M`) |
 | math.m02.t01 | removed | não corresponde à aula | SEMELHANÇA DE TRIÂNGULOS EXERCÍCIOS  \| RAZÃO DE SEMELHANÇA \| (`lYEJ19G9fck`) |
@@ -943,19 +956,6 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m03.t02 | removed | short (vídeo curto) | PORCENTAGEM COM DESCONTO \| #shorts (`6ZqN3bcblyI`) |
 | math.m03.t03 | removed | não corresponde à aula | ➗✖️ RAZÃO, PROPORÇÃO, PORCENTAGEM E FRAÇÕES - Matemática Mestres do ENEM (`1o_FhTSPesU`) |
 | math.m03.t03 | removed | short (vídeo curto) | PORCENTAGEM COM DESCONTO \| #shorts (`6ZqN3bcblyI`) |
-| math.m04.t02 | removed | não corresponde à aula | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) |
-| math.m04.t02 | removed | não corresponde à aula | POTENCIAÇÃO EM 10 MINUTOS (`FzkAWvOAEUI`) |
-| math.m04.t02 | removed | não corresponde à aula | POTÊNCIA - Dica RÁPIDA\| COMO CALCULAR POTÊNCIA \| \| POTENCIAÇÃO 6 ANO \| Matemática Básica \Prof. Gis/ (`cWL3FjqLhOM`) |
-| math.m04.t02 | removed | não corresponde à aula | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) |
-| math.m04.t06 | removed | não corresponde à aula | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) |
-| math.m04.t06 | removed | não corresponde à aula | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) |
-| math.m04.t06 | removed | não corresponde à aula | PROPRIEDADES DOS RADICAIS \| RADICIAÇÃO \| \Prof. Gis/ (`494171csjuw`) |
-| math.m04.t06 | removed | não corresponde à aula | RADICIAÇÃO EM 8 MINUTOS \| FÁCIL e RÁPIDO  (`oJx5IbJYYfQ`) |
-| math.m04.t08 | removed | não corresponde à aula | Potenciação e Radiciação \| Aula de Matemática - Matemática Básica (Aula 7/8) (`sdTniGNq19M`) |
-| math.m04.t08 | removed | não corresponde à aula | Potenciação & Radiciação \| Como a Matemática Funciona? \| LM 2023 (`RD9CDbbjT4U`) |
-| math.m04.t08 | removed | não corresponde à aula | PROPRIEDADES DOS RADICAIS \| RADICIAÇÃO \| \Prof. Gis/ (`494171csjuw`) |
-| math.m04.t08 | removed | não corresponde à aula | RADICIAÇÃO EM 8 MINUTOS \| FÁCIL e RÁPIDO  (`oJx5IbJYYfQ`) |
-| math.m04.t08 | removed | short (vídeo curto) | 💥POTÊNCIA COM EXPOENTE FRACIONÁRIO #shorts (`-_G9OvgMATc`) |
 | math.m05.t04 | removed | não corresponde à aula | Ângulos em retas paralelas - matemática ENEM 2024 (`Nyj3bQZ6-Y4`) |
 | math.m05.t04 | removed | não corresponde à aula | ÂNGULOS - DEFINIÇÃO E TIPOS DE ÂNGULOS  \| RETO, NULO, AGUDO, ABTUSO… \ Prof. Gis/ (`nAvqZSglTmA`) |
 | math.m05.t04 | removed | não corresponde à aula | Introdução ao Ciclo Trigonométrico \| Trigonometria (`GlgXTWP1HoM`) |
@@ -964,19 +964,60 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m05.t04 | removed | não corresponde à aula | O CICLO TRIGONOMÉTRICO (2/5) - Arcos negativos e côngruos \| EXATAS EXATAS (Aula 2) (`7Yu5XmLNV_U`) |
 | math.m06.t01 | removed | não corresponde à aula | EQUAÇÃO DO PRIMEIRO 1º GRAU COM FRAÇÃO  -  EXERCÍCIOS (`6z1p6MybQMQ`) |
 | math.m06.t01 | removed | short (vídeo curto) | 🛑ASSIM FICA FÁCIL - EXPRESSÕES ALGÉBRICAS \Prof. Gis/ #shorts (`W0p1xGxSds8`) |
-| math.m06.t08 | removed | não corresponde à aula | RÁPIDO E FÁCIL \| SISTEMAS DE EQUAÇÕES DO 2º GRAU (`NYbHyW9qeAQ`) |
-| math.m06.t08 | removed | não corresponde à aula | SISTEMA DE INEQUAÇÕES DO 2º GRAU - AULA COMPLETA. (`tYj2DoLWV-Y`) |
 | math.m06.t09 | removed | não corresponde à aula | EQUAÇÃO DO PRIMEIRO 1º GRAU COM FRAÇÃO  -  EXERCÍCIOS (`6z1p6MybQMQ`) |
 | math.m06.t09 | removed | não corresponde à aula | SISTEMA DE EQUAÇÕES DO 1º GRAU \| MÉTODO DA ADIÇÃO (`tBU853Fh4e8`) |
+| math.m06.t08 | removed | não corresponde à aula | RÁPIDO E FÁCIL \| SISTEMAS DE EQUAÇÕES DO 2º GRAU (`NYbHyW9qeAQ`) |
+| math.m06.t08 | removed | não corresponde à aula | SISTEMA DE INEQUAÇÕES DO 2º GRAU - AULA COMPLETA. (`tYj2DoLWV-Y`) |
 | math.m07.t03 | removed | não corresponde à aula | Relações de Girard e Determinação de Raízes de Polinômios (`90pseAnmGq4`) |
 | math.m07.t03 | removed | não corresponde à aula | Relações de Girard para cálculo de máximo e mínimo. (`a6sLaYN3IxM`) |
-| math.m08.t01 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
-| math.m08.t01 | removed | não corresponde à aula | Função do Primeiro Grau (Função Afim): Conceitos Iniciais (Aula 1 de 9) (`hdMFlAv5GkU`) |
-| math.m08.t02 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
+| math.m13.t01 | removed | não corresponde à aula | Ângulos em retas paralelas - matemática ENEM 2024 (`Nyj3bQZ6-Y4`) |
+| math.m13.t03 | removed | não corresponde à aula | Ce manja o MOTIVO da área do triângulo ser BASExALTURA/2, ou só decorou…? (`B8AlGge2ZRc`) |
+| math.m13.t03 | removed | não corresponde à aula | Como calcular a área de triângulo - Do Nível ENEM ao MILITAR (`Hz5n9tcXmg0`) |
+| math.m13.t03 | removed | não corresponde à aula | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| Teorema de Pitágoras e Fórmulas (`2DZ6xMVC60I`) |
+| math.m13.t04 | removed | não corresponde à aula | Ce manja o MOTIVO da área do triângulo ser BASExALTURA/2, ou só decorou…? (`B8AlGge2ZRc`) |
+| math.m13.t04 | removed | não corresponde à aula | Como calcular a área de triângulo - Do Nível ENEM ao MILITAR (`Hz5n9tcXmg0`) |
+| math.m13.t04 | removed | não corresponde à aula | Calculando área de círculo com polígonos inscritos e circunscritos (`zObNn4vFy14`) |
+| math.m13.t04 | removed | não corresponde à aula | POLÍGONOS - APRENDA RÁPIDO (`Kgh93SCaJPw`) |
+| math.m13.t04 | removed | não corresponde à aula | Geometria na OBM! Ângulos de um POLÍGONO! (`a0sl1_eF7Xk`) |
+| math.m13.t04 | removed | não corresponde à aula | POLÍGONOS \| RÁPIDO e FÁCIL (`LI8rDyEMQ74`) |
+| math.m13.t04 | removed | não corresponde à aula | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| Teorema de Pitágoras e Fórmulas (`2DZ6xMVC60I`) |
+| math.m13.t07 | removed | não corresponde à aula | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`mFszQZAke7o`) |
+| math.m13.t07 | removed | não corresponde à aula | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| RÁPIDO E FÁCIL (`nR12SF_erRQ`) |
+| math.m13.t07 | removed | não corresponde à aula | Relações Métricas no Triângulo Retângulo I Geometria (`TTfajm-aQ1s`) |
+| math.m13.t07 | removed | short (vídeo curto) | De onde vem o Teorema de Pitágoras? \| Matemática #shorts (`mplTXZD_pBo`) |
+| math.m14.t02 | removed | não corresponde à aula | Calculando área de círculo com polígonos inscritos e circunscritos (`zObNn4vFy14`) |
+| math.m14.t02 | removed | não corresponde à aula | POLÍGONOS - APRENDA RÁPIDO (`Kgh93SCaJPw`) |
+| math.m14.t02 | removed | não corresponde à aula | Geometria na OBM! Ângulos de um POLÍGONO! (`a0sl1_eF7Xk`) |
+| math.m14.t02 | removed | não corresponde à aula | POLÍGONOS \| RÁPIDO e FÁCIL (`LI8rDyEMQ74`) |
+| math.m14.t03 | removed | não corresponde à aula | CÍRCULO E CIRCUNFERÊNCIA (`mVhzUA4yqww`) |
+| math.m14.t03 | removed | não corresponde à aula | CIRCUNFERÊNCIA E CÍRCULO \| RÁPIDO e FÁCIL  (`ZJvkD2zEFVQ`) |
+| math.m14.t03 | removed | não corresponde à aula | CÍRCULO E CIRCUNFERÊNCIA (`kf2lvyoQ9oc`) |
+| math.m14.t03 | removed | não corresponde à aula | Círculo e circunferência #math #matematica (`TxKZjxDo6RA`) |
+| math.m14.t03 | removed | não corresponde à aula | SEMELHANÇA DE TRIÂNGULOS \| FÁCIL E RÁPIDO  (`JBP0ryUtJmg`) |
+| math.m14.t03 | removed | não corresponde à aula | SEMELHANÇA DE TRIÂNGULOS EXERCÍCIOS  \| RAZÃO DE SEMELHANÇA \| (`lYEJ19G9fck`) |
+| math.m24.t01 | removed | não corresponde à aula | ➗✖️ RAZÃO, PROPORÇÃO, PORCENTAGEM E FRAÇÕES - Matemática Mestres do ENEM (`1o_FhTSPesU`) |
+| math.m18.t02 | removed | não corresponde à aula | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
+| math.m18.t02 | removed | não corresponde à aula | 📊 POPULAÇÃO E AMOSTRA NA ESTATÍSTICA: APRENDA DE VEZ! 📈 (`7FeRixdf02I`) |
+| math.m18.t01 | removed | não corresponde à aula | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
+| math.m18.t01 | removed | não corresponde à aula | 📊 POPULAÇÃO E AMOSTRA NA ESTATÍSTICA: APRENDA DE VEZ! 📈 (`7FeRixdf02I`) |
+| math.m18.t03 | removed | short (vídeo curto) | ✨MÉDIA ARITMÉTICA✨ #math #shorts (`p0pBKkMuOdk`) |
+| math.m25.t07 | removed | não corresponde à aula | 3 Problemas de CONJUNTOS - Nível 1, 2 e 3. (`h9lCtsIYB-8`) |
+| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS \| DIAGRAMA DE VENN \| RÁPIDO E FÁCIL  (`qEDnZzzks7Q`) |
+| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS \Prof. Gis/ #01 (`rDEJDS5zJ3U`) |
+| math.m25.t07 | removed | não corresponde à aula | Operações com Conjuntos \| União, Interseção, Diferença e Complementar. (`7E-rh5heeP8`) |
+| math.m25.t07 | removed | não corresponde à aula | Uma análise difícil de ser feita! Conjuntos Numéricos no ITA! (`YQLuG1EkjLw`) |
+| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS \| RÁPIDO e FÁCIL  (`s5Xv1SIQnQE`) |
+| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS - naturais, inteiros, racionais, irracionais e reais (`Ymu1L35AQPs`) |
+| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS \| Números Naturais, inteiros, racionais e irracionais. (`GLYEff_w-dE`) |
+| math.m25.t07 | removed | não corresponde à aula | Conjuntos Numéricos: Números Naturais e Inteiros (Aula 1 de 4) (`Y_mYgLkuEl4`) |
+| math.m25.t07 | removed | não corresponde à aula | Conjuntos e Polinômios em uma mesma questão. Essa o IME pegou pesado! (`UEzGhV5PTI8`) |
 | math.m08.t03 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
 | math.m08.t03 | removed | não corresponde à aula | Gráfico das funções (`XWVcoUa8hRI`) |
 | math.m08.t03 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES 🚀 DICA🔥 (`mR9IlYbzeGw`) |
 | math.m08.t04 | removed | não corresponde à aula | DISTÂNCIA ENTRE DOIS PONTOS: GEOMETRIA ANALÍTICA (`Qpl3NXubU9E`) |
+| math.m08.t01 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
+| math.m08.t01 | removed | não corresponde à aula | Função do Primeiro Grau (Função Afim): Conceitos Iniciais (Aula 1 de 9) (`hdMFlAv5GkU`) |
+| math.m08.t02 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
 | math.m08.t05 | removed | short (vídeo curto) | Você sabe como funciona o gráfico da função Cosseno? #shorts (`Emj0qSG8Q54`) |
 | math.m08.t05 | removed | não corresponde à aula | GRÁFICO DA FUNÇÃO QUADRÁTICA \| SEGUNDO GRAU 2º \|  PARÁBOLA - AULA 4 (`aIOKZ0rFzS4`) |
 | math.m08.t05 | removed | não corresponde à aula | Função do Segundo Grau (Função Quadrática): Gráfico Parábola (Aula 5 de 9) (`ZnxMdyN4Xp8`) |
@@ -986,6 +1027,10 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m08.t05 | removed | não corresponde à aula | Função do Segundo Grau (Função Quadrática): Gráfico Parábola (Aula 6 de 9) (`U9I1LFFcUkw`) |
 | math.m08.t05 | removed | não corresponde à aula | Função do Segundo Grau (Função Quadrática): Exercícios sobre Gráfico - Parte 1 (Aula 7 de 9) (`-iMToBhO2i8`) |
 | math.m08.t05 | removed | não corresponde à aula | Função do Segundo Grau (Função Quadrática): Exercícios sobre Gráfico - Parte 2 (Aula 8 de 9) (`yihH524OkeA`) |
+| math.m08.t08 | removed | não corresponde à aula | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
+| math.m08.t08 | removed | não corresponde à aula | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
+| math.m08.t08 | removed | não corresponde à aula | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
+| math.m08.t08 | removed | não corresponde à aula | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) |
 | math.m08.t06 | removed | não corresponde à aula | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
 | math.m08.t06 | removed | não corresponde à aula | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
 | math.m08.t06 | removed | não corresponde à aula | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
@@ -993,10 +1038,6 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m08.t07 | removed | não corresponde à aula | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
 | math.m08.t07 | removed | não corresponde à aula | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
 | math.m08.t07 | removed | não corresponde à aula | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
-| math.m08.t08 | removed | não corresponde à aula | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
-| math.m08.t08 | removed | não corresponde à aula | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
-| math.m08.t08 | removed | não corresponde à aula | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
-| math.m08.t08 | removed | não corresponde à aula | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) |
 | math.m09.t01 | removed | não corresponde à aula | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
 | math.m09.t01 | removed | não corresponde à aula | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
 | math.m09.t01 | removed | não corresponde à aula | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
@@ -1031,6 +1072,9 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m10.t02 | removed | short (vídeo curto) | O famoso XIS do vértice da parábola #shorts (`vD7f5wUh0yA`) |
 | math.m10.t06 | removed | não corresponde à aula | Parábola - Aprenda a Calcular a Área Agora! (`S8gSYVhY_To`) |
 | math.m10.t06 | removed | não corresponde à aula | A QUADRATURA da PARÁBOLA: Como ARQUIMEDES calculou essa área? (`FQDp9Cmys3c`) |
+| math.m22.t03 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
+| math.m22.t03 | removed | não corresponde à aula | Gráfico das funções (`XWVcoUa8hRI`) |
+| math.m22.t03 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES 🚀 DICA🔥 (`mR9IlYbzeGw`) |
 | math.m11.t04 | removed | não corresponde à aula | Propriedades do logaritmo - Logaritmo de um produto \| Aula 4 \Prof. Gis/ (`vOTCXduYpQ8`) |
 | math.m11.t04 | removed | não corresponde à aula | LOGARITMO de um QUOCIENTE  \| PROPRIEDADES DO LOGARITMO Aula 6 - \Prof. Gis/ LOG (`MFZ2yYg5JXI`) |
 | math.m11.t07 | removed | não corresponde à aula | FUNÇÃO LOGARITMICA - LOGARITMOS (`yzMJbhVbQcA`) |
@@ -1040,6 +1084,38 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m11.t08 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL - EXERCÍCIOS CONTEXTUALIZADOS (`uHnfaNWJdjw`) |
 | math.m11.t08 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL \| FÁCIL e RÁPIDO  (`gMGz-dB9few`) |
 | math.m11.t08 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL - GRÁFICO (`fhg7IP_bIJI`) |
+| math.m22.t06 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL EM 15 MINUTOS  (`zU2nPaGyauc`) |
+| math.m22.t06 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL \| FÁCIL e RÁPIDO  (`gMGz-dB9few`) |
+| math.m22.t06 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL - GRÁFICO (`fhg7IP_bIJI`) |
+| math.m22.t05 | removed | não corresponde à aula | FUNÇÃO INVERSA \| DEFINIÇÃO, LEI DE FORMAÇÃO, DIAGRAMA E EXERCÍCIOS  \| Ensino médio - Gis com Giz (`aSXWoSvmvNA`) |
+| math.m22.t05 | removed | não corresponde à aula | FUNÇÃO INVERSA \| RÁPIDO E FÁCIL (`kROKvsKLxKk`) |
+| math.m15.t02 | removed | não corresponde à aula | Razões Trigonométricas no Triângulo Retângulo \| Trigonometria (`LOnH2gYclsI`) |
+| math.m15.t02 | removed | não corresponde à aula | SENO, COSSENO E TANGENTE - TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`D-E_A04ReTE`) |
+| math.m15.t02 | removed | não corresponde à aula | TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO EM 13 MINUTOS (`C7NrVLmEYcs`) |
+| math.m15.t02 | removed | não corresponde à aula | Trigonometria no Triângulo Retângulo Resumo (`IwDSokY2FvQ`) |
+| math.m15.t02 | removed | short (vídeo curto) | UM TRUQUE DE MATEMÁTICA COM ÂNGULOS NOTÁVEIS!🤯📐#SHORTS (`QE3dVyWSzMM`) |
+| math.m15.t04 | removed | não corresponde à aula | Lei dos SENOS (Aula de MATEMÁTICA) \| Demonstração, Explicação e Exercícios (`-aqfFvg49zs`) |
+| math.m15.t04 | removed | não corresponde à aula | LEI DOS SENOS \| TEOREMA DOS SENOS (`9ngYXYmcZw8`) |
+| math.m15.t04 | removed | não corresponde à aula | Lei dos Senos e Regra de Chió numa questão só (`0FhllteBZ10`) |
+| math.m15.t04 | removed | não corresponde à aula | APRENDA COM 1 EXERCÍCIO \| LEI DOS SENOS (`Vp3gI7r1pUQ`) |
+| math.m15.t04 | removed | não corresponde à aula | a LEI dos COSSENOS na FÍSICA (SOMA DE VETORES: REGRA DO PARALELOGRAMO) (`dLrMSsi55rQ`) |
+| math.m15.t07 | removed | não corresponde à aula | Introdução ao Ciclo Trigonométrico \| Trigonometria (`GlgXTWP1HoM`) |
+| math.m15.t07 | removed | short (vídeo curto) | Como visualizar a Tangente e a Cotangente no Ciclo Trigonométrico #SHORTS (`MmhMAqsi40Y`) |
+| math.m15.t07 | removed | short (vídeo curto) | Como visualizar SENO e COSSENO no CICLO TRIGONOMÉTRICO #shorts (`d3jHc2FgKno`) |
+| math.m15.t07 | removed | não corresponde à aula | O CICLO TRIGONOMÉTRICO (2/5) - Arcos negativos e côngruos \| EXATAS EXATAS (Aula 2) (`7Yu5XmLNV_U`) |
+| math.m15.t05 | removed | short (vídeo curto) | Como visualizar a Tangente e a Cotangente no Ciclo Trigonométrico #SHORTS (`MmhMAqsi40Y`) |
+| math.m15.t05 | removed | short (vídeo curto) | Como visualizar SENO e COSSENO no CICLO TRIGONOMÉTRICO #shorts (`d3jHc2FgKno`) |
+| math.m15.t06 | removed | não corresponde à aula | Razões Trigonométricas em Função da Tangente do Arco Metade \| Trigonometria (`638-Cyo-xcU`) |
+| math.m15.t06 | removed | não corresponde à aula | Razões Trigonométricas em Função da Tangente do Arco Metade: Exemplo \| Trigonometria (`RSnWH-hQWbA`) |
+| math.m15.t06 | removed | short (vídeo curto) | Você sabe como funciona o gráfico da função Cosseno? #shorts (`Emj0qSG8Q54`) |
+| math.m15.t08 | removed | não corresponde à aula | Razões Trigonométricas em Função da Tangente do Arco Metade \| Trigonometria (`638-Cyo-xcU`) |
+| math.m15.t08 | removed | não corresponde à aula | Razões Trigonométricas em Função da Tangente do Arco Metade: Exemplo \| Trigonometria (`RSnWH-hQWbA`) |
+| math.m25.t04 | removed | não corresponde à aula | Você sabe como funciona o gráfico da função Seno? (`RXOe_wIFf0c`) |
+| math.m25.t04 | removed | short (vídeo curto) | Você sabe como funciona o gráfico da função Cosseno? #shorts (`Emj0qSG8Q54`) |
+| math.m24.t05 | removed | não corresponde à aula | Razões Trigonométricas no Triângulo Retângulo \| Trigonometria (`LOnH2gYclsI`) |
+| math.m24.t05 | removed | não corresponde à aula | SENO, COSSENO E TANGENTE - TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`D-E_A04ReTE`) |
+| math.m24.t05 | removed | não corresponde à aula | TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO EM 13 MINUTOS (`C7NrVLmEYcs`) |
+| math.m24.t05 | removed | não corresponde à aula | Trigonometria no Triângulo Retângulo Resumo (`IwDSokY2FvQ`) |
 | math.m12.t02 | removed | não corresponde à aula | PROGRESSÃO ARITMÉTICA E GEOMÉTRICA \| PA e PG - RESUMÃO (`TMbTqx8lM4c`) |
 | math.m12.t02 | removed | não corresponde à aula | P.A. SOMA DOS TERMOS DE UMA PROGRESSÃO ARITMÉTICA - AULA 5 \Prof. Gis/ (`XROiXtPB_g4`) |
 | math.m12.t02 | removed | não corresponde à aula | Progressão Aritmética PA: Soma dos Termos (aula 6 de 6) (`vyJGTm6WvdU`) |
@@ -1061,52 +1137,34 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m12.t08 | removed | não corresponde à aula | Progressão Geométrica: Só exercícios MILITARES (`WAW5CBvYIPE`) |
 | math.m12.t08 | removed | não corresponde à aula | PROGRESSÃO ARITMÉTICA E GEOMÉTRICA \| PA e PG - RESUMÃO (`TMbTqx8lM4c`) |
 | math.m12.t08 | removed | não corresponde à aula | PROGRESSÃO GEOMÉTRICA \| TERMO GERAL \| SOMA DA P.G (`haKrC4quHj8`) |
-| math.m13.t01 | removed | não corresponde à aula | Ângulos em retas paralelas - matemática ENEM 2024 (`Nyj3bQZ6-Y4`) |
-| math.m13.t03 | removed | não corresponde à aula | Ce manja o MOTIVO da área do triângulo ser BASExALTURA/2, ou só decorou…? (`B8AlGge2ZRc`) |
-| math.m13.t03 | removed | não corresponde à aula | Como calcular a área de triângulo - Do Nível ENEM ao MILITAR (`Hz5n9tcXmg0`) |
-| math.m13.t03 | removed | não corresponde à aula | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| Teorema de Pitágoras e Fórmulas (`2DZ6xMVC60I`) |
-| math.m13.t04 | removed | não corresponde à aula | Ce manja o MOTIVO da área do triângulo ser BASExALTURA/2, ou só decorou…? (`B8AlGge2ZRc`) |
-| math.m13.t04 | removed | não corresponde à aula | Como calcular a área de triângulo - Do Nível ENEM ao MILITAR (`Hz5n9tcXmg0`) |
-| math.m13.t04 | removed | não corresponde à aula | Calculando área de círculo com polígonos inscritos e circunscritos (`zObNn4vFy14`) |
-| math.m13.t04 | removed | não corresponde à aula | POLÍGONOS - APRENDA RÁPIDO (`Kgh93SCaJPw`) |
-| math.m13.t04 | removed | não corresponde à aula | Geometria na OBM! Ângulos de um POLÍGONO! (`a0sl1_eF7Xk`) |
-| math.m13.t04 | removed | não corresponde à aula | POLÍGONOS \| RÁPIDO e FÁCIL (`LI8rDyEMQ74`) |
-| math.m13.t04 | removed | não corresponde à aula | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| Teorema de Pitágoras e Fórmulas (`2DZ6xMVC60I`) |
-| math.m13.t07 | removed | não corresponde à aula | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`mFszQZAke7o`) |
-| math.m13.t07 | removed | não corresponde à aula | RELAÇÕES MÉTRICAS NO TRIÂNGULO RETÂNGULO \| RÁPIDO E FÁCIL (`nR12SF_erRQ`) |
-| math.m13.t07 | removed | não corresponde à aula | Relações Métricas no Triângulo Retângulo I Geometria (`TTfajm-aQ1s`) |
-| math.m13.t07 | removed | short (vídeo curto) | De onde vem o Teorema de Pitágoras? \| Matemática #shorts (`mplTXZD_pBo`) |
-| math.m14.t02 | removed | não corresponde à aula | Calculando área de círculo com polígonos inscritos e circunscritos (`zObNn4vFy14`) |
-| math.m14.t02 | removed | não corresponde à aula | POLÍGONOS - APRENDA RÁPIDO (`Kgh93SCaJPw`) |
-| math.m14.t02 | removed | não corresponde à aula | Geometria na OBM! Ângulos de um POLÍGONO! (`a0sl1_eF7Xk`) |
-| math.m14.t02 | removed | não corresponde à aula | POLÍGONOS \| RÁPIDO e FÁCIL (`LI8rDyEMQ74`) |
-| math.m14.t03 | removed | não corresponde à aula | CÍRCULO E CIRCUNFERÊNCIA (`mVhzUA4yqww`) |
-| math.m14.t03 | removed | não corresponde à aula | CIRCUNFERÊNCIA E CÍRCULO \| RÁPIDO e FÁCIL  (`ZJvkD2zEFVQ`) |
-| math.m14.t03 | removed | não corresponde à aula | CÍRCULO E CIRCUNFERÊNCIA (`kf2lvyoQ9oc`) |
-| math.m14.t03 | removed | não corresponde à aula | Círculo e circunferência #math #matematica (`TxKZjxDo6RA`) |
-| math.m14.t03 | removed | não corresponde à aula | SEMELHANÇA DE TRIÂNGULOS \| FÁCIL E RÁPIDO  (`JBP0ryUtJmg`) |
-| math.m14.t03 | removed | não corresponde à aula | SEMELHANÇA DE TRIÂNGULOS EXERCÍCIOS  \| RAZÃO DE SEMELHANÇA \| (`lYEJ19G9fck`) |
-| math.m15.t02 | removed | não corresponde à aula | Razões Trigonométricas no Triângulo Retângulo \| Trigonometria (`LOnH2gYclsI`) |
-| math.m15.t02 | removed | não corresponde à aula | SENO, COSSENO E TANGENTE - TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`D-E_A04ReTE`) |
-| math.m15.t02 | removed | não corresponde à aula | TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO EM 13 MINUTOS (`C7NrVLmEYcs`) |
-| math.m15.t02 | removed | não corresponde à aula | Trigonometria no Triângulo Retângulo Resumo (`IwDSokY2FvQ`) |
-| math.m15.t02 | removed | short (vídeo curto) | UM TRUQUE DE MATEMÁTICA COM ÂNGULOS NOTÁVEIS!🤯📐#SHORTS (`QE3dVyWSzMM`) |
-| math.m15.t04 | removed | não corresponde à aula | Lei dos SENOS (Aula de MATEMÁTICA) \| Demonstração, Explicação e Exercícios (`-aqfFvg49zs`) |
-| math.m15.t04 | removed | não corresponde à aula | LEI DOS SENOS \| TEOREMA DOS SENOS (`9ngYXYmcZw8`) |
-| math.m15.t04 | removed | não corresponde à aula | Lei dos Senos e Regra de Chió numa questão só (`0FhllteBZ10`) |
-| math.m15.t04 | removed | não corresponde à aula | APRENDA COM 1 EXERCÍCIO \| LEI DOS SENOS (`Vp3gI7r1pUQ`) |
-| math.m15.t04 | removed | não corresponde à aula | a LEI dos COSSENOS na FÍSICA (SOMA DE VETORES: REGRA DO PARALELOGRAMO) (`dLrMSsi55rQ`) |
-| math.m15.t05 | removed | short (vídeo curto) | Como visualizar a Tangente e a Cotangente no Ciclo Trigonométrico #SHORTS (`MmhMAqsi40Y`) |
-| math.m15.t05 | removed | short (vídeo curto) | Como visualizar SENO e COSSENO no CICLO TRIGONOMÉTRICO #shorts (`d3jHc2FgKno`) |
-| math.m15.t06 | removed | não corresponde à aula | Razões Trigonométricas em Função da Tangente do Arco Metade \| Trigonometria (`638-Cyo-xcU`) |
-| math.m15.t06 | removed | não corresponde à aula | Razões Trigonométricas em Função da Tangente do Arco Metade: Exemplo \| Trigonometria (`RSnWH-hQWbA`) |
-| math.m15.t06 | removed | short (vídeo curto) | Você sabe como funciona o gráfico da função Cosseno? #shorts (`Emj0qSG8Q54`) |
-| math.m15.t07 | removed | não corresponde à aula | Introdução ao Ciclo Trigonométrico \| Trigonometria (`GlgXTWP1HoM`) |
-| math.m15.t07 | removed | short (vídeo curto) | Como visualizar a Tangente e a Cotangente no Ciclo Trigonométrico #SHORTS (`MmhMAqsi40Y`) |
-| math.m15.t07 | removed | short (vídeo curto) | Como visualizar SENO e COSSENO no CICLO TRIGONOMÉTRICO #shorts (`d3jHc2FgKno`) |
-| math.m15.t07 | removed | não corresponde à aula | O CICLO TRIGONOMÉTRICO (2/5) - Arcos negativos e côngruos \| EXATAS EXATAS (Aula 2) (`7Yu5XmLNV_U`) |
-| math.m15.t08 | removed | não corresponde à aula | Razões Trigonométricas em Função da Tangente do Arco Metade \| Trigonometria (`638-Cyo-xcU`) |
-| math.m15.t08 | removed | não corresponde à aula | Razões Trigonométricas em Função da Tangente do Arco Metade: Exemplo \| Trigonometria (`RSnWH-hQWbA`) |
+| math.m24.t03 | removed | não corresponde à aula | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
+| math.m24.t03 | removed | não corresponde à aula | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
+| math.m24.t03 | removed | não corresponde à aula | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
+| math.m24.t03 | removed | não corresponde à aula | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) |
+| math.m19.t02 | removed | não corresponde à aula | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) |
+| math.m19.t02 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) |
+| math.m19.t02 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM PFC \| ANÁLISE COMBINATÓRIA \| (`xC9RNdce-mg`) |
+| math.m19.t03 | removed | não corresponde à aula | Zero Fatorial é igual a... (`lXc6hH-9Hjw`) |
+| math.m19.t03 | removed | não corresponde à aula | ❗️❗️FATORIAL ❗️❗️\Prof. Gis/ (`oa03xtQsgU4`) |
+| math.m19.t03 | removed | não corresponde à aula | Fatorial - Definição e Simplificações \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`yqAyt1pxDQc`) |
+| math.m19.t03 | removed | não corresponde à aula | FATORIAL DE UM NÚMERO NATURAL \| FÁCIL e RÁPIDO  (`NZT-EXV21OI`) |
+| math.m19.t07 | removed | não corresponde à aula | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) |
+| math.m19.t07 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) |
+| math.m19.t07 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM PFC \| ANÁLISE COMBINATÓRIA \| (`xC9RNdce-mg`) |
+| math.m20.t04 | removed | não corresponde à aula | Operações com Conjuntos \| União, Interseção, Diferença e Complementar. (`7E-rh5heeP8`) |
+| math.m20.t04 | removed | não corresponde à aula | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) |
+| math.m20.t05 | removed | não corresponde à aula | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) |
+| math.m20.t07 | removed | não corresponde à aula | O que é Combinação Completa \| Análise Combinatória - Curso Completo (Aula 04) (`RJHLburK0zo`) |
+| math.m20.t07 | removed | não corresponde à aula | COMBINAÇÃO SIMPLES  \| ANÁLISE COMBINATÓRIA \| Gis com Giz (`0USK4yzPQ_M`) |
+| math.m20.t07 | removed | não corresponde à aula | Análise combinatória em 4 minutos - combinação e arranjo - matemática para o ENEM (`kQtdQ8iKuvg`) |
+| math.m20.t07 | removed | não corresponde à aula | ANÁLISE COMBINATÓRIA \| PERMUTAÇÃO \| ARRANJO \| COMBINAÇÃO (`_8mZOSXCRp8`) |
+| math.m24.t02 | removed | não corresponde à aula | O que é Combinação Completa \| Análise Combinatória - Curso Completo (Aula 04) (`RJHLburK0zo`) |
+| math.m24.t02 | removed | não corresponde à aula | COMBINAÇÃO SIMPLES  \| ANÁLISE COMBINATÓRIA \| Gis com Giz (`0USK4yzPQ_M`) |
+| math.m24.t02 | removed | não corresponde à aula | Análise combinatória em 4 minutos - combinação e arranjo - matemática para o ENEM (`kQtdQ8iKuvg`) |
+| math.m24.t02 | removed | não corresponde à aula | ANÁLISE COMBINATÓRIA \| PERMUTAÇÃO \| ARRANJO \| COMBINAÇÃO (`_8mZOSXCRp8`) |
+| math.m23.t04 | removed | não corresponde à aula | P.A. INTERPOLAÇÃO ARITMÉTICA \| PROGRESSÃO ARITMÉTICA \| AULA 4 \Prof. Gis/ (`miu-gy0Modk`) |
+| math.m24.t06 | removed | não corresponde à aula | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
+| math.m24.t06 | removed | não corresponde à aula | 📊 POPULAÇÃO E AMOSTRA NA ESTATÍSTICA: APRENDA DE VEZ! 📈 (`7FeRixdf02I`) |
 | math.m16.t02 | removed | não corresponde à aula | Prismas e Cilindros - Aula ao Vivo de Matemática 026 (`uV51d1MBKP8`) |
 | math.m16.t02 | removed | não corresponde à aula | Questão ANIMAL envolvendo PRISMAS!! (`Jlr7qPlZRFI`) |
 | math.m16.t02 | removed | não corresponde à aula | PRISMAS EM 10 MINUTOS \| ÁREA e VOLUME (`Bz1lw74k4XI`) |
@@ -1139,6 +1197,10 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m16.t07 | removed | não corresponde à aula | POLÍGONOS INCRITOS E CIRCUNSCRITOS - DEFINIÇÃO E EXEMPLOS (`vMmwoV7XJFA`) |
 | math.m16.t07 | removed | não corresponde à aula | POLÍGONOS REGULARES INSCRITOS NA CIRCUNFERÊNCIA \| RÁPIDO e FÁCIL  (`lNbNjWpXtJM`) |
 | math.m16.t07 | removed | não corresponde à aula | POLÍGONOS REGULARES CIRCUNSCRITO \| FÁCIL e RÁPIDO  (`jTlJViKihsU`) |
+| math.m24.t04 | removed | não corresponde à aula | Prismas e Cilindros - Aula ao Vivo de Matemática 026 (`uV51d1MBKP8`) |
+| math.m24.t04 | removed | não corresponde à aula | Questão ANIMAL envolvendo PRISMAS!! (`Jlr7qPlZRFI`) |
+| math.m24.t04 | removed | não corresponde à aula | PRISMAS EM 10 MINUTOS \| ÁREA e VOLUME (`Bz1lw74k4XI`) |
+| math.m24.t04 | removed | não corresponde à aula | PRISMA E PIRÂMIDES - QUAIS SÃO AS DIFERENÇAS? (`8agtneVekfs`) |
 | math.m17.t03 | removed | não corresponde à aula | Equação Geral da Reta: Fórmula, Gráfico e Exercícios Resolvidos \| Geometria Analítica (`5WeIHwhyDJA`) |
 | math.m17.t03 | removed | short (vídeo curto) | Como funciona a Equação da Reta? #shorts #matemática (`xDQM9GDsDZc`) |
 | math.m17.t03 | removed | não corresponde à aula | EQUAÇÃO GERAL DA RETA \| FÁCIL e RÁPIDO  (`j0dU93bKML8`) |
@@ -1156,65 +1218,3 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m17.t06 | removed | não corresponde à aula | RETAS PARALELAS, CONCORRENTES, PERPENDICULARES E COINCIDENTES \Prof. Gis/ (`mP_FYcXKu0U`) |
 | math.m17.t06 | removed | não corresponde à aula | Retas paralelas cortadas por transversais (`Ldr_uuJo4Uk`) |
 | math.m17.t07 | removed | short (vídeo curto) | Equação da Circunferência #shorts (`3Gl5RAmQuHE`) |
-| math.m18.t01 | removed | não corresponde à aula | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
-| math.m18.t01 | removed | não corresponde à aula | 📊 POPULAÇÃO E AMOSTRA NA ESTATÍSTICA: APRENDA DE VEZ! 📈 (`7FeRixdf02I`) |
-| math.m18.t02 | removed | não corresponde à aula | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
-| math.m18.t02 | removed | não corresponde à aula | 📊 POPULAÇÃO E AMOSTRA NA ESTATÍSTICA: APRENDA DE VEZ! 📈 (`7FeRixdf02I`) |
-| math.m18.t03 | removed | short (vídeo curto) | ✨MÉDIA ARITMÉTICA✨ #math #shorts (`p0pBKkMuOdk`) |
-| math.m19.t02 | removed | não corresponde à aula | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) |
-| math.m19.t02 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) |
-| math.m19.t02 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM PFC \| ANÁLISE COMBINATÓRIA \| (`xC9RNdce-mg`) |
-| math.m19.t03 | removed | não corresponde à aula | Zero Fatorial é igual a... (`lXc6hH-9Hjw`) |
-| math.m19.t03 | removed | não corresponde à aula | ❗️❗️FATORIAL ❗️❗️\Prof. Gis/ (`oa03xtQsgU4`) |
-| math.m19.t03 | removed | não corresponde à aula | Fatorial - Definição e Simplificações \| Aula de Matemática - Análise Combinatória p/ IME/ITA (`yqAyt1pxDQc`) |
-| math.m19.t03 | removed | não corresponde à aula | FATORIAL DE UM NÚMERO NATURAL \| FÁCIL e RÁPIDO  (`NZT-EXV21OI`) |
-| math.m19.t07 | removed | não corresponde à aula | O Princípio Fundamental da Contagem (PFC) \| Análise Combinatória - Curso Completo (Aula 01) (`6QsrR9QFLro`) |
-| math.m19.t07 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM \| FÁCIL e RÁPIDO  (`6pquf3Bl5q8`) |
-| math.m19.t07 | removed | não corresponde à aula | PRINCÍPIO FUNDAMENTAL DA CONTAGEM PFC \| ANÁLISE COMBINATÓRIA \| (`xC9RNdce-mg`) |
-| math.m20.t04 | removed | não corresponde à aula | Operações com Conjuntos \| União, Interseção, Diferença e Complementar. (`7E-rh5heeP8`) |
-| math.m20.t04 | removed | não corresponde à aula | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) |
-| math.m20.t05 | removed | não corresponde à aula | 📚PROBABILIDADE usando PRINCÍPIO MULTIPLICATIVO  8º ANO (`4cNV62z08Kc`) |
-| math.m20.t07 | removed | não corresponde à aula | O que é Combinação Completa \| Análise Combinatória - Curso Completo (Aula 04) (`RJHLburK0zo`) |
-| math.m20.t07 | removed | não corresponde à aula | COMBINAÇÃO SIMPLES  \| ANÁLISE COMBINATÓRIA \| Gis com Giz (`0USK4yzPQ_M`) |
-| math.m20.t07 | removed | não corresponde à aula | Análise combinatória em 4 minutos - combinação e arranjo - matemática para o ENEM (`kQtdQ8iKuvg`) |
-| math.m20.t07 | removed | não corresponde à aula | ANÁLISE COMBINATÓRIA \| PERMUTAÇÃO \| ARRANJO \| COMBINAÇÃO (`_8mZOSXCRp8`) |
-| math.m22.t03 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES - RESUMO (`CqCexURvZaU`) |
-| math.m22.t03 | removed | não corresponde à aula | Gráfico das funções (`XWVcoUa8hRI`) |
-| math.m22.t03 | removed | não corresponde à aula | GRÁFICO DAS FUNÇÕES 🚀 DICA🔥 (`mR9IlYbzeGw`) |
-| math.m22.t05 | removed | não corresponde à aula | FUNÇÃO INVERSA \| DEFINIÇÃO, LEI DE FORMAÇÃO, DIAGRAMA E EXERCÍCIOS  \| Ensino médio - Gis com Giz (`aSXWoSvmvNA`) |
-| math.m22.t05 | removed | não corresponde à aula | FUNÇÃO INVERSA \| RÁPIDO E FÁCIL (`kROKvsKLxKk`) |
-| math.m22.t06 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL EM 15 MINUTOS  (`zU2nPaGyauc`) |
-| math.m22.t06 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL \| FÁCIL e RÁPIDO  (`gMGz-dB9few`) |
-| math.m22.t06 | removed | não corresponde à aula | FUNÇÃO EXPONENCIAL - GRÁFICO (`fhg7IP_bIJI`) |
-| math.m23.t04 | removed | não corresponde à aula | P.A. INTERPOLAÇÃO ARITMÉTICA \| PROGRESSÃO ARITMÉTICA \| AULA 4 \Prof. Gis/ (`miu-gy0Modk`) |
-| math.m24.t01 | removed | não corresponde à aula | ➗✖️ RAZÃO, PROPORÇÃO, PORCENTAGEM E FRAÇÕES - Matemática Mestres do ENEM (`1o_FhTSPesU`) |
-| math.m24.t02 | removed | não corresponde à aula | O que é Combinação Completa \| Análise Combinatória - Curso Completo (Aula 04) (`RJHLburK0zo`) |
-| math.m24.t02 | removed | não corresponde à aula | COMBINAÇÃO SIMPLES  \| ANÁLISE COMBINATÓRIA \| Gis com Giz (`0USK4yzPQ_M`) |
-| math.m24.t02 | removed | não corresponde à aula | Análise combinatória em 4 minutos - combinação e arranjo - matemática para o ENEM (`kQtdQ8iKuvg`) |
-| math.m24.t02 | removed | não corresponde à aula | ANÁLISE COMBINATÓRIA \| PERMUTAÇÃO \| ARRANJO \| COMBINAÇÃO (`_8mZOSXCRp8`) |
-| math.m24.t03 | removed | não corresponde à aula | FUNÇÃO DO PRIMEIRO 1º GRAU \| FUNÇÃO AFIM \| EXERCÍCIOS (`eTf2g3Sx8cE`) |
-| math.m24.t03 | removed | não corresponde à aula | Função Afim na EEAR: Revisão Matemática EEAR 2023 (`qze1Bws5RaE`) |
-| math.m24.t03 | removed | não corresponde à aula | FUNÇÃO DO 1º GRAU \| FUNÇÃO AFIM \| FÁCIL E RÁPIDO  (`nysu0K-VXR8`) |
-| math.m24.t03 | removed | não corresponde à aula | Exercício UnB - Função do Primeiro Grau - COEFICIENTE ANGULAR (`pSMOBkNO_ew`) |
-| math.m24.t04 | removed | não corresponde à aula | Prismas e Cilindros - Aula ao Vivo de Matemática 026 (`uV51d1MBKP8`) |
-| math.m24.t04 | removed | não corresponde à aula | Questão ANIMAL envolvendo PRISMAS!! (`Jlr7qPlZRFI`) |
-| math.m24.t04 | removed | não corresponde à aula | PRISMAS EM 10 MINUTOS \| ÁREA e VOLUME (`Bz1lw74k4XI`) |
-| math.m24.t04 | removed | não corresponde à aula | PRISMA E PIRÂMIDES - QUAIS SÃO AS DIFERENÇAS? (`8agtneVekfs`) |
-| math.m24.t05 | removed | não corresponde à aula | Razões Trigonométricas no Triângulo Retângulo \| Trigonometria (`LOnH2gYclsI`) |
-| math.m24.t05 | removed | não corresponde à aula | SENO, COSSENO E TANGENTE - TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO \Prof. Gis/ (`D-E_A04ReTE`) |
-| math.m24.t05 | removed | não corresponde à aula | TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO EM 13 MINUTOS (`C7NrVLmEYcs`) |
-| math.m24.t05 | removed | não corresponde à aula | Trigonometria no Triângulo Retângulo Resumo (`IwDSokY2FvQ`) |
-| math.m24.t06 | removed | não corresponde à aula | ESTATÍSTICA ENEM I MÉDIA, MODA e MEDIANA (`X5BUC6Lc8gw`) |
-| math.m24.t06 | removed | não corresponde à aula | 📊 POPULAÇÃO E AMOSTRA NA ESTATÍSTICA: APRENDA DE VEZ! 📈 (`7FeRixdf02I`) |
-| math.m25.t04 | removed | não corresponde à aula | Você sabe como funciona o gráfico da função Seno? (`RXOe_wIFf0c`) |
-| math.m25.t04 | removed | short (vídeo curto) | Você sabe como funciona o gráfico da função Cosseno? #shorts (`Emj0qSG8Q54`) |
-| math.m25.t07 | removed | não corresponde à aula | 3 Problemas de CONJUNTOS - Nível 1, 2 e 3. (`h9lCtsIYB-8`) |
-| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS \| DIAGRAMA DE VENN \| RÁPIDO E FÁCIL  (`qEDnZzzks7Q`) |
-| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS \Prof. Gis/ #01 (`rDEJDS5zJ3U`) |
-| math.m25.t07 | removed | não corresponde à aula | Operações com Conjuntos \| União, Interseção, Diferença e Complementar. (`7E-rh5heeP8`) |
-| math.m25.t07 | removed | não corresponde à aula | Uma análise difícil de ser feita! Conjuntos Numéricos no ITA! (`YQLuG1EkjLw`) |
-| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS \| RÁPIDO e FÁCIL  (`s5Xv1SIQnQE`) |
-| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS - naturais, inteiros, racionais, irracionais e reais (`Ymu1L35AQPs`) |
-| math.m25.t07 | removed | não corresponde à aula | CONJUNTOS NUMÉRICOS \| Números Naturais, inteiros, racionais e irracionais. (`GLYEff_w-dE`) |
-| math.m25.t07 | removed | não corresponde à aula | Conjuntos Numéricos: Números Naturais e Inteiros (Aula 1 de 4) (`Y_mYgLkuEl4`) |
-| math.m25.t07 | removed | não corresponde à aula | Conjuntos e Polinômios em uma mesma questão. Essa o IME pegou pesado! (`UEzGhV5PTI8`) |

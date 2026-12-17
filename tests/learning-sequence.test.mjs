@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {LESSON_CONTENT} from '../content/lessons/index.mjs';
 import {validateLessonCandidate} from '../content/lesson-schema.mjs';
-import {MODULE_SEQUENCE, LESSON_SEQUENCE} from '../content/pedagogy-policy.mjs';
+import {PACK_MODULES} from '../content/pack.mjs';
 
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const path = read('public/learning-path.json');
@@ -14,7 +14,7 @@ const studyOrder = math.moduleIds.flatMap(id => [...modules.get(id).lessons].sor
 const position = new Map(studyOrder.map((id, index) => [id, index]));
 
 test('a ordem de estudo nunca pede um conteúdo que só aparece depois', () => {
-  assert.deepEqual(math.moduleIds, MODULE_SEQUENCE.map(n => `math.m${String(n).padStart(2, '0')}`));
+  assert.deepEqual(math.moduleIds, PACK_MODULES.map(pack => pack.id));
   for (const module of path.modules) {
     for (const required of module.prerequisiteIds) assert.ok(math.moduleIds.indexOf(required) < math.moduleIds.indexOf(module.id), `${module.id} depende de ${required}`);
     for (const lesson of module.lessons) for (const required of lesson.prerequisiteIds) {
@@ -25,9 +25,9 @@ test('a ordem de estudo nunca pede um conteúdo que só aparece depois', () => {
 });
 
 test('cada sequência de aulas cobre o módulo inteiro, sem repetir', () => {
-  for (const [moduleId, sequence] of Object.entries(LESSON_SEQUENCE)) {
-    const module = modules.get(moduleId);
-    assert.deepEqual([...sequence].sort((a, b) => a - b), module.lessons.map(lesson => lesson.order), moduleId);
+  for (const pack of PACK_MODULES) {
+    const module = modules.get(pack.id);
+    assert.deepEqual([...module.lessons].sort((a, b) => a.displayOrder - b.displayOrder).map(lesson => lesson.id), pack.lessonIds, pack.id);
   }
   for (const module of path.modules) assert.deepEqual(module.lessons.map(lesson => lesson.displayOrder).sort((a, b) => a - b), module.lessons.map((_, i) => i + 1), module.id);
 });
@@ -53,7 +53,7 @@ test('toda aula publicada tem teoria completa e pelo menos 6 exercícios válido
     assert.ok(content.concepts.length >= 2 && content.procedureSteps.length >= 2 && content.mistakes.length >= 2, content.id);
     const levels = new Set(content.exercises.map(exercise => exercise.level));
     assert.ok(levels.has('EASY') && levels.has('MEDIUM') && levels.has('HARD'), `${content.id}: níveis ${[...levels]}`);
-    const lesson = modules.get(content.id.split('.t')[0]).lessons.find(row => row.id === content.id);
+    const lesson = path.modules.flatMap(module => module.lessons).find(row => row.id === content.id);
     assert.ok(lesson.theory, `${content.id}: teoria não publicada`);
     for (const exercise of content.exercises) {
       const question = studyBank.get(exercise.id);

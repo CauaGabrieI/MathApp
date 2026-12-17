@@ -1,16 +1,16 @@
-import {illustration} from './illustrations.js?v=ic7';
-import {initGitHub,disableAutoBackup} from './github-ui.js?v=ic7';
+import {illustration} from './illustrations.js?v=ic8';
+import {initGitHub,disableAutoBackup} from './github-ui.js?v=ic8';
 import {openDB,snapshot,reserveQuestion,submitAnswer,clearHistory,setActive,saveLearningTopic,saveCardReview,beginModuleExam,saveExamAnswer,touchExamQuestion,migrateRoadmap,saveLearningFilters} from './db.js?v=math31';
 import {statementHTML,inlineHTML,richOptionHTML,imageURL,initQuestionMedia} from './render.js?v=math27';
 import {SOURCES,completedRecords,localDay,stats} from './core.js?v=math27';
-import {journeyProgress,learnedQuestions,learnedCards,examSelection,examResult,examQuestion,examComparison,normalizeExamKind} from './journey-model.js?v=ic7';
-import {initJourney,loadJourney as renderJourney,refreshJourney,openJourneyModule,openJourneyLesson} from './journey-ui.js?v=ic7';
+import {journeyProgress,learnedQuestions,learnedCards,examSelection,examResult,examQuestion,examComparison,normalizeExamKind} from './journey-model.js?v=ic8';
+import {initJourney,loadJourney as renderJourney,refreshJourney,openJourneyModule,openJourneyLesson} from './journey-ui.js?v=ic8';
 import {subjectRoute,subjectForModule,subjectForLesson,parseAppRoute} from './journey-navigation.js?v=math27';
-import {initVideoUI,updateVideoRecommendations,loadVideoLibrary} from './videos.js?v=ic7';
-import {ICONS as icons,ICONS_FILL as iconsFill} from './icons.js?v=ic7';
+import {initVideoUI,updateVideoRecommendations,loadVideoLibrary} from './videos.js?v=ic8';
+import {ICONS as icons,ICONS_FILL as iconsFill} from './icons.js?v=ic8';
 import {answerOrderKey,displayChoiceFor,displayChoices} from './answer-shuffle.js?v=math27';
 import {refreshQuestionContent} from './question-content.js?v=math27';
-import {initFlashcardsUI} from './flashcards-ui.js?v=ic7';
+import {initFlashcardsUI} from './flashcards-ui.js?v=ic8';
 import {normalizeCard,reviewQueue,previewIntervals} from './flashcard-model.js?v=math27';
 const svg=(name,cls='')=>`<svg${cls?` class="${cls}"`:''} viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${icons[name]??icons.cards}</svg>`;
 const navSvg=name=>iconsFill[name]?svg(name,'ico-regular')+`<svg class="ico-fill" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${iconsFill[name]}</svg>`:svg(name);
@@ -65,7 +65,7 @@ function renderCards(){
  cardsUI.update({cards:queue,total:deck.length,counts:{new:queue.filter(c=>!reviews.has(c.id)).length,today:queue.filter(c=>reviews.has(c.id)).length,scheduled:deck.length-queue.length},previews});
  if(page==='historico'){const next=Math.min(...scheduledCards.filter(c=>c.dueAt>now).map(c=>c.dueAt));if(Number.isFinite(next))cardReviewTimer=setTimeout(renderCards,Math.min(60000,Math.max(1000,next-now+100)));}
 }
-function findCourseModule(id){return [...data.roadmap.modules,...(data.roadmap.archiveModules??[])].find(m=>m.id===id);}
+function findCourseModule(id){const all=[...data.roadmap.modules,...(data.roadmap.archiveModules??[])],alias=data.roadmap.moduleAliases?.[id];return all.find(m=>m.id===id)??(alias?all.find(m=>m.id===alias):undefined);}
 function examLessonId(q,module){return module.lessons.find(l=>l.questionIds.includes(q.id))?.id??q.learning?.lessonId;}
 let lessonExercise=null;
 function renderLessonExercise(lesson,root){

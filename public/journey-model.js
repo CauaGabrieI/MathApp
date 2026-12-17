@@ -8,11 +8,11 @@ export function validateRoadmap(roadmap) {
   if (![1,2].includes(roadmap?.schemaVersion)||!Array.isArray(roadmap.modules)||!roadmap.modules.length) throw new Error('Roadmap inválido');
   const canonical=roadmap.schemaVersion===2,ids=new Set(),moduleIds=new Set(roadmap.modules.map(m=>m.id));
   for(const m of roadmap.modules){
-    if(!(canonical?SUBJECT_MODULE_ID:/^roadmap\.m\d{2}$/).test(m.id)||ids.has(m.id)||!m.lessons?.length||!m.description)throw new Error('Módulo inválido');
+    if(!(canonical?SUBJECT_MODULE_ID:/^roadmap\.m\d{2}$/).test(m.id)||ids.has(m.id)||!Array.isArray(m.lessons)||!m.lessons.length&&!(canonical&&m.comingSoon===true)||!m.description)throw new Error('Módulo inválido');
     ids.add(m.id);
     if(canonical&&(!Array.isArray(m.prerequisiteIds)||m.prerequisiteIds.some(id=>!moduleIds.has(id))))throw new Error('Pré-requisito inválido');
     for(const l of m.lessons){
-      if(!(canonical?SUBJECT_LESSON_ID:/^roadmap\.m\d{2}\.l\d{2}$/).test(l.id)||!l.id.startsWith(m.id+'.')||ids.has(l.id)||!l.title||!Array.isArray(l.questionIds))throw new Error('Aula inválida');
+      if(!(canonical?SUBJECT_LESSON_ID:/^roadmap\.m\d{2}\.l\d{2}$/).test(l.id)||!l.id.startsWith(canonical?m.id.split('.')[0]+'.':m.id+'.')||ids.has(l.id)||!l.title||!Array.isArray(l.questionIds))throw new Error('Aula inválida');
       if(canonical){if(!Array.isArray(l.resources)||!Array.isArray(l.legacyIds)||l.resources.some(r=>!r.id||!r.explanation||!r.rule||!Array.isArray(r.questionIds)))throw new Error('Recurso inválido');}
       else if(!l.explanation||!l.rule||!l.card?.question||!l.card?.answer||l.questionIds.length<2)throw new Error('Aula inválida');
       ids.add(l.id);
@@ -47,13 +47,13 @@ export function journeyProgress(roadmap,entries=[],exams=[]){
     const lessonStates=Object.fromEntries(m.lessons.map(l=>[l.id,lessonState(byId.get(l.id))]));
     const completed=Object.values(lessonStates).filter(state=>state==='completed').length;
     const started=Object.values(lessonStates).filter(state=>state!=='not_started').length,total=m.lessons.length;
-    return {...m,lessonStates,completed,total,started,learned:completed===total,percent:total?completed/total*100:0,state:progressState(completed,total,started),
+    return {...m,lessonStates,completed,total,started,learned:total>0&&completed===total,percent:total?completed/total*100:0,state:total?progressState(completed,total,started):'not_started',
       latestExam:exams.filter(e=>e.moduleId===m.id&&e.completedAt).sort((a,b)=>b.completedAt-a.completedAt)[0]??null};
   });
   const stages=(roadmap.stages??[]).map(stage=>{
     const included=modules.filter(m=>stage.moduleIds.includes(m.id));
     const completed=included.reduce((s,m)=>s+m.completed,0),total=included.reduce((s,m)=>s+m.total,0),started=included.reduce((s,m)=>s+m.started,0);
-    return {...stage,completed,total,started,learned:completed===total,percent:total?completed/total*100:0,state:progressState(completed,total,started),completedModules:included.filter(m=>m.learned).length,totalModules:included.length};
+    return {...stage,completed,total,started,learned:total>0&&completed===total,percent:total?completed/total*100:0,state:progressState(completed,total,started),completedModules:included.filter(m=>m.learned).length,totalModules:included.length};
   });
   const completed=modules.reduce((s,m)=>s+m.completed,0),total=modules.reduce((s,m)=>s+m.total,0),started=modules.reduce((s,m)=>s+m.started,0);
   return {modules,stages,learnedIds:modules.filter(m=>m.learned).map(m=>m.id),completed,total,started,percent:total?completed/total*100:0,state:progressState(completed,total,started)};
@@ -79,7 +79,9 @@ export function learnedQuestions(roadmap,entries,bank,index){
     return {...q,learning:{...q.learning,...context}};
   });
 }
-export function learnedCards(roadmap,entries){return journeyProgress(roadmap,entries).modules.filter(m=>m.learned).flatMap(m=>m.lessons.filter(l=>l.card?.question&&l.card?.answer).map(l=>({...l.card,id:l.id,moduleId:m.id,moduleTitle:m.title,lessonTitle:l.title})));}
+export function learnedCards(roadmap,entries){return journeyProgress(roadmap,entries).modules.filter(m=>m.learned).flatMap(m=>[...m.lessons.filter(l=>l.card?.question&&l.card?.answer).map(l=>({...l.card,id:l.id,moduleId:m.id,moduleTitle:m.title,lessonTitle:l.title})),
+ // Cards do módulo (pack): mesmo baralho, com o módulo como origem.
+ ...(m.cards??[]).filter(c=>c?.id&&c.question&&c.answer).map(c=>({...c,moduleId:m.id,moduleTitle:m.title,lessonTitle:m.title}))]);}
 export function nextLesson(roadmap,entries,lastId){const byId=new Map(entries.map(e=>[e.id,e]));const all=orderedModules(roadmap).flatMap(m=>orderedLessons(m).map(l=>({...l,moduleId:m.id,moduleTitle:m.title})));const open=l=>!byId.get(l.id)?.studied,at=all.findIndex(l=>l.id===lastId),last=at>=0?byId.get(all[at].id):null;
  // Como o continuar de um streaming: a aula aberta por último volta ao painel, mesmo se já estava concluída
  // e foi reaberta para revisar. Só quando a última ação foi concluí-la o painel passa para a seguinte.

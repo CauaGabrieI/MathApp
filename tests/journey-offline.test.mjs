@@ -39,7 +39,7 @@ test('instalação serve a trilha completa, os índices e o acervo anterior com 
     assets[path] = await response.json();
   }
   assert.equal(assets['/learning-path.json'].schemaVersion, 2);
-  assert.equal(assets['/learning-path.json'].modules.length, 25);
+  assert.equal(assets['/learning-path.json'].modules.length, 35);
   assert.equal(assets['/learning-path.json'].modules.flatMap(module => module.lessons).length, 207);
   assert.equal(assets['/learning-path.json'].stages.length, 1);
   assert.equal(assets['/learning-path.json'].stages[0].title, 'Matemática');

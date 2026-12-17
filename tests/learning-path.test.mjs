@@ -6,6 +6,7 @@ import { parseMathMarkdown } from '../scripts/import-curriculum.mjs';
 import { createRoadmap } from '../content/roadmap.mjs';
 import { createLearningPath } from '../content/learning-path.mjs';
 import { LESSON_CONTENT } from '../content/lessons/index.mjs';
+import { PACK_MODULES, packModuleFor } from '../content/pack.mjs';
 import { validateRoadmap, lessonState, journeyProgress, nextLesson, learnedQuestions, learnedCards, examSelection } from '../public/journey-model.js';
 import { makeBackup, validateBackup, mergeBackups, hydrateRecords } from '../public/backup-model.js';
 import { openDB, closeDB, snapshot, saveLearningTopic, migrateRoadmap, saveCardReview, beginModuleExam, saveExamAnswer, restoreBackup } from '../public/db.js';
@@ -31,37 +32,49 @@ async function withDB(action) {
   try { await action(); } finally { closeDB(); }
 }
 
-test('a trilha publica exatamente os 25 módulos e 207 subtópicos do Markdown como aulas estáveis', () => {
+test('a trilha publica os 35 módulos do pack com as 207 aulas do Markdown, sem mudar nenhum ID', () => {
   assert.equal(path.schemaVersion, 2);
   assert.equal(validateRoadmap(path), true);
   assert.equal(validateRoadmap(legacyRoadmap), true, 'O acervo schema 1 continua válido');
-  assert.equal(path.modules.length, 25);
-  assert.equal(path.modules.flatMap(module => module.lessons).length, 207);
-  path.modules.forEach((module, moduleIndex) => {
-    const sourceModule = source[moduleIndex];
-    assert.equal(module.id, `math.m${String(moduleIndex + 1).padStart(2, '0')}`);
-    assert.equal(module.title, sourceModule.title);
-    assert.equal(module.level, sourceModule.level);
-    assert.equal(module.order, sourceModule.sourceNumber);
-    assert.equal(module.sourceStudyAfter, sourceModule.sourceStudyAfter);
-    assert.deepEqual(module.lessons.map(lesson => lesson.title), sourceModule.topics);
-    assert.deepEqual(module.lessons.map(lesson => lesson.order), sourceModule.topics.map((_, i) => i + 1));
-    assert.deepEqual(module.lessons.map(lesson => lesson.id), curriculum.modules[moduleIndex].topics.map(topic => topic.id));
-  });
+  assert.equal(path.modules.length, 35);
+  assert.deepEqual(path.modules.map(module => module.id), PACK_MODULES.map(pack => pack.id));
+  const lessons = path.modules.flatMap(module => module.lessons);
+  assert.equal(lessons.length, 207);
+  // Toda aula do Markdown aparece exatamente uma vez, com o ID e o título de sempre.
+  const topics = new Map(curriculum.modules.flatMap(module => module.topics.map(topic => [topic.id, {topic, module}])));
+  assert.deepEqual(sorted(lessons.map(lesson => lesson.id)), sorted(topics.keys()));
+  for (const module of path.modules) {
+    const pack = PACK_MODULES.find(item => item.id === module.id);
+    assert.equal(module.title, pack.title);
+    assert.equal(module.level, pack.levelTitle);
+    assert.equal(module.displayOrder, pack.number);
+    assert.deepEqual(module.lessons.map(lesson => lesson.id), pack.lessonIds);
+    assert.deepEqual(module.lessons.map(lesson => lesson.displayOrder), module.lessons.map((_, i) => i + 1));
+    assert.equal(Boolean(module.comingSoon), module.lessons.length === 0);
+    for (const lesson of module.lessons) {
+      const {topic, module: home} = topics.get(lesson.id);
+      assert.equal(lesson.title, topic.title);
+      assert.equal(lesson.order, topic.order);
+      assert.equal(lesson.sourceModuleId, home.id);
+      assert.equal(lesson.moduleId, module.id);
+    }
+  }
+  // Os módulos antigos que deixaram de existir apontam para o módulo do pack que recebeu o tema.
+  for (const module of curriculum.modules) assert.ok(path.modules.some(item => item.id === module.id) || path.modules.some(item => item.id === path.moduleAliases[module.id]), module.id);
   assert.deepEqual(readJSON('public/learning-path.json'), path, 'O build deve entregar a trilha canônica');
   assert.deepEqual(readJSON('public/learning-path-index.json'), index, 'O índice publicado corresponde à trilha');
 });
 
-test('a matéria única cobre cada módulo uma vez na ordem, com níveis preservados e sem ciclos', () => {
+test('a matéria única cobre os 35 módulos uma vez, na ordem do pack, em 4 níveis e sem ciclos', () => {
   assert.deepEqual(path.stages.map(stage => stage.title), ['Matemática']);
   assert.deepEqual(path.stages.map(stage => stage.order), [1]);
   const covered = path.stages.flatMap(stage => stage.moduleIds);
-  assert.equal(new Set(covered).size, 25);
-  // Study order: each module comes after the modules it depends on.
-  assert.deepEqual(covered, ['01','04','02','03','05','06','08','09','07','10','12','11','13','14','15','16','18','19','20','17','21','22','23','25','24'].map(n => `math.m${n}`));
+  assert.equal(new Set(covered).size, 35);
+  assert.deepEqual(covered, PACK_MODULES.map(pack => pack.id));
   assert.deepEqual(path.modules.map(module => module.displayOrder), path.modules.map(module => covered.indexOf(module.id) + 1));
   for (const module of path.modules) for (const required of module.prerequisiteIds) assert.ok(covered.indexOf(required) < covered.indexOf(module.id), `${required} antes de ${module.id}`);
-  assert.deepEqual(path.modules.map(module => module.level), source.map(module => module.level));
+  assert.deepEqual(path.modules.map(module => module.level), [...Array(7).fill('Base'), ...Array(5).fill('Fundamental'), ...Array(13).fill('Médio'), ...Array(10).fill('Avançado')]);
+  assert.deepEqual(path.modules.filter(module => module.comingSoon).map(module => module.displayOrder), [26, 27, 28, 29, 30, 31, 32, 33, 34, 35]);
   const byId = new Map(path.modules.map(module => [module.id, module]));
   const done = new Set(), active = new Set();
   function visit(id) {
@@ -74,15 +87,18 @@ test('a matéria única cobre cada módulo uma vez na ordem, com níveis preserv
   }
   path.modules.forEach(module => visit(module.id));
   assert.equal(path.prerequisitePolicy, 'recommended');
-  assert.ok(!byId.get('math.m13').prerequisiteIds.includes('math.m12'));
-  assert.ok(!byId.get('math.m18').prerequisiteIds.includes('math.m17'));
-  assert.ok(!byId.get('math.m21').prerequisiteIds.includes('math.m20'));
   const repeated = structuredClone(path);
   repeated.stages[0].moduleIds.push(repeated.stages[0].moduleIds[0]);
   assert.throws(() => validateRoadmap(repeated));
   const cyclic = structuredClone(path);
   cyclic.modules[0].prerequisiteIds = ['math.m02'];
   assert.throws(() => validateRoadmap(cyclic));
+  // Um módulo vazio só é aceito quando marcado como "Em breve".
+  const empty = structuredClone(path);
+  delete empty.modules.find(module => module.comingSoon).comingSoon;
+  assert.throws(() => validateRoadmap(empty));
+  // O progresso de um módulo "Em breve" nunca conta como aprendido.
+  assert.equal(journeyProgress(path, []).modules.find(module => module.comingSoon).learned, false);
 });
 
 test('apoios e exercícios mantêm suas identidades e associações; toda aula tem exercícios', () => {
@@ -99,7 +115,7 @@ test('apoios e exercícios mantêm suas identidades e associações; toda aula t
         ...lesson.resources.flatMap(resource => resource.questionIds),
         ...(legacyIndex.topicQuestions[lesson.id] ?? []).filter(id => {
           const tags = legacyIndex.questionTags[id];
-          return tags?.moduleIds?.length === 1 && tags.moduleIds[0] === module.id;
+          return tags?.moduleIds?.length === 1 && tags.moduleIds[0] === lesson.sourceModuleId;
         }),
         ...(LESSON_CONTENT[lesson.id]?.exercises ?? []).map(exercise => exercise.id),
       ]);
@@ -114,7 +130,7 @@ test('apoios e exercícios mantêm suas identidades e associações; toda aula t
   const lessons=path.modules.flatMap(module=>module.lessons);
   assert.equal(lessons.length,207);
   assert.equal(lessons.filter(lesson=>lesson.card).length,207);
-  for (const [id, tags] of Object.entries(legacyIndex.questionTags)) if (tags.moduleIds.length) assert.deepEqual(index.requiredModules[id], tags.moduleIds, `Associação temática alterada: ${id}`);
+  for (const [id, tags] of Object.entries(legacyIndex.questionTags)) if (tags.moduleIds.length) assert.deepEqual(index.requiredModules[id], unique(tags.moduleIds.map(packModuleFor)), `Associação temática alterada: ${id}`);
   assert.ok(path.modules.flatMap(module => module.lessons).some(lesson => !lesson.resources.length));
   assert.ok(path.modules.flatMap(module => module.lessons).every(lesson => lesson.questionIds.length >= 6), 'Toda aula publicada tem pelo menos 6 exercícios');
   const integrated = 'enemhub:db6ce216-0136-4890-9025-392c7c8b614e';
@@ -149,15 +165,16 @@ test('progresso de etapa e total usa quantidade real de aulas, ignorando marcado
   const entries = [...entriesFor(first), mark(second.lessons[0].id), mark(advanced.lessons[0].id, false), ...entriesFor(...legacyRoadmap.modules)];
   const p = journeyProgress(path, entries);
   const subject = p.stages.find(stage => stage.id === 'stage.math');
-  assert.equal(p.completed, 16);
-  assert.equal(p.started, 17);
+  const done = first.lessons.length + 1;
+  assert.equal(p.completed, done);
+  assert.equal(p.started, done + 1);
   assert.equal(p.total, 207);
-  assert.equal(p.percent, 16 / 207 * 100);
-  assert.equal(subject.completed, 16);
+  assert.equal(p.percent, done / 207 * 100);
+  assert.equal(subject.completed, done);
   assert.equal(subject.total, 207);
-  assert.equal(subject.percent, 16 / 207 * 100);
+  assert.equal(subject.percent, done / 207 * 100);
   assert.equal(subject.completedModules, 1);
-  assert.equal(subject.totalModules, 25);
+  assert.equal(subject.totalModules, 35);
   assert.deepEqual(p.learnedIds, [first.id]);
 });
 
@@ -175,11 +192,11 @@ test('concluir um módulo libera prática e cards sem prova, e qualquer aula ava
     if (question.source !== 'equacao') assert.ok(index.requiredModules[question.id].every(id => p.learnedIds.includes(id)));
   }
   const cards = learnedCards(path, entries);
-  assert.equal(cards.length, module.lessons.filter(lesson => lesson.card).length);
-  assert.ok(cards.every(card => card.moduleId === module.id && module.lessons.some(lesson => lesson.id === card.id)));
+  assert.equal(cards.length, module.lessons.filter(lesson => lesson.card).length + (module.cards?.length ?? 0));
+  assert.ok(cards.every(card => card.moduleId === module.id && (module.lessons.some(lesson => lesson.id === card.id) || module.cards.some(row => row.id === card.id))));
   assert.deepEqual(learnedCards(path, entries.slice(1)), []);
   assert.deepEqual(learnedQuestions(path, entries.slice(1), bank, index), []);
-  const advanced = path.modules.find(row => row.level === 'Avançado').lessons[0];
+  const advanced = path.modules.filter(row => row.lessons.length).at(-1).lessons[0];
   assert.equal(nextLesson(path, [], advanced.id).id, advanced.id);
   assert.equal(nextLesson(path, [mark(advanced.id, false)], advanced.id).id, advanced.id);
 });
@@ -289,19 +306,27 @@ test('restauração atualiza o último tópico para o marcador mais recente do b
 
 test('depois de concluir a aula salva, o próximo estudo segue em frente a partir dela',()=>{
   const path=JSON.parse(fs.readFileSync('public/learning-path.json','utf8'));
-  const [m01,m04]=['math.m01','math.m04'].map(id=>path.modules.find(m=>m.id===id));
   const ordered=m=>[...m.lessons].sort((a,b)=>(a.displayOrder??a.order)-(b.displayOrder??b.order));
+  // As primeiras aulas do curso em ordem de estudo, atravessando vários módulos do pack.
+  const all=[...path.modules].sort((a,b)=>a.displayOrder-b.displayOrder).flatMap(ordered);
   const done=id=>({id,studied:true,startedAt:1,updatedAt:1});
-  const skipped=ordered(m01)[4],m04Lessons=ordered(m04);
-  const entries=[...ordered(m01).filter(l=>l.id!==skipped.id).map(l=>done(l.id)),done(m04Lessons[0].id),{id:m04Lessons[1].id,studied:false,startedAt:2,updatedAt:2}];
-  assert.equal(nextLesson(path,entries,m04Lessons[0].id).id,m04Lessons[1].id);
-  assert.equal(nextLesson(path,entries,m04Lessons[1].id).id,m04Lessons[1].id);
+  const skipped=all[4];
+  const entries=[...all.slice(0,14).filter(l=>l.id!==skipped.id).map(l=>done(l.id)),done(all[14].id),{id:all[15].id,studied:false,startedAt:2,updatedAt:2}];
+  assert.equal(nextLesson(path,entries,all[14].id).id,all[15].id);
+  assert.equal(nextLesson(path,entries,all[15].id).id,all[15].id);
   assert.equal(nextLesson(path,entries).id,skipped.id);
-  const reviewed=ordered(m01)[0];
+  const reviewed=all[0];
   const reopened=entries.map(e=>e.id===reviewed.id?{...e,studiedAt:1,updatedAt:5}:e);
   assert.equal(nextLesson(path,reopened,reviewed.id).id,reviewed.id);
   const finished=entries.map(e=>e.id===reviewed.id?{...e,studiedAt:5,updatedAt:5}:e);
-  assert.equal(nextLesson(path,finished,reviewed.id).id,ordered(m01)[4].id);
-  const last=ordered([...path.modules].sort((a,b)=>(a.displayOrder??a.order)-(b.displayOrder??b.order)).at(-1)).at(-1);
+  assert.equal(nextLesson(path,finished,reviewed.id).id,skipped.id);
+  const last=all.at(-1);
   assert.equal(nextLesson(path,[...entries,done(last.id)],last.id).id,skipped.id);
+});
+
+test('o módulo 1 do pack traz 10 flashcards próprios, aceitos no backup', async () => {
+  const module = path.modules[0];
+  assert.equal(module.cards.length, 10);
+  assert.deepEqual(module.cards.map(card => card.id), Array.from({length: 10}, (_, i) => `math.m01.c${String(i + 1).padStart(2, '0')}`));
+  assert.ok(module.cards.every(card => card.question && card.answer));
 });

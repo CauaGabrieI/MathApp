@@ -1,5 +1,6 @@
 // Exercícios 05–06 das aulas t01–t10 (acrescentados no caminho v3).
 // Feedback por alternativa incorreta segue o mesmo padrão de module01-feedback.mjs.
+import {PACK_MODULE01} from './pack-module01.mjs';
 const P = (prerequisiteIds = []) => prerequisiteIds;
 export const MODULE01_EXTRA = {
   'math.m01.t01': [
@@ -43,3 +44,5 @@ export const MODULE01_EXTRA = {
     {skillIds: ['problema-ciclos'], level: 'HARD', kind: 'multi-step', statement: 'Três luzes piscam a cada 4 s, 6 s e 10 s. Se piscaram juntas agora, em quantos segundos voltarão a piscar juntas pela primeira vez?', choices: ['60', '240', '20', '120'], correctAnswer: '60', solutionSteps: ['Procura-se o MMC(4, 6, 10).', '4 = 2², 6 = 2 × 3, 10 = 2 × 5.', 'MMC = 2² × 3 × 5 = 60 s.'], feedback: {'240': '240 = 4 × 6 × 10 é múltiplo comum, mas não o menor.', '20': '20 não é múltiplo de 6.', '120': '120 é múltiplo comum, mas 60 vem antes.'}, prerequisiteIds: P()},
   ],
 };
+// Pack de Matemática, módulo 1: exercícios, questões de prova e miniteste entram a partir do 07.
+for (const [id, items] of Object.entries(PACK_MODULE01)) MODULE01_EXTRA[id] = [...MODULE01_EXTRA[id], ...items];
