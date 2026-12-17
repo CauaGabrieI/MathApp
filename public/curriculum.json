@@ -1623,6 +1623,46 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m36",
+      "title": "Integrais, técnicas e aplicações",
+      "level": "Avançado",
+      "order": 36,
+      "sourceNumber": 36,
+      "branchId": "functions",
+      "prerequisiteIds": [
+        "math.m35"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Derivadas e aplicações",
+      "topics": [
+        {
+          "id": "math.m36.t01",
+          "title": "Área sob a curva e somas de Riemann",
+          "order": 1
+        },
+        {
+          "id": "math.m36.t02",
+          "title": "Antiderivada e integral indefinida",
+          "order": 2
+        },
+        {
+          "id": "math.m36.t03",
+          "title": "Teorema fundamental do cálculo",
+          "order": 3
+        },
+        {
+          "id": "math.m36.t04",
+          "title": "Substituição e integração por partes",
+          "order": 4
+        },
+        {
+          "id": "math.m36.t05",
+          "title": "Aplicações: áreas entre curvas e volumes",
+          "order": 5
+        }
+      ]
     }
   ]
 }

@@ -303,3 +303,11 @@ Currículo geral de Matemática, do básico ao avançado, para estudar no seu ri
 - [ ] Regra da cadeia
 - [ ] Derivada e gráfico: crescimento, máximos e mínimos
 - [ ] Otimização e taxas relacionadas
+
+### [Avançado] 36. Integrais, técnicas e aplicações
+**Estudar depois de:** Derivadas e aplicações
+- [ ] Área sob a curva e somas de Riemann
+- [ ] Antiderivada e integral indefinida
+- [ ] Teorema fundamental do cálculo
+- [ ] Substituição e integração por partes
+- [ ] Aplicações: áreas entre curvas e volumes

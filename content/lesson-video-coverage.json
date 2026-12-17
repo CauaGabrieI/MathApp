@@ -10,7 +10,7 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 217,
+  "total": 222,
   "covered": 178,
   "lessons": [
     {
@@ -2972,6 +2972,36 @@
       "roles": {
         "TLh9zNdxpbs": "principal"
       }
+    },
+    {
+      "id": "math.m36.t01",
+      "title": "Área sob a curva e somas de Riemann",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m36.t02",
+      "title": "Antiderivada e integral indefinida",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m36.t03",
+      "title": "Teorema fundamental do cálculo",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m36.t04",
+      "title": "Substituição e integração por partes",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m36.t05",
+      "title": "Aplicações: áreas entre curvas e volumes",
+      "status": "no_match_confirmed",
+      "videoIds": []
     }
   ]
 }

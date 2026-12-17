@@ -252,7 +252,12 @@ assintotas limites fundamentais~limite fundamental trigonometrico;assintotas?|li
 regras de derivacao~derivada produto quociente;derivad|regras? de derivacao
 regra da cadeia derivada~derivada funcao composta;regra da cadeia|derivad.*compost|derivad
 maximos e minimos derivada~crescimento decrescimento derivada;derivad|maximos? e minimos?|pontos? criticos?|inflexao
-otimizacao derivada~taxas relacionadas;otimizacao|taxas? relacionadas?|derivad`
+otimizacao derivada~taxas relacionadas;otimizacao|taxas? relacionadas?|derivad`,
+ 36:String.raw`soma de riemann area sob a curva~integral definida area;riemann|area sob (?:a )?curva|integra[lc]
+integral indefinida antiderivada~primitiva integral;integra[lc]|antiderivad|primitiva
+teorema fundamental do calculo~integral definida calculo;teorema fundamental|integra[lc]
+integracao por substituicao~integracao por partes;substituicao|por partes|integra[lc]
+area entre curvas integral~volume solido de revolucao;entre curvas|revolucao|integra[lc]`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');

@@ -101,7 +101,7 @@ const ROWS = [
   [27, 'math.m35', 'avancado', 'Derivadas e aplicações',
     'Taxas de variação instantânea, regras de derivação, máximos e mínimos.', [26], [...L(35, 1, 2, 3, 4, 5)]],
   [28, 'math.m36', 'avancado', 'Integrais, técnicas e aplicações',
-    'Áreas, acumulação, teorema fundamental do cálculo e técnicas de integração.', [27], []],
+    'Áreas, acumulação, teorema fundamental do cálculo e técnicas de integração.', [27], [...L(36, 1, 2, 3, 4, 5)]],
   [29, 'math.m37', 'avancado', 'Sequências e séries infinitas',
     'Convergência de sequências e séries, séries de potências e de Taylor.', [18, 28], []],
   [30, 'math.m38', 'avancado', 'Vetores e álgebra linear',

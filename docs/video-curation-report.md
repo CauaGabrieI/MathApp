@@ -2,7 +2,7 @@
 
 Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-roadmap.json` e `content/video-curation.mjs`. É uma curadoria **pelo título**: ninguém assistiu aos vídeos inteiros. A disponibilidade e o canal continuam sendo conferidos no YouTube quando o app mostra o vídeo.
 
-- Aulas com vídeo: **178 de 217**.
+- Aulas com vídeo: **178 de 222**.
 - Por aula: até 1 principal ("Comece por este"), 3 complementares e 2 de aprofundamento (vestibulares militares, olimpíadas, desafios).
 - Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (302 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (309). Os que excedem o limite ficam no catálogo, sem aparecer (377).
 - Nenhum ID foi apagado do catálogo.
@@ -612,6 +612,11 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m35.t03 Regra da cadeia | — | _sem vídeo confirmado_ | |
 | math.m35.t04 Derivada e gráfico: crescimento, máximos e mínimos | principal | Relações de Girard para cálculo de máximo e mínimo. (`a6sLaYN3IxM`) | UniversoMilitares |
 | math.m35.t05 Otimização e taxas relacionadas | principal | FERMAT e o problema de OTIMIZAÇÃO \| Matemática - funções, geometria espacial e máximos (`TLh9zNdxpbs`) | UniversoNarrado |
+| math.m36.t01 Área sob a curva e somas de Riemann | — | _sem vídeo confirmado_ | |
+| math.m36.t02 Antiderivada e integral indefinida | — | _sem vídeo confirmado_ | |
+| math.m36.t03 Teorema fundamental do cálculo | — | _sem vídeo confirmado_ | |
+| math.m36.t04 Substituição e integração por partes | — | _sem vídeo confirmado_ | |
+| math.m36.t05 Aplicações: áreas entre curvas e volumes | — | _sem vídeo confirmado_ | |
 
 ## Removidos ou realocados
 
