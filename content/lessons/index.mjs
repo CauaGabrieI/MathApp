@@ -25,8 +25,9 @@ import {M21_LESSONS} from './m21.mjs';
 import {M22_LESSONS} from './m22.mjs';
 import {M24_LESSONS} from './m24.mjs';
 import {M25_LESSONS} from './m25.mjs';
+import {PACK_EXERCISES} from '../pack/index.mjs';
 
-export const LESSON_CONTENT = {
+const BASE_CONTENT = {
   ...MODULE01_LESSONS,
   ...M01_NEW_LESSONS,
   ...M04_LESSONS,
@@ -54,3 +55,20 @@ export const LESSON_CONTENT = {
   ...M25_LESSONS,
   ...M24_LESSONS,
 };
+
+// Pack de Matemática: exercícios, questões de prova e miniteste de cada módulo
+// entram depois dos exercícios que a aula já tinha, com IDs novos (nunca reaproveitados).
+function withPack(lesson) {
+  const items = PACK_EXERCISES[lesson.id];
+  if (!items) return lesson;
+  const version = Math.max(1, ...lesson.exercises.map(e => Number(e.id.split(':v')[1]?.split(':')[0]) || 1));
+  const extra = items.map((item, index) => ({
+    id: `equacao:${lesson.id}:v${version}:${String(lesson.exercises.length + index + 1).padStart(2, '0')}`,
+    skillIds: item.skillIds, level: item.level, kind: item.kind, statement: item.statement,
+    choices: item.choices, correctAnswer: item.correctAnswer, solutionSteps: item.solutionSteps,
+    distractorFeedback: item.feedback, prerequisiteIds: lesson.prerequisiteIds, reviewStatus: 'published',
+  }));
+  return {...lesson, exercises: [...lesson.exercises, ...extra]};
+}
+
+export const LESSON_CONTENT = Object.fromEntries(Object.entries(BASE_CONTENT).map(([id, lesson]) => [id, withPack(lesson)]));

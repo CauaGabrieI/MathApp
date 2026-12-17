@@ -1,0 +1,13 @@
+// Módulos do pack já escritos. Para incluir um novo, importe-o aqui.
+import {appExercises, appCards} from './render.mjs';
+import m02 from './modules/m02.mjs';
+
+export const PACK_SPECS = [m02];
+
+// Exercícios extras por aula e cards por módulo do app.
+export const PACK_EXERCISES = {};
+export const PACK_SPEC_CARDS = {};
+for (const spec of PACK_SPECS) {
+  for (const [lessonId, items] of Object.entries(appExercises(spec))) PACK_EXERCISES[lessonId] = [...(PACK_EXERCISES[lessonId] ?? []), ...items];
+  PACK_SPEC_CARDS[spec.id] = appCards(spec);
+}

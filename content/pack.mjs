@@ -11,9 +11,10 @@ export const PACK_LEVELS = [
 ];
 
 import {PACK_MODULE01_CARDS} from './review/pack-module01.mjs';
+import {PACK_SPEC_CARDS} from './pack/index.mjs';
 
 // Flashcards de cada módulo do pack (além do card de cada aula).
-export const PACK_CARDS = {'math.m01': PACK_MODULE01_CARDS};
+export const PACK_CARDS = {'math.m01': PACK_MODULE01_CARDS, ...PACK_SPEC_CARDS};
 
 const L = (module, ...topics) => topics.map(t => `math.m${String(module).padStart(2, '0')}.t${String(t).padStart(2, '0')}`);
 
