@@ -200,7 +200,7 @@ export const FINAL_EXAMS = [
       [['300', '1 m³ = 1 000 L.'], ['4,5', 'Somou as medidas.'], ['30 000', 'Errou um zero.'], ['3', 'Esse é o volume em m³.']],
       ['V = 3 m³.', '3 000 L.']),
     q('math.m18.t04', 'ENEM', 'Numa empresa, os salários são R$ 2 000, R$ 2 000, R$ 2 500, R$ 3 000 e R$ 20 000. Qual medida representa melhor o salário típico?', 'a mediana, R$ 2 500',
-      [['a média, R$ 5 900', 'A média é puxada pelo salário de R$ 20 000.'], ['a moda, R$ 20 000', 'A moda é R$ 2 000.'], ['a amplitude, R$ 18 000', 'Amplitude mede dispersão.'], ['a média, R$ 2 500', 'R$ 2 500 é a mediana, não a média.']],
+      [['a média, R$ 5 900', 'A média é puxada pelo salário de R$ 20 000.'], ['a moda, R$ 20 000', 'A moda é R$ 2 000.'], ['a amplitude, R$ 18 000', 'Amplitude mede dispersão.'], ['o menor salário, R$ 2 000', 'O menor valor não resume o grupo.']],
       ['Ordenados, o valor central é 2 500.', 'A mediana não é afetada pelo valor extremo.']),
     q('math.m19.t01', 'vestibular', 'Uma senha tem 3 letras (26 opções, podendo repetir) seguidas de 2 algarismos. Quantas senhas existem?', '1 757 600',
       [['2 600', 'Usou uma só letra.'], ['1 560 000', 'Isso é sem repetir letras.'], ['7 800', 'Multiplicou 26 por 3.'], ['17 576', 'Esqueceu os algarismos.']],
@@ -211,7 +211,7 @@ export const FINAL_EXAMS = [
     q('math.m21.t06', 'ENEM', 'Os preços subiram 10% num ano e 10% no ano seguinte. Qual a inflação acumulada?', '21%',
       [['20%', 'Aumentos sucessivos se multiplicam.'], ['11%', 'Somou 10% + 1%.'], ['100%', 'Não é 10·10.'], ['1%', 'Esse é só o efeito extra.']],
       ['1,1·1,1 = 1,21.', '21%.']),
-    q('math.m15.t01', 'vestibular', 'Uma rampa de 4 m de comprimento sobe 2 m de altura. Qual o ângulo com o chão?', '30°',
+    q('math.m15.t01', 'vestibular', 'Uma rampa de 4 m de comprimento (medidos ao longo da rampa) sobe 2 m de altura. Qual o ângulo com o chão?', '30°',
       [['60°', '60° é o ângulo com a vertical.'], ['45°', 'Altura e base não são iguais.'], ['cerca de 26,6°', 'Usou a tangente com 2/4; 4 m é a hipotenusa.'], ['90°', 'A rampa não é vertical.']],
       ['sen θ = 2/4 = 1/2.', 'θ = 30°.']),
     q('math.m17.t04', 'vestibular', 'Qual é a equação da reta que passa por (0, 3) e (2, 7)?', 'y = 2x + 3',
@@ -479,7 +479,7 @@ const examMarkdown = (title, intro, questions) => {
   const letter = item => LETTERS[options(item).indexOf(String(item.a))];
   return `## ${title}\n\n${intro}\n\n` +
     questions.map((item, i) => `**Questão ${i + 1} (estilo ${item.style}).** ${item.q}\n\n` + options(item).map((c, j) => `- (${LETTERS[j]}) ${c}`).join('\n')).join('\n\n') +
-    `\n\n### Gabarito comentado\n\n` + questions.map((item, i) => `${i + 1}. **(${letter(item)}) ${item.a}.** ${item.steps.join(' ')}`).join('\n');
+    `\n\n### Gabarito comentado\n\n` + questions.map((item, i) => `${i + 1}. **(${letter(item)}) ${item.a.replace(/\.$/, "")}.** ${item.steps.join(' ')}`).join('\n');
 };
 
 export function closingMarkdown() {

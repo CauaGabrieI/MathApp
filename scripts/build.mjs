@@ -5,6 +5,7 @@ import {SUBJECTS,validateSubjects} from '../content/subjects/index.mjs';
 import {createSubjectPath,mergeSubjectPaths} from '../content/subject-path.mjs';
 import {parseMathMarkdown,buildCurriculum} from './import-curriculum.mjs';
 import {curatedPathVideoSeeds} from '../content/path-video-seeds.mjs';
+import {simuladoCatalog} from '../content/pack/simulados.mjs';
 import {createRoadmap} from '../content/roadmap.mjs';
 import {validateRoadmap,roadmapIndex} from '../public/journey-model.js';
 import {generateDesignSystem} from './design-system.mjs';
@@ -25,6 +26,7 @@ const {roadmap,questions:studyBank}=createRoadmap();validateRoadmap(roadmap);
 await fs.writeFile('public/roadmap.json',JSON.stringify(roadmap));
 studyBank.push(...approvedExercises(LESSON_CONTENT,curriculum));
 await fs.writeFile('public/study-bank.json',JSON.stringify(studyBank));
+await fs.writeFile('public/simulados.json',JSON.stringify(simuladoCatalog(studyBank)));
 await fs.writeFile('public/roadmap-index.json',JSON.stringify(roadmapIndex(roadmap,legacyIndex)));
 const {path:mathPath,index:learningPathIndex}=createLearningPath(curriculum,roadmap,legacyIndex,{theoryCandidates:LESSON_CONTENT,preview:process.env.PEDAGOGY_PREVIEW==='1'});
 // Other subjects (content/subjects/index.mjs) join Mathematics as extra stages.

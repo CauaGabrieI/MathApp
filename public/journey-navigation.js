@@ -1,4 +1,4 @@
-const PAGES=new Set(['mapa','praticar','historico','videos','progresso','prova']);
+const PAGES=new Set(['mapa','praticar','historico','videos','progresso','prova','simulado']);
 const stagesOf=roadmap=>Array.isArray(roadmap?.stages)?roadmap.stages:[];
 const modulesOf=roadmap=>[...(roadmap?.modules??[]),...(roadmap?.archiveModules??[])];
 export function subjectRoute(id){return `mapa/materia/${encodeURIComponent(String(id??''))}`;}
