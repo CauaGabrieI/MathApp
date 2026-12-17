@@ -1827,6 +1827,48 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m41",
+      "title": "Probabilidade e inferência estatística",
+      "level": "Avançado",
+      "order": 41,
+      "sourceNumber": 41,
+      "branchId": "probability",
+      "prerequisiteIds": [
+        "math.m20",
+        "math.m23",
+        "math.m36"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Equações diferenciais",
+      "topics": [
+        {
+          "id": "math.m41.t01",
+          "title": "Variáveis aleatórias e esperança",
+          "order": 1
+        },
+        {
+          "id": "math.m41.t02",
+          "title": "Distribuição binomial",
+          "order": 2
+        },
+        {
+          "id": "math.m41.t03",
+          "title": "Distribuição normal",
+          "order": 3
+        },
+        {
+          "id": "math.m41.t04",
+          "title": "Intervalos de confiança",
+          "order": 4
+        },
+        {
+          "id": "math.m41.t05",
+          "title": "Testes de hipótese",
+          "order": 5
+        }
+      ]
     }
   ]
 }

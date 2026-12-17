@@ -277,7 +277,12 @@ integral de linha~campo vetorial conservativo;integra(?:l|is) de linha|campos? v
 equacoes diferenciais separaveis~variaveis separaveis;separave|equac(?:ao|oes) diferencia
 equacao diferencial linear primeira ordem~fator integrante;fator integrante|primeira ordem|1a ordem|equac(?:ao|oes) diferencia
 equacao diferencial segunda ordem~equacao caracteristica edo;segunda ordem|2a ordem|equac(?:ao|oes) caracteristica|equac(?:ao|oes) diferencia
-lei do resfriamento de newton~modelo logistico;resfriamento|logistic|equac(?:ao|oes) diferencia`
+lei do resfriamento de newton~modelo logistico;resfriamento|logistic|equac(?:ao|oes) diferencia`,
+ 41:String.raw`variavel aleatoria esperanca~valor esperado probabilidade;variave(?:l|is) aleatoria|esperanca|valor esperado
+distribuicao binomial~probabilidade binomial;binomial
+distribuicao normal~curva normal escore z;distribuicao normal|curva normal|escore z|\bnormal\b
+intervalo de confianca~margem de erro estatistica;intervalos? de confianca|margem de erro
+teste de hipotese~valor p estatistica;testes? de hipotese|valor[- ]p|hipotese nula`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');

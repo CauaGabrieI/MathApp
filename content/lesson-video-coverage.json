@@ -10,7 +10,7 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 242,
+  "total": 247,
   "covered": 180,
   "lessons": [
     {
@@ -3132,6 +3132,36 @@
     {
       "id": "math.m40.t05",
       "title": "Modelos com equações diferenciais",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m41.t01",
+      "title": "Variáveis aleatórias e esperança",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m41.t02",
+      "title": "Distribuição binomial",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m41.t03",
+      "title": "Distribuição normal",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m41.t04",
+      "title": "Intervalos de confiança",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m41.t05",
+      "title": "Testes de hipótese",
       "status": "no_match_confirmed",
       "videoIds": []
     }

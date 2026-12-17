@@ -111,7 +111,7 @@ const ROWS = [
   [32, 'math.m40', 'avancado', 'Equações diferenciais',
     'Modelos com taxas de variação: equações de 1ª e 2ª ordem e aplicações.', [28], [...L(40, 1, 2, 3, 4, 5)]],
   [33, 'math.m41', 'avancado', 'Probabilidade e inferência estatística',
-    'Variáveis aleatórias, distribuições, intervalos de confiança e testes de hipótese.', [22, 28], []],
+    'Variáveis aleatórias, distribuições, intervalos de confiança e testes de hipótese.', [22, 28], [...L(41, 1, 2, 3, 4, 5)]],
   [34, 'math.m42', 'avancado', 'Demonstrações, teoria dos números e matemática discreta',
     'Como provar: indução, contrapositiva, divisibilidade, congruências e grafos.', [13, 14, 21], []],
   [35, 'math.m43', 'avancado', 'Introdução à análise real e à álgebra abstrata',

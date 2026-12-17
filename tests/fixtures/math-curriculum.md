@@ -339,3 +339,11 @@
 - [ ] Equações lineares de 1ª ordem
 - [ ] Equações de 2ª ordem com coeficientes constantes
 - [ ] Modelos com equações diferenciais
+
+### [Avançado] 41. Probabilidade e inferência estatística
+**Estudar depois de:** Equações diferenciais
+- [ ] Variáveis aleatórias e esperança
+- [ ] Distribuição binomial
+- [ ] Distribuição normal
+- [ ] Intervalos de confiança
+- [ ] Testes de hipótese
