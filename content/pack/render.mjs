@@ -88,12 +88,15 @@ export function moduleMarkdown(spec, {latex = true, base = 3} = {}) {
       `\n\n${h(2)}Questões no estilo de provas\n\n` + spec.exam.map((q, i) => `${i + 1}. ${solved(q, `(${letter(q)}) ${q.a}.`)}`).join('\n'),
     `${h(1)}10. Resumo do módulo\n\n${body(spec.summary)}`,
     `${h(1)}11. Flashcards\n\nNo app, estes 10 cards entram no baralho de revisão quando você conclui o módulo ${spec.number}.\n\n| Frente | Verso |\n| --- | --- |\n` +
-      spec.cards.map(([f, v]) => `| ${f} | ${v} |`).join('\n'),
+      spec.cards.map(([f, v]) => `| ${cell(f)} | ${cell(v)} |`).join('\n'),
     `${h(1)}12. Miniteste\n\n` + spec.minitest.map((q, i) => `${i + 1}. ${q.q}\n${choiceList(q, '    ')}`).join('\n') +
       `\n\n**Respostas.**\n\n` + spec.minitest.map((q, i) => `${i + 1}. ${solved(q, `(${letter(q)}) ${q.a}.`)}`).join('\n') +
       `\n\n**Se errou:** ${spec.review}`,
   ];
   return parts;
 }
+
+// Barra vertical dentro de célula de tabela (módulo, |x|) precisa de escape.
+const cell = text => text.replace(/\|/g, '\\|');
 
 export const moduleHeading = spec => `Módulo ${spec.number} · ${spec.title}`;
