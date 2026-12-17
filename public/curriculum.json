@@ -1786,6 +1786,47 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m40",
+      "title": "Equações diferenciais",
+      "level": "Avançado",
+      "order": 40,
+      "sourceNumber": 40,
+      "branchId": "functions",
+      "prerequisiteIds": [
+        "math.m36",
+        "math.m11"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Cálculo de várias variáveis e vetorial",
+      "topics": [
+        {
+          "id": "math.m40.t01",
+          "title": "O que é uma equação diferencial",
+          "order": 1
+        },
+        {
+          "id": "math.m40.t02",
+          "title": "Equações separáveis",
+          "order": 2
+        },
+        {
+          "id": "math.m40.t03",
+          "title": "Equações lineares de 1ª ordem",
+          "order": 3
+        },
+        {
+          "id": "math.m40.t04",
+          "title": "Equações de 2ª ordem com coeficientes constantes",
+          "order": 4
+        },
+        {
+          "id": "math.m40.t05",
+          "title": "Modelos com equações diferenciais",
+          "order": 5
+        }
+      ]
     }
   ]
 }

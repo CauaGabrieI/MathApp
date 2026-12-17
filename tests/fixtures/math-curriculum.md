@@ -331,3 +331,11 @@
 - [ ] Máximos e mínimos em várias variáveis
 - [ ] Integrais duplas
 - [ ] Campos vetoriais e integrais de linha
+
+### [Avançado] 40. Equações diferenciais
+**Estudar depois de:** Cálculo de várias variáveis e vetorial
+- [ ] O que é uma equação diferencial
+- [ ] Equações separáveis
+- [ ] Equações lineares de 1ª ordem
+- [ ] Equações de 2ª ordem com coeficientes constantes
+- [ ] Modelos com equações diferenciais

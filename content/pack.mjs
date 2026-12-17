@@ -109,7 +109,7 @@ const ROWS = [
   [31, 'math.m39', 'avancado', 'Cálculo de várias variáveis e vetorial',
     'Derivadas parciais, gradiente, integrais múltiplas e de linha.', [28, 30], [...L(39, 1, 2, 3, 4, 5)]],
   [32, 'math.m40', 'avancado', 'Equações diferenciais',
-    'Modelos com taxas de variação: equações de 1ª e 2ª ordem e aplicações.', [28], []],
+    'Modelos com taxas de variação: equações de 1ª e 2ª ordem e aplicações.', [28], [...L(40, 1, 2, 3, 4, 5)]],
   [33, 'math.m41', 'avancado', 'Probabilidade e inferência estatística',
     'Variáveis aleatórias, distribuições, intervalos de confiança e testes de hipótese.', [22, 28], []],
   [34, 'math.m42', 'avancado', 'Demonstrações, teoria dos números e matemática discreta',

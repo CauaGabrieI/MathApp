@@ -2,7 +2,7 @@
 
 Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-roadmap.json` e `content/video-curation.mjs`. É uma curadoria **pelo título**: ninguém assistiu aos vídeos inteiros. A disponibilidade e o canal continuam sendo conferidos no YouTube quando o app mostra o vídeo.
 
-- Aulas com vídeo: **180 de 237**.
+- Aulas com vídeo: **180 de 242**.
 - Por aula: até 1 principal ("Comece por este"), 3 complementares e 2 de aprofundamento (vestibulares militares, olimpíadas, desafios).
 - Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (302 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (309). Os que excedem o limite ficam no catálogo, sem aparecer (377).
 - Nenhum ID foi apagado do catálogo.
@@ -633,6 +633,11 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m39.t03 Máximos e mínimos em várias variáveis | — | _sem vídeo confirmado_ | |
 | math.m39.t04 Integrais duplas | — | _sem vídeo confirmado_ | |
 | math.m39.t05 Campos vetoriais e integrais de linha | — | _sem vídeo confirmado_ | |
+| math.m40.t01 O que é uma equação diferencial | — | _sem vídeo confirmado_ | |
+| math.m40.t02 Equações separáveis | — | _sem vídeo confirmado_ | |
+| math.m40.t03 Equações lineares de 1ª ordem | — | _sem vídeo confirmado_ | |
+| math.m40.t04 Equações de 2ª ordem com coeficientes constantes | — | _sem vídeo confirmado_ | |
+| math.m40.t05 Modelos com equações diferenciais | — | _sem vídeo confirmado_ | |
 
 ## Removidos ou realocados
 

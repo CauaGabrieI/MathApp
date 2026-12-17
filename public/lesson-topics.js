@@ -272,7 +272,12 @@ autovalores e autovetores~polinomio caracteristico;autovalor|autovetor|polinomio
 derivadas parciais~vetor gradiente;derivadas? parcia|gradiente
 maximos e minimos varias variaveis~ponto de sela;varias variaveis|duas variaveis|ponto de sela|multiplicadores? de lagrange|hessian
 integrais duplas~integral dupla;integra(?:l|is) dupla|integra(?:l|is) iterada|fubini
-integral de linha~campo vetorial conservativo;integra(?:l|is) de linha|campos? vetoria|campo conservativo`
+integral de linha~campo vetorial conservativo;integra(?:l|is) de linha|campos? vetoria|campo conservativo`,
+ 40:String.raw`equacoes diferenciais introducao~o que e equacao diferencial;equac(?:ao|oes) diferencia|\bedos?\b
+equacoes diferenciais separaveis~variaveis separaveis;separave|equac(?:ao|oes) diferencia
+equacao diferencial linear primeira ordem~fator integrante;fator integrante|primeira ordem|1a ordem|equac(?:ao|oes) diferencia
+equacao diferencial segunda ordem~equacao caracteristica edo;segunda ordem|2a ordem|equac(?:ao|oes) caracteristica|equac(?:ao|oes) diferencia
+lei do resfriamento de newton~modelo logistico;resfriamento|logistic|equac(?:ao|oes) diferencia`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');

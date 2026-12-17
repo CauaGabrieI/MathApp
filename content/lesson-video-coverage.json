@@ -10,7 +10,7 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 237,
+  "total": 242,
   "covered": 180,
   "lessons": [
     {
@@ -3102,6 +3102,36 @@
     {
       "id": "math.m39.t05",
       "title": "Campos vetoriais e integrais de linha",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m40.t01",
+      "title": "O que é uma equação diferencial",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m40.t02",
+      "title": "Equações separáveis",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m40.t03",
+      "title": "Equações lineares de 1ª ordem",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m40.t04",
+      "title": "Equações de 2ª ordem com coeficientes constantes",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m40.t05",
+      "title": "Modelos com equações diferenciais",
       "status": "no_match_confirmed",
       "videoIds": []
     }
