@@ -1,5 +1,6 @@
 // Módulos do pack já escritos. Para incluir um novo, importe-o aqui.
 import {appExercises, appCards} from './render.mjs';
+import {closingExercises} from './closing.mjs';
 import m02 from './modules/m02.mjs';
 import m03 from './modules/m03.mjs';
 import m04 from './modules/m04.mjs';
@@ -44,3 +45,5 @@ for (const spec of PACK_SPECS) {
   for (const [lessonId, items] of Object.entries(appExercises(spec))) PACK_EXERCISES[lessonId] = [...(PACK_EXERCISES[lessonId] ?? []), ...items];
   PACK_SPEC_CARDS[spec.id] = appCards(spec);
 }
+// Questões dos simulados do fechamento: entram como exercícios das aulas indicadas.
+for (const [lessonId, items] of Object.entries(closingExercises())) PACK_EXERCISES[lessonId] = [...(PACK_EXERCISES[lessonId] ?? []), ...items];
