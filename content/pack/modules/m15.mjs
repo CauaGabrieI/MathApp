@@ -163,7 +163,7 @@ O gráfico da inversa é o reflexo do gráfico de f em relação à reta y = x.
 | x_V = b/2a | f = x² − 6x: x_V = −3 | x_V = −b/2a = 3 |
 | Achar que y_V é o zero | Vértice em y = 0 sempre | y_V = −Δ/4a |
 | Inequação: resposta fora das raízes quando é dentro | x² − x − 6 ≤ 0 → x ≤ −2 ou x ≥ 3 | Concavidade para cima: ≤ 0 entre as raízes |
-| Esquecer o caso negativo no módulo | |x − 3| = 5 → x = 8 | Também x = −2 |
+| Esquecer o caso negativo no módulo | módulo de (x − 3) = 5 → x = 8 | Também x = −2 |
 | Achar que f⁻¹(x) = 1/f(x) | f(x) = 2x → f⁻¹ = 1/(2x) | f⁻¹(x) = x/2 |
 | Inverter a ordem na composição | g(f(x)) = f(g(x)) | Em geral são diferentes |
 | Esquecer restrições de domínio | √(x − 2) para todo x | x ≥ 2 |

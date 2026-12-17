@@ -143,7 +143,7 @@ $$
 | --- | --- | --- |
 | Esquecer que i² = −1 | (2 + 3i)(1 − i) = 2 + i − 3i² = −1 + i | −3i² = +3 → 5 + i |
 | Dividir parte por parte | (5 + i)/(1 − i) = 5 + (−i) | Multiplique pelo conjugado |
-| Módulo sem raiz | |3 + 4i| = 25 | |3 + 4i| = 5 |
+| Módulo sem raiz | módulo de 3 + 4i = 25 | módulo de 3 + 4i = 5 |
 | Conjugado trocando a parte real | conj(2 + 3i) = −2 + 3i | 2 − 3i |
 | Potência de i pelo expoente inteiro | i⁴³ = i⁴³ "não dá" | Use o resto de 43 por 4 |
 | Sinal no teorema do resto | Resto por (x + 2) é P(2) | x + 2 = x − (−2): resto P(−2) |

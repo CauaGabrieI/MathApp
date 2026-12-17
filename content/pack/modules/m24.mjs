@@ -155,7 +155,7 @@ As **cônicas** aparecem cortando um cone duplo por um plano:
 | Perpendicular com mesma inclinação negativa | m = 2 → m⊥ = −2 | m⊥ = −1/2 |
 | Sinal do centro na circunferência | (x − 2)² + (y + 1)² → centro (−2, 1) | Centro (2, −1) |
 | Raio = r² | (x − 3)² + (y + 2)² = 25 → raio 25 | Raio 5 |
-| Esquecer o 1/2 e o módulo na área | Área = det | Área = |det|/2 |
+| Esquecer o 1/2 e o módulo na área | Área = det | Área = metade do módulo do det |
 `,
 
   shortcut: `
