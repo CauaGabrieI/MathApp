@@ -192,8 +192,8 @@ test('concluir um módulo libera prática e cards sem prova, e qualquer aula ava
     if (question.source !== 'equacao') assert.ok(index.requiredModules[question.id].every(id => p.learnedIds.includes(id)));
   }
   const cards = learnedCards(path, entries);
-  assert.equal(cards.length, module.lessons.filter(lesson => lesson.card).length);
-  assert.ok(cards.every(card => card.moduleId === module.id && module.lessons.some(lesson => lesson.id === card.id)));
+  assert.equal(cards.length, module.lessons.filter(lesson => lesson.card).length + (module.cards?.length ?? 0));
+  assert.ok(cards.every(card => card.moduleId === module.id && (module.lessons.some(lesson => lesson.id === card.id) || module.cards.some(row => row.id === card.id))));
   assert.deepEqual(learnedCards(path, entries.slice(1)), []);
   assert.deepEqual(learnedQuestions(path, entries.slice(1), bank, index), []);
   const advanced = path.modules.filter(row => row.lessons.length).at(-1).lessons[0];
@@ -322,4 +322,11 @@ test('depois de concluir a aula salva, o próximo estudo segue em frente a parti
   assert.equal(nextLesson(path,finished,reviewed.id).id,skipped.id);
   const last=all.at(-1);
   assert.equal(nextLesson(path,[...entries,done(last.id)],last.id).id,skipped.id);
+});
+
+test('o módulo 1 do pack traz 10 flashcards próprios, aceitos no backup', async () => {
+  const module = path.modules[0];
+  assert.equal(module.cards.length, 10);
+  assert.deepEqual(module.cards.map(card => card.id), Array.from({length: 10}, (_, i) => `math.m01.c${String(i + 1).padStart(2, '0')}`));
+  assert.ok(module.cards.every(card => card.question && card.answer));
 });

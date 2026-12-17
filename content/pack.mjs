@@ -10,6 +10,11 @@ export const PACK_LEVELS = [
   {id: 'avancado', title: 'Avançado', number: 4},
 ];
 
+import {PACK_MODULE01_CARDS} from './review/pack-module01.mjs';
+
+// Flashcards de cada módulo do pack (além do card de cada aula).
+export const PACK_CARDS = {'math.m01': PACK_MODULE01_CARDS};
+
 const L = (module, ...topics) => topics.map(t => `math.m${String(module).padStart(2, '0')}.t${String(t).padStart(2, '0')}`);
 
 // [número no pack, id no app, nível, título, descrição, pré-requisitos (números do pack), aulas na ordem de estudo]
@@ -147,6 +152,7 @@ export function regroupIntoPack(sourceModules) {
       sourceModuleIds: sources.map(m => m.id),
       historicalQuestionIds: [...new Set(sources.flatMap(m => m.historicalQuestionIds ?? []))],
       ...(rows.length ? {} : {comingSoon: true}),
+      ...(PACK_CARDS[pack.id] ? {cards: PACK_CARDS[pack.id].map((card, i) => ({id: `${pack.id}.c${String(i + 1).padStart(2, '0')}`, ...card}))} : {}),
       lessons: rows,
     };
   });

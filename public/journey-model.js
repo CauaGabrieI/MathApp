@@ -79,7 +79,9 @@ export function learnedQuestions(roadmap,entries,bank,index){
     return {...q,learning:{...q.learning,...context}};
   });
 }
-export function learnedCards(roadmap,entries){return journeyProgress(roadmap,entries).modules.filter(m=>m.learned).flatMap(m=>m.lessons.filter(l=>l.card?.question&&l.card?.answer).map(l=>({...l.card,id:l.id,moduleId:m.id,moduleTitle:m.title,lessonTitle:l.title})));}
+export function learnedCards(roadmap,entries){return journeyProgress(roadmap,entries).modules.filter(m=>m.learned).flatMap(m=>[...m.lessons.filter(l=>l.card?.question&&l.card?.answer).map(l=>({...l.card,id:l.id,moduleId:m.id,moduleTitle:m.title,lessonTitle:l.title})),
+ // Cards do módulo (pack): mesmo baralho, com o módulo como origem.
+ ...(m.cards??[]).filter(c=>c?.id&&c.question&&c.answer).map(c=>({...c,moduleId:m.id,moduleTitle:m.title,lessonTitle:m.title}))]);}
 export function nextLesson(roadmap,entries,lastId){const byId=new Map(entries.map(e=>[e.id,e]));const all=orderedModules(roadmap).flatMap(m=>orderedLessons(m).map(l=>({...l,moduleId:m.id,moduleTitle:m.title})));const open=l=>!byId.get(l.id)?.studied,at=all.findIndex(l=>l.id===lastId),last=at>=0?byId.get(all[at].id):null;
  // Como o continuar de um streaming: a aula aberta por último volta ao painel, mesmo se já estava concluída
  // e foi reaberta para revisar. Só quando a última ação foi concluí-la o painel passa para a seguinte.
