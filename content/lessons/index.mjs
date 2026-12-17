@@ -35,7 +35,6 @@ import {M40_LESSONS} from './m40.mjs';
 import {M41_LESSONS} from './m41.mjs';
 import {M42_LESSONS} from './m42.mjs';
 import {M43_LESSONS} from './m43.mjs';
-import {PACK_EXERCISES} from '../pack/index.mjs';
 
 const BASE_CONTENT = {
   ...MODULE01_LESSONS,
@@ -76,19 +75,5 @@ const BASE_CONTENT = {
   ...M43_LESSONS,
 };
 
-// Pack de Matemática: exercícios, questões de prova e miniteste de cada módulo
-// entram depois dos exercícios que a aula já tinha, com IDs novos (nunca reaproveitados).
-function withPack(lesson) {
-  const items = PACK_EXERCISES[lesson.id];
-  if (!items) return lesson;
-  const version = Math.max(1, ...lesson.exercises.map(e => Number(e.id.split(':v')[1]?.split(':')[0]) || 1));
-  const extra = items.map((item, index) => ({
-    id: `equacao:${lesson.id}:v${version}:${String(lesson.exercises.length + index + 1).padStart(2, '0')}`,
-    skillIds: item.skillIds, level: item.level, kind: item.kind, statement: item.statement,
-    choices: item.choices, correctAnswer: item.correctAnswer, solutionSteps: item.solutionSteps,
-    distractorFeedback: item.feedback, prerequisiteIds: lesson.prerequisiteIds, reviewStatus: 'published',
-  }));
-  return {...lesson, exercises: [...lesson.exercises, ...extra]};
-}
-
-export const LESSON_CONTENT = Object.fromEntries(Object.entries(BASE_CONTENT).map(([id, lesson]) => [id, withPack(lesson)]));
+// Os exercícios do app são os das aulas e os do ENEM; o pack (PDF e doc) é material de apoio.
+export const LESSON_CONTENT = BASE_CONTENT;

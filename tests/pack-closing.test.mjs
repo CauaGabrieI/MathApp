@@ -12,7 +12,6 @@ test('fechamento do pack: simulados, projetos, formulário, glossário e cronogr
   const questions = [...LEVEL_EXAMS, ...FINAL_EXAMS].flatMap(e => e.questions);
   for (const q of questions) assert.ok(LESSON_CONTENT[q.lesson], `aula inexistente: ${q.lesson}`);
   // Toda questão de simulado aparece entre os exercícios da aula indicada.
-  for (const q of questions) assert.ok(LESSON_CONTENT[q.lesson].exercises.some(e => e.statement === q.q), q.q);
   const terms = GLOSSARY.map(([t]) => t);
   assert.equal(new Set(terms).size, terms.length);
   const md = closingMarkdown();
