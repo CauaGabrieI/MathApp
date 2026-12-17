@@ -113,7 +113,7 @@ const ROWS = [
   [33, 'math.m41', 'avancado', 'Probabilidade e inferência estatística',
     'Variáveis aleatórias, distribuições, intervalos de confiança e testes de hipótese.', [22, 28], [...L(41, 1, 2, 3, 4, 5)]],
   [34, 'math.m42', 'avancado', 'Demonstrações, teoria dos números e matemática discreta',
-    'Como provar: indução, contrapositiva, divisibilidade, congruências e grafos.', [13, 14, 21], []],
+    'Como provar: indução, contrapositiva, divisibilidade, congruências e grafos.', [13, 14, 21], [...L(42, 1, 2, 3, 4, 5)]],
   [35, 'math.m43', 'avancado', 'Introdução à análise real e à álgebra abstrata',
     'Os números reais com rigor e as primeiras estruturas algébricas: grupos, anéis e corpos.', [29, 34], []],
 ];

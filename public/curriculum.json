@@ -1869,6 +1869,48 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m42",
+      "title": "Demonstrações, teoria dos números e matemática discreta",
+      "level": "Avançado",
+      "order": 42,
+      "sourceNumber": 42,
+      "branchId": "numbers",
+      "prerequisiteIds": [
+        "math.m01",
+        "math.m19",
+        "math.m25"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Probabilidade e inferência estatística",
+      "topics": [
+        {
+          "id": "math.m42.t01",
+          "title": "Lógica e técnicas de demonstração",
+          "order": 1
+        },
+        {
+          "id": "math.m42.t02",
+          "title": "Indução matemática",
+          "order": 2
+        },
+        {
+          "id": "math.m42.t03",
+          "title": "Divisibilidade e algoritmo de Euclides",
+          "order": 3
+        },
+        {
+          "id": "math.m42.t04",
+          "title": "Congruências e aritmética modular",
+          "order": 4
+        },
+        {
+          "id": "math.m42.t05",
+          "title": "Grafos",
+          "order": 5
+        }
+      ]
     }
   ]
 }

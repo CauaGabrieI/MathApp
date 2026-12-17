@@ -351,3 +351,11 @@ Currículo geral de Matemática, do básico ao avançado, para estudar no seu ri
 - [ ] Distribuição normal
 - [ ] Intervalos de confiança
 - [ ] Testes de hipótese
+
+### [Avançado] 42. Demonstrações, teoria dos números e matemática discreta
+**Estudar depois de:** Probabilidade e inferência estatística
+- [ ] Lógica e técnicas de demonstração
+- [ ] Indução matemática
+- [ ] Divisibilidade e algoritmo de Euclides
+- [ ] Congruências e aritmética modular
+- [ ] Grafos

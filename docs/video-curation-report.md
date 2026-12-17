@@ -2,9 +2,9 @@
 
 Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-roadmap.json` e `content/video-curation.mjs`. É uma curadoria **pelo título**: ninguém assistiu aos vídeos inteiros. A disponibilidade e o canal continuam sendo conferidos no YouTube quando o app mostra o vídeo.
 
-- Aulas com vídeo: **180 de 247**.
+- Aulas com vídeo: **183 de 252**.
 - Por aula: até 1 principal ("Comece por este"), 3 complementares e 2 de aprofundamento (vestibulares militares, olimpíadas, desafios).
-- Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (302 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (309). Os que excedem o limite ficam no catálogo, sem aparecer (377).
+- Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (302 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (309). Os que excedem o limite ficam no catálogo, sem aparecer (381).
 - Nenhum ID foi apagado do catálogo.
 
 ## Seleção por aula
@@ -643,6 +643,19 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m41.t03 Distribuição normal | — | _sem vídeo confirmado_ | |
 | math.m41.t04 Intervalos de confiança | — | _sem vídeo confirmado_ | |
 | math.m41.t05 Testes de hipótese | — | _sem vídeo confirmado_ | |
+| math.m42.t01 Lógica e técnicas de demonstração | principal | Segura essa demonstração da fórmula de Bhaskara! Não decore, aprenda (`a8DnGCCf1uw`) | UniversoMilitares |
+|  | complementar | Relação Fundamental da Trigonometria  Demonstração  \| Trigonometria (`Q4BMv_vaKuk`) | UniversoNarrado |
+|  | complementar | RELAÇÃO FUNDAMENTAL DA TRIGONOMETRIA - DEMONSTRAÇÃO E EXERCÍCIOS (`DLAI0CAJn6E`) | Giscomgiz |
+|  | complementar | Lei dos SENOS (Aula de MATEMÁTICA) \| Demonstração, Explicação e Exercícios (`-aqfFvg49zs`) | UniversoNarrado |
+| math.m42.t02 Indução matemática | — | _sem vídeo confirmado_ | |
+| math.m42.t03 Divisibilidade e algoritmo de Euclides | principal | FATORAÇÃO, MMC E MDC - Matemática Básica MESTRES DO ENEM (`YgkK4NpnBi8`) | umbertomann |
+|  | complementar | MMC e MDC (`ve4mzqNJark`) | sandrocuriodicasdemat |
+|  | complementar | MÚLTIPLO COMUM e MÁXIMO DIVISOR COMUM \| MMC e MDC - RESUMÃO - (`yqKOhCuo3hA`) | Giscomgiz |
+|  | complementar | MMC, MDC - Resolução da Lista 02! (`pCw8KYfypzo`) | UniversoMilitares |
+|  | aprofundamento | Divisores e MDC \| Aula de Teoria dos Números p/ IME/ITA (`_hG29vH0IN4`) | UniversoMilitares |
+| math.m42.t04 Congruências e aritmética modular | principal | CASOS DE CONGRUÊNCIA DE TRIÂNGULOS (`C0BAP_2eeaA`) | Giscomgiz |
+|  | complementar | CONGRUÊNCIA DE TRIÂNGULOS \| RÁPIDO e FÁCIL  (`G_9XuPrIo_M`) | sandrocuriodicasdemat |
+| math.m42.t05 Grafos | — | _sem vídeo confirmado_ | |
 
 ## Removidos ou realocados
 

@@ -10,8 +10,8 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 247,
-  "covered": 180,
+  "total": 252,
+  "covered": 183,
   "lessons": [
     {
       "id": "math.m01.t01",
@@ -3162,6 +3162,67 @@
     {
       "id": "math.m41.t05",
       "title": "Testes de hipótese",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m42.t01",
+      "title": "Lógica e técnicas de demonstração",
+      "status": "verified",
+      "videoIds": [
+        "a8DnGCCf1uw",
+        "Q4BMv_vaKuk",
+        "DLAI0CAJn6E",
+        "-aqfFvg49zs"
+      ],
+      "roles": {
+        "a8DnGCCf1uw": "principal",
+        "Q4BMv_vaKuk": "complementar",
+        "DLAI0CAJn6E": "complementar",
+        "-aqfFvg49zs": "complementar"
+      }
+    },
+    {
+      "id": "math.m42.t02",
+      "title": "Indução matemática",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m42.t03",
+      "title": "Divisibilidade e algoritmo de Euclides",
+      "status": "verified",
+      "videoIds": [
+        "YgkK4NpnBi8",
+        "ve4mzqNJark",
+        "yqKOhCuo3hA",
+        "pCw8KYfypzo",
+        "_hG29vH0IN4"
+      ],
+      "roles": {
+        "YgkK4NpnBi8": "principal",
+        "ve4mzqNJark": "complementar",
+        "yqKOhCuo3hA": "complementar",
+        "pCw8KYfypzo": "complementar",
+        "_hG29vH0IN4": "aprofundamento"
+      }
+    },
+    {
+      "id": "math.m42.t04",
+      "title": "Congruências e aritmética modular",
+      "status": "verified",
+      "videoIds": [
+        "C0BAP_2eeaA",
+        "G_9XuPrIo_M"
+      ],
+      "roles": {
+        "C0BAP_2eeaA": "principal",
+        "G_9XuPrIo_M": "complementar"
+      }
+    },
+    {
+      "id": "math.m42.t05",
+      "title": "Grafos",
       "status": "no_match_confirmed",
       "videoIds": []
     }

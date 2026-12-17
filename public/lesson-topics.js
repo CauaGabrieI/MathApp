@@ -282,7 +282,12 @@ lei do resfriamento de newton~modelo logistico;resfriamento|logistic|equac(?:ao|
 distribuicao binomial~probabilidade binomial;binomial
 distribuicao normal~curva normal escore z;distribuicao normal|curva normal|escore z|\bnormal\b
 intervalo de confianca~margem de erro estatistica;intervalos? de confianca|margem de erro
-teste de hipotese~valor p estatistica;testes? de hipotese|valor[- ]p|hipotese nula`
+teste de hipotese~valor p estatistica;testes? de hipotese|valor[- ]p|hipotese nula`,
+ 42:String.raw`tecnicas de demonstracao matematica~demonstracao por absurdo;demonstrac|prova por|por absurdo|contrapositiva
+inducao matematica~principio da inducao finita;inducao
+algoritmo de euclides mdc~divisao euclidiana;euclides|divisao euclidiana|\bmdc\b
+congruencia aritmetica modular~congruencia modulo;aritmetica modular|congruencia
+teoria dos grafos introducao~grafos vertices arestas;\bgrafos?\b`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');
