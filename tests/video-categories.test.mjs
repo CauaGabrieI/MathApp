@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {LESSON_TOTAL, CURRICULUM_MODULES, ADVANCED_MODULES} from './expected-counts.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {VIDEO_MODULE_GROUPS,defaultVideoSelection,isValidVideoSelection,videoCategories,videoLessons,videoModules,videoSelection} from '../public/video-categories.js';
@@ -8,7 +9,7 @@ const curriculum={modules:Array.from({length:25},(_,index)=>{const n=String(inde
 
 test('categorias seguem os níveis do pack e cobrem cada módulo com aulas uma vez, sem os módulos "Em breve"',()=>{
  const categories=videoCategories(path);
- assert.deepEqual(categories.map(group=>group.label),['Nível 1 · Base','Nível 2 · Fundamental','Nível 3 · Médio']);
+ assert.deepEqual(categories.map(group=>group.label),['Nível 1 · Base','Nível 2 · Fundamental','Nível 3 · Médio','Nível 4 · Avançado']);
  const withLessons=path.modules.filter(module=>module.lessons.length).map(module=>module.id);
  assert.deepEqual(categories.flatMap(group=>group.modules).map(module=>module.id),[...path.modules].sort((a,b)=>a.displayOrder-b.displayOrder).map(module=>module.id).filter(id=>withLessons.includes(id)));
  assert.deepEqual(videoModules(path).map(module=>module.id).sort(),[...withLessons].sort());

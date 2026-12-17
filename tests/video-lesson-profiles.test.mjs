@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {LESSON_TOTAL, CURRICULUM_MODULES, ADVANCED_MODULES} from './expected-counts.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {VIDEO_LESSON_PROFILES,learningLesson,lessonVideoQueries,matchesLessonVideo} from '../public/lesson-topics.js';
@@ -8,7 +9,7 @@ const context=id=>learningLesson(curriculum,id);
 
 test('os 35 módulos e 207 aulas têm conceitos específicos e consultas utilizáveis',()=>{
  const ids=curriculum.modules.flatMap(m=>m.lessons.map(l=>l.id));
- assert.equal(curriculum.modules.length,35);assert.equal(ids.length,207);
+ assert.equal(curriculum.modules.length,35);assert.equal(ids.length,LESSON_TOTAL);
  assert.deepEqual(Object.keys(VIDEO_LESSON_PROFILES).sort(),[...ids].sort());
  for(const id of ids){const lesson=context(id),queries=lessonVideoQueries(lesson);assert.ok(queries.length>0&&queries.length<=2,id);assert.ok(queries.some(q=>matchesLessonVideo(q,lesson)),id);}
 });

@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {LESSON_TOTAL, CURRICULUM_MODULES, ADVANCED_MODULES} from './expected-counts.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import worker from '../dist/server/index.js';
@@ -11,7 +12,7 @@ const call=path=>worker.fetch(new Request('https://test.local'+path),{},{});
 
 test('todos os módulos e aulas math possuem resolução e termos de vídeo',()=>{
   assert.equal(moduleIds.length,35);
-  assert.equal(lessonIds.length,207);
+  assert.equal(lessonIds.length,LESSON_TOTAL);
   for(const id of [...moduleIds,...lessonIds]){
     const lesson=learningLesson(curriculum,id);
     assert.equal(lesson?.id,id);

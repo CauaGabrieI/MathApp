@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {LESSON_TOTAL, CURRICULUM_MODULES, ADVANCED_MODULES} from './expected-counts.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {guideForLesson} from '../content/lesson-guides.mjs';
@@ -7,8 +8,8 @@ const curriculum=JSON.parse(fs.readFileSync('public/curriculum.json','utf8'));
 
 test('cada aula curricular recebe um guia didático válido e resumo próprio',()=>{
   const lessons=curriculum.modules.flatMap(module=>module.topics.map(topic=>({module,topic,guide:guideForLesson(topic,module)})));
-  assert.equal(lessons.length,207);
-  assert.equal(new Set(lessons.map(({guide})=>guide.summary)).size,207);
+  assert.equal(lessons.length,LESSON_TOTAL);
+  assert.equal(new Set(lessons.map(({guide})=>guide.summary)).size,LESSON_TOTAL);
   for(const {topic,guide} of lessons){
     assert.ok(guide.summary.length>=70,topic.title);
     assert.ok(guide.steps.length>=2&&guide.steps.length<=4,topic.title);

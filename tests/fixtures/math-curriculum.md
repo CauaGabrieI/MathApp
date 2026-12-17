@@ -283,3 +283,11 @@
 - [ ] Cônicas em nível interpretativo
 - [ ] Raciocínio lógico (proposições e conectivos)
 
+
+### [Avançado] 34. Limites e continuidade
+**Estudar depois de:** Números complexos e polinômios
+- [ ] Ideia intuitiva de limite
+- [ ] Cálculo de limites e indeterminações
+- [ ] Limites laterais e no infinito
+- [ ] Continuidade
+- [ ] Assíntotas e limites fundamentais

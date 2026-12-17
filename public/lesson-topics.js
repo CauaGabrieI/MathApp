@@ -242,7 +242,12 @@ numeros complexos;numeros? complexos?|unidade imaginaria
 identidades trigonometricas~relacao fundamental trigonometria;identidades? trigonometricas?|relacao fundamental.*trigonometria|trigonometria.*relacao fundamental
 equacoes modulares;\bequac(?:ao|oes) modulares?|\bequacao modular
 conicas elipse hiperbole parabola;conicas?|elipse|hiperbole
-raciocinio logico proposicoes conectivos~tabela verdade logica;raciocinio logico|logica.*(?:matematica|proposic)|proposic[a-z]*|conectivos?|tabela.?verdade`
+raciocinio logico proposicoes conectivos~tabela verdade logica;raciocinio logico|logica.*(?:matematica|proposic)|proposic[a-z]*|conectivos?|tabela.?verdade`,
+ 34:String.raw`limite intuitivo calculo~nocao de limite;\blimites?\b
+limites indeterminacao fatoracao~calculo de limites;\blimites?\b|indetermina
+limites laterais~limites no infinito;limites? laterais?|limites? (?:no|ao) infinito|\blimites?\b
+continuidade de funcoes~funcao continua calculo;continuidade|funcao continua|\bcontinu
+assintotas limites fundamentais~limite fundamental trigonometrico;assintotas?|limites? fundamenta|\blimites?\b`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');
@@ -317,7 +322,7 @@ export function scoreLessonVideo(title,lesson){
  if(guard?.reject.test(text))return 0;
  if(lesson.id==='math.m10.t03'&&!/quadratic|parabol|segundo grau|2\s*[º°o]?\s*grau/.test(text))return 0;
  const profile=VIDEO_LESSON_PROFILES[lesson.id];
- if(profile){if(profile.reject?.test(text)||/derivad|calculo (?:1|diferencial|integral)/.test(text))return 0;return profile.accept.test(text)?(text.includes(target)?40:20):0;}
+ if(profile){if(profile.reject?.test(text)||(!/^math\.m(?:3[4-9]|4\d)\./.test(lesson.id)&&/derivad|calculo (?:1|diferencial|integral)/.test(text)))return 0;return profile.accept.test(text)?(text.includes(target)?40:20):0;}
  if(ROADMAP_VIDEO_MATCH[lesson.id])return ROADMAP_VIDEO_MATCH[lesson.id].test(text)?20:0;
  const override=aliases.find(([key])=>key.test(target));
  if(override)return override[1].test(text)?(text.includes(target)?40:20):0;

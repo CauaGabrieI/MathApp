@@ -2,7 +2,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-import {MODULE_PREREQUISITES, PEDAGOGY_VERSION} from '../content/pedagogy-policy.mjs';
+import {MODULE_PREREQUISITES, PEDAGOGY_VERSION, SOURCE_NUMBERS} from '../content/pedagogy-policy.mjs';
 
 // Source module numbers anchor identities; source titles are display text only.
 const moduleId = number => `math.m${String(number).padStart(2, '0')}`;
@@ -20,6 +20,7 @@ const BRANCH_MODULES = {
   numbers: [1, 4, 5], ratios: [2, 3, 21], algebra: [6, 7], functions: [8, 9, 10, 11, 12],
   geometry: [13, 14, 15, 16, 17], statistics: [18, 23], probability: [19, 20], modeling: [22, 24, 25],
 };
+for (const [branch, numbers] of Object.entries({functions: [34, 35, 36, 37, 39, 40], algebra: [38, 43], probability: [41], numbers: [42]})) BRANCH_MODULES[branch].push(...numbers);
 // Editorial recommendations, intentionally independent of the source's linear route.
 
 const FOUNDATIONS = [
@@ -60,9 +61,9 @@ export function parseMathMarkdown(markdown) {
     const topic = line.match(/^\s*-\s+\[[ xX]\]\s+(.+?)\s*$/u);
     if (topic) current.topics.push(topic[1]);
   }
-  if (modules.length !== 25) throw new Error(`Esperados 25 módulos; encontrados ${modules.length}.`);
+  if (modules.length !== SOURCE_NUMBERS.length) throw new Error(`Esperados ${SOURCE_NUMBERS.length} módulos; encontrados ${modules.length}.`);
   modules.forEach((module, index) => {
-    if (module.sourceNumber !== index + 1) throw new Error('Os números de origem devem cobrir 01 a 25 uma vez, em ordem.');
+    if (module.sourceNumber !== SOURCE_NUMBERS[index]) throw new Error('Os números de origem devem cobrir 01 a 25 e 34 a 43 uma vez, em ordem.');
     if (!module.topics.length || !module.sourceStudyAfter) throw new Error(`Módulo ${module.sourceNumber} incompleto.`);
   });
   return modules;
@@ -129,7 +130,7 @@ export function buildCurriculum(sourceModules, previous = null) {
 }
 
 export function validateCurriculum(curriculum, { expectedTopics } = {}) {
-  if (curriculum.modules.length !== 25) throw new Error('O currículo precisa conter 25 módulos.');
+  if (curriculum.modules.length !== SOURCE_NUMBERS.length) throw new Error(`O currículo precisa conter ${SOURCE_NUMBERS.length} módulos.`);
   const branchIds = new Set(curriculum.branches.map(branch => branch.id));
   if (branchIds.size !== 8 || Object.keys(BRANCH_MODULES).some(id => !branchIds.has(id))) throw new Error('Os oito ramos curriculares devem existir uma vez.');
   const ids = new Set();

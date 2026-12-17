@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {LESSON_TOTAL, CURRICULUM_MODULES, ADVANCED_MODULES} from './expected-counts.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { IDBFactory } from 'fake-indexeddb';
@@ -39,7 +40,7 @@ test('a trilha publica os 35 módulos do pack com as 207 aulas do Markdown, sem 
   assert.equal(path.modules.length, 35);
   assert.deepEqual(path.modules.map(module => module.id), PACK_MODULES.map(pack => pack.id));
   const lessons = path.modules.flatMap(module => module.lessons);
-  assert.equal(lessons.length, 207);
+  assert.equal(lessons.length, LESSON_TOTAL);
   // Toda aula do Markdown aparece exatamente uma vez, com o ID e o título de sempre.
   const topics = new Map(curriculum.modules.flatMap(module => module.topics.map(topic => [topic.id, {topic, module}])));
   assert.deepEqual(sorted(lessons.map(lesson => lesson.id)), sorted(topics.keys()));
@@ -74,7 +75,7 @@ test('a matéria única cobre os 35 módulos uma vez, na ordem do pack, em 4 ní
   assert.deepEqual(path.modules.map(module => module.displayOrder), path.modules.map(module => covered.indexOf(module.id) + 1));
   for (const module of path.modules) for (const required of module.prerequisiteIds) assert.ok(covered.indexOf(required) < covered.indexOf(module.id), `${required} antes de ${module.id}`);
   assert.deepEqual(path.modules.map(module => module.level), [...Array(7).fill('Base'), ...Array(5).fill('Fundamental'), ...Array(13).fill('Médio'), ...Array(10).fill('Avançado')]);
-  assert.deepEqual(path.modules.filter(module => module.comingSoon).map(module => module.displayOrder), [26, 27, 28, 29, 30, 31, 32, 33, 34, 35]);
+  assert.deepEqual(path.modules.filter(module => module.comingSoon).map(module => module.displayOrder), Array.from({length: 10 - ADVANCED_MODULES}, (_, i) => 26 + ADVANCED_MODULES + i));
   const byId = new Map(path.modules.map(module => [module.id, module]));
   const done = new Set(), active = new Set();
   function visit(id) {
@@ -128,8 +129,8 @@ test('apoios e exercícios mantêm suas identidades e associações; toda aula t
     assert.deepEqual(index.moduleQuestions[module.id], unique(module.lessons.flatMap(lesson => lesson.questionIds)));
   }
   const lessons=path.modules.flatMap(module=>module.lessons);
-  assert.equal(lessons.length,207);
-  assert.equal(lessons.filter(lesson=>lesson.card).length,207);
+  assert.equal(lessons.length,LESSON_TOTAL);
+  assert.equal(lessons.filter(lesson=>lesson.card).length,LESSON_TOTAL);
   for (const [id, tags] of Object.entries(legacyIndex.questionTags)) if (tags.moduleIds.length) assert.deepEqual(index.requiredModules[id], unique(tags.moduleIds.map(packModuleFor)), `Associação temática alterada: ${id}`);
   assert.ok(path.modules.flatMap(module => module.lessons).some(lesson => !lesson.resources.length));
   assert.ok(path.modules.flatMap(module => module.lessons).every(lesson => lesson.questionIds.length >= 6), 'Toda aula publicada tem pelo menos 6 exercícios');
@@ -168,11 +169,11 @@ test('progresso de etapa e total usa quantidade real de aulas, ignorando marcado
   const done = first.lessons.length + 1;
   assert.equal(p.completed, done);
   assert.equal(p.started, done + 1);
-  assert.equal(p.total, 207);
-  assert.equal(p.percent, done / 207 * 100);
+  assert.equal(p.total, LESSON_TOTAL);
+  assert.equal(p.percent, done / LESSON_TOTAL * 100);
   assert.equal(subject.completed, done);
-  assert.equal(subject.total, 207);
-  assert.equal(subject.percent, done / 207 * 100);
+  assert.equal(subject.total, LESSON_TOTAL);
+  assert.equal(subject.percent, done / LESSON_TOTAL * 100);
   assert.equal(subject.completedModules, 1);
   assert.equal(subject.totalModules, 35);
   assert.deepEqual(p.learnedIds, [first.id]);

@@ -25,6 +25,7 @@ import {M21_LESSONS} from './m21.mjs';
 import {M22_LESSONS} from './m22.mjs';
 import {M24_LESSONS} from './m24.mjs';
 import {M25_LESSONS} from './m25.mjs';
+import {M34_LESSONS} from './m34.mjs';
 import {PACK_EXERCISES} from '../pack/index.mjs';
 
 const BASE_CONTENT = {
@@ -54,6 +55,7 @@ const BASE_CONTENT = {
   ...M22_LESSONS,
   ...M25_LESSONS,
   ...M24_LESSONS,
+  ...M34_LESSONS,
 };
 
 // Pack de Matemática: exercícios, questões de prova e miniteste de cada módulo

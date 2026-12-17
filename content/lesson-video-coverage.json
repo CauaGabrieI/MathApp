@@ -10,7 +10,7 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 207,
+  "total": 212,
   "covered": 176,
   "lessons": [
     {
@@ -2902,6 +2902,36 @@
         "_bklrLDbAEg": "aprofundamento",
         "UEzGhV5PTI8": "aprofundamento"
       }
+    },
+    {
+      "id": "math.m34.t01",
+      "title": "Ideia intuitiva de limite",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m34.t02",
+      "title": "Cálculo de limites e indeterminações",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m34.t03",
+      "title": "Limites laterais e no infinito",
+      "status": "curated_out",
+      "videoIds": []
+    },
+    {
+      "id": "math.m34.t04",
+      "title": "Continuidade",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m34.t05",
+      "title": "Assíntotas e limites fundamentais",
+      "status": "no_match_confirmed",
+      "videoIds": []
     }
   ]
 }

@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {LESSON_TOTAL, CURRICULUM_MODULES, ADVANCED_MODULES} from './expected-counts.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
@@ -40,7 +41,7 @@ test('instalação serve a trilha completa, os índices e o acervo anterior com 
   }
   assert.equal(assets['/learning-path.json'].schemaVersion, 2);
   assert.equal(assets['/learning-path.json'].modules.length, 35);
-  assert.equal(assets['/learning-path.json'].modules.flatMap(module => module.lessons).length, 207);
+  assert.equal(assets['/learning-path.json'].modules.flatMap(module => module.lessons).length, LESSON_TOTAL);
   assert.equal(assets['/learning-path.json'].stages.length, 1);
   assert.equal(assets['/learning-path.json'].stages[0].title, 'Matemática');
   const helperPath=fs.readFileSync('public/sw.js','utf8').match(/'([^']*answer-shuffle\.js[^']*)'/)[1];

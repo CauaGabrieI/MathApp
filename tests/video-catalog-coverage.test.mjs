@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {LESSON_TOTAL, CURRICULUM_MODULES, ADVANCED_MODULES} from './expected-counts.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import worker from '../dist/server/index.js';
@@ -17,7 +18,7 @@ function check(row,data){assert.equal(data.contentId,row.id);assert.equal(data.v
  for(const v of data.videos){assert.ok(row.videoIds.includes(v.id),row.id+' fora da curadoria: '+v.title);assert.equal(v.role,row.roles[v.id],row.id+' '+v.id);assert.ok(matchesLessonVideo(v.title,learningLesson(canonical,row.id)),row.id+' '+v.title);assert.ok(VIDEO_CHANNELS.some(c=>c.handle===v.channelHandle));}}
 
 test('o relatório cobre cada aula atual e todas as associações apontam para vídeos auditados',()=>{
- const lessons=path.modules.flatMap(m=>m.lessons);assert.equal(path.modules.length,35);assert.equal(lessons.length,207);
+ const lessons=path.modules.flatMap(m=>m.lessons);assert.equal(path.modules.length,35);assert.equal(lessons.length,LESSON_TOTAL);
  assert.deepEqual(report.lessons.map(l=>l.id),lessons.map(l=>l.id));
  assert.equal(report.covered,report.lessons.filter(l=>l.videoIds.length).length);
  for(const l of report.lessons)for(const id of l.videoIds){const v=metadata.get(id);assert.ok(v&&curated.some(row=>row.id===id&&row.lessonIds?.includes(l.id)&&row.lessonRoles?.[l.id]),l.id+' '+id);assert.ok(matchesLessonVideo(v.title,learningLesson(canonical,l.id)));}

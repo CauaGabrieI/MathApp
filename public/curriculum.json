@@ -1539,6 +1539,50 @@
           "order": 7
         }
       ]
+    },
+    {
+      "id": "math.m34",
+      "title": "Limites e continuidade",
+      "level": "Avançado",
+      "order": 34,
+      "sourceNumber": 34,
+      "branchId": "functions",
+      "prerequisiteIds": [
+        "math.m08",
+        "math.m10",
+        "math.m11",
+        "math.m15",
+        "math.m22"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Números complexos e polinômios",
+      "topics": [
+        {
+          "id": "math.m34.t01",
+          "title": "Ideia intuitiva de limite",
+          "order": 1
+        },
+        {
+          "id": "math.m34.t02",
+          "title": "Cálculo de limites e indeterminações",
+          "order": 2
+        },
+        {
+          "id": "math.m34.t03",
+          "title": "Limites laterais e no infinito",
+          "order": 3
+        },
+        {
+          "id": "math.m34.t04",
+          "title": "Continuidade",
+          "order": 4
+        },
+        {
+          "id": "math.m34.t05",
+          "title": "Assíntotas e limites fundamentais",
+          "order": 5
+        }
+      ]
     }
   ]
 }

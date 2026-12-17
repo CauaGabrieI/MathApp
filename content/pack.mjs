@@ -97,7 +97,7 @@ const ROWS = [
     'Opere com números complexos e polinômios e encontre raízes de equações polinomiais.', [10, 17],
     [...L(25, 3), ...L(7, 6)]],
   [26, 'math.m34', 'avancado', 'Limites e continuidade',
-    'A ideia de aproximação que fundamenta o cálculo: limites, continuidade e assíntotas.', [15, 16, 17], []],
+    'A ideia de aproximação que fundamenta o cálculo: limites, continuidade e assíntotas.', [15, 16, 17], [...L(34, 1, 2, 3, 4, 5)]],
   [27, 'math.m35', 'avancado', 'Derivadas e aplicações',
     'Taxas de variação instantânea, regras de derivação, máximos e mínimos.', [26], []],
   [28, 'math.m36', 'avancado', 'Integrais, técnicas e aplicações',

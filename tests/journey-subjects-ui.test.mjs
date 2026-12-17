@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {LESSON_TOTAL, CURRICULUM_MODULES, ADVANCED_MODULES} from './expected-counts.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
@@ -35,8 +36,8 @@ test('home e tela de matéria renderizam separadamente e salvam busca por matér
   assert.match(list,/math\.m08/);
   // Níveis do pack e módulos ainda sem aulas, sem botão para abrir.
   assert.match(list,/<h3 class="journey-level-heading">Nível 4 · Avançado<\/h3>/);
-  assert.match(list,/class="journey-path-module is-soon" data-path-module="math\.m34"/);
-  assert.doesNotMatch(list,/data-journey-module="math\.m34"/);
+  assert.match(list,/class="journey-path-module is-soon" data-path-module="math\.m43"/);
+  assert.doesNotMatch(list,/data-journey-module="math\.m43"/);
   const search=root.querySelector('#journey-search');search.value='Módulo 14';search.dispatch('input');
   assert.equal(saved.pathView.queries['stage.two'],'Módulo 14');
   assert.equal(root.heading.focused,true);
