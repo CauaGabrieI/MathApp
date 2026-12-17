@@ -319,3 +319,11 @@ Currículo geral de Matemática, do básico ao avançado, para estudar no seu ri
 - [ ] Testes de convergência
 - [ ] Séries de potências
 - [ ] Polinômio e série de Taylor
+
+### [Avançado] 38. Vetores e álgebra linear
+**Estudar depois de:** Sequências e séries infinitas
+- [ ] Vetores no plano e no espaço
+- [ ] Produto escalar e produto vetorial
+- [ ] Espaços vetoriais, base e dimensão
+- [ ] Transformações lineares e matrizes
+- [ ] Autovalores e autovetores

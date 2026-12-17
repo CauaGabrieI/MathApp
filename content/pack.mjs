@@ -105,7 +105,7 @@ const ROWS = [
   [29, 'math.m37', 'avancado', 'Sequências e séries infinitas',
     'Convergência de sequências e séries, séries de potências e de Taylor.', [18, 28], [...L(37, 1, 2, 3, 4, 5)]],
   [30, 'math.m38', 'avancado', 'Vetores e álgebra linear',
-    'Vetores, espaços vetoriais, transformações lineares, autovalores e autovetores.', [20, 24], []],
+    'Vetores, espaços vetoriais, transformações lineares, autovalores e autovetores.', [20, 24], [...L(38, 1, 2, 3, 4, 5)]],
   [31, 'math.m39', 'avancado', 'Cálculo de várias variáveis e vetorial',
     'Derivadas parciais, gradiente, integrais múltiplas e de linha.', [28, 30], []],
   [32, 'math.m40', 'avancado', 'Equações diferenciais',

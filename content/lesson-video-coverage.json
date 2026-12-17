@@ -10,8 +10,8 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 227,
-  "covered": 179,
+  "total": 232,
+  "covered": 180,
   "lessons": [
     {
       "id": "math.m01.t01",
@@ -3037,6 +3037,41 @@
     {
       "id": "math.m37.t05",
       "title": "Polinômio e série de Taylor",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m38.t01",
+      "title": "Vetores no plano e no espaço",
+      "status": "verified",
+      "videoIds": [
+        "dLrMSsi55rQ"
+      ],
+      "roles": {
+        "dLrMSsi55rQ": "principal"
+      }
+    },
+    {
+      "id": "math.m38.t02",
+      "title": "Produto escalar e produto vetorial",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m38.t03",
+      "title": "Espaços vetoriais, base e dimensão",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m38.t04",
+      "title": "Transformações lineares e matrizes",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m38.t05",
+      "title": "Autovalores e autovetores",
       "status": "no_match_confirmed",
       "videoIds": []
     }

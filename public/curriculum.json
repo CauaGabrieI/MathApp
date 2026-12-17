@@ -1704,6 +1704,47 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m38",
+      "title": "Vetores e álgebra linear",
+      "level": "Avançado",
+      "order": 38,
+      "sourceNumber": 38,
+      "branchId": "algebra",
+      "prerequisiteIds": [
+        "math.m17",
+        "math.m25"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Sequências e séries infinitas",
+      "topics": [
+        {
+          "id": "math.m38.t01",
+          "title": "Vetores no plano e no espaço",
+          "order": 1
+        },
+        {
+          "id": "math.m38.t02",
+          "title": "Produto escalar e produto vetorial",
+          "order": 2
+        },
+        {
+          "id": "math.m38.t03",
+          "title": "Espaços vetoriais, base e dimensão",
+          "order": 3
+        },
+        {
+          "id": "math.m38.t04",
+          "title": "Transformações lineares e matrizes",
+          "order": 4
+        },
+        {
+          "id": "math.m38.t05",
+          "title": "Autovalores e autovetores",
+          "order": 5
+        }
+      ]
     }
   ]
 }
