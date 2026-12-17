@@ -1,9 +1,9 @@
-import {illustration} from './illustrations.js?v=ic6';
-import {renderLessonTheory} from './lesson-theory.js?v=ic6';
-import {journeyProgress,nextLesson,validateRoadmap,lessonState,examComparison,orderedLessons} from './journey-model.js?v=ic6';
-import * as contentVideo from './videos.js?v=ic6';
+import {illustration} from './illustrations.js?v=ic7';
+import {renderLessonTheory} from './lesson-theory.js?v=ic7';
+import {journeyProgress,nextLesson,validateRoadmap,lessonState,examComparison,orderedLessons} from './journey-model.js?v=ic7';
+import * as contentVideo from './videos.js?v=ic7';
 import {subjectRoute,subjectForModule} from './journey-navigation.js?v=math27';
-import {ICONS} from './icons.js?v=ic6';
+import {ICONS} from './icons.js?v=ic7';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon=name=>`<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${ICONS[name]??ICONS.bookOpen}</svg>`;
 const labels={not_started:'Não iniciada',in_progress:'Em andamento',completed:'Concluída'};
