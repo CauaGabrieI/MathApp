@@ -10,8 +10,9 @@ import m08 from './modules/m08.mjs';
 import m09 from './modules/m09.mjs';
 import m10 from './modules/m10.mjs';
 import m11 from './modules/m11.mjs';
+import m12 from './modules/m12.mjs';
 
-export const PACK_SPECS = [m02, m03, m04, m05, m06, m07, m08, m09, m10, m11];
+export const PACK_SPECS = [m02, m03, m04, m05, m06, m07, m08, m09, m10, m11, m12];
 
 // Exercícios extras por aula e cards por módulo do app.
 export const PACK_EXERCISES = {};
