@@ -533,3 +533,33 @@ html[data-theme="dark"] .journey-continue{box-shadow:none}
 @media (prefers-reduced-motion:no-preference){.simulado-dot{transition:background-color var(--eq-duration-fast),border-color var(--eq-duration-fast)}.simulado-timer{transition:background-color var(--eq-duration-normal),border-color var(--eq-duration-normal)}}
 #simulado-heading:focus{outline:none}
 .simulado-review-title{margin-top:var(--eq-space-8)}
+/* Material de apoio: atalho na janela do módulo e página de leitura */
+.journey-apoio{display:flex;align-items:center;gap:var(--eq-space-4);width:100%;margin:var(--eq-space-4) 0 var(--eq-space-6);padding:var(--eq-space-4);border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-md);background:var(--eq-color-surface);color:var(--eq-color-text);font:inherit;text-align:left;cursor:pointer}
+.journey-apoio>span:nth-child(2){display:grid;gap:var(--eq-space-1);flex:1;min-width:0}
+.journey-apoio small{color:var(--eq-color-text-secondary);font-size:var(--eq-font-size-label)}
+.journey-apoio .i{width:var(--eq-size-icon);height:var(--eq-size-icon);color:var(--eq-color-primary)}
+.journey-apoio:hover{border-color:var(--eq-color-border-strong)}
+.journey-apoio:focus-visible{outline:2px solid var(--eq-color-text);outline-offset:2px}
+.apoio-back{margin:0 0 var(--eq-space-4)}
+#apoio-heading:focus{outline:none}
+.apoio-toc{display:flex;gap:var(--eq-space-2);overflow-x:auto;margin:0 0 var(--eq-space-6);padding:0 0 var(--eq-space-2);scrollbar-width:thin}
+.apoio-chip{flex:none;min-height:var(--eq-size-touch);padding:0 var(--eq-space-4);border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-full);background:var(--eq-color-surface);color:var(--eq-color-text-secondary);font:inherit;font-size:var(--eq-font-size-label);white-space:nowrap;cursor:pointer}
+.apoio-chip:focus-visible{outline:2px solid var(--eq-color-text);outline-offset:2px}
+.apoio-content{max-width:var(--eq-size-measure);font-size:var(--eq-font-size-body);line-height:var(--eq-line-height-reading);color:var(--eq-color-text);overflow-wrap:break-word}
+.apoio-content h2{margin:var(--eq-space-12) 0 var(--eq-space-4);padding-top:var(--eq-space-6);border-top:1px solid var(--eq-color-border);font-family:var(--eq-font-heading);font-size:var(--eq-font-size-headline);line-height:var(--eq-line-height-heading);scroll-margin-top:var(--eq-space-16)}
+.apoio-content h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.apoio-content h3{margin:var(--eq-space-8) 0 var(--eq-space-2);font-family:var(--eq-font-heading);font-size:var(--eq-font-size-title);line-height:var(--eq-line-height-heading)}
+.apoio-content h4{margin:var(--eq-space-6) 0 var(--eq-space-2);font-size:var(--eq-font-size-body)}
+.apoio-content p,.apoio-content ul,.apoio-content ol{margin:0 0 var(--eq-space-4)}
+.apoio-content ul,.apoio-content ol{padding-left:var(--eq-space-6)}
+.apoio-content li{margin:0 0 var(--eq-space-2)}
+.apoio-content blockquote{margin:0 0 var(--eq-space-4);padding:var(--eq-space-4);border-left:4px solid var(--eq-color-primary);border-radius:var(--eq-radius-sm);background:var(--eq-color-primary-container)}
+.apoio-content blockquote p:last-child{margin:0}
+.apoio-formula{margin:0 0 var(--eq-space-4);padding:var(--eq-space-4);overflow-x:auto;border-radius:var(--eq-radius-sm);background:var(--eq-color-surface-subtle)}
+.apoio-content math{font-size:1.1em}
+.apoio-content pre{margin:0 0 var(--eq-space-4);padding:var(--eq-space-4);overflow-x:auto;border-radius:var(--eq-radius-sm);background:var(--eq-color-surface-subtle);white-space:pre-wrap}
+.apoio-table{margin:0 0 var(--eq-space-4);overflow-x:auto;border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-sm)}
+.apoio-content table{width:100%;border-collapse:collapse;font-size:var(--eq-font-size-label);font-variant-numeric:tabular-nums}
+.apoio-content th,.apoio-content td{padding:var(--eq-space-2) var(--eq-space-4);border-bottom:1px solid var(--eq-color-border);text-align:left;vertical-align:top}
+.apoio-content th{background:var(--eq-color-surface-subtle);font-weight:600}
+.apoio-content tr:last-child td{border-bottom:0}

@@ -1,4 +1,4 @@
-const PAGES=new Set(['mapa','praticar','historico','videos','progresso','prova','simulado']);
+const PAGES=new Set(['mapa','praticar','historico','videos','progresso','prova','simulado','apoio']);
 const stagesOf=roadmap=>Array.isArray(roadmap?.stages)?roadmap.stages:[];
 const modulesOf=roadmap=>[...(roadmap?.modules??[]),...(roadmap?.archiveModules??[])];
 export function subjectRoute(id){return `mapa/materia/${encodeURIComponent(String(id??''))}`;}
@@ -7,6 +7,7 @@ export function subjectForLesson(roadmap,lessonId){const module=modulesOf(roadma
 export function parseAppRoute(target,roadmap){
  const raw=String(target??'').replace(/^#/,'').replace(/^\/+|\/+$/g,'');
  if(PAGES.has(raw))return {page:raw,subjectId:null,route:raw,invalid:false};
+ const apoio=raw.match(/^apoio\/(\d{2})$/);if(apoio)return {page:'apoio',subjectId:null,apoio:apoio[1],route:raw,invalid:false};
  const match=raw.match(/^mapa\/materia\/([^/]+)$/);if(match){let id;try{id=decodeURIComponent(match[1]);}catch{return {page:'mapa',subjectId:null,route:'mapa',invalid:true};}if(id&&stagesOf(roadmap).some(stage=>stage.id===id))return {page:'mapa',subjectId:id,route:subjectRoute(id),invalid:false};}
  return {page:'mapa',subjectId:null,route:'mapa',invalid:true};
 }

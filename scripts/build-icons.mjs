@@ -9,7 +9,7 @@ const SVG={map:'book-open',bookOpen:'book-open',learn:'book-open',video:'monitor
 // Navigation items get a filled variant, shown only while active.
 const FILL=['map','practice','cards','video','chart','settings'];
 // Inline icons next to text: <span class="i i-NAME" aria-hidden="true"></span>
-const INLINE=['arrow-right','arrow-left','arrow-up-right','check','x','magnifying-glass','caret-down','circle','arrow-counter-clockwise','arrow-square-out','timer','flag-checkered'];
+const INLINE=['arrow-right','arrow-left','arrow-up-right','check','x','magnifying-glass','caret-down','circle','arrow-counter-clockwise','arrow-square-out','timer','flag-checkered','file-text'];
 const inner=svg=>svg.replace(/^<svg[^>]*>/,'').replace(/<\/svg>\s*$/,'').trim();
 const read=(weight,name)=>fs.readFile(path.join(assets,weight,weight==='regular'?`${name}.svg`:`${name}-${weight}.svg`),'utf8');
 const regular={},fill={};

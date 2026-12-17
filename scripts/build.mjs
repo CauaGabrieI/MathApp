@@ -6,6 +6,7 @@ import {createSubjectPath,mergeSubjectPaths} from '../content/subject-path.mjs';
 import {parseMathMarkdown,buildCurriculum} from './import-curriculum.mjs';
 import {curatedPathVideoSeeds} from '../content/path-video-seeds.mjs';
 import {simuladoCatalog} from '../content/simulados.mjs';
+import {buildApoio} from './build-apoio.mjs';
 import {createRoadmap} from '../content/roadmap.mjs';
 import {validateRoadmap,roadmapIndex} from '../public/journey-model.js';
 import {generateDesignSystem} from './design-system.mjs';
@@ -34,6 +35,7 @@ const extraSubjects=[];for(const subject of validateSubjects(SUBJECTS).filter(s=
 const learningPath=mergeSubjectPaths(mathPath,extraSubjects);validateRoadmap(learningPath);
 await fs.writeFile('public/learning-path.json',JSON.stringify(learningPath));
 await fs.writeFile('public/simulados.json',JSON.stringify(simuladoCatalog(learningPath)));
+await fs.writeFile('public/apoio.json',JSON.stringify(await buildApoio(learningPath)));
 await fs.writeFile('public/learning-path-index.json',JSON.stringify(learningPathIndex));
 
 const files=(await fs.readdir('public')).filter(file=>!['questions.json','enemdev.json','enemhub.json'].includes(file));const assets={};
