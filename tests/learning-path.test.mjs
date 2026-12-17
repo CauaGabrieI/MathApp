@@ -297,6 +297,11 @@ test('depois de concluir a aula salva, o próximo estudo segue em frente a parti
   assert.equal(nextLesson(path,entries,m04Lessons[0].id).id,m04Lessons[1].id);
   assert.equal(nextLesson(path,entries,m04Lessons[1].id).id,m04Lessons[1].id);
   assert.equal(nextLesson(path,entries).id,skipped.id);
+  const reviewed=ordered(m01)[0];
+  const reopened=entries.map(e=>e.id===reviewed.id?{...e,studiedAt:1,updatedAt:5}:e);
+  assert.equal(nextLesson(path,reopened,reviewed.id).id,reviewed.id);
+  const finished=entries.map(e=>e.id===reviewed.id?{...e,studiedAt:5,updatedAt:5}:e);
+  assert.equal(nextLesson(path,finished,reviewed.id).id,ordered(m01)[4].id);
   const last=ordered([...path.modules].sort((a,b)=>(a.displayOrder??a.order)-(b.displayOrder??b.order)).at(-1)).at(-1);
   assert.equal(nextLesson(path,[...entries,done(last.id)],last.id).id,skipped.id);
 });

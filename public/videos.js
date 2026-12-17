@@ -1,4 +1,4 @@
-import {illustration} from './illustrations.js?v=ic5';
+import {illustration} from './illustrations.js?v=ic6';
 import {VIDEO_CHANNELS,VIDEO_TOPICS,detectVideoTopic} from './video-topics.js?v=math27';
 import {completedRecords} from './core.js?v=math27';
 import {videoCategories,videoModules,videoLessons,defaultVideoSelection,isValidVideoSelection} from './video-categories.js?v=math27';
