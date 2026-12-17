@@ -257,7 +257,12 @@ otimizacao derivada~taxas relacionadas;otimizacao|taxas? relacionadas?|derivad`,
 integral indefinida antiderivada~primitiva integral;integra[lc]|antiderivad|primitiva
 teorema fundamental do calculo~integral definida calculo;teorema fundamental|integra[lc]
 integracao por substituicao~integracao por partes;substituicao|por partes|integra[lc]
-area entre curvas integral~volume solido de revolucao;entre curvas|revolucao|integra[lc]`
+area entre curvas integral~volume solido de revolucao;entre curvas|revolucao|integra[lc]`,
+ 37:String.raw`sequencias convergencia limite~sequencia convergente;sequencias? (?:convergent|numeric)|convergencia|limite de (?:uma )?sequencia
+series infinitas serie geometrica~soma infinita pg;series?|soma infinita|soma (?:da )?pg infinita
+testes de convergencia series~criterio da razao;criterios? de convergencia|testes? de convergencia|criterio d[ao]|series?
+series de potencias~raio de convergencia;series? de potencias|raio de convergencia
+serie de taylor~polinomio de taylor;taylor|maclaurin`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');

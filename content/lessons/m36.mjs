@@ -180,7 +180,7 @@ const t05 = lesson(36, 5, {
   ],
   summary: ['Área = ∫ (cima − baixo) dx.', 'Volume (disco) = π ∫ f(x)² dx.', 'Média = (1/(b − a)) ∫ f dx.'],
   checks: [['Média de f(x) = 2x em [0, 4]?', '4']],
-  links: [[3, 'Teorema fundamental.'], ['m16.t06', 'Volumes de sólidos.'], [1, 'Somas de Riemann.']],
+  links: [[3, 'Teorema fundamental.'], ['m16.t06', 'Volumes de sólidos.'], [1, 'Somas de Riemann.'], ['m37.t01', 'Sequências e séries.']],
   exercises: [
     mc('EASY', 'concept', 'cima-baixo', 'Para a área entre f e g em [a, b], com f(x) ≥ g(x), qual integral se usa?', '∫ₐᵇ [f(x) − g(x)] dx', [['∫ₐᵇ [g(x) − f(x)] dx', 'Isso dá o negativo da área.'], ['∫ₐᵇ f(x)·g(x) dx', 'Não se multiplicam as funções.'], ['∫ₐᵇ f(x) dx + ∫ₐᵇ g(x) dx', 'A área entre elas é a diferença.']], ['Cima menos baixo.']),
     mc('EASY', 'direct', 'media', 'Qual é o valor médio de f(x) = 2x em [0, 4]?', '4', [['16', '16 é a integral; divida por 4.'], ['8', '8 é f(4).'], ['2', '(1/4) · 16 = 4.']], ['∫₀⁴ 2x dx = 16.', '16/4 = 4.']),

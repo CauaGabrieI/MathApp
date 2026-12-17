@@ -311,3 +311,11 @@ Currículo geral de Matemática, do básico ao avançado, para estudar no seu ri
 - [ ] Teorema fundamental do cálculo
 - [ ] Substituição e integração por partes
 - [ ] Aplicações: áreas entre curvas e volumes
+
+### [Avançado] 37. Sequências e séries infinitas
+**Estudar depois de:** Integrais, técnicas e aplicações
+- [ ] Sequências e convergência
+- [ ] Séries e série geométrica
+- [ ] Testes de convergência
+- [ ] Séries de potências
+- [ ] Polinômio e série de Taylor

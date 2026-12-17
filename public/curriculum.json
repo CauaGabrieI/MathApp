@@ -1663,6 +1663,47 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m37",
+      "title": "Sequências e séries infinitas",
+      "level": "Avançado",
+      "order": 37,
+      "sourceNumber": 37,
+      "branchId": "functions",
+      "prerequisiteIds": [
+        "math.m12",
+        "math.m36"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Integrais, técnicas e aplicações",
+      "topics": [
+        {
+          "id": "math.m37.t01",
+          "title": "Sequências e convergência",
+          "order": 1
+        },
+        {
+          "id": "math.m37.t02",
+          "title": "Séries e série geométrica",
+          "order": 2
+        },
+        {
+          "id": "math.m37.t03",
+          "title": "Testes de convergência",
+          "order": 3
+        },
+        {
+          "id": "math.m37.t04",
+          "title": "Séries de potências",
+          "order": 4
+        },
+        {
+          "id": "math.m37.t05",
+          "title": "Polinômio e série de Taylor",
+          "order": 5
+        }
+      ]
     }
   ]
 }

@@ -10,8 +10,8 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 222,
-  "covered": 178,
+  "total": 227,
+  "covered": 179,
   "lessons": [
     {
       "id": "math.m01.t01",
@@ -3000,6 +3000,43 @@
     {
       "id": "math.m36.t05",
       "title": "Aplicações: áreas entre curvas e volumes",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m37.t01",
+      "title": "Sequências e convergência",
+      "status": "verified",
+      "videoIds": [
+        "mE6_YVkTDr0",
+        "rIDYwb5mAC4"
+      ],
+      "roles": {
+        "mE6_YVkTDr0": "principal",
+        "rIDYwb5mAC4": "complementar"
+      }
+    },
+    {
+      "id": "math.m37.t02",
+      "title": "Séries e série geométrica",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m37.t03",
+      "title": "Testes de convergência",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m37.t04",
+      "title": "Séries de potências",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m37.t05",
+      "title": "Polinômio e série de Taylor",
       "status": "no_match_confirmed",
       "videoIds": []
     }
