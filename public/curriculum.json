@@ -1911,6 +1911,47 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m43",
+      "title": "Introdução à análise real e à álgebra abstrata",
+      "level": "Avançado",
+      "order": 43,
+      "sourceNumber": 43,
+      "branchId": "algebra",
+      "prerequisiteIds": [
+        "math.m37",
+        "math.m42"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Demonstrações, teoria dos números e matemática discreta",
+      "topics": [
+        {
+          "id": "math.m43.t01",
+          "title": "Os números reais e o supremo",
+          "order": 1
+        },
+        {
+          "id": "math.m43.t02",
+          "title": "Limite de sequências com rigor",
+          "order": 2
+        },
+        {
+          "id": "math.m43.t03",
+          "title": "Continuidade com rigor",
+          "order": 3
+        },
+        {
+          "id": "math.m43.t04",
+          "title": "Grupos",
+          "order": 4
+        },
+        {
+          "id": "math.m43.t05",
+          "title": "Anéis e corpos",
+          "order": 5
+        }
+      ]
     }
   ]
 }

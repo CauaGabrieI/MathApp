@@ -355,3 +355,11 @@
 - [ ] Divisibilidade e algoritmo de Euclides
 - [ ] Congruências e aritmética modular
 - [ ] Grafos
+
+### [Avançado] 43. Introdução à análise real e à álgebra abstrata
+**Estudar depois de:** Demonstrações, teoria dos números e matemática discreta
+- [ ] Os números reais e o supremo
+- [ ] Limite de sequências com rigor
+- [ ] Continuidade com rigor
+- [ ] Grupos
+- [ ] Anéis e corpos

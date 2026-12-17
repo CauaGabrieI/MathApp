@@ -34,6 +34,7 @@ import {M39_LESSONS} from './m39.mjs';
 import {M40_LESSONS} from './m40.mjs';
 import {M41_LESSONS} from './m41.mjs';
 import {M42_LESSONS} from './m42.mjs';
+import {M43_LESSONS} from './m43.mjs';
 import {PACK_EXERCISES} from '../pack/index.mjs';
 
 const BASE_CONTENT = {
@@ -72,6 +73,7 @@ const BASE_CONTENT = {
   ...M40_LESSONS,
   ...M41_LESSONS,
   ...M42_LESSONS,
+  ...M43_LESSONS,
 };
 
 // Pack de Matemática: exercícios, questões de prova e miniteste de cada módulo

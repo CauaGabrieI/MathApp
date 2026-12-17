@@ -23,7 +23,9 @@ test('home e tela de matéria renderizam separadamente e salvam busca por matér
  globalThis.window={scrollY:0,scrollTo(){}};
  try{
   const base=JSON.parse(fs.readFileSync('public/learning-path.json','utf8'));
-  const roadmap={...base,stages:[{id:'stage.one',title:'Base',description:'Primeira matéria',order:1,moduleIds:base.modules.slice(0,13).map(m=>m.id)},{id:'stage.two',title:'Aplicações',description:'Segunda matéria',order:2,moduleIds:base.modules.slice(13).map(m=>m.id)}]};
+  // Simula um módulo ainda sem aulas ("Em breve"), mesmo quando todos já têm conteúdo.
+  const modules=base.modules.map(m=>m.id==='math.m43'?{...m,lessons:[],comingSoon:true}:m);
+  const roadmap={...base,modules,stages:[{id:'stage.one',title:'Base',description:'Primeira matéria',order:1,moduleIds:base.modules.slice(0,13).map(m=>m.id)},{id:'stage.two',title:'Aplicações',description:'Segunda matéria',order:2,moduleIds:base.modules.slice(13).map(m=>m.id)}]};
   const {initJourney,loadJourney}=await import('../public/journey-ui.js?subjects-ui-test');
   initJourney({loadRoadmap:async()=>roadmap,state:()=>({learningEntries:[],exams:[],learningFilters:{},bank:[]}),saveView:async value=>{saved=value;},navigate(){},toast(){}});
   await loadJourney(null);

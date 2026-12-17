@@ -10,8 +10,8 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 252,
-  "covered": 183,
+  "total": 257,
+  "covered": 186,
   "lessons": [
     {
       "id": "math.m01.t01",
@@ -3225,6 +3225,57 @@
       "title": "Grafos",
       "status": "no_match_confirmed",
       "videoIds": []
+    },
+    {
+      "id": "math.m43.t01",
+      "title": "Os números reais e o supremo",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m43.t02",
+      "title": "Limite de sequências com rigor",
+      "status": "verified",
+      "videoIds": [
+        "cjXN-cs5deo",
+        "wjcBsEd-ogE",
+        "mE6_YVkTDr0",
+        "rIDYwb5mAC4"
+      ],
+      "roles": {
+        "cjXN-cs5deo": "principal",
+        "wjcBsEd-ogE": "complementar",
+        "mE6_YVkTDr0": "complementar",
+        "rIDYwb5mAC4": "complementar"
+      }
+    },
+    {
+      "id": "math.m43.t03",
+      "title": "Continuidade com rigor",
+      "status": "verified",
+      "videoIds": [
+        "R83NXczgvcA"
+      ],
+      "roles": {
+        "R83NXczgvcA": "principal"
+      }
+    },
+    {
+      "id": "math.m43.t04",
+      "title": "Grupos",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m43.t05",
+      "title": "Anéis e corpos",
+      "status": "verified",
+      "videoIds": [
+        "24S0-Q9DYtg"
+      ],
+      "roles": {
+        "24S0-Q9DYtg": "principal"
+      }
     }
   ]
 }

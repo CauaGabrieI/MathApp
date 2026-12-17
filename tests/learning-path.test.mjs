@@ -95,11 +95,13 @@ test('a matéria única cobre os 35 módulos uma vez, na ordem do pack, em 4 ní
   cyclic.modules[0].prerequisiteIds = ['math.m02'];
   assert.throws(() => validateRoadmap(cyclic));
   // Um módulo vazio só é aceito quando marcado como "Em breve".
-  const empty = structuredClone(path);
+  const soon = structuredClone(path);
+  if (!soon.modules.some(module => module.comingSoon)) Object.assign(soon.modules.at(-1), {lessons: [], comingSoon: true});
+  const empty = structuredClone(soon);
   delete empty.modules.find(module => module.comingSoon).comingSoon;
   assert.throws(() => validateRoadmap(empty));
   // O progresso de um módulo "Em breve" nunca conta como aprendido.
-  assert.equal(journeyProgress(path, []).modules.find(module => module.comingSoon).learned, false);
+  assert.equal(journeyProgress(soon, []).modules.find(module => module.comingSoon).learned, false);
 });
 
 test('apoios e exercícios mantêm suas identidades e associações; toda aula tem exercícios', () => {

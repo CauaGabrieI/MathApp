@@ -287,7 +287,12 @@ teste de hipotese~valor p estatistica;testes? de hipotese|valor[- ]p|hipotese nu
 inducao matematica~principio da inducao finita;inducao
 algoritmo de euclides mdc~divisao euclidiana;euclides|divisao euclidiana|\bmdc\b
 congruencia aritmetica modular~congruencia modulo;aritmetica modular|congruencia
-teoria dos grafos introducao~grafos vertices arestas;\bgrafos?\b`
+teoria dos grafos introducao~grafos vertices arestas;\bgrafos?\b`,
+ 43:String.raw`supremo e infimo analise real~completude dos numeros reais;supremo|infimo|completude|analise real
+limite de sequencia definicao epsilon~convergencia de sequencias analise real;epsilon|sequenc|convergen
+continuidade epsilon delta~teorema do valor intermediario;epsilon|delta|continuidade|valor intermediario
+teoria dos grupos introducao~algebra abstrata grupos;\bgrupos?\b|algebra abstrata
+aneis e corpos algebra~algebra abstrata aneis corpos;\baneis\b|\banel\b|\bcorpos?\b|algebra abstrata`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');

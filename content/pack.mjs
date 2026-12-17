@@ -115,7 +115,7 @@ const ROWS = [
   [34, 'math.m42', 'avancado', 'Demonstrações, teoria dos números e matemática discreta',
     'Como provar: indução, contrapositiva, divisibilidade, congruências e grafos.', [13, 14, 21], [...L(42, 1, 2, 3, 4, 5)]],
   [35, 'math.m43', 'avancado', 'Introdução à análise real e à álgebra abstrata',
-    'Os números reais com rigor e as primeiras estruturas algébricas: grupos, anéis e corpos.', [29, 34], []],
+    'Os números reais com rigor e as primeiras estruturas algébricas: grupos, anéis e corpos.', [29, 34], [...L(43, 1, 2, 3, 4, 5)]],
 ];
 
 export const PACK_MODULES = ROWS.map(([number, id, level, title, description, prerequisites, lessonIds]) => ({

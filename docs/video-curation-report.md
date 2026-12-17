@@ -2,7 +2,7 @@
 
 Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-roadmap.json` e `content/video-curation.mjs`. É uma curadoria **pelo título**: ninguém assistiu aos vídeos inteiros. A disponibilidade e o canal continuam sendo conferidos no YouTube quando o app mostra o vídeo.
 
-- Aulas com vídeo: **183 de 252**.
+- Aulas com vídeo: **186 de 257**.
 - Por aula: até 1 principal ("Comece por este"), 3 complementares e 2 de aprofundamento (vestibulares militares, olimpíadas, desafios).
 - Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (302 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (309). Os que excedem o limite ficam no catálogo, sem aparecer (381).
 - Nenhum ID foi apagado do catálogo.
@@ -656,6 +656,14 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m42.t04 Congruências e aritmética modular | principal | CASOS DE CONGRUÊNCIA DE TRIÂNGULOS (`C0BAP_2eeaA`) | Giscomgiz |
 |  | complementar | CONGRUÊNCIA DE TRIÂNGULOS \| RÁPIDO e FÁCIL  (`G_9XuPrIo_M`) | sandrocuriodicasdemat |
 | math.m42.t05 Grafos | — | _sem vídeo confirmado_ | |
+| math.m43.t01 Os números reais e o supremo | — | _sem vídeo confirmado_ | |
+| math.m43.t02 Limite de sequências com rigor | principal | Logaritmo: Consequências da Definição (Aula 4 de 14) (`cjXN-cs5deo`) | professorferretto |
+|  | complementar | Sequência Fibonacci aparece DO NADA! (`wjcBsEd-ogE`) | UniversoNarrado |
+|  | complementar | SEQUÊNCIAS NUMÉRICAS - SEQUÊNCIA RECURSIVA E NÃO RECURSIVA \| MATEMÁTICA BÁSICA (`mE6_YVkTDr0`) | Giscomgiz |
+|  | complementar | SEQUÊNCIA NUMÉRICA #matematica (`rIDYwb5mAC4`) | Giscomgiz |
+| math.m43.t03 Continuidade com rigor | principal | EQUAÇÃO DO 2 GRAU QUANDO DELTA NÃO TEM RAIZ EXATA (`R83NXczgvcA`) | Giscomgiz |
+| math.m43.t04 Grupos | — | _sem vídeo confirmado_ | |
+| math.m43.t05 Anéis e corpos | principal | DENSIDADE DE UM CORPO \| RAZÕES ESPECIAIS \| \Prof. Gis/ Densidade Matemática. (`24S0-Q9DYtg`) | Giscomgiz |
 
 ## Removidos ou realocados
 
