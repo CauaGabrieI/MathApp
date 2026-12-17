@@ -2,8 +2,9 @@
 import {appExercises, appCards} from './render.mjs';
 import m02 from './modules/m02.mjs';
 import m03 from './modules/m03.mjs';
+import m04 from './modules/m04.mjs';
 
-export const PACK_SPECS = [m02, m03];
+export const PACK_SPECS = [m02, m03, m04];
 
 // Exercícios extras por aula e cards por módulo do app.
 export const PACK_EXERCISES = {};
