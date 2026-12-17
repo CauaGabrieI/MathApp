@@ -1,18 +1,20 @@
+// Grupos da tela de videoaulas seguem os níveis do pack de Matemática, na ordem de estudo.
 export const VIDEO_MODULE_GROUPS=[
- {id:'numeric-base',label:'Base numérica',moduleIds:['math.m01','math.m04','math.m05']},
- {id:'proportional-finance',label:'Proporcionalidade e finanças',moduleIds:['math.m02','math.m03','math.m21']},
- {id:'algebra-functions',label:'Álgebra e funções',moduleIds:['math.m06','math.m07','math.m08','math.m09','math.m10','math.m11','math.m12','math.m22']},
- {id:'geometry-trigonometry',label:'Geometria e trigonometria',moduleIds:['math.m13','math.m14','math.m15','math.m16','math.m17']},
- {id:'statistics-probability',label:'Estatística e probabilidade',moduleIds:['math.m18','math.m19','math.m20','math.m23']},
- {id:'applications-complements',label:'Aplicações e complementos',moduleIds:['math.m24','math.m25']},
+ {id:'level-base',label:'Nível 1 · Base',moduleIds:['math.m01','math.m26','math.m27','math.m28','math.m04','math.m02','math.m05']},
+ {id:'level-fundamental',label:'Nível 2 · Fundamental',moduleIds:['math.m06','math.m29','math.m07','math.m13','math.m18']},
+ {id:'level-medio',label:'Nível 3 · Médio',moduleIds:['math.m30','math.m31','math.m08','math.m11','math.m15','math.m12','math.m21','math.m32','math.m19','math.m20','math.m16','math.m17','math.m33']},
+ {id:'level-avancado',label:'Nível 4 · Avançado',moduleIds:['math.m34','math.m35','math.m36','math.m37','math.m38','math.m39','math.m40','math.m41','math.m42','math.m43']},
 ];
 
 const modulesOf=curriculum=>Array.isArray(curriculum?.modules)?curriculum.modules:[];
 export function videoCategories(curriculum){
  const byId=new Map(modulesOf(curriculum).map(module=>[module.id,module]));
- const groups=VIDEO_MODULE_GROUPS.map(group=>({...group,modules:group.moduleIds.map(id=>byId.get(id)).filter(Boolean)})).filter(group=>group.modules.length);
+ // Módulos "Em breve" (ainda sem aulas) não têm vídeo para mostrar.
+ const hasLessons=module=>!module.comingSoon;
+ const groups=VIDEO_MODULE_GROUPS.map(group=>({...group,modules:group.moduleIds.map(id=>byId.get(id)).filter(module=>module&&hasLessons(module))})).filter(group=>group.modules.length);
+ const known=new Set(VIDEO_MODULE_GROUPS.flatMap(group=>group.moduleIds));
  const grouped=new Set(groups.flatMap(group=>group.modules.map(module=>module.id)));
- const remaining=modulesOf(curriculum).filter(module=>!grouped.has(module.id));
+ const remaining=modulesOf(curriculum).filter(module=>!grouped.has(module.id)&&!(known.has(module.id)&&!hasLessons(module)));
  if(!remaining.length)return groups;
  // Modules of other subjects are grouped under their subject (stage) title;
  // anything left keeps the generic group.

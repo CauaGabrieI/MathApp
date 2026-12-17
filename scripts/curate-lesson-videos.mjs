@@ -12,7 +12,7 @@ const previous=await readJson('content/lesson-video-coverage.json');
 const seeds=pathVideoSeeds(path,[...await readJson('video-catalog.json'),...await readJson('video-catalog-roadmap.json')]);
 const {lessons,report}=curateLessonVideos(path,seeds);
 const before=new Map(previous.lessons.map(row=>[row.id,row]));
-const all=path.modules.flatMap(module=>module.lessons.map(lesson=>({...lesson,moduleTitle:module.title})));
+const all=path.modules.flatMap(module=>module.lessons.map(lesson=>({...lesson,moduleTitle:lesson.sourceModuleTitle??module.title})));
 
 const rows=all.map(lesson=>{
  const picks=lessons[lesson.id]??[],old=before.get(lesson.id);

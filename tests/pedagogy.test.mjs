@@ -36,10 +36,13 @@ test('o conteúdo autoral é completo, variado e publicado direto, com a teoria 
 });
 
 test('ordem editorial muda sem perder IDs, ordem do Markdown nem conclusão; frações vêm após a aritmética',()=>{
- const path=generate(),m=path.modules[0],m7=path.modules[6];
- assert.deepEqual(m.lessons.map(l=>l.id),curriculum.modules[0].topics.map(t=>t.id));
- assert.deepEqual(orderedLessons(m).map(l=>l.order),[1,5,6,2,11,7,8,9,10,3,12,4,13,14,15]);
- assert.deepEqual(orderedLessons(m7).map(l=>l.order),[1,4,2,3,6,5,7,8]);
+ const path=generate(),m=path.modules[0],byId=id=>path.modules.find(row=>row.id===id);
+ // As aulas do antigo módulo 01 continuam com os mesmos IDs, agora espalhadas pelos módulos 1 a 4 e 13 do pack.
+ const fromM01=path.modules.flatMap(row=>orderedLessons(row)).filter(l=>l.id.startsWith('math.m01.'));
+ assert.deepEqual(fromM01.map(l=>l.order),[1,5,6,7,8,9,10,3,12,4,13,2,11,14,15]);
+ assert.deepEqual(orderedLessons(m).map(l=>l.id),['math.m01.t01','math.m01.t05','math.m01.t06']);
+ assert.deepEqual(orderedLessons(byId('math.m07')).map(l=>l.order),[1,4,2,3,5,7]);
+ assert.ok(byId('math.m27').displayOrder>byId('math.m01').displayOrder,'frações depois da aritmética');
  assert.equal(nextLesson(path,[{id:'math.m01.t01',studied:true}]).id,'math.m01.t05');
  assert.equal(validateRoadmap(path),true);
  const entries=m.lessons.map(l=>({id:l.id,studied:true,startedAt:1}));
@@ -50,7 +53,7 @@ test('ordem editorial muda sem perder IDs, ordem do Markdown nem conclusão; fra
 
 test('associação indevida é removida da aula e conservada somente para tentativas antigas',()=>{
  const path=generate(),m=path.modules[0];
- for(const l of m.lessons.slice(0,2)){
+ for(const l of ['math.m01.t01','math.m01.t02'].map(id=>path.modules.flatMap(row=>row.lessons).find(row=>row.id===id))){
   assert.equal(l.resources.length,0);assert.ok(l.questionIds.every(id=>id.startsWith(`equacao:${l.id}:`)));
   assert.doesNotMatch(JSON.stringify(l),/irracional|dízima|√2/);
  }
@@ -61,9 +64,10 @@ test('associação indevida é removida da aula e conservada somente para tentat
 
 test('dependências são conceituais e recomendações livres, com referências inexistentes/cíclicas rejeitadas',()=>{
  const path=generate();
- assert.deepEqual(path.modules[18].prerequisiteIds,['math.m01']);
- assert.deepEqual(path.modules[20].prerequisiteIds,['math.m03','math.m04','math.m11','math.m12']);
- assert.deepEqual(path.modules[22].prerequisiteIds,['math.m02','math.m18']);
+ const byId=id=>path.modules.find(row=>row.id===id);
+ assert.deepEqual(byId('math.m19').prerequisiteIds,['math.m01']);
+ assert.deepEqual(byId('math.m21').prerequisiteIds,['math.m02','math.m11','math.m12']);
+ assert.deepEqual(byId('math.m20').prerequisiteIds,['math.m18','math.m19']);
  assert.equal(path.prerequisitePolicy,'recommended');
  const cyclic=structuredClone(path);cyclic.modules[0].lessons[0].prerequisiteIds=['math.m01.t05'];
  assert.throws(()=>validateRoadmap(cyclic),/Ciclo/);

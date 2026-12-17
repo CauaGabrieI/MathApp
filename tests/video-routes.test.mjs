@@ -10,7 +10,7 @@ const lessonIds=curriculum.modules.flatMap(module=>module.lessons.map(lesson=>le
 const call=path=>worker.fetch(new Request('https://test.local'+path),{},{});
 
 test('todos os módulos e aulas math possuem resolução e termos de vídeo',()=>{
-  assert.equal(moduleIds.length,25);
+  assert.equal(moduleIds.length,35);
   assert.equal(lessonIds.length,207);
   for(const id of [...moduleIds,...lessonIds]){
     const lesson=learningLesson(curriculum,id);
@@ -32,7 +32,7 @@ test('rotas de conteúdo válidas funcionam offline e aceitam Ferretto',async()=
       assert.equal(data.videos.length,0);
       assert.ok(data.topic);
       const module=curriculum.modules.find(item=>item.id===id);
-      assert.equal(data.topic,MODULE_VIDEO_TOPICS[module.sourceNumber],`tema incorreto para ${id}`);
+      assert.equal(data.topic,MODULE_VIDEO_TOPICS[module.sourceNumber]??'basics',`tema incorreto para ${id}`);
     }
     for(const id of [lessonIds[0],lessonIds.at(-1)]){
       const response=await call('/api/videos?content='+encodeURIComponent(id)+'&channel=professorferretto');
@@ -55,7 +55,7 @@ test('rotas rejeitam conteúdo, canal e método inválidos sem consultar o YouTu
   const original=globalThis.fetch;let calls=0;
   globalThis.fetch=async()=>{calls++;return new Response('unexpected',{status:200});};
   try{
-    assert.equal((await call('/api/videos?content=math.m26')).status,400);
+    assert.equal((await call('/api/videos?content=math.m99')).status,400);
     assert.equal((await call('/api/videos?content=math.m01.t01&channel=canal-inexistente')).status,400);
     assert.equal((await worker.fetch(new Request('https://test.local/api/videos',{method:'POST'}),{},{})).status,405);
     assert.equal(calls,0);

@@ -1,6 +1,7 @@
 // Curriculum identities, order and titles come exclusively from the imported Markdown.
 // These associations add existing support material; they never replace a curriculum lesson.
 import {guideForLesson} from './lesson-guides.mjs';
+import {regroupIntoPack, packModuleFor} from './pack.mjs';
 import {lessonPrerequisites, lessonDisplayOrder, moduleDisplayOrder, PEDAGOGY_VERSION, isPublished} from './pedagogy-policy.mjs';
 const rid = (module, lesson) => `roadmap.m${String(module).padStart(2, '0')}.l${String(lesson).padStart(2, '0')}`;
 const tid = (module, lesson) => `math.m${String(module).padStart(2, '0')}.t${String(lesson).padStart(2, '0')}`;
@@ -78,7 +79,7 @@ const unique = values => [...new Set(values)];
 export function createLearningPath(curriculum, legacyRoadmap, legacyIndex, {theoryCandidates = {}, preview = false} = {}) {
   const oldLessons = new Map(legacyRoadmap.modules.flatMap(module => module.lessons.map(lesson => [lesson.id, lesson])));
   const lessonQuestions = {}, moduleQuestions = {};
-  const modules = curriculum.modules.map(module => {
+  const sourceModules = curriculum.modules.map(module => {
     const historicalQuestionIds = [];
     const lessons = module.topics.map(topic => {
       const key = `${module.order}.${topic.order}`;
@@ -121,19 +122,21 @@ export function createLearningPath(curriculum, legacyRoadmap, legacyIndex, {theo
         guide,
       };
     });
-    moduleQuestions[module.id] = unique(lessons.flatMap(lesson => lesson.questionIds));
     return {...module,displayOrder:moduleDisplayOrder(module),description:DESCRIPTIONS[module.order-1],historicalQuestionIds:unique(historicalQuestionIds),lessons};
   });
+  // The learner sees the 35 modules of the pack; lessons keep their stable IDs.
+  const modules = regroupIntoPack(sourceModules);
+  for (const module of modules) moduleQuestions[module.id] = unique(module.lessons.flatMap(lesson => lesson.questionIds));
   // The curriculum levels remain on each module as difficulty metadata. The
   // learner-facing path is a single subject, so modules are never split into
   // separate stages by level.
   const stages = [{
     id:'stage.math', subjectId:'math', title:'Matemática',
-    description:'Estude os 25 módulos no seu ritmo, com recomendações de base entre os assuntos.',
+    description:'Estude os 35 módulos do básico ao avançado, no seu ritmo, com recomendações de base entre os assuntos.',
     order:1, moduleIds:[...modules].sort((a,b)=>a.displayOrder-b.displayOrder).map(module=>module.id),
   }];
-  const requiredModules = Object.fromEntries(Object.entries(legacyIndex.questionTags).filter(([,tags])=>tags.moduleIds?.length).map(([id,tags])=>[id,[...tags.moduleIds]]));
-  const path = {schemaVersion:2,pedagogyVersion:PEDAGOGY_VERSION,editorialPreview:preview,title:'Seu caminho de aprendizagem',source:curriculum.source,prerequisitePolicy:'recommended',
+  const requiredModules = Object.fromEntries(Object.entries(legacyIndex.questionTags).filter(([,tags])=>tags.moduleIds?.length).map(([id,tags])=>[id,unique(tags.moduleIds.map(packModuleFor))]));
+  const path = {schemaVersion:2,moduleAliases:Object.fromEntries(sourceModules.map(m=>[m.id,packModuleFor(m.id)]).filter(([a,b])=>a!==b)),pedagogyVersion:PEDAGOGY_VERSION,editorialPreview:preview,title:'Seu caminho de aprendizagem',source:curriculum.source,prerequisitePolicy:'recommended',
     prerequisiteNote:curriculum.prerequisiteNote,stages,modules,
     // Full original modules retain the context of pre-existing exams and attempts;
     // none of these archived IDs count toward the new curriculum's progression.

@@ -31,7 +31,12 @@ test('home e tela de matéria renderizam separadamente e salvam busca por matér
   await loadJourney('stage.two');
   assert.match(root.innerHTML,/Aplicações/);
   assert.doesNotMatch(root.innerHTML,/data-path-stage/);
-  assert.match(root.querySelector('#journey-path').innerHTML,/math\.m14/);
+  const list=root.querySelector('#journey-path').innerHTML;
+  assert.match(list,/math\.m08/);
+  // Níveis do pack e módulos ainda sem aulas, sem botão para abrir.
+  assert.match(list,/<h3 class="journey-level-heading">Nível 4 · Avançado<\/h3>/);
+  assert.match(list,/class="journey-path-module is-soon" data-path-module="math\.m34"/);
+  assert.doesNotMatch(list,/data-journey-module="math\.m34"/);
   const search=root.querySelector('#journey-search');search.value='Módulo 14';search.dispatch('input');
   assert.equal(saved.pathView.queries['stage.two'],'Módulo 14');
   assert.equal(root.heading.focused,true);
@@ -46,7 +51,7 @@ test('a aula onde o estudante parou é a destacada na lista e no botão de conti
  globalThis.window={scrollY:0,scrollTo(){}};
  try{
   const roadmap=JSON.parse(fs.readFileSync('public/learning-path.json','utf8'));
-  const first=roadmap.modules.find(m=>m.id==='math.m01'),stopped=first.lessons.find(l=>(l.displayOrder??l.order)===5);
+  const first=roadmap.modules.find(m=>m.id==='math.m02'),stopped=first.lessons.find(l=>(l.displayOrder??l.order)===5);
   const {initJourney,loadJourney}=await import('../public/journey-ui.js?resume-ui-test');
   initJourney({loadRoadmap:async()=>roadmap,state:()=>({learningEntries:[{id:stopped.id,studied:false,startedAt:1,updatedAt:1}],learningLastTopicId:stopped.id,exams:[],learningFilters:{},bank:[]}),saveView:async()=>{},navigate(){},toast(){}});
   await loadJourney(roadmap.stages[0].id);

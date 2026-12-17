@@ -58,6 +58,14 @@ main#main{padding:var(--eq-space-6) var(--eq-space-4) var(--eq-space-24)}
 .journey-stage-body{display:grid;gap:var(--eq-space-2);padding:0}
 .journey-path-module{background:var(--eq-color-surface);border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-md);overflow:hidden}
 .journey-path-module.is-next{border-color:var(--eq-color-primary)}
+/* Níveis do pack: título de grupo na lista de módulos */
+.journey-level-heading{margin:var(--eq-space-6) 0 0;font:600 var(--eq-font-size-label)/var(--eq-line-height-heading) var(--eq-font-body);color:var(--eq-color-text-secondary)}
+.journey-level-heading:first-child{margin-top:0}
+/* Módulo "Em breve": sem ação, só informa o que vem pela frente */
+.journey-path-module.is-soon{background:var(--eq-color-surface-subtle);border-style:dashed}
+.journey-path-module.is-soon .journey-path-module-summary{grid-template-areas:"node title title";cursor:default}
+.journey-path-module.is-soon .journey-module-node{color:var(--eq-color-text-secondary)}
+.journey-soon-text{font-size:var(--eq-font-size-label);color:var(--eq-color-text-secondary)}
 .journey-path-module>summary{list-style:none;cursor:pointer}
 .journey-path-module>summary::-webkit-details-marker{display:none}
 .journey-path-module-summary{display:grid;grid-template-columns:var(--eq-space-8) minmax(0,1fr) var(--eq-size-icon);grid-template-areas:"node title chevron" ". progress progress";gap:var(--eq-space-2) var(--eq-space-4);align-items:start;padding:var(--eq-space-4);min-height:var(--eq-size-touch)}

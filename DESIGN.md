@@ -79,7 +79,7 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 
 - Celular primeiro. Pontos de quebra: 760px (tablet) e 1190px (desktop com barra lateral).
 - Conteúdo de leitura limitado a `--eq-size-measure`; listas e painéis limitados a `--eq-size-content`.
-- Aprender: título → painel "Próximo estudo" (progresso + ação principal) → Módulos. A partir de 1200px o painel vira coluna lateral fixa de 320px; a partir de 600px mostra a ilustração de capa.
+- Aprender: título → painel "Próximo estudo" (progresso + ação principal) → Módulos. Os módulos de Matemática vêm agrupados pelos 4 níveis do pack (título de grupo em `label`, cor secundária); um módulo ainda sem aulas aparece como "Em breve": borda tracejada, fundo `surface-subtle`, sem ação. A partir de 1200px o painel vira coluna lateral fixa de 320px; a partir de 600px mostra a ilustração de capa.
 - Número de módulo é um bloco (`radius-sm`); número de aula é um círculo.
 - Alinhamento à esquerda por padrão. Centralizar só elementos curtos e isolados (ex.: número grande de um indicador).
 

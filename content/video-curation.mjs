@@ -88,7 +88,9 @@ function lessonContexts(path){
  const out=new Map();
  for(const module of path.modules??[]){
   const lessons=module.lessons??[];
-  for(const lesson of lessons)out.set(lesson.id,{id:lesson.id,title:lesson.title,videoTerms:lesson.videoTerms??lesson.title,moduleTitle:module.title,moduleId:module.id,siblings:lessons.map(item=>item.id)});
+  // Siblings are the lessons of the same curriculum module, even when the pack shows them in another module.
+  const source=lesson=>lesson.sourceModuleId??module.id;
+  for(const lesson of lessons)out.set(lesson.id,{id:lesson.id,title:lesson.title,videoTerms:lesson.videoTerms??lesson.title,moduleTitle:lesson.sourceModuleTitle??module.title,moduleId:source(lesson),siblings:(path.modules??[]).flatMap(m=>(m.lessons??[]).filter(item=>(item.sourceModuleId??m.id)===source(lesson))).map(item=>item.id)});
  }
  return out;
 }

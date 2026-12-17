@@ -1,7 +1,7 @@
-import {illustration} from './illustrations.js?v=ic7';
+import {illustration} from './illustrations.js?v=ic8';
 import {VIDEO_CHANNELS,VIDEO_TOPICS,detectVideoTopic} from './video-topics.js?v=math27';
 import {completedRecords} from './core.js?v=math27';
-import {videoCategories,videoModules,videoLessons,defaultVideoSelection,isValidVideoSelection} from './video-categories.js?v=math27';
+import {videoCategories,videoModules,videoLessons,defaultVideoSelection,isValidVideoSelection} from './video-categories.js?v=ic8';
 const $=s=>document.querySelector(s);
 const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Editorial role from the per-lesson curation. The first verified video is the
