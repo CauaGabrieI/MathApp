@@ -261,8 +261,8 @@ Para 12 colunas: 12 · 0,212 ≈ 2,54 m³; com 5% a mais, cerca de **2,67 m³**.
       steps: ['Volume: 6 · 4 · 10 = 240 cm³ = 0,24 L.', '12 ÷ 0,24 = 50 caixas.']},
     {style: 'vestibular', lesson: 'redondos', skill: 'cone-cilindro', kind: 'multi-step',
       q: 'Um copo cônico e um copo cilíndrico têm o mesmo raio e a mesma altura. Quantos copos cônicos cheios enchem o cilíndrico?', a: '3',
-      wrong: [['2', 'O cone tem 1/3 do volume do cilindro.'], ['1,5', 'A razão é 3, não 3/2.'], ['4', 'V_cone = V_cil/3.'], ['6', 'Não é 2 · 3: a razão é 3.']],
-      steps: ['V_cone = πr²h/3; V_cil = πr²h.', '3 cones = 1 cilindro.']},
+      wrong: [['2', 'O cone tem 1/3 do volume do cilindro.'], ['1,5', 'A razão é 3, não 3/2.'], ['4', 'V(cone) = V(cilindro)/3.'], ['6', 'Não é 2 · 3: a razão é 3.']],
+      steps: ['V(cone) = πr²h/3; V(cilindro) = πr²h.', '3 cones = 1 cilindro.']},
     {style: 'concurso', lesson: 'vol', skill: 'nivel-agua', kind: 'context',
       q: 'Um aquário de 50 cm × 30 cm de base tem água até 20 cm de altura. Uma pedra é colocada e a água sobe para 22 cm. Qual é o volume da pedra?', a: '3 000 cm³',
       wrong: [['33 000 cm³', '33 000 cm³ é o volume total de água com a pedra.'], ['30 000 cm³', '30 000 cm³ é o volume de água inicial.'], ['1 500 cm³', 'A subida é de 2 cm: 1 500 · 2.'], ['300 cm³', 'A área da base é 1 500 cm², não 150.']],
@@ -279,7 +279,7 @@ Para 12 colunas: 12 · 0,212 ≈ 2,54 m³; com 5% a mais, cerca de **2,67 m³**.
 
   summary: `
 - **Euler:** V − A + F = 2.
-- **Prisma e cilindro:** V = A_base · h. **Pirâmide e cone:** V = A_base · h/3.
+- **Prisma e cilindro:** V = A(base) · h. **Pirâmide e cone:** V = A(base) · h/3.
 - **Esfera:** V = (4/3)πr³; área 4πr².
 - **Cilindro:** lateral 2πrh; total 2πrh + 2πr².
 - **Cone:** g² = h² + r²; lateral πrg; total πrg + πr².

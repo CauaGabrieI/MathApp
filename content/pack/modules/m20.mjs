@@ -87,7 +87,7 @@ $$
 x = \\frac{D_x}{D}, \\quad y = \\frac{D_y}{D}, \\quad z = \\frac{D_z}{D}
 $$
 
-Dₓ é o determinante de A com a coluna de x trocada pela coluna B (o mesmo para y e z).
+Dx é o determinante de A com a coluna de x trocada pela coluna B (o mesmo para y e z).
 
 **Classificação:**
 
@@ -132,7 +132,7 @@ Dₓ é o determinante de A com a coluna de x trocada pela coluna B (o mesmo par
 **Exemplo 5 (Cramer).** Resolva 2x + y = 7 e x − y = 2.
 
 1. D = 2 · (−1) − 1 · 1 = −3.
-2. Dₓ = 7 · (−1) − 1 · 2 = −9; D_y = 2 · 2 − 7 · 1 = −3.
+2. Dx = 7 · (−1) − 1 · 2 = −9; Dy = 2 · 2 − 7 · 1 = −3.
 3. x = −9/−3 = 3; y = −3/−3 = 1.
 
 **Resposta:** (3, 1).
@@ -223,8 +223,8 @@ O determinante dessa matriz é 6: as **áreas** da imagem ficam multiplicadas po
       steps: ['Descendo: 0 + 40 + 0 = 40.', 'Subindo: 15 + 24 + 0 = 39.', '40 − 39 = 1.']},
     {level: 'medium', lesson: 'sis', skill: 'cramer', kind: 'direct',
       q: 'Resolva por Cramer: 2x + y = 7 e x − y = 2.', a: '(3, 1)',
-      wrong: [['(1, 3)', 'x = Dₓ/D = 3.'], ['(−3, −1)', 'Os sinais de D e Dₓ se cancelam: −9/−3 = 3.'], ['(9, 3)', 'Faltou dividir por D = −3.']],
-      steps: ['D = −3; Dₓ = −9; D_y = −3.', 'x = 3; y = 1.']},
+      wrong: [['(1, 3)', 'x = Dx/D = 3.'], ['(−3, −1)', 'Os sinais de D e Dx se cancelam: −9/−3 = 3.'], ['(9, 3)', 'Faltou dividir por D = −3.']],
+      steps: ['D = −3; Dx = −9; Dy = −3.', 'x = 3; y = 1.']},
     {level: 'medium', lesson: 'mat', skill: 'propriedades-det', kind: 'concept',
       q: 'Qual é o determinante de [[2, 4, 6], [1, 2, 3], [7, 0, 5]]?', a: '0',
       wrong: [['14', 'A 1ª linha é o dobro da 2ª: det = 0.'], ['−14', 'Linhas proporcionais dão det zero.'], ['70', 'Não é preciso calcular: as linhas 1 e 2 são proporcionais.']],
@@ -294,7 +294,7 @@ O determinante dessa matriz é 6: as **áreas** da imagem ficam multiplicadas po
 - **det = 0** se há linha nula, linhas iguais ou proporcionais.
 - **det(kA) = kⁿ det A; det(AB) = det A · det B.**
 - **Inversa 2 × 2:** (1/det)·[[d, −b], [−c, a]].
-- **Cramer:** x = Dₓ/D, y = D_y/D.
+- **Cramer:** x = Dx/D, y = Dy/D.
 - **D ≠ 0:** uma solução. **D = 0:** infinitas ou nenhuma.
 `,
 
@@ -305,7 +305,7 @@ O determinante dessa matriz é 6: as **áreas** da imagem ficam multiplicadas po
     ['AB = BA sempre?', 'Não; o produto de matrizes não é comutativo.'],
     ['Linhas proporcionais', 'Determinante zero.'],
     ['det(kA) para A n × n', 'kⁿ · det A.'],
-    ['Regra de Cramer', 'x = Dₓ/D (troca a coluna de x pelos termos independentes).'],
+    ['Regra de Cramer', 'x = Dx/D (troca a coluna de x pelos termos independentes).'],
     ['Sistema com D ≠ 0', 'Possível e determinado (uma solução).'],
     ['Inversa de [[a, b], [c, d]]', '(1/(ad − bc))·[[d, −b], [−c, a]].'],
     ['Sistema homogêneo', 'Termos independentes zero; sempre tem a solução nula.'],

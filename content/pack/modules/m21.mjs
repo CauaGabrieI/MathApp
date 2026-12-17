@@ -107,7 +107,7 @@ Ex.: (x + 2)³ = x³ + 3 · x² · 2 + 3 · x · 4 + 8 = x³ + 6x² + 12x + 8.
 
 **Por que os coeficientes são combinações.** Ao multiplicar (a + b) por ele mesmo n vezes, cada termo aⁿ⁻ᵏbᵏ aparece uma vez para cada maneira de escolher de quais k parênteses vem o b: C(n, k) maneiras.
 
-**Termo geral:** T_{k+1} = C(n, k) · aⁿ⁻ᵏ · bᵏ. A **soma dos coeficientes** é obtida fazendo a = b = 1: 2ⁿ.
+**Termo geral:** Tₖ₊₁ = C(n, k) · aⁿ⁻ᵏ · bᵏ. A **soma dos coeficientes** é obtida fazendo a = b = 1: 2ⁿ.
 `,
 
   examples: `
