@@ -267,7 +267,12 @@ serie de taylor~polinomio de taylor;taylor|maclaurin`,
 produto escalar~produto vetorial;produto (?:escalar|vetorial|interno)
 espaco vetorial base dimensao~dependencia linear;espacos? vetoria|base e dimensao|(?:in)?dependencia linear|linearmente
 transformacao linear matriz~transformacoes lineares;transformac(?:ao|oes) linea|operador linear
-autovalores e autovetores~polinomio caracteristico;autovalor|autovetor|polinomio caracteristico`
+autovalores e autovetores~polinomio caracteristico;autovalor|autovetor|polinomio caracteristico`,
+ 39:String.raw`funcoes de varias variaveis~curvas de nivel;varias variaveis|duas variaveis|curvas? de nivel
+derivadas parciais~vetor gradiente;derivadas? parcia|gradiente
+maximos e minimos varias variaveis~ponto de sela;varias variaveis|duas variaveis|ponto de sela|multiplicadores? de lagrange|hessian
+integrais duplas~integral dupla;integra(?:l|is) dupla|integra(?:l|is) iterada|fubini
+integral de linha~campo vetorial conservativo;integra(?:l|is) de linha|campos? vetoria|campo conservativo`
 };
 export const VIDEO_LESSON_PROFILES=Object.fromEntries(Object.entries(LESSON_VIDEO_ROWS).flatMap(([module,rows])=>rows.trim().split('\n').map((row,i)=>{
  const [query,accept,reject]=row.trim().split(';');

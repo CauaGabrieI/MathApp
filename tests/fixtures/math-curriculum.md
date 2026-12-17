@@ -323,3 +323,11 @@
 - [ ] Espaços vetoriais, base e dimensão
 - [ ] Transformações lineares e matrizes
 - [ ] Autovalores e autovetores
+
+### [Avançado] 39. Cálculo de várias variáveis e vetorial
+**Estudar depois de:** Vetores e álgebra linear
+- [ ] Funções de várias variáveis
+- [ ] Derivadas parciais e gradiente
+- [ ] Máximos e mínimos em várias variáveis
+- [ ] Integrais duplas
+- [ ] Campos vetoriais e integrais de linha

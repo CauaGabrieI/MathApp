@@ -107,7 +107,7 @@ const ROWS = [
   [30, 'math.m38', 'avancado', 'Vetores e álgebra linear',
     'Vetores, espaços vetoriais, transformações lineares, autovalores e autovetores.', [20, 24], [...L(38, 1, 2, 3, 4, 5)]],
   [31, 'math.m39', 'avancado', 'Cálculo de várias variáveis e vetorial',
-    'Derivadas parciais, gradiente, integrais múltiplas e de linha.', [28, 30], []],
+    'Derivadas parciais, gradiente, integrais múltiplas e de linha.', [28, 30], [...L(39, 1, 2, 3, 4, 5)]],
   [32, 'math.m40', 'avancado', 'Equações diferenciais',
     'Modelos com taxas de variação: equações de 1ª e 2ª ordem e aplicações.', [28], []],
   [33, 'math.m41', 'avancado', 'Probabilidade e inferência estatística',

@@ -2,7 +2,7 @@
 
 Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-roadmap.json` e `content/video-curation.mjs`. É uma curadoria **pelo título**: ninguém assistiu aos vídeos inteiros. A disponibilidade e o canal continuam sendo conferidos no YouTube quando o app mostra o vídeo.
 
-- Aulas com vídeo: **180 de 232**.
+- Aulas com vídeo: **180 de 237**.
 - Por aula: até 1 principal ("Comece por este"), 3 complementares e 2 de aprofundamento (vestibulares militares, olimpíadas, desafios).
 - Vídeos curtos (#shorts) e títulos que não correspondem à aula saem da lista (302 ocorrências). Os que combinam mais com outra aula do mesmo módulo passam para ela e ficam só como reserva na aula original (309). Os que excedem o limite ficam no catálogo, sem aparecer (377).
 - Nenhum ID foi apagado do catálogo.
@@ -628,6 +628,11 @@ Gerado por `node scripts/curate-lesson-videos.mjs` a partir de `video-catalog-ro
 | math.m38.t03 Espaços vetoriais, base e dimensão | — | _sem vídeo confirmado_ | |
 | math.m38.t04 Transformações lineares e matrizes | — | _sem vídeo confirmado_ | |
 | math.m38.t05 Autovalores e autovetores | — | _sem vídeo confirmado_ | |
+| math.m39.t01 Funções de várias variáveis | — | _sem vídeo confirmado_ | |
+| math.m39.t02 Derivadas parciais e gradiente | — | _sem vídeo confirmado_ | |
+| math.m39.t03 Máximos e mínimos em várias variáveis | — | _sem vídeo confirmado_ | |
+| math.m39.t04 Integrais duplas | — | _sem vídeo confirmado_ | |
+| math.m39.t05 Campos vetoriais e integrais de linha | — | _sem vídeo confirmado_ | |
 
 ## Removidos ou realocados
 

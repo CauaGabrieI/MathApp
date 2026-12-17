@@ -30,6 +30,7 @@ import {M35_LESSONS} from './m35.mjs';
 import {M36_LESSONS} from './m36.mjs';
 import {M37_LESSONS} from './m37.mjs';
 import {M38_LESSONS} from './m38.mjs';
+import {M39_LESSONS} from './m39.mjs';
 import {PACK_EXERCISES} from '../pack/index.mjs';
 
 const BASE_CONTENT = {
@@ -64,6 +65,7 @@ const BASE_CONTENT = {
   ...M36_LESSONS,
   ...M37_LESSONS,
   ...M38_LESSONS,
+  ...M39_LESSONS,
 };
 
 // Pack de Matemática: exercícios, questões de prova e miniteste de cada módulo

@@ -1745,6 +1745,47 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "math.m39",
+      "title": "Cálculo de várias variáveis e vetorial",
+      "level": "Avançado",
+      "order": 39,
+      "sourceNumber": 39,
+      "branchId": "functions",
+      "prerequisiteIds": [
+        "math.m36",
+        "math.m38"
+      ],
+      "prerequisiteRevision": 3,
+      "sourceStudyAfter": "Vetores e álgebra linear",
+      "topics": [
+        {
+          "id": "math.m39.t01",
+          "title": "Funções de várias variáveis",
+          "order": 1
+        },
+        {
+          "id": "math.m39.t02",
+          "title": "Derivadas parciais e gradiente",
+          "order": 2
+        },
+        {
+          "id": "math.m39.t03",
+          "title": "Máximos e mínimos em várias variáveis",
+          "order": 3
+        },
+        {
+          "id": "math.m39.t04",
+          "title": "Integrais duplas",
+          "order": 4
+        },
+        {
+          "id": "math.m39.t05",
+          "title": "Campos vetoriais e integrais de linha",
+          "order": 5
+        }
+      ]
     }
   ]
 }

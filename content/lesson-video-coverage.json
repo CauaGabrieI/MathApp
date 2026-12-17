@@ -10,7 +10,7 @@
     "aprofundamento": 2
   },
   "modules": 35,
-  "total": 232,
+  "total": 237,
   "covered": 180,
   "lessons": [
     {
@@ -3072,6 +3072,36 @@
     {
       "id": "math.m38.t05",
       "title": "Autovalores e autovetores",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m39.t01",
+      "title": "Funções de várias variáveis",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m39.t02",
+      "title": "Derivadas parciais e gradiente",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m39.t03",
+      "title": "Máximos e mínimos em várias variáveis",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m39.t04",
+      "title": "Integrais duplas",
+      "status": "no_match_confirmed",
+      "videoIds": []
+    },
+    {
+      "id": "math.m39.t05",
+      "title": "Campos vetoriais e integrais de linha",
       "status": "no_match_confirmed",
       "videoIds": []
     }
