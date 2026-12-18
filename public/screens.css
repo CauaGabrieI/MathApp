@@ -438,17 +438,20 @@ html[data-theme="dark"] .journey-continue{box-shadow:none}
 .journey-continue-text>span{font-size:var(--eq-font-size-label)}
 .journey-modules .journey-search{margin-bottom:var(--eq-space-4)}
 @media(min-width:600px){
- .journey-continue{grid-template-columns:minmax(0,1fr) 160px;grid-template-areas:"overview art" "action art";padding:var(--eq-space-6);column-gap:var(--eq-space-6)}
+ .journey-continue{grid-template-columns:minmax(0,1fr) 160px;grid-template-areas:"overview art" "action art" "streak streak";padding:var(--eq-space-6);column-gap:var(--eq-space-6)}
  .journey-continue .journey-subject-overview{grid-area:overview;align-self:end}
  .journey-continue-action{grid-area:action;align-self:start}
  .journey-continue-art{display:block;grid-area:art;align-self:center}
+ .journey-streak{grid-area:streak}
 }
 @media(min-width:1200px){
  #learning-root:has(.journey-layout){max-width:var(--eq-size-content)}
  .journey-layout{grid-template-columns:minmax(0,var(--eq-size-column)) minmax(0,1fr);grid-template-areas:"heading heading" "modules aside";column-gap:var(--eq-space-8)}
  .journey-layout>.journey-heading{grid-area:heading}
  .journey-layout>.journey-modules{grid-area:modules}
- .journey-continue{grid-area:aside;position:sticky;top:var(--eq-space-24);grid-template-columns:minmax(0,1fr);grid-template-areas:"art" "overview" "action"}
+ .journey-side{grid-area:aside;position:sticky;top:var(--eq-space-24);align-self:start}
+ .journey-continue{grid-template-columns:minmax(0,1fr);grid-template-areas:"art" "overview" "action" "streak"}
+ .journey-side .journey-simulados{flex-direction:column;align-items:stretch}
  .journey-continue-art{justify-self:center;width:100%;max-width:280px}
 }
 @media(prefers-reduced-motion:reduce){.journey-continue-action{transition:none}.journey-continue-action:active{transform:none}}
@@ -499,7 +502,7 @@ html[data-theme="dark"] .journey-continue{box-shadow:none}
 /* Aula concluída continua com o círculo preenchido mesmo quando é a do Continuar */
 .journey-lesson.is-resume.lesson-state-completed .journey-lesson-number{background:var(--eq-color-surface);border-color:transparent;color:var(--eq-color-primary)}
 /* Simulados: entrada na matéria, lista, prova cronometrada e resultado */
-.journey-simulados{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--eq-space-4);margin:0 0 var(--eq-space-12);padding:var(--eq-space-4);background:var(--eq-color-surface);border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-md)}
+.journey-simulados{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--eq-space-4);margin:0;padding:var(--eq-space-4);background:var(--eq-color-surface);border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-md)}
 .journey-simulados h2{margin:0 0 var(--eq-space-1);font-family:var(--eq-font-heading);font-size:var(--eq-font-size-title);line-height:var(--eq-line-height-heading)}
 .journey-simulados p{margin:0;color:var(--eq-color-text-secondary);font-size:var(--eq-font-size-label)}
 .simulado-group{margin:0 0 var(--eq-space-8)}
@@ -563,3 +566,27 @@ html[data-theme="dark"] .journey-continue{box-shadow:none}
 .apoio-content th,.apoio-content td{padding:var(--eq-space-2) var(--eq-space-4);border-bottom:1px solid var(--eq-color-border);text-align:left;vertical-align:top}
 .apoio-content th{background:var(--eq-color-surface-subtle);font-weight:600}
 .apoio-content tr:last-child td{border-bottom:0}
+
+/* Início: leis de UX (gradiente de meta, Zeigarnik) */
+.journey-side{display:grid;gap:var(--eq-space-8);margin:0 0 var(--eq-space-12)}
+.journey-side>.journey-continue{margin:0}
+.journey-overview-label{color:var(--eq-color-text-secondary);font-size:var(--eq-font-size-label)}
+.journey-overview-total{color:var(--eq-color-text-secondary);font-size:var(--eq-font-size-caption);font-variant-numeric:tabular-nums}
+.goal-track{display:flex}
+.goal-track>div{flex:none}
+.goal-track>.goal-current{border-radius:0 var(--eq-radius-sm) var(--eq-radius-sm) 0;background:var(--eq-color-primary);opacity:.35}
+.journey-streak{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--eq-space-4);padding-top:var(--eq-space-4);border-top:1px solid var(--eq-color-border)}
+.journey-streak-text{display:grid;gap:var(--eq-space-1)}
+.journey-streak-text strong{font-variant-numeric:tabular-nums}
+.journey-streak-text small{color:var(--eq-color-text-secondary);font-size:var(--eq-font-size-label)}
+.journey-week{display:flex;gap:var(--eq-space-1);margin:0;padding:0;list-style:none}
+.journey-week li{display:grid;justify-items:center;gap:var(--eq-space-1);color:var(--eq-color-text-tertiary);font-size:var(--eq-font-size-caption)}
+.journey-week i{display:grid;place-items:center;width:var(--eq-space-8);height:var(--eq-space-8);border:1px solid var(--eq-color-border-strong);border-radius:var(--eq-radius-full);font-style:normal}
+.journey-week li.is-done i{border-color:var(--eq-color-primary);background:var(--eq-color-primary);color:var(--eq-color-on-primary)}
+.journey-week li.is-today{color:var(--eq-color-text);font-weight:600}
+.journey-week li.is-today:not(.is-done) i{border-style:dashed;border-color:var(--eq-color-primary)}
+.journey-started h2{margin:0 0 var(--eq-space-2);font-family:var(--eq-font-heading);font-size:var(--eq-font-size-title);line-height:var(--eq-line-height-heading)}
+.journey-started .journey-lesson-list{border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-md);background:var(--eq-color-surface);overflow:hidden}
+/* Título que recebe foco ao abrir a tela: sem anel (não é controle); o anel fica para o teclado nos controles */
+h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
+.journey-started .journey-lesson-list{margin-inline:0}
