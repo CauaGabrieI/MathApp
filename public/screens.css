@@ -590,3 +590,22 @@ html[data-theme="dark"] .journey-continue{box-shadow:none}
 /* Título que recebe foco ao abrir a tela: sem anel (não é controle); o anel fica para o teclado nos controles */
 h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 .journey-started .journey-lesson-list{margin-inline:0}
+/* Aula · exercícios: blocos de até 7, contador, Verificar na zona do polegar, dica antes da resolução */
+.lesson-tab-panel:focus,section[tabindex="-1"]:focus,div[tabindex="-1"]:focus{outline:none}
+.lesson-counter{display:grid;gap:var(--eq-space-2);margin:0 0 var(--eq-space-4)}
+.lesson-counter-text{display:flex;align-items:baseline;justify-content:space-between;gap:var(--eq-space-4);font-variant-numeric:tabular-nums}
+.lesson-counter-text strong{font-size:var(--eq-font-size-label)}
+.lesson-counter-text span{color:var(--eq-color-primary);font-size:var(--eq-font-size-label);font-weight:600}
+.lesson-exercise-actions .question-actions{display:flex;flex-direction:column;align-items:stretch;gap:var(--eq-space-2);width:100%}
+.lesson-exercise-actions .button{width:100%;min-height:var(--eq-size-control)}
+.lesson-exercise-actions .text-button{align-self:center;min-height:var(--eq-size-touch)}
+@media(max-width:759px){.lesson-exercise-actions{position:sticky;bottom:0;z-index:1;margin-inline:calc(var(--eq-space-4) * -1);padding:var(--eq-space-4);background:var(--eq-color-surface);border-top:1px solid var(--eq-color-border)}}
+.answer-feedback .feedback-hint{margin:var(--eq-space-1) 0 0}
+.feedback-solution{margin:var(--eq-space-2) 0 0}
+.feedback-solution summary{display:inline-flex;align-items:center;min-height:var(--eq-size-touch);color:var(--eq-color-primary);font-weight:600;cursor:pointer}
+.feedback-solution ol{margin:var(--eq-space-2) 0 0;padding-left:var(--eq-space-6)}
+.feedback-solution li{margin:0 0 var(--eq-space-2)}
+.feedback-source{margin:var(--eq-space-2) 0 0;color:var(--eq-color-text-secondary);font-size:var(--eq-font-size-label)}
+.lesson-block-summary{display:grid;text-align:left;gap:var(--eq-space-1);margin:var(--eq-space-4) 0 0;padding:var(--eq-space-4);border:1px solid var(--eq-color-border);border-radius:var(--eq-radius-md);background:var(--eq-color-surface-subtle)}
+.lesson-block-summary strong{font-variant-numeric:tabular-nums}
+.lesson-block-summary p{margin:0;color:var(--eq-color-text-secondary)}
