@@ -1,6 +1,6 @@
 # DESIGN.md · Equação
 
-Sistema visual do app (web e Android). **Direção: Papel e tinta**, calma, editorial e feita para leitura longa.
+Sistema visual do app (web e Android). **Direção A · Caderno de estudo (papel e tinta)**, calma, editorial e feita para leitura longa.
 Os valores vivem em `design/tokens.json`. `npm run design:build` gera `public/design-tokens.css` e as cores do Android.
 Nunca escreva um valor solto no CSS: use sempre a variável `--eq-*`.
 
@@ -99,6 +99,28 @@ Somente: **4, 8, 16, 24, 32, 48, 64, 96px** (`--eq-space-1, 2, 4, 6, 8, 12, 16, 
 - Capa: mesa com livro, caderno e luminária. Telas vazias: ilustração pequena (até 120px de altura), à esquerda do texto ou acima dele, sempre com `alt=""`/`aria-hidden` quando decorativa.
 - Ícone do app: caderno com lápis, sem texto, legível em 48px. Fundo `primary` (#2F5D62), desenho em `surface` (#FFFDF8) e lápis em `accent` escuro (#E6A35C). Fonte única: `public/icon.svg`; dele saem `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` (desenho a 80%, fundo sem cantos) e o ícone adaptativo do Android (`android/app/src/main/res/drawable/ic_foreground.xml`, `ic_background.xml`, `ic_monochrome.xml`). O logo do app usa o mesmo `icon.svg`.
 - As ilustrações ficam em `public/illustrations.js` (`illustration('desk')`, `illustration('empty')`) e ganham cor pela classe `.eq-illustration`, então mudam com o tema.
+
+## Fórmulas
+
+- Fórmulas em LaTeX são convertidas no build com **KaTeX** para MathML (`scripts/build-apoio.mjs`); o app não carrega biblioteca de matemática.
+- Fórmula em destaque fica num bloco próprio (`.apoio-formula`): fundo `surface-subtle`, `radius-sm`, padding 16, rolagem horizontal se não couber em 375px. Fonte 1.1× o corpo.
+- Uma **fórmula-chave** por seção pode ser destacada; nunca duas lado a lado.
+- No meio do texto e nos enunciados, prefira Unicode simples (x², √2, ≠, ·), legível sem MathML.
+
+## Leis de UX
+
+Navegação primeiro, motivação depois. Toda tela nova ou alterada é conferida contra esta lista.
+
+1. **Hick:** uma ação principal e até 3 secundárias por tela. Escolha em etapas: matéria → módulo → aula → exercício. A tela inicial destaca **uma** sugestão ("Recomendado pra você").
+2. **Jakob:** navegação inferior com no máximo 5 itens no celular. "Voltar" sempre no canto superior esquerdo. Trilha de lições e botão de conferir embaixo, como nos apps de estudo conhecidos.
+3. **Proximidade:** enunciado, alternativas e botão de conferir ficam juntos (8–16px); grupos diferentes a 32px ou mais. A dica fica colada ao que explica.
+4. **Fitts:** botão principal com largura total no celular, altura mínima de 48px, na parte de baixo da tela (zona do polegar). Alvos de pelo menos 44×44px. Ação destrutiva longe da principal (≥ 32px, separada por linha) e sempre como texto ou contorno em `error`.
+5. **Miller:** sessões de exercícios em blocos de 5 a 7 questões, com contador. Listas e menus em grupos de até 5. Solução passo a passo em etapas curtas, uma ideia por linha.
+6. **Von Restorff:** só o botão principal usa a cor de destaque. No máximo 1 elemento destacado por tela.
+7. **Gradiente de meta:** toda sessão mostra "3 de 7" e uma barra. A barra nunca começa vazia (mostra a etapa atual como iniciada). Perto do fim: "Faltam só 2!".
+8. **Zeigarnik:** a tela inicial mostra "Continuar de onde parei", as aulas começadas e não concluídas e a sequência de dias, com o dia de hoje pendente até haver estudo.
+
+**Específico de matemática:** acerto com retorno imediato e discreto (cor + ícone + uma linha); erro mostra a resposta certa, uma dica curta primeiro e a resolução completa sob demanda; questões erradas voltam depois na prática e nos cards (repetição espaçada). Quando houver resposta digitada: teclado numérico (`inputmode="decimal"`) e formatos equivalentes aceitos (0,5 = 1/2 = .5).
 
 ## Onde o CSS vive
 
